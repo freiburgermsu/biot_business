@@ -24,17 +24,18 @@
 #   as distinct compounds. Mixed-oxidation rows (Fe2+/Fe3+) likewise list both.
 #   "none" is used where no single ModelSEED compound represents the entry (e.g. higher dextrins =
 #   variable-DP alpha-glucan; handle as glucose-equivalents or expand into explicit DPn compounds).
-#   IDs flagged "verify" are best-effort from the public ModelSEED biochemistry release - confirm
-#   against your local ModelSEED/KBase build before plumbing into a model.
+#   All IDs checked against the local ModelSEEDDatabase Biochemistry (2026-11-12); pyridoxine corrected
+#   from cpd01246 (mucic acid) to cpd00263 (pyridoxol). Fe2+/Fe3+ = cpd10515/cpd10516, molybdate = cpd11574.
+#   Re-confirm against the KBase biochemistry build before plumbing into a model.
 category,subcategory,component,formula,MW_g_per_mol,mass_g_per_L,concentration_mM,source,notes,modelseed_id
 solvent,water,water,H2O,18.02,9.97e+02,5.55e+04,water,bulk solvent,cpd00001
 gas,dissolved_gas,dioxygen,O2,32.00,8.00e-03,2.50e-01,atmosphere,air-equilibrated at 25 C,cpd00007
 gas,dissolved_gas,carbon_dioxide,CO2,44.01,4.40e-04,1.00e-02,atmosphere,air-equilibrated; small HCO3- pool at pH ~5.5,cpd00011
-organic,carbohydrate,maltose,C12H22O11,342.30,2.392e+00,6.989e+00,malt_extract,disaccharide (Glc-a1,4-Glc); dominant carbon source,cpd00179
-organic,carbohydrate,maltotriose,C18H32O16,504.44,6.900e-01,1.368e+00,malt_extract,Glc-a1,4-Glc-a1,4-Glc,cpd01262
+organic,carbohydrate,maltose,C12H22O11,342.30,2.392e+00,6.989e+00,malt_extract,"disaccharide (Glc-a1,4-Glc); dominant carbon source",cpd00179
+organic,carbohydrate,maltotriose,C18H32O16,504.44,6.900e-01,1.368e+00,malt_extract,"Glc-a1,4-Glc-a1,4-Glc",cpd01262
 organic,carbohydrate,higher_dextrins,(C6H10O5)n,~990,9.200e-01,9.30e-01,malt_extract,DP4-DP10 alpha-glucan oligosaccharides; mM estimated assuming avg DP6; no single ModelSEED ID - represent as glucose-equivalents or explicit DPn species,none
 organic,carbohydrate,glucose,C6H12O6,180.16,4.600e-01,2.553e+00,malt_extract,free monosaccharide,cpd00027
-organic,carbohydrate,sucrose,C12H22O11,342.30,9.200e-02,2.69e-01,malt_extract,Glc-a1,2b-Fru,cpd00076
+organic,carbohydrate,sucrose,C12H22O11,342.30,9.200e-02,2.69e-01,malt_extract,"Glc-a1,2b-Fru",cpd00076
 organic,carbohydrate,fructose,C6H12O6,180.16,4.600e-02,2.55e-01,malt_extract,free monosaccharide,cpd00082
 organic,amino_acid,L-glutamate_glutamine,C5H9NO4 / C5H10N2O3,146.6 (avg),2.825e-01,1.927e+00,malt_extract+peptone,Glu+Gln pool (deamidation during peptone manufacture not resolved),cpd00023;cpd00053
 organic,amino_acid,L-proline,C5H9NO2,115.13,1.405e-01,1.221e+00,malt_extract+peptone,,cpd00129
@@ -58,7 +59,7 @@ organic,vitamin,thiamine,C12H17N4OS+,265.36,1.50e-05,5.66e-05,malt_extract,B1; c
 organic,vitamin,riboflavin,C17H20N4O6,376.36,5.00e-06,1.33e-05,malt_extract,B2,cpd00220
 organic,vitamin,nicotinate,C6H5NO2,123.11,2.50e-04,2.03e-03,malt_extract,B3 (niacin),cpd00218
 organic,vitamin,pantothenate,C9H17NO5,219.23,2.50e-05,1.14e-04,malt_extract,B5,cpd00644
-organic,vitamin,pyridoxine,C8H11NO3,169.18,2.50e-05,1.48e-04,malt_extract,B6 (free base); ModelSEED splits B6 vitamers - pyridoxal=cpd00215 / pyridoxamine=cpd00650 are distinct entries (verify),cpd01246
+organic,vitamin,pyridoxine,C8H11NO3,169.18,2.50e-05,1.48e-04,malt_extract,"B6 (free base; ModelSEED ""Pyridoxol""); other B6 vitamers are distinct entries: pyridoxal=cpd00215 / pyridoxamine=cpd00419",cpd00263
 organic,vitamin,biotin,C10H16N2O3S,244.31,2.50e-07,1.02e-06,malt_extract,B7,cpd00104
 organic,vitamin,folate,C19H19N7O6,441.40,2.50e-06,5.66e-06,malt_extract,B9,cpd00393
 organic,vitamin,myo-inositol,C6H12O6,180.16,7.50e-04,4.16e-03,malt_extract,,cpd00121
