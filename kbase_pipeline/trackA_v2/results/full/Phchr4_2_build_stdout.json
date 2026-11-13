@@ -1,0 +1,28 @@
+{
+ "label": "Phchr4_2_full",
+ "hits": "work/assembled/Phchr4_2_full.blast229.tsv",
+ "hits_sha256": "4bcc3561680f6a533035d22ec46e0a246efb03cf541c169d326f448dc70e8745",
+ "bbh": {
+  "n_hsp": 303032,
+  "n_targets_with_hit": 6572,
+  "n_cg_with_hit": 50056,
+  "n_cg_mapped": 5469,
+  "n_bbh_pairs": 5520,
+  "n_targets_mapped": 4769,
+  "n_near_tie_hsp_0.98_1.0": 3056
+ },
+ "n_draft_reactions": 1307,
+ "n_final_reactions": 1195,
+ "n_remove": 183,
+ "n_add": 71,
+ "new_compounds": [
+  "cpd15204_c0",
+  "cpd02746_c0",
+  "cpd02590_c0"
+ ],
+ "directions": {
+  "=": 1124,
+  "<=>": 71
+ },
+ "n_genes": 689
+}

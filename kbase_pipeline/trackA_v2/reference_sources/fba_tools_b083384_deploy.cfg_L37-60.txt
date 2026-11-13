@@ -1,0 +1,24 @@
+[ModelSEED]
+use_cplex=0
+default_template_workspace=NewKBaseModelTemplates
+default_media_workspace=KBaseMedia
+default_microbial_media=Complete
+default_biochemistry=kbase/default
+default_plant_media=PlantHeterotrophicMedia
+fbajobcache=/kb/module/work/tmp/fbacache/
+fbajobdir=/kb/module/work/tmp/fbajobs/
+kbase_file_cache=/Users/chenry/temp
+kbase_cache_targets=kbase/default;489/6/5;7387/9/1;489/5/2
+mfatoolkitbin=/Users/chenry/code/MFAToolkit/bin/mfatoolkit
+source=KBase
+classifier=/kb/deployment/etc/classifier.txt
+genome auxotrophy data filename=/kb/module/data/GenomeAuxotrophy.json
+reaction auxotrophy data filename=/kb/module/data/ReactionBiomassCpdAuxotrophy.json
+biomass compound data filename=/kb/module/data/BiomassCpdAuxotrophy.json
+biomass compound reaction filename=/kb/module/data/BiomassCpdRxn.json
+reactions_json=/kb/module/data/Reactions.json
+template_directory=/kb/module/data/
+compounds_json=/kb/module/data/Compounds.json
+network_viewer=/kb/module/data/Network.tgz
+kegg_pathways=/kb/module/data/KEGG_pathways
+ontology_map_list=GO:GO.ModelSEED;KEGGKO:KEGG_KO.ModelSEED;EC:EBI_EC.ModelSEED;MetaCyc:Metacyc_RXN.ModelSEED;SSO:SSO.ModelSEED;KEGGRXN:KEGG_RXN.ModelSEED

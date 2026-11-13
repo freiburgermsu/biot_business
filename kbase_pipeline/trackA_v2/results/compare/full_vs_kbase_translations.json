@@ -1,0 +1,612 @@
+{
+ "Caecom1": {
+  "bbh_pairs_gained": 75,
+  "bbh_pairs_gained_by_reason": {
+   "kbase_translation_differs": 1,
+   "no_kbase_translation": 74
+  },
+  "bbh_pairs_lost": 14,
+  "bbh_pairs_lost_list": [
+   [
+    "AO090010000199",
+    "gene_16764"
+   ],
+   [
+    "AO090010000199",
+    "gene_7244"
+   ],
+   [
+    "ATEG_02292",
+    "gene_8221"
+   ],
+   [
+    "ATEG_02558",
+    "gene_1519"
+   ],
+   [
+    "ATEG_09325",
+    "gene_28374"
+   ],
+   [
+    "CAGL0G03091g",
+    "gene_16085"
+   ],
+   [
+    "CTRG_00742",
+    "gene_878"
+   ],
+   [
+    "NCU02689",
+    "gene_16297"
+   ],
+   [
+    "PAS_chr3_0801",
+    "gene_5099"
+   ],
+   [
+    "Pc20g07810",
+    "gene_7350"
+   ],
+   [
+    "Pc20g09410",
+    "gene_4284"
+   ],
+   [
+    "Pc21g15390",
+    "gene_14434"
+   ],
+   [
+    "YALI0C11165g",
+    "gene_8054"
+   ],
+   [
+    "YGR217W",
+    "gene_116"
+   ]
+  ],
+  "compartments_full": {
+   "c0": 665,
+   "e0": 36,
+   "m0": 114,
+   "x0": 15
+  },
+  "directions_full": {
+   "<=>": 57,
+   "=": 773
+  },
+  "directions_kbase": {
+   "<=>": 57,
+   "=": 757
+  },
+  "full_build": {
+   "n_bbh_pairs": 3681,
+   "n_genes": 387,
+   "n_reactions": 830
+  },
+  "gene_ids_all_features_of_genome": {
+   "all_present": true,
+   "genome": "276551/10/1",
+   "model_genes_not_features": [],
+   "n_jgi_gene_N": 15009
+  },
+  "genes_lost": [
+   "gene_16085"
+  ],
+  "kbase_build": {
+   "n_bbh_pairs": 3620,
+   "n_genes": 381,
+   "n_reactions": 814
+  },
+  "kegg_pathways_of_added_reactions": {
+   "(no KEGG pathway)": 1,
+   "(non-ModelSEED id)": 10,
+   "rn00270 (Cysteine and methionine metabolism)": 3,
+   "rn00480 (Glutathione metabolism)": 1,
+   "rn00670 (One carbon pool by folate)": 1,
+   "rn00900 (Terpenoid backbone biosynthesis)": 2,
+   "rn01110 (Biosynthesis of secondary metabolites)": 5,
+   "rn01230 (Biosynthesis of amino acids)": 2
+  },
+  "kegg_pathways_of_gene_changed_reactions": {},
+  "n_compounds_full": 9206,
+  "n_compounds_kbase": 9206,
+  "n_geneless_full": 0,
+  "n_translation_differs": 6,
+  "n_untranslated_in_kbase": 877,
+  "new_genes": [
+   {
+    "gene": "gene_10934",
+    "reactions": [
+     "rxn00186_c0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_1643",
+    "reactions": [
+     "rxn01213_c0",
+     "rxn01466_c0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_20502",
+    "reactions": [
+     "r-1075_c0",
+     "r-1076_m0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_20942",
+    "reactions": [
+     "rxn00452_c0",
+     "rxn00693_c0",
+     "rxn03052_c0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_28109",
+    "reactions": [
+     "r-1187_m0",
+     "r-1198_m0",
+     "r-1199_m0",
+     "r-1526_m0",
+     "r-1530_m0",
+     "r-1531_m0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_7044",
+    "reactions": [
+     "R-r0822_c0",
+     "rxn06673_c0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_8276",
+    "reactions": [
+     "R-r0220_e0"
+    ],
+    "reason": "no_kbase_translation"
+   }
+  ],
+  "new_genes_by_reason": {
+   "no_kbase_translation": 7
+  },
+  "reactions_added": [
+   {
+    "equation": "H2O[e0] + Xylans[e0] = Xylose[e0]",
+    "genes": [
+     "gene_8276"
+    ],
+    "id": "R-r0220_e0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_e0",
+    "name": ""
+   },
+   {
+    "equation": "ATP[c0] + CO2[c0] + H2O[c0] + Holo-[carboxylase][c0] = ADP[c0] + Carboxybiotin-carboxyl-carrier protein[c0] + Phosphate[c0]",
+    "genes": [
+     "gene_7044"
+    ],
+    "id": "R-r0822_c0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_c0",
+    "name": ""
+   },
+   {
+    "equation": "ATP[c0] + L-Valine[c0] + tRNA(Val), ic[c0] = AMP[c0] + PPi[c0] + L-Valyl-tRNA(Val)[c0]",
+    "genes": [
+     "gene_20502"
+    ],
+    "id": "r-1075_c0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_c0",
+    "name": ""
+   },
+   {
+    "equation": "ATP[m0] + L-Valine[m0] + tRNA(Val), mitchondrial[m0] = AMP[m0] + PPi[m0] + L-Valyl-tRNA(Val)[m0]",
+    "genes": [
+     "gene_20502"
+    ],
+    "id": "r-1076_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "CMP[c0] = CMP[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1187_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "CTP[c0] = CTP[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1198_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "CMP[m0] + CTP[c0] + 2 H+[c0] = CMP[c0] + CTP[m0] + 2 H+[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1199_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "UMP[c0] = UMP[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1526_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "UTP[c0] = UTP[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1530_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "2 H+[c0] + UMP[m0] + UTP[c0] = 2 H+[m0] + UMP[c0] + UTP[m0]",
+    "genes": [
+     "gene_28109"
+    ],
+    "id": "r-1531_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "5-Oxoproline[c0] + ATP[c0] + 2 H2O[c0] = ADP[c0] + L-Glutamate[c0] + H+[c0] + Phosphate[c0]",
+    "genes": [
+     "gene_10934"
+    ],
+    "id": "rxn00186_c0",
+    "kegg_pathways": [
+     "rn00480 (Glutathione metabolism)"
+    ],
+    "model_name": "5-oxo-L-proline amidohydrolase (ATP-hydrolysing)_c0",
+    "name": "5-oxo-L-proline amidohydrolase (ATP-hydrolysing)"
+   },
+   {
+    "equation": "Homocysteine[c0] + S-Adenosyl-L-methionine[c0] = H+[c0] + L-Methionine[c0] + S-Adenosyl-homocysteine[c0]",
+    "genes": [
+     "gene_20942"
+    ],
+    "id": "rxn00452_c0",
+    "kegg_pathways": [
+     "rn00270 (Cysteine and methionine metabolism)",
+     "rn01110 (Biosynthesis of secondary metabolites)"
+    ],
+    "model_name": "S-Adenosyl-L-methionine:L-homocysteine S-methyltransferase_c0",
+    "name": "S-Adenosyl-L-methionine:L-homocysteine S-methyltransferase"
+   },
+   {
+    "equation": "Homocysteine[c0] + 5-Methyltetrahydrofolate[c0] = L-Methionine[c0] + Tetrahydrofolate[c0]",
+    "genes": [
+     "gene_20942"
+    ],
+    "id": "rxn00693_c0",
+    "kegg_pathways": [
+     "rn00270 (Cysteine and methionine metabolism)",
+     "rn00670 (One carbon pool by folate)",
+     "rn01110 (Biosynthesis of secondary metabolites)",
+     "rn01230 (Biosynthesis of amino acids)"
+    ],
+    "model_name": "5-Methyltetrahydrofolate:L-homocysteine S-methyltransferase_c0",
+    "name": "5-Methyltetrahydrofolate:L-homocysteine S-methyltransferase"
+   },
+   {
+    "equation": "DMAPP[c0] + Isopentenyldiphosphate[c0] = Geranyldiphosphate[c0] + H+[c0] + PPi[c0]",
+    "genes": [
+     "gene_1643"
+    ],
+    "id": "rxn01213_c0",
+    "kegg_pathways": [
+     "rn00900 (Terpenoid backbone biosynthesis)",
+     "rn01110 (Biosynthesis of secondary metabolites)"
+    ],
+    "model_name": "GPPSYN-RXN_c0",
+    "name": "GPPSYN-RXN"
+   },
+   {
+    "equation": "Geranyldiphosphate[c0] + Isopentenyldiphosphate[c0] = Farnesyldiphosphate[c0] + H+[c0] + PPi[c0]",
+    "genes": [
+     "gene_1643"
+    ],
+    "id": "rxn01466_c0",
+    "kegg_pathways": [
+     "rn00900 (Terpenoid backbone biosynthesis)",
+     "rn01110 (Biosynthesis of secondary metabolites)"
+    ],
+    "model_name": "Geranyl-diphosphate:isopentenyl-diphosphate geranyltrans-transferase_c0",
+    "name": "Geranyl-diphosphate:isopentenyl-diphosphate geranyltrans-transferase"
+   },
+   {
+    "equation": "Homocysteine[c0] + 5-Methyltetrahydropteroyltri-L-glutamate[c0] = L-Methionine[c0] + Tetrahydropteroyltri-L-glutamate[c0]",
+    "genes": [
+     "gene_20942"
+    ],
+    "id": "rxn03052_c0",
+    "kegg_pathways": [
+     "rn00270 (Cysteine and methionine metabolism)",
+     "rn01110 (Biosynthesis of secondary metabolites)",
+     "rn01230 (Biosynthesis of amino acids)"
+    ],
+    "model_name": "5-Methyltetrahydropteroyltri-L-glutamate:L-homocysteine S-methyltransferase_c0",
+    "name": "5-Methyltetrahydropteroyltri-L-glutamate:L-homocysteine S-methyltransferase"
+   },
+   {
+    "equation": "Acetyl-CoA[c0] + Carboxybiotin-carboxyl-carrier protein[c0] = Holo-[carboxylase][c0] + Malonyl-CoA[c0]",
+    "genes": [
+     "gene_7044"
+    ],
+    "id": "rxn06673_c0",
+    "kegg_pathways": [],
+    "model_name": "Acetyl-CoA:carbon-dioxide ligase (ADP-forming)_c0",
+    "name": "Acetyl-CoA:carbon-dioxide ligase (ADP-forming)"
+   }
+  ],
+  "reactions_gene_set_changed": {},
+  "reactions_lost": [
+   {
+    "equation": "ATP[c0] + tRNA(Val)[c0] + L-Valine[c0] = AMP[c0] + PPi[c0] + L-Valyl-tRNA(Val)[c0]",
+    "genes_kbase_build": [
+     "gene_16085"
+    ],
+    "id": "rxn06449_c0",
+    "kegg_pathways": [
+     "rn00970 (Aminoacyl-tRNA biosynthesis)"
+    ],
+    "model_name": "L-Valine:tRNAVal ligase (AMP-forming)_c0",
+    "name": "L-Valine:tRNAVal ligase (AMP-forming)"
+   }
+  ],
+  "untranslated_genes_in_full_model": [
+   "gene_10934",
+   "gene_1643",
+   "gene_20502",
+   "gene_20942",
+   "gene_28109",
+   "gene_7044",
+   "gene_8276"
+  ]
+ },
+ "Phchr4_2": {
+  "bbh_pairs_gained": 36,
+  "bbh_pairs_gained_by_reason": {
+   "no_kbase_translation": 36
+  },
+  "bbh_pairs_lost": 3,
+  "bbh_pairs_lost_list": [
+   [
+    "AO090023000136",
+    "gene_2973"
+   ],
+   [
+    "CTRG_04041",
+    "gene_8317"
+   ],
+   [
+    "PICST_45137",
+    "gene_941"
+   ]
+  ],
+  "compartments_full": {
+   "c0": 813,
+   "e0": 116,
+   "m0": 210,
+   "x0": 56
+  },
+  "directions_full": {
+   "<=>": 71,
+   "=": 1124
+  },
+  "directions_kbase": {
+   "<=>": 71,
+   "=": 1121
+  },
+  "full_build": {
+   "n_bbh_pairs": 5520,
+   "n_genes": 689,
+   "n_reactions": 1195
+  },
+  "gene_ids_all_features_of_genome": {
+   "all_present": true,
+   "genome": "276551/7/1",
+   "model_genes_not_features": [],
+   "n_jgi_gene_N": 12256
+  },
+  "genes_lost": [
+   "gene_8317",
+   "gene_941"
+  ],
+  "kbase_build": {
+   "n_bbh_pairs": 5487,
+   "n_genes": 689,
+   "n_reactions": 1192
+  },
+  "kegg_pathways_of_added_reactions": {
+   "(no KEGG pathway)": 1,
+   "(non-ModelSEED id)": 3
+  },
+  "kegg_pathways_of_gene_changed_reactions": {
+   "(no KEGG pathway)": 1,
+   "rn00010 (Glycolysis / Gluconeogenesis)": 2,
+   "rn01110 (Biosynthesis of secondary metabolites)": 2
+  },
+  "n_compounds_full": 9206,
+  "n_compounds_kbase": 9206,
+  "n_geneless_full": 0,
+  "n_translation_differs": 4,
+  "n_untranslated_in_kbase": 317,
+  "new_genes": [
+   {
+    "gene": "gene_1290",
+    "reactions": [
+     "R-ERG26-1_c0",
+     "R-ERG26-2_c0",
+     "rxn09625_c0",
+     "rxn09626_c0"
+    ],
+    "reason": "no_kbase_translation"
+   },
+   {
+    "gene": "gene_9213",
+    "reactions": [
+     "R-r0134_m0"
+    ],
+    "reason": "no_kbase_translation"
+   }
+  ],
+  "new_genes_by_reason": {
+   "no_kbase_translation": 2
+  },
+  "reactions_added": [
+   {
+    "equation": "intermediate methylzymosterol I[c0] = CO2[c0] + intermediate methylzymosterol II[c0]",
+    "genes": [
+     "gene_1290"
+    ],
+    "id": "R-ERG26-1_c0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_c0",
+    "name": ""
+   },
+   {
+    "equation": "intermediate zymosterol I[c0] = CO2[c0] + intermediate zymosterol II[c0]",
+    "genes": [
+     "gene_1290"
+    ],
+    "id": "R-ERG26-2_c0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_c0",
+    "name": ""
+   },
+   {
+    "equation": "10-Formyltetrahydrofolate[m0] + ATP[m0] = 5-Methyltetrahydrofolate[m0] + ADP[m0] + Phosphate[m0]",
+    "genes": [
+     "gene_9213"
+    ],
+    "id": "R-r0134_m0",
+    "kegg_pathways": [
+     "(non-ModelSEED id)"
+    ],
+    "model_name": "CustomReaction_m0",
+    "name": ""
+   },
+   {
+    "equation": "intermediate-methylzymosterol-I[c0] + NAD[c0] = intermediate-methylzymosterol-II[c0] + CO2[c0] + H+[c0] + NADH[c0]",
+    "genes": [
+     "gene_1290"
+    ],
+    "id": "rxn09626_c0",
+    "kegg_pathways": [],
+    "model_name": "C-3 sterol dehydrogenase (4-methylzymosterol)_c0",
+    "name": "C-3 sterol dehydrogenase (4-methylzymosterol)"
+   }
+  ],
+  "reactions_gene_set_changed": {
+   "rxn00536_c0": {
+    "equation": "Ethanol[c0] + NADP[c0] = Acetaldehyde[c0] + H+[c0] + NADPH[c0]",
+    "genes_added": [],
+    "genes_removed": [
+     "gene_941"
+    ],
+    "kegg_pathways": [
+     "rn00010 (Glycolysis / Gluconeogenesis)",
+     "rn01110 (Biosynthesis of secondary metabolites)"
+    ],
+    "model_name": "Ethanol:NADP+ oxidoreductase_c0",
+    "name": "Ethanol:NADP+ oxidoreductase"
+   },
+   "rxn00543_c0": {
+    "equation": "Ethanol[c0] + NAD[c0] = Acetaldehyde[c0] + H+[c0] + NADH[c0]",
+    "genes_added": [],
+    "genes_removed": [
+     "gene_941"
+    ],
+    "kegg_pathways": [
+     "rn00010 (Glycolysis / Gluconeogenesis)",
+     "rn01110 (Biosynthesis of secondary metabolites)"
+    ],
+    "model_name": "ethanol:NAD+ oxidoreductase_c0",
+    "name": "ethanol:NAD+ oxidoreductase"
+   },
+   "rxn09625_c0": {
+    "equation": "NAD[c0] + zymosterol intermediate 1[c0] = H+[c0] + NADH[c0] + CO2[c0] + zymosterol intermediate 2[c0]",
+    "genes_added": [
+     "gene_1290"
+    ],
+    "genes_removed": [
+     "gene_8317"
+    ],
+    "kegg_pathways": [],
+    "model_name": "C-3 sterol dehydrogenase (zymosterol)_c0",
+    "name": "C-3 sterol dehydrogenase (zymosterol)"
+   }
+  },
+  "reactions_lost": [
+   {
+    "equation": "NAD[c0] + 4alpha-Methylzymosterol-4-carboxylate[c0] = H+[c0] + NADH[c0] + CO2[c0] + 3-Keto-4-methylzymosterol[c0]",
+    "genes_kbase_build": [
+     "gene_8317"
+    ],
+    "id": "rxn26927_c0",
+    "kegg_pathways": [],
+    "model_name": "CustomReaction_c0",
+    "name": "RXN66-313.c.metaexp.NAD_NADH"
+   }
+  ],
+  "untranslated_genes_in_full_model": [
+   "gene_1290",
+   "gene_9213"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "label": "Caecom1_full",
+ "hits": "work/blast/blast229/Caecom1_full/Caecom1_full.blast229.tsv",
+ "hits_sha256": "cd633cbcb998f2106d3d6cc359768cd069cdc7d108fccdd4ee229b38a5067340",
+ "bbh": {
+  "n_hsp": 293172,
+  "n_targets_with_hit": 6356,
+  "n_cg_with_hit": 35326,
+  "n_cg_mapped": 3579,
+  "n_bbh_pairs": 3681,
+  "n_targets_mapped": 3169,
+  "n_near_tie_hsp_0.98_1.0": 2284
+ },
+ "n_draft_reactions": 952,
+ "n_final_reactions": 830,
+ "n_remove": 179,
+ "n_add": 57,
+ "new_compounds": [
+  "cpd15204_c0",
+  "cpd02746_c0",
+  "cpd02590_c0"
+ ],
+ "directions": {
+  "=": 773,
+  "<=>": 57
+ },
+ "n_genes": 387
+}
