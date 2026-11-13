@@ -1,0 +1,135 @@
+{
+ "Aoryzae": {
+  "n_query": 12074,
+  "frac_query_seq_in_CG": 0.1882,
+  "frac_query_same_id_and_seq_in_CG": 0.1858,
+  "n_targets_mapped": 4973,
+  "frac_mapped_via_identical_CG_seq": 0.4569
+ },
+ "Aterreus": {
+  "n_query": 10401,
+  "frac_query_seq_in_CG": 0.2066,
+  "frac_query_same_id_and_seq_in_CG": 0.2045,
+  "n_targets_mapped": 4883,
+  "frac_mapped_via_identical_CG_seq": 0.4401
+ },
+ "Cglabrata": {
+  "n_query": 5213,
+  "frac_query_seq_in_CG": 0.2319,
+  "frac_query_same_id_and_seq_in_CG": 0.2285,
+  "n_targets_mapped": 4590,
+  "frac_mapped_via_identical_CG_seq": 0.2634
+ },
+ "Chigginsianum": {
+  "n_query": 14651,
+  "frac_query_seq_in_CG": 0.1373,
+  "frac_query_same_id_and_seq_in_CG": 0.1333,
+  "n_targets_mapped": 5447,
+  "frac_mapped_via_identical_CG_seq": 0.3694
+ },
+ "Ctropicalis": {
+  "n_query": 6254,
+  "frac_query_seq_in_CG": 0.2141,
+  "frac_query_same_id_and_seq_in_CG": 0.2109,
+  "n_targets_mapped": 4079,
+  "frac_mapped_via_identical_CG_seq": 0.3273
+ },
+ "Egossypii": {
+  "n_query": 4776,
+  "frac_query_seq_in_CG": 0.2364,
+  "frac_query_same_id_and_seq_in_CG": 0.233,
+  "n_targets_mapped": 4307,
+  "frac_mapped_via_identical_CG_seq": 0.2621
+ },
+ "Klactis": {
+  "n_query": 5084,
+  "frac_query_seq_in_CG": 0.2488,
+  "frac_query_same_id_and_seq_in_CG": 0.2463,
+  "n_targets_mapped": 4508,
+  "frac_mapped_via_identical_CG_seq": 0.2806
+ },
+ "Kphaffii": {
+  "n_query": 5040,
+  "frac_query_seq_in_CG": 0.2349,
+  "frac_query_same_id_and_seq_in_CG": 0.2333,
+  "n_targets_mapped": 3888,
+  "frac_mapped_via_identical_CG_seq": 0.3045
+ },
+ "Mcircinelloides233": {
+  "n_query": 11707,
+  "frac_query_seq_in_CG": 0.146,
+  "frac_query_same_id_and_seq_in_CG": 0.1401,
+  "n_targets_mapped": 4646,
+  "frac_mapped_via_identical_CG_seq": 0.3678
+ },
+ "Mcircinelloides77": {
+  "n_query": 11707,
+  "frac_query_seq_in_CG": 0.146,
+  "frac_query_same_id_and_seq_in_CG": 0.1428,
+  "n_targets_mapped": 4646,
+  "frac_mapped_via_identical_CG_seq": 0.3678
+ },
+ "Ncrassa": {
+  "n_query": 9757,
+  "frac_query_seq_in_CG": 0.1574,
+  "frac_query_same_id_and_seq_in_CG": 0.1549,
+  "n_targets_mapped": 4520,
+  "frac_mapped_via_identical_CG_seq": 0.3398
+ },
+ "Prubens": {
+  "n_query": 12791,
+  "frac_query_seq_in_CG": 0.1582,
+  "frac_query_same_id_and_seq_in_CG": 0.156,
+  "n_targets_mapped": 4956,
+  "frac_mapped_via_identical_CG_seq": 0.408
+ },
+ "Rirregularis": {
+  "n_query": 14258,
+  "frac_query_seq_in_CG": 0.0317,
+  "frac_query_same_id_and_seq_in_CG": 0.0314,
+  "n_targets_mapped": 1960,
+  "frac_mapped_via_identical_CG_seq": 0.2291
+ },
+ "Rtoruloides": {
+  "n_query": 8140,
+  "frac_query_seq_in_CG": 0.1061,
+  "frac_query_same_id_and_seq_in_CG": 0.1036,
+  "n_targets_mapped": 3680,
+  "frac_mapped_via_identical_CG_seq": 0.2348
+ },
+ "Scerevisiae": {
+  "n_query": 6002,
+  "frac_query_seq_in_CG": 1.0,
+  "frac_query_same_id_and_seq_in_CG": 1.0,
+  "n_targets_mapped": 5992,
+  "frac_mapped_via_identical_CG_seq": 1.0
+ },
+ "Spombe": {
+  "n_query": 5130,
+  "frac_query_seq_in_CG": 0.1546,
+  "frac_query_same_id_and_seq_in_CG": 0.1501,
+  "n_targets_mapped": 3283,
+  "frac_mapped_via_identical_CG_seq": 0.2415
+ },
+ "Sstipitis": {
+  "n_query": 5816,
+  "frac_query_seq_in_CG": 0.2357,
+  "frac_query_same_id_and_seq_in_CG": 0.2344,
+  "n_targets_mapped": 4154,
+  "frac_mapped_via_identical_CG_seq": 0.33
+ },
+ "Umaydis": {
+  "n_query": 6764,
+  "frac_query_seq_in_CG": 0.1212,
+  "frac_query_same_id_and_seq_in_CG": 0.1181,
+  "n_targets_mapped": 3541,
+  "frac_mapped_via_identical_CG_seq": 0.2316
+ },
+ "Ylipolytica": {
+  "n_query": 6472,
+  "frac_query_seq_in_CG": 0.2117,
+  "frac_query_same_id_and_seq_in_CG": 0.2089,
+  "n_targets_mapped": 4077,
+  "frac_mapped_via_identical_CG_seq": 0.336
+ }
+}

@@ -1,0 +1,7 @@
+Scerevisiae hits ff059749ef880673 ec841027e07a1ca5 DIFF | bbh SAME | tables 9/9 same | t281 cobra json SAME
+Klactis hits 05f040ebf74088b0 17dd7db7638bbec3 DIFF | bbh SAME | tables 9/9 same | t281 cobra json SAME
+Egossypii hits a69c041aebd1ab41 bc5280a5c5d3d8e8 DIFF | bbh SAME | tables 9/9 same | t281 cobra json SAME
+Kphaffii hits 81ee8dba5cb07d31 cbd31553ac429e00 DIFF | bbh SAME | tables 9/9 same | t281 cobra json SAME
+Ylipolytica hits a25157053a6aad01 eef7c199ed823166 DIFF | bbh SAME | tables 9/9 same | t281 cobra json SAME
+gate_summary.tsv IDENTICAL
+gate_report.json equal (ignoring timestamps/paths): False passed: True True {'Klactis': True, 'Egossypii': True, 'Kphaffii': True, 'Ylipolytica': True, 'Scerevisiae': True}

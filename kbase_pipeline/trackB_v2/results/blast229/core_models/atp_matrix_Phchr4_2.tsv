@@ -1,0 +1,101 @@
+build	solver	model	variant	condition	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	aox_basis	hypothetical
+t393_platform	glpk	Phchr4_2_t393_platform	as_built	glucose_aerobic	True	30.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	as_built	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	as_built	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	as_built	acetate_aerobic	True	8.25	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	as_built	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI	glucose_aerobic	True	22.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI	acetate_aerobic	True	5.25	optimal	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_CIIIko	glucose_aerobic	True	12.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_CIIIko	acetate_aerobic	True	2.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI_AOX_CIIIko	glucose_aerobic	True	4.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI_AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI_AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI_AOX_CIIIko	acetate_aerobic	True	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	noCI_AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_added	glucose_aerobic	True	30.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_added	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_added	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_added	acetate_aerobic	True	8.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	glpk	Phchr4_2_t393_platform	AOX_added	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	as_built	glucose_aerobic	True	30.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	as_built	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	as_built	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	as_built	acetate_aerobic	True	8.25	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	as_built	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI	glucose_aerobic	True	22.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI	acetate_aerobic	True	5.25	optimal	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_CIIIko	glucose_aerobic	True	12.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_CIIIko	acetate_aerobic	True	2.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI_AOX_CIIIko	glucose_aerobic	True	4.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI_AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI_AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI_AOX_CIIIko	acetate_aerobic	True	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	noCI_AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_added	glucose_aerobic	True	30.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_added	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_added	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_added	acetate_aerobic	True	8.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t393_platform	gurobi	Phchr4_2_t393_platform	AOX_added	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	as_built	glucose_aerobic	True	30.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	as_built	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	as_built	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	as_built	acetate_aerobic	True	8.25	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	as_built	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI	glucose_aerobic	True	22.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI	acetate_aerobic	True	5.25	optimal	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_CIIIko	glucose_aerobic	True	12.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_CIIIko	acetate_aerobic	True	2.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	glucose_aerobic	True	4.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	acetate_aerobic	True	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_added	glucose_aerobic	True	30.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_added	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_added	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_added	acetate_aerobic	True	8.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	glpk	Phchr4_2_t258_janaka	AOX_added	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	as_built	glucose_aerobic	True	30.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	as_built	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	as_built	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	as_built	acetate_aerobic	True	8.25	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	as_built	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI	glucose_aerobic	True	22.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI	glucose_anaerobic	False	2.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI	no_carbon_aerobic	True	0.0	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI	acetate_aerobic	True	5.25	optimal	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	n/a	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_CIIIko	glucose_aerobic	True	12.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_CIIIko	acetate_aerobic	True	2.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	glucose_aerobic	True	4.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	acetate_aerobic	True	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	noCI_AOX_CIIIko	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_added	glucose_aerobic	True	30.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_added	glucose_anaerobic	False	2.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_added	no_carbon_aerobic	True	0.0	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_added	acetate_aerobic	True	8.25	optimal	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	
+t258_janaka	gurobi	Phchr4_2_t258_janaka	AOX_added	acetate_anaerobic	False	0.0	substrate_not_catabolized	ok	0.0	KOfam K17893 gene present (not propagated: frxn16346_m0 absent from 393/1)	

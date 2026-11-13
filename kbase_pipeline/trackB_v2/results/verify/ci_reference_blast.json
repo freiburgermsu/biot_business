@@ -1,0 +1,3248 @@
+{
+ "method": "Independent CI-subunit check of every emulated CI gene.\n(1) KO proxy: the gene's own eggNOG/KOfam KO (fungi_recon.sqlite, read-only immutable).\n(2) BLAST proxy for Janaka's 173-protein test (genuine_CI_subunits.faa is not readable: it lives\n    under a dotdir): reference = every protein of the 46 recon proteomes whose eggNOG/KOfam KO is a\n    canonical CI KO (purge_v3's 44) or the CI accessory KOs K11352/K11353; blastp (2.17) e<1e-5.",
+ "n_reference": 1115,
+ "ci_kos": [
+  "K03878",
+  "K03879",
+  "K03880",
+  "K03881",
+  "K03882",
+  "K03883",
+  "K03884",
+  "K03885",
+  "K03934",
+  "K03935",
+  "K03936",
+  "K03937",
+  "K03938",
+  "K03939",
+  "K03940",
+  "K03941",
+  "K03942",
+  "K03943",
+  "K03944",
+  "K03945",
+  "K03946",
+  "K03947",
+  "K03948",
+  "K03949",
+  "K03950",
+  "K03951",
+  "K03952",
+  "K03953",
+  "K03954",
+  "K03955",
+  "K03956",
+  "K03957",
+  "K03958",
+  "K03959",
+  "K03960",
+  "K03961",
+  "K03962",
+  "K03963",
+  "K03964",
+  "K03965",
+  "K03966",
+  "K03967",
+  "K03968",
+  "K03969",
+  "K11352",
+  "K11353"
+ ],
+ "results": {
+  "Aoryzae:t393_platform": {
+   "n_ci_genes": 11,
+   "n_with_CI_homolog": 11,
+   "no_homolog": [],
+   "best": {
+    "AO090001000300": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090001000300",
+     7.24e-123,
+     337.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "AO090001000459": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090001000459",
+     1.84e-169,
+     461.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "AO090001000553": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090001000553",
+     0.0,
+     588.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "AO090001000661": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090001000661",
+     3.54e-169,
+     459.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "AO090003000400": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090003000400",
+     1.01e-132,
+     364.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "AO090003001313": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090003001313",
+     5.54e-163,
+     443.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "AO090011000578": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090011000578",
+     8.27e-178,
+     483.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "AO090026000229": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090026000229",
+     0.0,
+     989.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "AO090038000615": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090038000615",
+     3.47e-116,
+     320.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "AO090102000645": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090102000645",
+     0.0,
+     1553.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "AO090672000005": [
+     "Aspergillus_oryzae_RIB40_GCF_000184455_2|AO090672000005",
+     9.85e-175,
+     474.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ]
+   }
+  },
+  "Aterreus:t393_platform": {
+   "n_ci_genes": 15,
+   "n_with_CI_homolog": 15,
+   "no_homolog": [],
+   "best": {
+    "ATEG_00428": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_00428",
+     1.58e-122,
+     337.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "ATEG_01355": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_01355",
+     0.0,
+     988.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "ATEG_01513": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_01513",
+     2.42e-180,
+     489.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "ATEG_01868": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_01868",
+     9.41e-123,
+     337.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "ATEG_02961": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_02961",
+     2.28e-170,
+     463.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "ATEG_03315": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_03315",
+     0.0,
+     608.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "ATEG_04040": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_04040",
+     1.16e-67,
+     192.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "ATEG_06737": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_06737",
+     1.85e-169,
+     460.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "ATEG_06833": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_06833",
+     0.0,
+     633.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "ATEG_06987": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_06987",
+     1.04e-80,
+     227.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "ATEG_07830": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_07830",
+     2.9e-77,
+     218.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "ATEG_07974": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_07974",
+     0.0,
+     1555.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "ATEG_08104": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_08104",
+     3.94e-60,
+     173.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "ATEG_09826": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_09826",
+     5.43e-161,
+     438.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "ATEG_09864": [
+     "Aspergillus_terreus_NIH2624_GCF_000149615_1|ATEG_09864",
+     0.0,
+     649.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ]
+   }
+  },
+  "Chigginsianum:t393_platform": {
+   "n_ci_genes": 16,
+   "n_with_CI_homolog": 16,
+   "no_homolog": [],
+   "best": {
+    "CH63R_00424": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_00424",
+     0.0,
+     983.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "CH63R_01748": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_01748",
+     5.71e-173,
+     469.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "CH63R_02351": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_02351",
+     4.8e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "CH63R_02497": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_02497",
+     2.34e-126,
+     347.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "CH63R_02695": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_02695",
+     4.41e-71,
+     201.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "CH63R_04531": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_04531",
+     5.95e-180,
+     489.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "CH63R_04932": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_04932",
+     9.99e-157,
+     427.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "CH63R_06392": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_06392",
+     1.26e-66,
+     190.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "CH63R_08223": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_08223",
+     0.0,
+     594.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "CH63R_08586": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_08586",
+     1.16e-60,
+     174.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "CH63R_09083": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_09083",
+     3.54e-169,
+     460.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "CH63R_09875": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_09875",
+     1.15e-111,
+     308.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "CH63R_10164": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_10164",
+     0.0,
+     1531.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "CH63R_11091": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_11091",
+     1.03e-129,
+     356.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "CH63R_11916": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_11916",
+     0.0,
+     809.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "CH63R_12974": [
+     "Colletotrichum_higginsianum_IMI_349063|CH63R_12974",
+     1.19e-76,
+     216.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  },
+  "Ctropicalis:t393_platform": {
+   "n_ci_genes": 14,
+   "n_with_CI_homolog": 14,
+   "no_homolog": [],
+   "best": {
+    "CTRG_00851": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_00851",
+     1.04e-99,
+     277.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "CTRG_01110": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_01110",
+     0.0,
+     503.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "CTRG_01700": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_01700",
+     4.95e-164,
+     446.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "CTRG_01863": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_01863",
+     4.36e-114,
+     315.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "CTRG_02150": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_02150",
+     0.0,
+     806.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "CTRG_02172": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_02172",
+     0.0,
+     573.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "CTRG_03245": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_03245",
+     1.5e-174,
+     474.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "CTRG_04374": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_04374",
+     7.15e-90,
+     251.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "CTRG_04402": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_04402",
+     6.41e-120,
+     330.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "CTRG_04848": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_04848",
+     7.93e-65,
+     186.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "CTRG_05173": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_05173",
+     0.0,
+     988.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "CTRG_05643": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_05643",
+     1.49e-161,
+     439.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "CTRG_05748": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_05748",
+     1.55e-80,
+     226.0,
+     100.0,
+     [
+      "K03965"
+     ]
+    ],
+    "CTRG_05824": [
+     "Candida_tropicalis_MYA_3404_GCF_000006335_2|CTRG_05824",
+     0.0,
+     1488.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ]
+   }
+  },
+  "Egossypii:t258_platform": {
+   "n_ci_genes": 1,
+   "n_with_CI_homolog": 0,
+   "no_homolog": [
+    "AGOS_AAR003W"
+   ],
+   "best": {
+    "AGOS_AAR003W": null
+   }
+  },
+  "Klactis:t258_platform": {
+   "n_ci_genes": 1,
+   "n_with_CI_homolog": 0,
+   "no_homolog": [
+    "KLLA0F12804g"
+   ],
+   "best": {
+    "KLLA0F12804g": null
+   }
+  },
+  "Kphaffii:t258_janaka": {
+   "n_ci_genes": 16,
+   "n_with_CI_homolog": 12,
+   "no_homolog": [
+    "PAS_chr1-3_0117",
+    "PAS_chr2-1_0152",
+    "PAS_chr3_1199",
+    "PAS_chr4_0283"
+   ],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr1-3_0117": null,
+    "PAS_chr1-3_0210": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-3_0210",
+     1.08e-106,
+     295.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "PAS_chr2-1_0152": null,
+    "PAS_chr2-1_0359": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0359",
+     0.0,
+     501.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0035": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0035",
+     2.06e-112,
+     310.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr2-2_0462": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0462",
+     0.0,
+     981.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr3_1199": null,
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "PAS_chr4_0283": null
+   }
+  },
+  "Kphaffii:t258_platform": {
+   "n_ci_genes": 19,
+   "n_with_CI_homolog": 13,
+   "no_homolog": [
+    "PAS_chr1-1_0160",
+    "PAS_chr1-3_0117",
+    "PAS_chr2-1_0152",
+    "PAS_chr3_0035",
+    "PAS_chr3_1199",
+    "PAS_chr4_0283"
+   ],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0160": null,
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr1-3_0117": null,
+    "PAS_chr1-3_0210": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-3_0210",
+     1.08e-106,
+     295.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "PAS_chr2-1_0152": null,
+    "PAS_chr2-1_0359": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0359",
+     0.0,
+     501.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0035": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0035",
+     2.06e-112,
+     310.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr2-2_0462": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0462",
+     0.0,
+     981.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "PAS_chr3_0035": null,
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0619": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0619",
+     1.58e-159,
+     434.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr3_1199": null,
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "PAS_chr4_0283": null
+   }
+  },
+  "Kphaffii:t281_janaka": {
+   "n_ci_genes": 16,
+   "n_with_CI_homolog": 12,
+   "no_homolog": [
+    "PAS_chr1-3_0117",
+    "PAS_chr2-1_0152",
+    "PAS_chr3_1199",
+    "PAS_chr4_0283"
+   ],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr1-3_0117": null,
+    "PAS_chr1-3_0210": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-3_0210",
+     1.08e-106,
+     295.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "PAS_chr2-1_0152": null,
+    "PAS_chr2-1_0359": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0359",
+     0.0,
+     501.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0035": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0035",
+     2.06e-112,
+     310.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr2-2_0462": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0462",
+     0.0,
+     981.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr3_1199": null,
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "PAS_chr4_0283": null
+   }
+  },
+  "Kphaffii:t281_platform": {
+   "n_ci_genes": 16,
+   "n_with_CI_homolog": 12,
+   "no_homolog": [
+    "PAS_chr1-3_0117",
+    "PAS_chr2-1_0152",
+    "PAS_chr3_1199",
+    "PAS_chr4_0283"
+   ],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr1-3_0117": null,
+    "PAS_chr1-3_0210": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-3_0210",
+     1.08e-106,
+     295.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "PAS_chr2-1_0152": null,
+    "PAS_chr2-1_0359": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0359",
+     0.0,
+     501.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0035": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0035",
+     2.06e-112,
+     310.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr2-2_0462": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0462",
+     0.0,
+     981.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr3_1199": null,
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "PAS_chr4_0283": null
+   }
+  },
+  "Kphaffii:t393_janaka": {
+   "n_ci_genes": 8,
+   "n_with_CI_homolog": 8,
+   "no_homolog": [],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ]
+   }
+  },
+  "Kphaffii:t393_platform": {
+   "n_ci_genes": 8,
+   "n_with_CI_homolog": 8,
+   "no_homolog": [],
+   "best": {
+    "PAS_chr1-1_0124": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0124",
+     1.03e-68,
+     195.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "PAS_chr1-1_0172": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr1-1_0172",
+     2.95e-86,
+     241.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PAS_chr2-1_0456": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-1_0456",
+     0.0,
+     1501.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PAS_chr2-2_0169": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr2-2_0169",
+     1.97e-43,
+     129.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PAS_chr3_0585": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0585",
+     4.53e-157,
+     427.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PAS_chr3_0808": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_0808",
+     0.0,
+     1003.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PAS_chr3_1188": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr3_1188",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PAS_chr4_0120": [
+     "Komagataella_phaffii_GS115_GCF_000027005_1|PAS_chr4_0120",
+     0.0,
+     600.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ]
+   }
+  },
+  "Mcircinelloides233:t393_platform": {
+   "n_ci_genes": 11,
+   "n_with_CI_homolog": 11,
+   "no_homolog": [],
+   "best": {
+    "MUCCIDRAFT_115895": [
+     "Mucor_circinelloides_CBS277_49_v2_0|115895",
+     4.8e-53,
+     154.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "MUCCIDRAFT_144857": [
+     "Mucor_circinelloides_CBS277_49_v2_0|144857",
+     0.0,
+     807.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "MUCCIDRAFT_154765": [
+     "Mucor_circinelloides_CBS277_49_v2_0|154765",
+     1.53e-158,
+     431.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "MUCCIDRAFT_154900": [
+     "Mucor_circinelloides_CBS277_49_v2_0|154900",
+     5.21e-94,
+     262.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "MUCCIDRAFT_157362": [
+     "Mucor_circinelloides_CBS277_49_v2_0|157362",
+     0.0,
+     550.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "MUCCIDRAFT_24017": [
+     "Mucor_circinelloides_CBS277_49_v2_0|24017",
+     1.66e-92,
+     258.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "MUCCIDRAFT_34515": [
+     "Mucor_circinelloides_CBS277_49_v2_0|34515",
+     1.4e-61,
+     177.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "MUCCIDRAFT_39278": [
+     "Mucor_circinelloides_CBS277_49_v2_0|39278",
+     4.54e-66,
+     189.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "MUCCIDRAFT_50661": [
+     "Mucor_circinelloides_CBS277_49_v2_0|50661",
+     6.45e-118,
+     325.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "MUCCIDRAFT_90140": [
+     "Mucor_circinelloides_CBS277_49_v2_0|90140",
+     0.0,
+     1518.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "MUCCIDRAFT_90548": [
+     "Mucor_circinelloides_CBS277_49_v2_0|90548",
+     0.0,
+     788.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ]
+   }
+  },
+  "Mcircinelloides77:t393_platform": {
+   "n_ci_genes": 11,
+   "n_with_CI_homolog": 11,
+   "no_homolog": [],
+   "best": {
+    "115895": [
+     "Mucor_circinelloides_CBS277_49_v2_0|115895",
+     4.8e-53,
+     154.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "144857": [
+     "Mucor_circinelloides_CBS277_49_v2_0|144857",
+     0.0,
+     807.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "154765": [
+     "Mucor_circinelloides_CBS277_49_v2_0|154765",
+     1.53e-158,
+     431.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "154900": [
+     "Mucor_circinelloides_CBS277_49_v2_0|154900",
+     5.21e-94,
+     262.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "157362": [
+     "Mucor_circinelloides_CBS277_49_v2_0|157362",
+     0.0,
+     550.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "24017": [
+     "Mucor_circinelloides_CBS277_49_v2_0|24017",
+     1.66e-92,
+     258.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "34515": [
+     "Mucor_circinelloides_CBS277_49_v2_0|34515",
+     1.4e-61,
+     177.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "39278": [
+     "Mucor_circinelloides_CBS277_49_v2_0|39278",
+     4.54e-66,
+     189.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "50661": [
+     "Mucor_circinelloides_CBS277_49_v2_0|50661",
+     6.45e-118,
+     325.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "90140": [
+     "Mucor_circinelloides_CBS277_49_v2_0|90140",
+     0.0,
+     1518.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "90548": [
+     "Mucor_circinelloides_CBS277_49_v2_0|90548",
+     0.0,
+     788.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ]
+   }
+  },
+  "Ncrassa:t393_platform": {
+   "n_ci_genes": 18,
+   "n_with_CI_homolog": 18,
+   "no_homolog": [],
+   "best": {
+    "NCU00418": [
+     "Neurospora_crassa_OR74A|NCU00418",
+     1.54e-113,
+     313.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "NCU00484": [
+     "Neurospora_crassa_OR74A|NCU00484",
+     1.2e-125,
+     345.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "NCU01360": [
+     "Neurospora_crassa_OR74A|NCU01360",
+     8.54e-78,
+     219.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ],
+    "NCU01765": [
+     "Neurospora_crassa_OR74A|NCU01765",
+     0.0,
+     1549.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "NCU02373": [
+     "Neurospora_crassa_OR74A|NCU02373",
+     0.0,
+     782.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "NCU02472": [
+     "Neurospora_crassa_OR74A|NCU02472",
+     1.07e-140,
+     384.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "NCU02534": [
+     "Neurospora_crassa_OR74A|NCU02534",
+     0.0,
+     992.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "NCU03093": [
+     "Neurospora_crassa_OR74A|NCU03093",
+     2.2e-78,
+     221.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "NCU03156": [
+     "Neurospora_crassa_OR74A|NCU03156",
+     1.48e-68,
+     195.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "NCU03953": [
+     "Neurospora_crassa_OR74A|NCU03953",
+     1.17e-171,
+     466.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "NCU04074": [
+     "Neurospora_crassa_OR74A|NCU04074",
+     0.0,
+     590.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "NCU04781": [
+     "Neurospora_crassa_OR74A|NCU04781",
+     1.52e-62,
+     179.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "NCU05009": [
+     "Neurospora_crassa_OR74A|NCU05009",
+     3.92e-166,
+     452.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "NCU05221": [
+     "Neurospora_crassa_OR74A|NCU05221",
+     5.51e-166,
+     451.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "NCU05299": [
+     "Neurospora_crassa_OR74A|NCU05299",
+     0.0,
+     551.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "NCU09002": [
+     "Neurospora_crassa_OR74A|NCU09002",
+     1.25e-68,
+     195.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "NCU09460": [
+     "Neurospora_crassa_OR74A|NCU09460",
+     1.82e-132,
+     363.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "NCU11348": [
+     "Neurospora_crassa_OR74A|NCU11348",
+     1.39e-63,
+     182.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ]
+   }
+  },
+  "Prubens:t393_platform": {
+   "n_ci_genes": 19,
+   "n_with_CI_homolog": 19,
+   "no_homolog": [],
+   "best": {
+    "Pc12g01050": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc12g01050",
+     2.01e-76,
+     216.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "Pc12g08820": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc12g08820",
+     0.0,
+     601.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "Pc12g12260": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc12g12260",
+     0.0,
+     982.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "Pc13g02320": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc13g02320",
+     8.18e-119,
+     327.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ],
+    "Pc13g12820": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc13g12820",
+     7.4e-123,
+     337.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "Pc13g15390": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc13g15390",
+     1.24e-67,
+     192.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "Pc18g03280": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc18g03280",
+     1.34e-165,
+     451.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "Pc20g00390": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc20g00390",
+     7.58e-175,
+     475.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "Pc20g11780": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc20g11780",
+     1.76e-92,
+     258.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "Pc21g11710": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc21g11710",
+     2.77e-114,
+     315.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "Pc21g14680": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc21g14680",
+     9.58e-156,
+     424.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "Pc21g22510": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc21g22510",
+     2.11e-169,
+     460.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "Pc22g01610": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g01610",
+     0.0,
+     795.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "Pc22g06850": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g06850",
+     8.72e-64,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "Pc22g09110": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g09110",
+     5.32e-168,
+     456.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "Pc22g11120": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g11120",
+     0.0,
+     1527.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "Pc22g14880": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g14880",
+     3e-64,
+     184.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "Pc22g20850": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g20850",
+     1.29e-180,
+     490.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "Pc22g22950": [
+     "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1|Pc22g22950",
+     1.23e-68,
+     195.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ]
+   }
+  },
+  "Rirregularis:t393_platform": {
+   "n_ci_genes": 6,
+   "n_with_CI_homolog": 6,
+   "no_homolog": [],
+   "best": {
+    "117988_gene": [
+     "Spipu1_Spizellomyces_punctatus_DAOM_BR117|gene_7620",
+     1.78e-38,
+     119.0,
+     58.889,
+     [
+      "K03946"
+     ]
+    ],
+    "278289_gene": [
+     "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0|gene_2771",
+     5.44e-95,
+     268.0,
+     87.943,
+     [
+      "K03941"
+     ]
+    ],
+    "335726_gene": [
+     "Mucor_circinelloides_CBS277_49_v2_0|157362",
+     4.23e-120,
+     339.0,
+     65.833,
+     [
+      "K03936"
+     ]
+    ],
+    "336975_gene": [
+     "Mucor_circinelloides_CBS277_49_v2_0|90548",
+     5.56e-135,
+     386.0,
+     55.923,
+     [
+      "K03953"
+     ]
+    ],
+    "69426_gene": [
+     "Basme2finSC_Basidiobolus_meristosporus_CBS_931_73_v1_0|gene_16066",
+     9.15e-31,
+     98.2,
+     73.214,
+     [
+      "K03963"
+     ]
+    ],
+    "80026_gene": [
+     "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0|gene_10932",
+     5.81e-47,
+     143.0,
+     61.947,
+     [
+      "K03950"
+     ]
+    ]
+   }
+  },
+  "Rtoruloides:t393_platform": {
+   "n_ci_genes": 11,
+   "n_with_CI_homolog": 11,
+   "no_homolog": [],
+   "best": {
+    "RHTO_00167": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_00167",
+     0.0,
+     988.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "RHTO_00455": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_00455",
+     1.01e-122,
+     338.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "RHTO_01265": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_01265",
+     0.0,
+     598.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "RHTO_01597": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_01597",
+     0.0,
+     1558.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "RHTO_02070": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_02070",
+     9.59e-171,
+     464.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "RHTO_02799": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_02799",
+     0.0,
+     781.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "RHTO_03358": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_03358",
+     7.96e-96,
+     267.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "RHTO_03588": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_03588",
+     5.35e-62,
+     177.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "RHTO_05244": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_05244",
+     7.4e-103,
+     285.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "RHTO_05283": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_05283",
+     1.46e-69,
+     197.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "RHTO_07863": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_07863",
+     6.43e-129,
+     353.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ]
+   }
+  },
+  "Sstipitis:t393_platform": {
+   "n_ci_genes": 17,
+   "n_with_CI_homolog": 17,
+   "no_homolog": [],
+   "best": {
+    "PICST_46630": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_46630",
+     9.42e-96,
+     267.0,
+     100.0,
+     [
+      "K03949"
+     ]
+    ],
+    "PICST_58506": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_58506",
+     7.35e-98,
+     272.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "PICST_62206": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_62206",
+     7.06e-89,
+     248.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "PICST_63166": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_63166",
+     9.95e-40,
+     119.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "PICST_65836": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_65836",
+     1.45e-64,
+     185.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "PICST_68160": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_68160",
+     0.0,
+     980.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "PICST_69376": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_69376",
+     5.74e-61,
+     175.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "PICST_74163": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_74163",
+     0.0,
+     587.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "PICST_75518": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_75518",
+     1.69e-156,
+     426.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "PICST_76018": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_76018",
+     0.0,
+     799.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "PICST_77954": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_77954",
+     6.67e-82,
+     230.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "PICST_79236": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_79236",
+     1.93e-78,
+     221.0,
+     100.0,
+     [
+      "K03965"
+     ]
+    ],
+    "PICST_81272": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_81272",
+     1.05e-67,
+     193.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ],
+    "PICST_84570": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_84570",
+     1.01e-90,
+     253.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "PICST_85822": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_85822",
+     0.0,
+     1492.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "PICST_88630": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_88630",
+     1.18e-171,
+     466.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "PICST_90638": [
+     "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1|PICST_90638",
+     3.38e-150,
+     410.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ]
+   }
+  },
+  "Umaydis:t393_platform": {
+   "n_ci_genes": 11,
+   "n_with_CI_homolog": 11,
+   "no_homolog": [],
+   "best": {
+    "UMAG_00381": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_00381",
+     0.0,
+     814.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "UMAG_00512": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_00512",
+     1.14e-141,
+     387.0,
+     100.0,
+     [
+      "K03937"
+     ]
+    ],
+    "UMAG_02437": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_02437",
+     3.04e-98,
+     273.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "UMAG_05598": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_05598",
+     1.13e-114,
+     316.0,
+     100.0,
+     [
+      "K03952"
+     ]
+    ],
+    "UMAG_10695": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10695",
+     0.0,
+     1555.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "UMAG_10820": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10820",
+     4.1e-69,
+     197.0,
+     100.0,
+     [
+      "K03946"
+     ]
+    ],
+    "UMAG_11038": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_11038",
+     0.0,
+     508.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "UMAG_11162": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_11162",
+     0.0,
+     976.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "UMAG_11217": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_11217",
+     3.19e-58,
+     168.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "UMAG_11896": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_11896",
+     0.0,
+     603.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "UMAG_12206": [
+     "Rhodotorula_toruloides_NP11_GCF_000320785_1|RHTO_05283",
+     1.71e-42,
+     129.0,
+     68.675,
+     [
+      "K03945"
+     ]
+    ]
+   }
+  },
+  "Ylipolytica:t258_janaka": {
+   "n_ci_genes": 22,
+   "n_with_CI_homolog": 18,
+   "no_homolog": [
+    "YALI0A02651g",
+    "YALI0E23749g",
+    "YALI0E28424g",
+    "YALI0F04147g"
+   ],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A02651g": null,
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0B00792g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B00792g",
+     1.22e-104,
+     290.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "YALI0B20372g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B20372g",
+     0.0,
+     1009.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D00737g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D00737g",
+     0.0,
+     506.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E11033g": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10820",
+     1.62e-06,
+     39.3,
+     31.765,
+     [
+      "K03946"
+     ]
+    ],
+    "YALI0E23749g": null,
+    "YALI0E28424g": null,
+    "YALI0E28930g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E28930g",
+     2.59e-90,
+     252.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F04147g": null,
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  },
+  "Ylipolytica:t258_platform": {
+   "n_ci_genes": 30,
+   "n_with_CI_homolog": 19,
+   "no_homolog": [
+    "YALI0A02651g",
+    "YALI0C00165g",
+    "YALI0C19682g",
+    "YALI0D07348g",
+    "YALI0E15642g",
+    "YALI0E23749g",
+    "YALI0E28424g",
+    "YALI0F04147g",
+    "YALI0F13805g",
+    "YALI0F27489g",
+    "YALI0F27533g"
+   ],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A02651g": null,
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0B00792g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B00792g",
+     1.22e-104,
+     290.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "YALI0B20372g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B20372g",
+     0.0,
+     1009.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "YALI0C00165g": null,
+    "YALI0C19682g": null,
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D00737g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D00737g",
+     0.0,
+     506.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D07348g": null,
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E11033g": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10820",
+     1.62e-06,
+     39.3,
+     31.765,
+     [
+      "K03946"
+     ]
+    ],
+    "YALI0E15642g": null,
+    "YALI0E23749g": null,
+    "YALI0E28424g": null,
+    "YALI0E28930g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E28930g",
+     2.59e-90,
+     252.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F00924g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F00924g",
+     1.6e-172,
+     469.0,
+     100.0,
+     [
+      "K03941"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F04147g": null,
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F13805g": null,
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ],
+    "YALI0F27489g": null,
+    "YALI0F27533g": null
+   }
+  },
+  "Ylipolytica:t281_janaka": {
+   "n_ci_genes": 22,
+   "n_with_CI_homolog": 18,
+   "no_homolog": [
+    "YALI0A02651g",
+    "YALI0E23749g",
+    "YALI0E28424g",
+    "YALI0F04147g"
+   ],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A02651g": null,
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0B00792g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B00792g",
+     1.22e-104,
+     290.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "YALI0B20372g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B20372g",
+     0.0,
+     1009.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D00737g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D00737g",
+     0.0,
+     506.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E11033g": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10820",
+     1.62e-06,
+     39.3,
+     31.765,
+     [
+      "K03946"
+     ]
+    ],
+    "YALI0E23749g": null,
+    "YALI0E28424g": null,
+    "YALI0E28930g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E28930g",
+     2.59e-90,
+     252.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F04147g": null,
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  },
+  "Ylipolytica:t281_platform": {
+   "n_ci_genes": 22,
+   "n_with_CI_homolog": 18,
+   "no_homolog": [
+    "YALI0A02651g",
+    "YALI0E23749g",
+    "YALI0E28424g",
+    "YALI0F04147g"
+   ],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A02651g": null,
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0B00792g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B00792g",
+     1.22e-104,
+     290.0,
+     100.0,
+     [
+      "K11352"
+     ]
+    ],
+    "YALI0B20372g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0B20372g",
+     0.0,
+     1009.0,
+     100.0,
+     [
+      "K03942"
+     ]
+    ],
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D00737g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D00737g",
+     0.0,
+     506.0,
+     100.0,
+     [
+      "K03943"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E11033g": [
+     "Ustilago_maydis_521_GCF_000328475_2|UMAG_10820",
+     1.62e-06,
+     39.3,
+     31.765,
+     [
+      "K03946"
+     ]
+    ],
+    "YALI0E23749g": null,
+    "YALI0E28424g": null,
+    "YALI0E28930g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E28930g",
+     2.59e-90,
+     252.0,
+     100.0,
+     [
+      "K11353"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F04147g": null,
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  },
+  "Ylipolytica:t393_janaka": {
+   "n_ci_genes": 13,
+   "n_with_CI_homolog": 13,
+   "no_homolog": [],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  },
+  "Ylipolytica:t393_platform": {
+   "n_ci_genes": 13,
+   "n_with_CI_homolog": 13,
+   "no_homolog": [],
+   "best": {
+    "YALI0A01419g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A01419g",
+     7.44e-93,
+     259.0,
+     100.0,
+     [
+      "K03950"
+     ]
+    ],
+    "YALI0A17946g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0A17946g",
+     4.48e-68,
+     194.0,
+     100.0,
+     [
+      "K03966"
+     ]
+    ],
+    "YALI0C21789g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0C21789g",
+     1.64e-63,
+     182.0,
+     100.0,
+     [
+      "K03945"
+     ]
+    ],
+    "YALI0D04939g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D04939g",
+     1.52e-111,
+     308.0,
+     100.0,
+     [
+      "K03964"
+     ]
+    ],
+    "YALI0D05467g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D05467g",
+     0.0,
+     1510.0,
+     100.0,
+     [
+      "K03934"
+     ]
+    ],
+    "YALI0D10274g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D10274g",
+     4.55e-42,
+     125.0,
+     100.0,
+     [
+      "K03959"
+     ]
+    ],
+    "YALI0D19030g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D19030g",
+     3.58e-104,
+     288.0,
+     100.0,
+     [
+      "K03939"
+     ]
+    ],
+    "YALI0D24585g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0D24585g",
+     0.0,
+     785.0,
+     100.0,
+     [
+      "K03953"
+     ]
+    ],
+    "YALI0E31766g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0E31766g",
+     2.13e-69,
+     197.0,
+     100.0,
+     [
+      "K03963"
+     ]
+    ],
+    "YALI0F02123g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F02123g",
+     0.0,
+     582.0,
+     100.0,
+     [
+      "K03936"
+     ]
+    ],
+    "YALI0F06050g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F06050g",
+     1.54e-162,
+     442.0,
+     100.0,
+     [
+      "K03940"
+     ]
+    ],
+    "YALI0F17248g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F17248g",
+     0.0,
+     966.0,
+     100.0,
+     [
+      "K03935"
+     ]
+    ],
+    "YALI0F18359g": [
+     "Yarrowia_lipolytica_CLIB122_GCF_000002525_2|YALI0F18359g",
+     1.65e-65,
+     187.0,
+     100.0,
+     [
+      "K03938"
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "rep_hits": "/scratch/afreiburger/biot_poplar/rep_targets/work/trackB_v2/blast/blast229/Caecom1/Caecom1.blast229.tsv",
+ "n_hsp_main": 253217,
+ "n_hsp_rep": 253211,
+ "n_bbh_pairs_main": 3264,
+ "n_bbh_pairs_rep": 3264,
+ "pairs_only_main": [],
+ "pairs_only_rep": [],
+ "target_genes_affected": []
+}

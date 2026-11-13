@@ -1,0 +1,723 @@
+{
+ "generated": "2026-11-13T06:55:39+00:00",
+ "summary": {
+  "n_rebuilds_in_reports": 20,
+  "n_emulated": 19,
+  "n_reaction_count_exact": 19,
+  "n_ci_verdict_match": 19,
+  "n_bio1_triple_match": 19,
+  "not_run": [
+   "Csublineola"
+  ]
+ },
+ "rows": [
+  {
+   "organism": "Aoryzae",
+   "status": "run",
+   "rebuild_ref": "169876/444/1",
+   "rebuild_genome": "GCF_000184455.2",
+   "expected": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 11
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 12074,
+   "bbh": {
+    "n_hsp": 493773,
+    "n_targets_with_hit": 7620,
+    "n_cg_with_hit": 45388,
+    "n_cg_mapped": 5069,
+    "n_bbh_pairs": 5088,
+    "n_targets_mapped": 4973,
+    "n_near_tie_hsp_0.98_1.0": 296
+   }
+  },
+  {
+   "organism": "Aterreus",
+   "status": "run",
+   "rebuild_ref": "169876/441/1",
+   "rebuild_genome": "GCF_000149615.1",
+   "expected": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 15
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 10401,
+   "bbh": {
+    "n_hsp": 432838,
+    "n_targets_with_hit": 6851,
+    "n_cg_with_hit": 45632,
+    "n_cg_mapped": 5020,
+    "n_bbh_pairs": 5023,
+    "n_targets_mapped": 4883,
+    "n_near_tie_hsp_0.98_1.0": 287
+   }
+  },
+  {
+   "organism": "Cglabrata",
+   "status": "run",
+   "rebuild_ref": "169876/410/1",
+   "rebuild_genome": "GCF_000002545.3",
+   "expected": {
+    "n_reactions": 212,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null
+   },
+   "got": {
+    "n_reactions": 212,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null,
+    "n_ci_genes": 0
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 5213,
+   "bbh": {
+    "n_hsp": 160638,
+    "n_targets_with_hit": 4894,
+    "n_cg_with_hit": 38948,
+    "n_cg_mapped": 4626,
+    "n_bbh_pairs": 4655,
+    "n_targets_mapped": 4590,
+    "n_near_tie_hsp_0.98_1.0": 90
+   }
+  },
+  {
+   "organism": "Chigginsianum",
+   "status": "run",
+   "rebuild_ref": "169876/459/1",
+   "rebuild_genome": "Colletotrichum_higginsianum_IMI_349063",
+   "expected": {
+    "n_reactions": 197,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 197,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 16
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 14651,
+   "bbh": {
+    "n_hsp": 489975,
+    "n_targets_with_hit": 8527,
+    "n_cg_with_hit": 46739,
+    "n_cg_mapped": 5609,
+    "n_bbh_pairs": 5616,
+    "n_targets_mapped": 5447,
+    "n_near_tie_hsp_0.98_1.0": 436
+   }
+  },
+  {
+   "organism": "Csublineola",
+   "status": "not_run",
+   "rebuild_ref": "169876/453/1"
+  },
+  {
+   "organism": "Ctropicalis",
+   "status": "run",
+   "rebuild_ref": "169876/435/1",
+   "rebuild_genome": "GCF_000006335.2",
+   "expected": {
+    "n_reactions": 207,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 207,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 14
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 6254,
+   "bbh": {
+    "n_hsp": 201034,
+    "n_targets_with_hit": 4577,
+    "n_cg_with_hit": 41081,
+    "n_cg_mapped": 4140,
+    "n_bbh_pairs": 4199,
+    "n_targets_mapped": 4079,
+    "n_near_tie_hsp_0.98_1.0": 232
+   }
+  },
+  {
+   "organism": "Egossypii",
+   "status": "run",
+   "rebuild_ref": "169876/401/1",
+   "rebuild_genome": "GCF_000091025.4",
+   "expected": {
+    "n_reactions": 200,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null
+   },
+   "got": {
+    "n_reactions": 200,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null,
+    "n_ci_genes": 0
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 4776,
+   "bbh": {
+    "n_hsp": 143864,
+    "n_targets_with_hit": 4396,
+    "n_cg_with_hit": 39182,
+    "n_cg_mapped": 4356,
+    "n_bbh_pairs": 4370,
+    "n_targets_mapped": 4307,
+    "n_near_tie_hsp_0.98_1.0": 90
+   }
+  },
+  {
+   "organism": "Klactis",
+   "status": "run",
+   "rebuild_ref": "169876/407/1",
+   "rebuild_genome": "GCF_000002515.2",
+   "expected": {
+    "n_reactions": 208,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null
+   },
+   "got": {
+    "n_reactions": 208,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null,
+    "n_ci_genes": 0
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 5084,
+   "bbh": {
+    "n_hsp": 162190,
+    "n_targets_with_hit": 4591,
+    "n_cg_with_hit": 40937,
+    "n_cg_mapped": 4565,
+    "n_bbh_pairs": 4616,
+    "n_targets_mapped": 4508,
+    "n_near_tie_hsp_0.98_1.0": 113
+   }
+  },
+  {
+   "organism": "Kphaffii",
+   "status": "run",
+   "rebuild_ref": "169876/429/1",
+   "rebuild_genome": "GCF_000027005.1",
+   "expected": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 8
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 5040,
+   "bbh": {
+    "n_hsp": 161690,
+    "n_targets_with_hit": 4077,
+    "n_cg_with_hit": 40548,
+    "n_cg_mapped": 3992,
+    "n_bbh_pairs": 3998,
+    "n_targets_mapped": 3888,
+    "n_near_tie_hsp_0.98_1.0": 215
+   }
+  },
+  {
+   "organism": "Mcircinelloides233",
+   "status": "run",
+   "rebuild_ref": "169876/438/1",
+   "rebuild_genome": "Mucor_circinelloides_f_lusitanicus_CBS277_49",
+   "expected": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 11
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 11707,
+   "bbh": {
+    "n_hsp": 347109,
+    "n_targets_with_hit": 6986,
+    "n_cg_with_hit": 42491,
+    "n_cg_mapped": 6277,
+    "n_bbh_pairs": 6449,
+    "n_targets_mapped": 4646,
+    "n_near_tie_hsp_0.98_1.0": 677
+   }
+  },
+  {
+   "organism": "Mcircinelloides77",
+   "status": "run",
+   "rebuild_ref": "169876/456/1",
+   "rebuild_genome": "Mucor_circinelloides_CBS277.49_v2.0",
+   "expected": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 201,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 11
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 11707,
+   "bbh": {
+    "n_hsp": 347111,
+    "n_targets_with_hit": 6986,
+    "n_cg_with_hit": 42491,
+    "n_cg_mapped": 6277,
+    "n_bbh_pairs": 6449,
+    "n_targets_mapped": 4646,
+    "n_near_tie_hsp_0.98_1.0": 677
+   }
+  },
+  {
+   "organism": "Ncrassa",
+   "status": "run",
+   "rebuild_ref": "169876/448/1",
+   "rebuild_genome": "Neurospora_crassa_OR74A",
+   "expected": {
+    "n_reactions": 197,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 197,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 18
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 9757,
+   "bbh": {
+    "n_hsp": 242356,
+    "n_targets_with_hit": 5545,
+    "n_cg_with_hit": 45636,
+    "n_cg_mapped": 4641,
+    "n_bbh_pairs": 4645,
+    "n_targets_mapped": 4520,
+    "n_near_tie_hsp_0.98_1.0": 314
+   }
+  },
+  {
+   "organism": "Prubens",
+   "status": "run",
+   "rebuild_ref": "169876/447/1",
+   "rebuild_genome": "GCF_000226395.1",
+   "expected": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 19
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 12791,
+   "bbh": {
+    "n_hsp": 413306,
+    "n_targets_with_hit": 7018,
+    "n_cg_with_hit": 45691,
+    "n_cg_mapped": 5091,
+    "n_bbh_pairs": 5105,
+    "n_targets_mapped": 4956,
+    "n_near_tie_hsp_0.98_1.0": 306
+   }
+  },
+  {
+   "organism": "Rirregularis",
+   "status": "run",
+   "rebuild_ref": "169876/419/1",
+   "rebuild_genome": "Rhizophagus_irregularis",
+   "expected": {
+    "n_reactions": 193,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 193,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 6
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 14258,
+   "bbh": {
+    "n_hsp": 112526,
+    "n_targets_with_hit": 3374,
+    "n_cg_with_hit": 28323,
+    "n_cg_mapped": 2104,
+    "n_bbh_pairs": 2110,
+    "n_targets_mapped": 1960,
+    "n_near_tie_hsp_0.98_1.0": 230
+   }
+  },
+  {
+   "organism": "Rtoruloides",
+   "status": "run",
+   "rebuild_ref": "169876/426/1",
+   "rebuild_genome": "GCF_000320785.1",
+   "expected": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 199,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 11
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 8140,
+   "bbh": {
+    "n_hsp": 210087,
+    "n_targets_with_hit": 4506,
+    "n_cg_with_hit": 42144,
+    "n_cg_mapped": 3955,
+    "n_bbh_pairs": 3973,
+    "n_targets_mapped": 3680,
+    "n_near_tie_hsp_0.98_1.0": 563
+   }
+  },
+  {
+   "organism": "Scerevisiae",
+   "status": "run",
+   "rebuild_ref": "169876/413/1",
+   "rebuild_genome": "GCF_000146045.2",
+   "expected": {
+    "n_reactions": 216,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null
+   },
+   "got": {
+    "n_reactions": 216,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null,
+    "n_ci_genes": 0
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 6002,
+   "bbh": {
+    "n_hsp": 197262,
+    "n_targets_with_hit": 5998,
+    "n_cg_with_hit": 41152,
+    "n_cg_mapped": 5992,
+    "n_bbh_pairs": 6262,
+    "n_targets_mapped": 5992,
+    "n_near_tie_hsp_0.98_1.0": 798
+   }
+  },
+  {
+   "organism": "Spombe",
+   "status": "run",
+   "rebuild_ref": "169876/402/1",
+   "rebuild_genome": "Schizosaccharomyces_pombe",
+   "expected": {
+    "n_reactions": 202,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null
+   },
+   "got": {
+    "n_reactions": 202,
+    "ci": false,
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": null,
+    "n_ci_genes": 0
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 5130,
+   "bbh": {
+    "n_hsp": 162414,
+    "n_targets_with_hit": 3741,
+    "n_cg_with_hit": 37951,
+    "n_cg_mapped": 3416,
+    "n_bbh_pairs": 3509,
+    "n_targets_mapped": 3283,
+    "n_near_tie_hsp_0.98_1.0": 577
+   }
+  },
+  {
+   "organism": "Sstipitis",
+   "status": "run",
+   "rebuild_ref": "169876/432/1",
+   "rebuild_genome": "GCF_000209165.1",
+   "expected": {
+    "n_reactions": 206,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 206,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 17
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 5816,
+   "bbh": {
+    "n_hsp": 209903,
+    "n_targets_with_hit": 4573,
+    "n_cg_with_hit": 41764,
+    "n_cg_mapped": 4240,
+    "n_bbh_pairs": 4261,
+    "n_targets_mapped": 4154,
+    "n_near_tie_hsp_0.98_1.0": 254
+   }
+  },
+  {
+   "organism": "Umaydis",
+   "status": "run",
+   "rebuild_ref": "169876/423/1",
+   "rebuild_genome": "GCF_000328475.2",
+   "expected": {
+    "n_reactions": 202,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 202,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 11
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 6764,
+   "bbh": {
+    "n_hsp": 204761,
+    "n_targets_with_hit": 4105,
+    "n_cg_with_hit": 42410,
+    "n_cg_mapped": 3788,
+    "n_bbh_pairs": 3791,
+    "n_targets_mapped": 3541,
+    "n_near_tie_hsp_0.98_1.0": 575
+   }
+  },
+  {
+   "organism": "Ylipolytica",
+   "status": "run",
+   "rebuild_ref": "169876/416/1",
+   "rebuild_genome": "GCF_000002525.2",
+   "expected": {
+    "n_reactions": 203,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0
+   },
+   "got": {
+    "n_reactions": 203,
+    "ci": true,
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0,
+    "ci_flux": 8.0,
+    "n_ci_genes": 13
+   },
+   "n_reactions_match": true,
+   "n_reactions_diff": 0,
+   "ci_match": true,
+   "bio1_match": true,
+   "n_query": 6472,
+   "bbh": {
+    "n_hsp": 216766,
+    "n_targets_with_hit": 4566,
+    "n_cg_with_hit": 42257,
+    "n_cg_mapped": 4203,
+    "n_bbh_pairs": 4214,
+    "n_targets_mapped": 4077,
+    "n_near_tie_hsp_0.98_1.0": 329
+   }
+  }
+ ]
+}

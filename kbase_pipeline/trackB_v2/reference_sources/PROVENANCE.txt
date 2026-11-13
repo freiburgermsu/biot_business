@@ -1,0 +1,10 @@
+Fetched 2026-11-13 for adversarial verification (read-only copies / excerpts).
+GPC_f96f629_*: https://raw.githubusercontent.com/kbaseapps/GenomeProteomeComparison/f96f629/{lib/src/genomeproteomecomparison/BlastProteomes.java,lib/src/genomeproteomecomparison/BlastStarter.java,Dockerfile}
+fba_tools_68247fe_*: https://raw.githubusercontent.com/kbaseapps/fba_tools/68247fe/lib/Bio/KBase/ObjectAPI/KBaseFBA/FBAModel.pm lines 2306-2431 (sha256 of full file: 68a8438da0d3d60d105d3e81671076ab9a814e9c1f2622a13987d58cc3ee62d7)
+kb_fungalmodeling_b8d56ce_*: git clone https://github.com/janakagithub/kb_fungalmodeling (HEAD = b8d56ce94626dacafc027386e1e47eaf671fecd3) lib/kb_fungalmodeling/kb_fungalmodelingImpl.pm lines 700-790 (full-file sha256 adf017c2b31b1754ca55927d7098bfc4555831a2c13b62be389c50f5eefad561)
+
+9a863096c6ebbe66ff75984c3dd0c3a0a5c7f88c83384d4a69e61d4783723f70  GPC_f96f629_BlastProteomes.java
+4d3c4f0370d6bf7d5d9ab7f7ad7db0b0e03cb7bd22f7007944dc32a4e229ad83  GPC_f96f629_BlastStarter.java
+1963a5373b566b09751551c4c2bf2e4b0fa396d63eff576843f2c66a587643ea  GPC_f96f629_Dockerfile
+31aeacb8197f9fa0efc72deb2a9795e6bcd73221ba2a310b4f8cb28e206dd588  fba_tools_68247fe_FBAModel_translate_model_L2306-2431.pm
+0f765599530a0583d12216b1352c93d516032a61cf2cf71b03c8fcd95d2de702  kb_fungalmodeling_b8d56ce_Impl_L700-790.pm

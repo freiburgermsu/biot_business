@@ -1,0 +1,54 @@
+build	category	n_lost	reactions	names
+t393_platform	Fusel alcohol / acetate ester metabolism	8	rxn13215_c0,rxn13216_c0,rxn13217_c0,rxn13367_c0,rxn13368_c0,rxn13369_c0,rxn13370_c0,rxn13371_c0	Isoamyl acetate-hydrolyzing esterase_c0 | Isobutyl acetate-hydrolyzing esterase_c0 | CustomReaction_c0 | CustomReaction_c0 | Alcohol Acetyltransferase (isoamyl alcohol)_c0 | Alcohol Acetyltransferase (2-methylbutanol)_c0 | Alcohol Acetyltransferase (isobutyl alcohol)_c0 | phenylethanol acetyltransferase_c0
+t393_platform	Transport	3	rxn09713_m0,rxn09739_m0,rxn09778_c0	CustomReaction_m0 | CustomReaction_m0 | Tricarboxylate transport protein_c0
+t393_platform	Butanoate metabolism	2	rxn01685_c0,rxn02112_c0	Acetoin:NAD+ oxidoreductase | (R,R)-Butane-2,3-diol:NAD+ oxidoreductase
+t393_platform	Oxidative phosphorylation / respiratory chain	2	frxn13726_m0,rxn35347_m0	NADH dehydrogenase-Complex-I (ubiquinone-6) | cytochrome c oxidase Complex IV
+t393_platform	Pentose phosphate pathway	2	rxn01987_c0,rxn15114_c0	R02750_c0 | D-Ribose-5-phosphate aldose-ketose-isomerase_c0
+t393_platform	Pyruvate metabolism	2	rxn00748_c0,rxn01274_m0	 | CustomReaction_m0
+t393_platform	Galactose metabolism	1	rxn02093_c0	Melibiitol galactohydrolase_c0
+t393_platform	Glycolysis / Gluconeogenesis	1	rxn01216_c0	3-phospho-D-glycerate 1,2-phosphomutase_c0
+t393_platform	Porphyrin metabolism (siroheme; manual)	1	rxn28987_c0	S-Adenosyl-L-methionine:uroporphyrin-III C-methyltransferase_c0
+t393_platform	Propanoate metabolism (methylcitrate cycle; manual)	1	rxn05745_m0	aconitase, mitochondrial
+t393_platform	trans-aconitate methylation (manual)	1	rxn13218_c0	trans-aconitate 3-methyltransferase_c0
+t258_janaka	Fusel alcohol / acetate ester metabolism	8	rxn13215_c0,rxn13216_c0,rxn13217_c0,rxn13367_c0,rxn13368_c0,rxn13369_c0,rxn13370_c0,rxn13371_c0	Isoamyl acetate-hydrolyzing esterase_c0 | Isobutyl acetate-hydrolyzing esterase_c0 | CustomReaction_c0 | CustomReaction_c0 | Alcohol Acetyltransferase (isoamyl alcohol)_c0 | Alcohol Acetyltransferase (2-methylbutanol)_c0 | Alcohol Acetyltransferase (isobutyl alcohol)_c0 | phenylethanol acetyltransferase_c0
+t258_janaka	Transport	3	rxn09713_m0,rxn09739_m0,rxn09778_c0	CustomReaction_m0 | CustomReaction_m0 | Tricarboxylate transport protein_c0
+t258_janaka	Butanoate metabolism	2	rxn01685_c0,rxn02112_c0	Acetoin:NAD+ oxidoreductase | (R,R)-Butane-2,3-diol:NAD+ oxidoreductase
+t258_janaka	Pentose phosphate pathway	2	rxn01987_c0,rxn15114_c0	R02750_c0 | D-Ribose-5-phosphate aldose-ketose-isomerase_c0
+t258_janaka	Pyruvate metabolism	2	rxn00748_c0,rxn01274_m0	 | CustomReaction_m0
+t258_janaka	Galactose metabolism	1	rxn02093_c0	Melibiitol galactohydrolase_c0
+t258_janaka	Glycolysis / Gluconeogenesis	1	rxn01216_c0	3-phospho-D-glycerate 1,2-phosphomutase_c0
+t258_janaka	Oxidative phosphorylation / respiratory chain	1	rxn35347_m0	cytochrome c oxidase Complex IV
+t258_janaka	Porphyrin metabolism (siroheme; manual)	1	rxn28987_c0	S-Adenosyl-L-methionine:uroporphyrin-III C-methyltransferase_c0
+t258_janaka	Propanoate metabolism (methylcitrate cycle; manual)	1	rxn05745_m0	aconitase, mitochondrial
+t258_janaka	trans-aconitate methylation (manual)	1	rxn13218_c0	trans-aconitate 3-methyltransferase_c0
+t393_strict	Fusel alcohol / acetate ester metabolism	13	rxn03956_c0,rxn13215_c0,rxn13216_c0,rxn13217_c0,rxn13222_m0,rxn13224_m0,rxn13225_c0,rxn13367_c0,rxn13368_c0,rxn13369_c0,rxn13370_c0,rxn13371_c0,rxn28352_m0	3-Methylbutanol:NADP oxidoreductase_c0 | Isoamyl acetate-hydrolyzing esterase_c0 | Isobutyl acetate-hydrolyzing esterase_c0 | CustomReaction_c0 | CustomReaction_m0 | CustomReaction_m0 | aldehyde dehydrogenase (isobutyl alcohol, NADP)_c0 | CustomReaction_c0 | Alcohol Acetyltransferase (isoamyl alcohol)_c0 | Alcohol Acetyltransferase (2-methylbutanol)_c0 | Alcohol Acetyltransferase (isobutyl alcohol)_c0 | phenylethanol acetyltransferase_c0 | CustomReaction_m0
+t393_strict	Transport	12	rxn08633_m0,rxn09273_c0,rxn09713_m0,rxn09730_m0,rxn09733_c0,rxn09739_m0,rxn09753_c0,rxn09777_c0,rxn09778_c0,rxn09779_c0,rxn19316_x0,rxn20162_c0	CustomReaction_m0 | TRANS-RXN-106.cp | CustomReaction_m0 | CustomReaction_m0 | Mitochondrial oxaloacetate transport protein_c0 | CustomReaction_m0 | CustomReaction_c0 | Tricarboxylate transport protein_c0 | Tricarboxylate transport protein_c0 | Tricarboxylate transport protein_c0 | citrate condensing enzyme | acetyl-CoA:glyoxylate C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming)_c0
+t393_strict	Glycolysis / Gluconeogenesis	7	rxn00175_c0,rxn00175_m0,rxn00247_c0,rxn00506_m0,rxn00507_c0,rxn00507_m0,rxn01216_c0	Acetate:CoA ligase (AMP-forming)_c0 | CustomReaction_m0 |  |  |  |  | 3-phospho-D-glycerate 1,2-phosphomutase_c0
+t393_strict	Pyruvate metabolism	7	rxn00146_m0,rxn00159_m0,rxn00748_c0,rxn01053_c0,rxn01274_c0,rxn01274_m0,rxn01834_c0	CustomReaction_m0 | CustomReaction_m0 |  |  | (R)-S-Lactoylglutathione hydrolase_c0 | CustomReaction_m0 | (R)-S-Lactoylglutathione methylglyoxal-lyase (isomerizing)_c0
+t393_strict	Citrate cycle (TCA cycle)	4	rxn00248_c0,rxn00248_m0,rxn00250_c0,rxn00505_m0	S)-malate:NAD+ oxidoreductase | (S)-malate:NAD+ oxidoreductase |  | Isocitrate:NAD+ oxidoreductase (decarboxylating)
+t393_strict	MetaCyc:Biosynthesis	3	rxn00068_c0,rxn00078_c0,rxn00078_m0	Fe2+:NAD+ oxidoreductase_c0 | NADH kinase | NADH kinase mitochondrial
+t393_strict	Oxidative phosphorylation / respiratory chain	3	frxn13726_m0,frxn35348_m0,rxn35347_m0	NADH dehydrogenase-Complex-I (ubiquinone-6) | ubiquinol-cytochrome c oxidoreductase Complex III | cytochrome c oxidase Complex IV
+t393_strict	Pentose phosphate pathway	3	rxn01476_c0,rxn01987_c0,rxn15114_c0	6-Phospho-D-glucono-1,5-lactone lactonohydrolase_c0 | R02750_c0 | D-Ribose-5-phosphate aldose-ketose-isomerase_c0
+t393_strict	(unassigned)	2	rxn00547_c0,rxn12777_m0	 | CustomReaction_m0
+t393_strict	Butanoate metabolism	2	rxn01685_c0,rxn02112_c0	Acetoin:NAD+ oxidoreductase | (R,R)-Butane-2,3-diol:NAD+ oxidoreductase
+t393_strict	Glyoxylate and dicarboxylate metabolism	2	rxn00336_c0,rxn00371_c0	isocitrate glyoxylate-lyase (succinate-forming)_c0 | Formate:NAD+ oxidoreductase_c0
+t393_strict	MetaCyc:Amino-Acid-Degradation	2	rxn09882_c0,rxn09882_m0	RXN-5581.c.metaexp.NADP_c0 | aldehyde dehydrogenase (indole-3-acetaldehyde, NADP)
+t393_strict	Nitrogen metabolism	2	rxn00102_c0,rxn00102_m0	carbonate hydro-lyase (carbon-dioxide-forming)[c0] | carbonate hydro-lyase (carbon-dioxide-forming)[m0]
+t393_strict	Pyrimidine metabolism	2	rxn05236_c0,rxn05289_c0	2'-Deoxyuridine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase_c0 | NADPH:oxidized-thioredoxin oxidoreductase_c0
+t393_strict	Arginine and proline metabolism	1	rxn01851_m0	Aminobutyraldehyde dehydrogenase
+t393_strict	Fructose and mannose metabolism	1	rxn00634_c0	D-Glucitol:NAD+ 2-oxidoreductase_c0
+t393_strict	Galactose metabolism	1	rxn02093_c0	Melibiitol galactohydrolase_c0
+t393_strict	Glycerophospholipid metabolism	1	rxn00616_m0	CustomReaction_m0
+t393_strict	Glycolysis / Gluconeogenesis (manual)	1	rxn35242_c0	ATP:pyruvate 2-O-phosphotransferase_c0
+t393_strict	MetaCyc:ANAEROBIC-RESPIRATION	1	rxn19316_m0	CustomReaction_m0
+t393_strict	Methane metabolism	1	rxn00549_c0	D-Fructose-1,6-bisphosphate 1-phosphohydrolase_c0
+t393_strict	Nicotinate and nicotinamide metabolism	1	rxn00083_m0	NADPH:NAD+ oxidoreductase_m0
+t393_strict	Pantothenate and CoA biosynthesis	1	rxn00003_m0	pyruvate:pyruvate acetaldehydetransferase (decarboxylating)_m0
+t393_strict	Pentose phosphate pathway (manual)	1	rxn00604_c0	D-glucose-6-phosphate:NADP+ 1-oxidoreductase_c0
+t393_strict	Phenylalanine, tyrosine and tryptophan biosynthesis	1	rxn01332_m0	CustomReaction_m0
+t393_strict	Porphyrin metabolism (siroheme; manual)	1	rxn28987_c0	S-Adenosyl-L-methionine:uroporphyrin-III C-methyltransferase_c0
+t393_strict	Propanoate metabolism	1	rxn00289_m0	CustomReaction_m0
+t393_strict	Propanoate metabolism (methylcitrate cycle; manual)	1	rxn05745_m0	aconitase, mitochondrial
+t393_strict	Purine metabolism	1	rxn05232_c0	2'-Deoxyadenosine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase_c0
+t393_strict	Streptomycin biosynthesis	1	rxn00216_c0	
+t393_strict	trans-aconitate methylation (manual)	1	rxn13218_c0	trans-aconitate 3-methyltransferase_c0

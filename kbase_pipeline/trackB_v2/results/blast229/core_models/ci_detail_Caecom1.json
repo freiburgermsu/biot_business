@@ -1,0 +1,1809 @@
+{
+ "t393_platform": {
+  "ci_present": false,
+  "n_genes": 0,
+  "genes": [],
+  "n_alternatives_template": 17,
+  "n_alternatives_with_any_mapped": 0,
+  "n_alternatives_complete": 0,
+  "alternatives": [
+   {
+    "complex": "complex_2133",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2134",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2136",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2137",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2139",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2140",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2142",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2143",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2145",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2146",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2147",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2148",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2150",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2151",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2153",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2155",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2161",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   }
+  ]
+ },
+ "t393_strict": {
+  "ci_present": false,
+  "n_genes": 0,
+  "genes": [],
+  "n_alternatives_template": 17,
+  "n_alternatives_with_any_mapped": 0,
+  "n_alternatives_complete": 0,
+  "alternatives": [
+   {
+    "complex": "complex_2133",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2134",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2136",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2137",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2139",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2140",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2142",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2143",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2145",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2146",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2147",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2148",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2150",
+    "n_gene_bearing_subunits": 16,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2151",
+    "n_gene_bearing_subunits": 15,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2153",
+    "n_gene_bearing_subunits": 18,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2155",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2161",
+    "n_gene_bearing_subunits": 9,
+    "n_mapped_subunits": 0,
+    "complete": false
+   }
+  ]
+ },
+ "t281_platform": {
+  "ci_present": true,
+  "n_genes": 2,
+  "genes": [
+   {
+    "target_gene": "gene_1346",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "ATEG_06630",
+      "source_genome": "Aspergillus_terreus_NIH2624_GCF_000149615_1",
+      "source_gene": "ATEG_06630",
+      "cg_kos": [
+       "K03936"
+      ],
+      "cg_desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]",
+      "cg_has_ci_ko": true,
+      "bits": 75.9,
+      "pident": 29.41,
+      "alen": 153,
+      "evalue": "3e-14",
+      "qcov": 0.262,
+      "scov": 0.217
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2011",
+    "target_kos": [
+     "K10686"
+    ],
+    "target_jgi_desc": "NEDD8-activating enzyme E1 [EC:6.2.1.64]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000422",
+      "source_genome": "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM",
+      "source_gene": "gene_12559",
+      "cg_kos": [
+       "K10686"
+      ],
+      "cg_desc": "NEDD8-activating enzyme E1 catalytic subunit",
+      "cg_has_ci_ko": false,
+      "bits": 496.0,
+      "pident": 57.76,
+      "alen": 419,
+      "evalue": "2e-172",
+      "qcov": 0.934,
+      "scov": 0.943
+     }
+    ]
+   }
+  ],
+  "n_alternatives_template": 26,
+  "n_alternatives_with_any_mapped": 17,
+  "n_alternatives_complete": 0,
+  "alternatives": [
+   {
+    "complex": "complex_2133",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2134",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2135",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2136",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2137",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2138",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2139",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2140",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2141",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2142",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2143",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2144",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2145",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2146",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2147",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2148",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2149",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2150",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2151",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2152",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2153",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2154",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2155",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2160",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2161",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2163",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   }
+  ]
+ },
+ "t258_platform": {
+  "ci_present": true,
+  "n_genes": 28,
+  "genes": [
+   {
+    "target_gene": "gene_10543",
+    "target_kos": [
+     "K11982"
+    ],
+    "target_jgi_desc": "E3 ubiquitin-protein ligase RNF115/126 [EC:2.3.2.27]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX007291",
+      "source_genome": "Synfus1_Syncephalis_fuscata_S228_v1_0",
+      "source_gene": "gene_2301",
+      "cg_kos": [
+       "K11982"
+      ],
+      "cg_desc": "E3 ubiquitin-protein ligase RNF115/126 [EC:2.3.2.27]",
+      "cg_has_ci_ko": false,
+      "bits": 70.1,
+      "pident": 28.15,
+      "alen": 135,
+      "evalue": "1e-13",
+      "qcov": 0.663,
+      "scov": 0.295
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_1151",
+    "target_kos": [
+     "K05750"
+    ],
+    "target_jgi_desc": "NCK-associated protein 1",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX002690",
+      "source_genome": "Catan2_Catenaria_anguillulae_PL171_v2_0",
+      "source_gene": "gene_3873",
+      "cg_kos": [
+       "K05750"
+      ],
+      "cg_desc": "Membrane-associated apoptosis protein",
+      "cg_has_ci_ko": false,
+      "bits": 99.4,
+      "pident": 23.81,
+      "alen": 567,
+      "evalue": "2e-20",
+      "qcov": 0.446,
+      "scov": 0.44
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_12549",
+    "target_kos": [
+     "K12879"
+    ],
+    "target_jgi_desc": "THO complex subunit 2",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX007777",
+      "source_genome": "Synfus1_Syncephalis_fuscata_S228_v1_0",
+      "source_gene": "gene_8086",
+      "cg_kos": [
+       "K12879"
+      ],
+      "cg_desc": "Transcription factor/nuclear export subunit protein 2",
+      "cg_has_ci_ko": false,
+      "bits": 513.0,
+      "pident": 29.2,
+      "alen": 1185,
+      "evalue": "3e-159",
+      "qcov": 0.945,
+      "scov": 0.875
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_12904",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX007622",
+      "source_genome": "Synfus1_Syncephalis_fuscata_S228_v1_0",
+      "source_gene": "gene_6224",
+      "cg_kos": [
+       "K25070"
+      ],
+      "cg_desc": "tRNA-uridine aminocarboxypropyltransferase [EC:2.5.1.25]",
+      "cg_has_ci_ko": false,
+      "bits": 132.0,
+      "pident": 36.32,
+      "alen": 234,
+      "evalue": "5e-36",
+      "qcov": 0.788,
+      "scov": 0.84
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_1346",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "ATEG_06630",
+      "source_genome": "Aspergillus_terreus_NIH2624_GCF_000149615_1",
+      "source_gene": "ATEG_06630",
+      "cg_kos": [
+       "K03936"
+      ],
+      "cg_desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]",
+      "cg_has_ci_ko": true,
+      "bits": 75.9,
+      "pident": 29.41,
+      "alen": 153,
+      "evalue": "3e-14",
+      "qcov": 0.262,
+      "scov": 0.217
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_15205",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "143231_gene",
+      "source_genome": "Mortierella_elongata",
+      "source_gene": "143231_gene",
+      "cg_kos": [
+       "K00335",
+       "K03942"
+      ],
+      "cg_desc": "Core subunit of the mitochondrial membrane respiratory chain NADH dehy",
+      "cg_has_ci_ko": true,
+      "bits": 650.0,
+      "pident": 67.26,
+      "alen": 449,
+      "evalue": "0.0",
+      "qcov": 0.961,
+      "scov": 0.935
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_17741",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX003237",
+      "source_genome": "Coere1_Coemansia_reversa_NRRL_1564_v1_0",
+      "source_gene": "gene_2301",
+      "cg_kos": [],
+      "cg_desc": "molybdopterin synthase activity",
+      "cg_has_ci_ko": false,
+      "bits": 81.6,
+      "pident": 32.41,
+      "alen": 145,
+      "evalue": "6e-17",
+      "qcov": 0.436,
+      "scov": 0.375
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_18293",
+    "target_kos": [
+     "K13108"
+    ],
+    "target_jgi_desc": "smad nuclear-interacting protein 1",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX005519",
+      "source_genome": "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0",
+      "source_gene": "gene_2301",
+      "cg_kos": [
+       "K13108"
+      ],
+      "cg_desc": "smad nuclear-interacting protein 1",
+      "cg_has_ci_ko": false,
+      "bits": 190.0,
+      "pident": 55.48,
+      "alen": 146,
+      "evalue": "5e-57",
+      "qcov": 0.488,
+      "scov": 0.452
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2011",
+    "target_kos": [
+     "K10686"
+    ],
+    "target_jgi_desc": "NEDD8-activating enzyme E1 [EC:6.2.1.64]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000422",
+      "source_genome": "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM",
+      "source_gene": "gene_12559",
+      "cg_kos": [
+       "K10686"
+      ],
+      "cg_desc": "NEDD8-activating enzyme E1 catalytic subunit",
+      "cg_has_ci_ko": false,
+      "bits": 496.0,
+      "pident": 57.76,
+      "alen": 419,
+      "evalue": "2e-172",
+      "qcov": 0.934,
+      "scov": 0.943
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2035",
+    "target_kos": [
+     "K05289"
+    ],
+    "target_jgi_desc": "GPI-anchor transamidase subunit GAA1",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX001250",
+      "source_genome": "Allma1_Allomyces_macrogynus_ATCC_38327",
+      "source_gene": "gene_14774",
+      "cg_kos": [
+       "K05289"
+      ],
+      "cg_desc": "GPI-anchor transamidase subunit GAA1",
+      "cg_has_ci_ko": false,
+      "bits": 157.0,
+      "pident": 27.15,
+      "alen": 431,
+      "evalue": "1e-40",
+      "qcov": 0.614,
+      "scov": 0.727
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_20399",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000277",
+      "source_genome": "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301",
+      "source_gene": "gene_890",
+      "cg_kos": [],
+      "cg_desc": "Belongs to the short-chain dehydrogenases reductases (SDR) family",
+      "cg_has_ci_ko": false,
+      "bits": 84.7,
+      "pident": 32.49,
+      "alen": 197,
+      "evalue": "5e-19",
+      "qcov": 0.836,
+      "scov": 0.681
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2561",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX008428",
+      "source_genome": "Zancul2_Zancudomyces_culisetae_COL_18_3",
+      "source_gene": "gene_1758",
+      "cg_kos": [],
+      "cg_desc": "Mitochondrial carrier protein",
+      "cg_has_ci_ko": false,
+      "bits": 244.0,
+      "pident": 43.71,
+      "alen": 286,
+      "evalue": "2e-78",
+      "qcov": 0.961,
+      "scov": 0.937
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2632",
+    "target_kos": [
+     "K23802"
+    ],
+    "target_jgi_desc": "SAC3 family protein LENG8/THP3",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX005833",
+      "source_genome": "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0",
+      "source_gene": "gene_890",
+      "cg_kos": [
+       "K23802"
+      ],
+      "cg_desc": "SAC3 family protein LENG8/THP3",
+      "cg_has_ci_ko": false,
+      "bits": 199.0,
+      "pident": 43.13,
+      "alen": 262,
+      "evalue": "4e-57",
+      "qcov": 0.757,
+      "scov": 0.344
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_3498",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX004692",
+      "source_genome": "Linpe1_Linderina_pennispora_ATCC_12442_v1_0",
+      "source_gene": "gene_1758",
+      "cg_kos": [
+       "K11866"
+      ],
+      "cg_desc": "JAB/MPN domain",
+      "cg_has_ci_ko": false,
+      "bits": 197.0,
+      "pident": 51.38,
+      "alen": 181,
+      "evalue": "1e-60",
+      "qcov": 0.504,
+      "scov": 0.873
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_3642",
+    "target_kos": [
+     "K09486"
+    ],
+    "target_jgi_desc": "hypoxia up-regulated 1",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX008550",
+      "source_genome": "Zancul2_Zancudomyces_culisetae_COL_18_3",
+      "source_gene": "gene_3176",
+      "cg_kos": [
+       "K09486"
+      ],
+      "cg_desc": "hypoxia up-regulated 1",
+      "cg_has_ci_ko": false,
+      "bits": 391.0,
+      "pident": 32.44,
+      "alen": 857,
+      "evalue": "2e-120",
+      "qcov": 0.944,
+      "scov": 0.909
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_3644",
+    "target_kos": [
+     "K11273"
+    ],
+    "target_jgi_desc": "chromosome transmission fidelity protein 1 [EC:5.6.2.7]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX009378",
+      "source_genome": "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0",
+      "source_gene": "gene_3042",
+      "cg_kos": [
+       "K11273"
+      ],
+      "cg_desc": "ATP-dependent DNA helicase important for chromosome transmission and n",
+      "cg_has_ci_ko": false,
+      "bits": 508.0,
+      "pident": 36.41,
+      "alen": 868,
+      "evalue": "1e-165",
+      "qcov": 0.965,
+      "scov": 0.972
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_3779",
+    "target_kos": [
+     "K07466"
+    ],
+    "target_jgi_desc": "replication factor A1",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000729",
+      "source_genome": "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM",
+      "source_gene": "gene_6091",
+      "cg_kos": [
+       "K07466"
+      ],
+      "cg_desc": "As part of the replication protein A (RPA RP-A), a single-stranded DNA",
+      "cg_has_ci_ko": false,
+      "bits": 354.0,
+      "pident": 37.31,
+      "alen": 520,
+      "evalue": "3e-114",
+      "qcov": 0.996,
+      "scov": 0.822
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_3851",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX009387",
+      "source_genome": "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0",
+      "source_gene": "gene_3176",
+      "cg_kos": [
+       "K13192"
+      ],
+      "cg_desc": "RNA-binding protein",
+      "cg_has_ci_ko": false,
+      "bits": 123.0,
+      "pident": 25.7,
+      "alen": 502,
+      "evalue": "6e-29",
+      "qcov": 0.544,
+      "scov": 0.721
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_4700",
+    "target_kos": [
+     "K14809"
+    ],
+    "target_jgi_desc": "ATP-dependent RNA helicase DDX55/SPB4 [EC:5.6.2.7]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX008521",
+      "source_genome": "Zancul2_Zancudomyces_culisetae_COL_18_3",
+      "source_gene": "gene_2808",
+      "cg_kos": [
+       "K14809"
+      ],
+      "cg_desc": "ATP-binding RNA helicase involved in the biogenesis of 60S ribosomal s",
+      "cg_has_ci_ko": false,
+      "bits": 449.0,
+      "pident": 46.04,
+      "alen": 556,
+      "evalue": "3e-148",
+      "qcov": 0.868,
+      "scov": 0.756
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_572",
+    "target_kos": [
+     "K15455"
+    ],
+    "target_jgi_desc": "diphthamide biosynthesis protein 3",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX002562",
+      "source_genome": "Catan2_Catenaria_anguillulae_PL171_v2_0",
+      "source_gene": "gene_2301",
+      "cg_kos": [
+       "K15455"
+      ],
+      "cg_desc": "diphthamide biosynthesis protein 3",
+      "cg_has_ci_ko": false,
+      "bits": 96.7,
+      "pident": 65.15,
+      "alen": 66,
+      "evalue": "1e-26",
+      "qcov": 0.857,
+      "scov": 0.786
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_6742",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000411",
+      "source_genome": "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM",
+      "source_gene": "gene_12414",
+      "cg_kos": [],
+      "cg_desc": "domain-containing protein",
+      "cg_has_ci_ko": false,
+      "bits": 235.0,
+      "pident": 22.89,
+      "alen": 996,
+      "evalue": "2e-62",
+      "qcov": 0.631,
+      "scov": 0.744
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_6744",
+    "target_kos": [
+     "K09493"
+    ],
+    "target_jgi_desc": "T-complex protein 1 subunit alpha",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX001864",
+      "source_genome": "Allma1_Allomyces_macrogynus_ATCC_38327",
+      "source_gene": "gene_6091",
+      "cg_kos": [
+       "K09493"
+      ],
+      "cg_desc": "assists the folding of proteins upon ATP hydrolysis",
+      "cg_has_ci_ko": false,
+      "bits": 865.0,
+      "pident": 76.27,
+      "alen": 552,
+      "evalue": "0.0",
+      "qcov": 0.996,
+      "scov": 0.991
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_7306",
+    "target_kos": [
+     "K00334",
+     "K03943"
+    ],
+    "target_jgi_desc": "NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]",
+    "target_has_ci_ko": true,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "139404_gene",
+      "source_genome": "Mortierella_elongata",
+      "source_gene": "139404_gene",
+      "cg_kos": [
+       "K00334",
+       "K03943"
+      ],
+      "cg_desc": "NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]",
+      "cg_has_ci_ko": true,
+      "bits": 288.0,
+      "pident": 57.44,
+      "alen": 242,
+      "evalue": "1e-96",
+      "qcov": 0.967,
+      "scov": 0.984
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_756",
+    "target_kos": [
+     "K02882"
+    ],
+    "target_jgi_desc": "large subunit ribosomal protein L18Ae",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX002617",
+      "source_genome": "Catan2_Catenaria_anguillulae_PL171_v2_0",
+      "source_gene": "gene_3042",
+      "cg_kos": [
+       "K02882"
+      ],
+      "cg_desc": "Belongs to the eukaryotic ribosomal protein eL20 family",
+      "cg_has_ci_ko": false,
+      "bits": 249.0,
+      "pident": 66.67,
+      "alen": 171,
+      "evalue": "1e-83",
+      "qcov": 0.988,
+      "scov": 0.955
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_7696",
+    "target_kos": [
+     "K17775",
+     "K02927"
+    ],
+    "target_jgi_desc": "mitochondrial distribution and morphology protein 34",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX005654",
+      "source_genome": "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0",
+      "source_gene": "gene_3873",
+      "cg_kos": [
+       "K02927"
+      ],
+      "cg_desc": "ubiquitin-large subunit ribosomal protein L40e",
+      "cg_has_ci_ko": false,
+      "bits": 229.0,
+      "pident": 89.6,
+      "alen": 125,
+      "evalue": "5e-68",
+      "qcov": 0.152,
+      "scov": 0.49
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_7912",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX006996",
+      "source_genome": "Smimuc2_Smittium_mucronatum_ALG_7_W6",
+      "source_gene": "gene_6224",
+      "cg_kos": [],
+      "cg_desc": "SUZ domain",
+      "cg_has_ci_ko": false,
+      "bits": 65.9,
+      "pident": 33.33,
+      "alen": 123,
+      "evalue": "9e-11",
+      "qcov": 0.166,
+      "scov": 0.227
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_8321",
+    "target_kos": [
+     "K22855"
+    ],
+    "target_jgi_desc": "EEF1A lysine methyltransferase 1 [EC:2.1.1.-]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "gene_6224",
+      "source_genome": "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301",
+      "source_gene": "gene_6224",
+      "cg_kos": [
+       "K03953",
+       "K22855"
+      ],
+      "cg_desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9",
+      "cg_has_ci_ko": true,
+      "bits": 164.0,
+      "pident": 37.35,
+      "alen": 257,
+      "evalue": "5e-46",
+      "qcov": 0.972,
+      "scov": 0.384
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_8986",
+    "target_kos": [
+     "K14168"
+    ],
+    "target_jgi_desc": "cytoplasmic tRNA 2-thiolation protein 1 [EC:2.7.7.-]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX001878",
+      "source_genome": "Allma1_Allomyces_macrogynus_ATCC_38327",
+      "source_gene": "gene_6224",
+      "cg_kos": [
+       "K14168"
+      ],
+      "cg_desc": "Plays a central role in 2-thiolation of mcm(5)S(2)U at tRNA wobble pos",
+      "cg_has_ci_ko": false,
+      "bits": 463.0,
+      "pident": 67.8,
+      "alen": 323,
+      "evalue": "1e-161",
+      "qcov": 0.959,
+      "scov": 0.756
+     }
+    ]
+   }
+  ],
+  "n_alternatives_template": 33,
+  "n_alternatives_with_any_mapped": 24,
+  "n_alternatives_complete": 0,
+  "alternatives": [
+   {
+    "complex": "complex_2133",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2134",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2135",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2136",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2137",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2138",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2139",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2140",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2141",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2142",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2143",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2144",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2145",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2146",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2147",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2148",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2149",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2150",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2151",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2152",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2153",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2154",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2155",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2156",
+    "n_gene_bearing_subunits": 285,
+    "n_mapped_subunits": 32,
+    "complete": false
+   },
+   {
+    "complex": "complex_2157",
+    "n_gene_bearing_subunits": 570,
+    "n_mapped_subunits": 64,
+    "complete": false
+   },
+   {
+    "complex": "complex_2158",
+    "n_gene_bearing_subunits": 1140,
+    "n_mapped_subunits": 128,
+    "complete": false
+   },
+   {
+    "complex": "complex_2159",
+    "n_gene_bearing_subunits": 2280,
+    "n_mapped_subunits": 256,
+    "complete": false
+   },
+   {
+    "complex": "complex_2160",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2161",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2162",
+    "n_gene_bearing_subunits": 4570,
+    "n_mapped_subunits": 514,
+    "complete": false
+   },
+   {
+    "complex": "complex_2163",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2164",
+    "n_gene_bearing_subunits": 204,
+    "n_mapped_subunits": 38,
+    "complete": false
+   },
+   {
+    "complex": "complex_2165",
+    "n_gene_bearing_subunits": 18688,
+    "n_mapped_subunits": 2132,
+    "complete": false
+   }
+  ]
+ },
+ "t258_janaka": {
+  "ci_present": true,
+  "n_genes": 2,
+  "genes": [
+   {
+    "target_gene": "gene_1346",
+    "target_kos": [],
+    "target_jgi_desc": "",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "ATEG_06630",
+      "source_genome": "Aspergillus_terreus_NIH2624_GCF_000149615_1",
+      "source_gene": "ATEG_06630",
+      "cg_kos": [
+       "K03936"
+      ],
+      "cg_desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]",
+      "cg_has_ci_ko": true,
+      "bits": 75.9,
+      "pident": 29.41,
+      "alen": 153,
+      "evalue": "3e-14",
+      "qcov": 0.262,
+      "scov": 0.217
+     }
+    ]
+   },
+   {
+    "target_gene": "gene_2011",
+    "target_kos": [
+     "K10686"
+    ],
+    "target_jgi_desc": "NEDD8-activating enzyme E1 [EC:6.2.1.64]",
+    "target_has_ci_ko": false,
+    "env_sensitive": false,
+    "partners_in_ci_gpr": [
+     {
+      "cg": "CFX000422",
+      "source_genome": "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM",
+      "source_gene": "gene_12559",
+      "cg_kos": [
+       "K10686"
+      ],
+      "cg_desc": "NEDD8-activating enzyme E1 catalytic subunit",
+      "cg_has_ci_ko": false,
+      "bits": 496.0,
+      "pident": 57.76,
+      "alen": 419,
+      "evalue": "2e-172",
+      "qcov": 0.934,
+      "scov": 0.943
+     }
+    ]
+   }
+  ],
+  "n_alternatives_template": 33,
+  "n_alternatives_with_any_mapped": 24,
+  "n_alternatives_complete": 0,
+  "alternatives": [
+   {
+    "complex": "complex_2133",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2134",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2135",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2136",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2137",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2138",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2139",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2140",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2141",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2142",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2143",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2144",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2145",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2146",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2147",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2148",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2149",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2150",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2151",
+    "n_gene_bearing_subunits": 21,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2152",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2153",
+    "n_gene_bearing_subunits": 26,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2154",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2155",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2156",
+    "n_gene_bearing_subunits": 285,
+    "n_mapped_subunits": 32,
+    "complete": false
+   },
+   {
+    "complex": "complex_2157",
+    "n_gene_bearing_subunits": 570,
+    "n_mapped_subunits": 64,
+    "complete": false
+   },
+   {
+    "complex": "complex_2158",
+    "n_gene_bearing_subunits": 1140,
+    "n_mapped_subunits": 128,
+    "complete": false
+   },
+   {
+    "complex": "complex_2159",
+    "n_gene_bearing_subunits": 2280,
+    "n_mapped_subunits": 256,
+    "complete": false
+   },
+   {
+    "complex": "complex_2160",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2161",
+    "n_gene_bearing_subunits": 10,
+    "n_mapped_subunits": 2,
+    "complete": false
+   },
+   {
+    "complex": "complex_2162",
+    "n_gene_bearing_subunits": 4570,
+    "n_mapped_subunits": 514,
+    "complete": false
+   },
+   {
+    "complex": "complex_2163",
+    "n_gene_bearing_subunits": 0,
+    "n_mapped_subunits": 0,
+    "complete": false
+   },
+   {
+    "complex": "complex_2164",
+    "n_gene_bearing_subunits": 204,
+    "n_mapped_subunits": 38,
+    "complete": false
+   },
+   {
+    "complex": "complex_2165",
+    "n_gene_bearing_subunits": 18688,
+    "n_mapped_subunits": 2132,
+    "complete": false
+   }
+  ]
+ },
+ "target_genes_with_ci_ko_or_probe": [
+  {
+   "target_gene": "gene_15205",
+   "target_kos": [],
+   "target_jgi_desc": "",
+   "probe": true,
+   "n_cg_hits": 26,
+   "bbh_partners": [
+    "143231_gene"
+   ],
+   "bbh_partners_in_ci_gpr_393": [],
+   "bbh_partners_in_ci_gpr_258": [
+    "143231_gene"
+   ],
+   "top_hits": [
+    {
+     "cg": "143231_gene",
+     "bits": 650.0,
+     "source_genome": "Mortierella_elongata",
+     "cg_kos": [
+      "K00335",
+      "K03942"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 67.26,
+     "alen": 449,
+     "evalue": "0.0",
+     "reverse_best_target": "gene_15205"
+    },
+    {
+     "cg": "48654",
+     "bits": 635.0,
+     "source_genome": "Mucor_circinelloides_CBS277_49_v2_0",
+     "cg_kos": [
+      "K03942"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 63.97,
+     "alen": 458,
+     "evalue": "0.0",
+     "reverse_best_target": "gene_15205"
+    },
+    {
+     "cg": "MUCCIDRAFT_48654",
+     "bits": 635.0,
+     "source_genome": "Mucor_circinelloides_f_lusitanicus_CBS277_49",
+     "cg_kos": [],
+     "in_ci_gpr_393": false,
+     "pident": 63.97,
+     "alen": 458,
+     "evalue": "0.0",
+     "reverse_best_target": "gene_15205"
+    },
+    {
+     "cg": "CFX005935",
+     "bits": 632.0,
+     "source_genome": "Rhizophagus_irregularis_iRi1574_GLOIN",
+     "cg_kos": [
+      "K03942"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 63.73,
+     "alen": 466,
+     "evalue": "0.0",
+     "reverse_best_target": "gene_15205"
+    },
+    {
+     "cg": "90893_gene",
+     "bits": 623.0,
+     "source_genome": "Rhizophagus_irregularis",
+     "cg_kos": [],
+     "in_ci_gpr_393": false,
+     "pident": 62.0,
+     "alen": 479,
+     "evalue": "0.0",
+     "reverse_best_target": "gene_15205"
+    }
+   ]
+  },
+  {
+   "target_gene": "gene_7306",
+   "target_kos": [
+    "K00334",
+    "K03943"
+   ],
+   "target_jgi_desc": "NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]",
+   "probe": true,
+   "n_cg_hits": 22,
+   "bbh_partners": [
+    "139404_gene"
+   ],
+   "bbh_partners_in_ci_gpr_393": [],
+   "bbh_partners_in_ci_gpr_258": [
+    "139404_gene"
+   ],
+   "top_hits": [
+    {
+     "cg": "139404_gene",
+     "bits": 288.0,
+     "source_genome": "Mortierella_elongata",
+     "cg_kos": [
+      "K00334",
+      "K03943"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 57.44,
+     "alen": 242,
+     "evalue": "1e-96",
+     "reverse_best_target": "gene_7306"
+    },
+    {
+     "cg": "103144_gene",
+     "bits": 267.0,
+     "source_genome": "Rhizophagus_irregularis",
+     "cg_kos": [],
+     "in_ci_gpr_393": false,
+     "pident": 54.39,
+     "alen": 239,
+     "evalue": "2e-88",
+     "reverse_best_target": "gene_7306"
+    },
+    {
+     "cg": "848735_gene",
+     "bits": 256.0,
+     "source_genome": "Rhizoclosmatium_globosum",
+     "cg_kos": [
+      "K00334",
+      "K03943"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 54.47,
+     "alen": 235,
+     "evalue": "3e-84",
+     "reverse_best_target": "gene_7306"
+    },
+    {
+     "cg": "154692",
+     "bits": 255.0,
+     "source_genome": "Mucor_circinelloides_CBS277_49_v2_0",
+     "cg_kos": [
+      "K00334",
+      "K03943"
+     ],
+     "in_ci_gpr_393": false,
+     "pident": 54.29,
+     "alen": 245,
+     "evalue": "5e-84",
+     "reverse_best_target": "gene_7306"
+    },
+    {
+     "cg": "MUCCIDRAFT_154692",
+     "bits": 255.0,
+     "source_genome": "Mucor_circinelloides_f_lusitanicus_CBS277_49",
+     "cg_kos": [],
+     "in_ci_gpr_393": false,
+     "pident": 54.29,
+     "alen": 245,
+     "evalue": "5e-84",
+     "reverse_best_target": "gene_7306"
+    }
+   ]
+  }
+ ]
+}

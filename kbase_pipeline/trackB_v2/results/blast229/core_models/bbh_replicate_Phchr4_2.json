@@ -1,0 +1,10 @@
+{
+ "rep_hits": "/scratch/afreiburger/biot_poplar/rep_targets/work/trackB_v2/blast/blast229/Phchr4_2/Phchr4_2.blast229.tsv",
+ "n_hsp_main": 289273,
+ "n_hsp_rep": 289272,
+ "n_bbh_pairs_main": 4236,
+ "n_bbh_pairs_rep": 4236,
+ "pairs_only_main": [],
+ "pairs_only_rep": [],
+ "target_genes_affected": []
+}

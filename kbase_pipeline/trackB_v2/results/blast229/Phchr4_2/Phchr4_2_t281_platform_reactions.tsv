@@ -1,0 +1,204 @@
+reaction	n_genes	genes
+ACALDCD_c0	0	
+ACtr_c0	0	
+CO2tm_m0	0	
+CO2tn_g0	0	
+H2Otm_c0	0	
+HACNHm_m0	0	
+O2tm_m0	0	
+PIt2r_c0	0	
+bio1_m0	0	
+bio2_m0	0	
+frxn13726_m0	17	gene_1065,gene_11230,gene_11791,gene_11938,gene_147,gene_1818,gene_2403,gene_3719,gene_4707,gene_4747,gene_5920,gene_6268,gene_645,gene_7599,gene_8096,gene_8762,gene_9484
+frxn35348_m0	24	gene_10798,gene_10838,gene_11254,gene_11311,gene_2129,gene_2189,gene_2252,gene_2253,gene_2273,gene_3622,gene_3681,gene_4955,gene_5436,gene_5613,gene_578,gene_6,gene_6205,gene_6260,gene_6402,gene_6694,gene_760,gene_919,gene_938,gene_9719
+rxn00001_c0	2	gene_6149,gene_675
+rxn00001_m0	2	gene_6149,gene_675
+rxn00003_c0	10	gene_10042,gene_10258,gene_10525,gene_1097,gene_1706,gene_1861,gene_2280,gene_2358,gene_5060,gene_5768
+rxn00003_m0	7	gene_10258,gene_10525,gene_1097,gene_1706,gene_1861,gene_5060,gene_5768
+rxn00006_c0	24	gene_10339,gene_10885,gene_11032,gene_1141,gene_11681,gene_1449,gene_1662,gene_1891,gene_2526,gene_2896,gene_333,gene_363,gene_408,gene_4991,gene_5164,gene_5748,gene_5885,gene_5978,gene_6330,gene_7035,gene_7353,gene_7517,gene_7619,gene_89
+rxn00014_m0	7	gene_11128,gene_1555,gene_1875,gene_423,gene_5180,gene_6694,gene_9134
+rxn00062_c0	389	gene_10010,gene_10017,gene_10075,gene_101,gene_10123,gene_10128,gene_10136,gene_10166,gene_10183,gene_102,gene_10221,gene_10247,gene_1031,gene_10322,gene_1034,gene_10344,gene_10396,gene_1040,gene_10403,gene_10488,gene_10495,gene_10520,gene_10522,gene_10530,gene_1056,gene_10616,gene_10617,gene_10678,gene_10684,gene_10698,gene_10816,gene_10876,gene_10967,gene_10970,gene_10985,gene_10987,gene_11012,gene_11037,gene_11040,gene_11049,gene_11077,gene_11117,gene_11119,gene_11131,gene_11133,gene_11142,gene_11186,gene_11204,gene_11256,gene_11267,gene_11296,gene_11298,gene_11309,gene_1135,gene_11394,gene_11452,gene_11476,gene_11477,gene_11482,gene_11511,gene_11519,gene_1163,gene_11727,gene_11731,gene_11751,gene_11756,gene_11844,gene_11956,gene_11997,gene_12033,gene_12036,gene_12141,gene_12198,gene_12309,gene_12330,gene_12379,gene_12448,gene_1277,gene_1324,gene_1353,gene_1388,gene_1405,gene_1467,gene_1470,gene_1484,gene_1538,gene_1540,gene_1586,gene_1612,gene_1630,gene_1661,gene_1699,gene_1727,gene_1759,gene_1821,gene_1826,gene_1851,gene_1853,gene_1885,gene_1899,gene_1900,gene_1916,gene_1940,gene_1966,gene_1974,gene_1979,gene_2020,gene_2027,gene_2028,gene_2054,gene_2083,gene_2087,gene_2091,gene_2100,gene_2105,gene_213,gene_2150,gene_2155,gene_2157,gene_2158,gene_2175,gene_2192,gene_2204,gene_2205,gene_228,gene_2295,gene_2314,gene_2318,gene_2324,gene_2331,gene_2344,gene_2368,gene_2369,gene_238,gene_2383,gene_239,gene_2392,gene_2393,gene_2394,gene_2395,gene_2404,gene_2465,gene_248,gene_2504,gene_2518,gene_2559,gene_2573,gene_2583,gene_259,gene_2598,gene_2608,gene_264,gene_2670,gene_2672,gene_273,gene_2818,gene_2825,gene_2838,gene_2913,gene_2958,gene_2973,gene_30,gene_3050,gene_3096,gene_3139,gene_3140,gene_323,gene_3260,gene_3297,gene_3319,gene_3325,gene_3326,gene_3358,gene_3369,gene_3378,gene_3381,gene_3443,gene_3456,gene_3509,gene_3525,gene_361,gene_3627,gene_3635,gene_3672,gene_368,gene_3706,gene_3720,gene_3726,gene_3733,gene_3737,gene_3747,gene_3832,gene_3883,gene_3913,gene_3961,gene_3965,gene_3971,gene_3981,gene_3988,gene_401,gene_4062,gene_411,gene_417,gene_4223,gene_4245,gene_4252,gene_4285,gene_4290,gene_4329,gene_4353,gene_4408,gene_4413,gene_4529,gene_4591,gene_4708,gene_4712,gene_4759,gene_4772,gene_4826,gene_4855,gene_4856,gene_4860,gene_4861,gene_4883,gene_4919,gene_4922,gene_4923,gene_4968,gene_4971,gene_5004,gene_5006,gene_5051,gene_51,gene_5194,gene_5207,gene_5210,gene_5220,gene_5328,gene_5347,gene_5353,gene_5410,gene_5425,gene_5442,gene_5484,gene_5503,gene_5537,gene_5573,gene_5610,gene_5631,gene_5695,gene_5703,gene_5715,gene_5745,gene_5750,gene_5783,gene_5806,gene_581,gene_5823,gene_5843,gene_5844,gene_5862,gene_5865,gene_5893,gene_5927,gene_5932,gene_599,gene_5993,gene_6001,gene_601,gene_6034,gene_6036,gene_6057,gene_606,gene_6126,gene_6160,gene_6206,gene_6215,gene_6320,gene_6325,gene_6352,gene_6357,gene_6358,gene_636,gene_6365,gene_6482,gene_6507,gene_6564,gene_6596,gene_6599,gene_6623,gene_6624,gene_6697,gene_6710,gene_6759,gene_6762,gene_6767,gene_678,gene_6821,gene_6827,gene_6876,gene_6882,gene_6921,gene_6963,gene_7027,gene_7053,gene_7078,gene_7154,gene_7234,gene_7275,gene_7276,gene_7281,gene_7309,gene_7388,gene_7426,gene_7454,gene_7472,gene_7509,gene_7513,gene_7533,gene_7555,gene_7585,gene_760,gene_7647,gene_7666,gene_767,gene_7783,gene_7828,gene_7908,gene_7938,gene_8086,gene_8168,gene_8197,gene_8214,gene_8248,gene_8263,gene_8290,gene_841,gene_845,gene_8456,gene_8485,gene_8503,gene_853,gene_8561,gene_8580,gene_8596,gene_862,gene_8621,gene_8779,gene_882,gene_89,gene_8920,gene_8934,gene_9131,gene_9171,gene_9190,gene_920,gene_922,gene_9236,gene_9242,gene_9266,gene_930,gene_9303,gene_9330,gene_9331,gene_9343,gene_9349,gene_9353,gene_9363,gene_9375,gene_9380,gene_9392,gene_9396,gene_9433,gene_9573,gene_9625,gene_9654,gene_967,gene_9671,gene_9685,gene_9713,gene_9723,gene_9725,gene_9750,gene_985,gene_9873,gene_989,gene_9895,gene_9936,gene_9980
+rxn00068_c0	12	gene_1028,gene_2064,gene_2072,gene_4742,gene_4948,gene_5025,gene_5919,gene_6233,gene_6650,gene_772,gene_775,gene_9208
+rxn00077_c0	11	gene_11997,gene_2324,gene_3530,gene_4377,gene_4439,gene_4978,gene_5425,gene_5461,gene_5810,gene_6378,gene_7206
+rxn00077_m0	2	gene_4439,gene_7206
+rxn00078_c0	11	gene_10698,gene_11997,gene_1277,gene_2324,gene_3530,gene_4377,gene_4439,gene_5425,gene_5631,gene_6357,gene_6596
+rxn00078_m0	10	gene_11997,gene_2324,gene_3530,gene_4377,gene_4439,gene_4978,gene_5425,gene_5461,gene_5810,gene_6378
+rxn00083_m0	6	gene_12166,gene_1591,gene_2570,gene_5741,gene_654,gene_8329
+rxn00097_c0	18	gene_11499,gene_11752,gene_11930,gene_1643,gene_2111,gene_2352,gene_2377,gene_2576,gene_3692,gene_3776,gene_419,gene_5326,gene_5569,gene_5833,gene_6013,gene_6092,gene_6283,gene_7755
+rxn00097_m0	9	gene_1643,gene_2068,gene_2111,gene_2352,gene_2576,gene_5326,gene_5833,gene_6092,gene_7755
+rxn00102_c0	2	gene_2602,gene_5983
+rxn00102_m0	1	gene_2602
+rxn00134_c0	10	gene_11910,gene_1215,gene_2372,gene_5699,gene_6456,gene_6916,gene_7694,gene_8068,gene_8918,gene_9628
+rxn00145_m0	34	gene_10041,gene_10954,gene_11345,gene_11679,gene_11686,gene_1303,gene_1652,gene_2018,gene_2228,gene_2590,gene_3589,gene_3870,gene_399,gene_5230,gene_5527,gene_5549,gene_564,gene_5904,gene_6021,gene_6028,gene_622,gene_647,gene_6694,gene_7290,gene_7615,gene_7941,gene_8051,gene_8068,gene_8309,gene_8401,gene_8641,gene_8803,gene_890,gene_9966
+rxn00146_m0	14	gene_1303,gene_1652,gene_2018,gene_399,gene_5527,gene_5904,gene_6021,gene_647,gene_6694,gene_7615,gene_7941,gene_8051,gene_8401,gene_8803
+rxn00154_m0	31	gene_11098,gene_11224,gene_11395,gene_11601,gene_11805,gene_1854,gene_2016,gene_2172,gene_2864,gene_2984,gene_3477,gene_3582,gene_3739,gene_3910,gene_3933,gene_398,gene_4069,gene_4817,gene_5486,gene_5556,gene_5719,gene_5739,gene_6041,gene_6152,gene_6301,gene_6424,gene_664,gene_8020,gene_8115,gene_8996,gene_998
+rxn00159_m0	5	gene_159,gene_4936,gene_6450,gene_7976,gene_8894
+rxn00161_m0	14	gene_10694,gene_159,gene_2210,gene_2938,gene_473,gene_4936,gene_6116,gene_6450,gene_7324,gene_7976,gene_8085,gene_8319,gene_8327,gene_8894
+rxn00168_c0	7	gene_3326,gene_3381,gene_4486,gene_4525,gene_6502,gene_7753,gene_9574
+rxn00175_c0	14	gene_12476,gene_2084,gene_310,gene_3384,gene_3984,gene_463,gene_482,gene_5552,gene_6022,gene_806,gene_8311,gene_868,gene_8954,gene_9961
+rxn00175_m0	4	gene_3984,gene_868,gene_9459,gene_9961
+rxn00179_c0	23	gene_10137,gene_11140,gene_12239,gene_1824,gene_1917,gene_2180,gene_2517,gene_2586,gene_3015,gene_308,gene_3751,gene_3793,gene_3968,gene_4584,gene_4693,gene_5213,gene_566,gene_5666,gene_5809,gene_5891,gene_8064,gene_8333,gene_9151
+rxn00184_c0	5	gene_12252,gene_2583,gene_6066,gene_7299,gene_8342
+rxn00187_c0	11	gene_10677,gene_10813,gene_1671,gene_2170,gene_3346,gene_418,gene_4950,gene_5658,gene_6213,gene_6688,gene_9470
+rxn00191_c0	8	gene_10134,gene_2140,gene_5218,gene_7026,gene_7317,gene_7539,gene_8277,gene_9674
+rxn00191_m0	8	gene_10134,gene_2140,gene_5218,gene_7026,gene_7317,gene_7539,gene_8277,gene_9674
+rxn00192_m0	13	gene_1039,gene_2179,gene_2532,gene_3601,gene_3957,gene_4246,gene_4583,gene_4904,gene_5648,gene_6653,gene_6884,gene_8636,gene_952
+rxn00198_c0	11	gene_10489,gene_1195,gene_1417,gene_1839,gene_2055,gene_290,gene_3460,gene_3461,gene_6913,gene_9714,gene_9882
+rxn00198_m0	11	gene_10489,gene_1195,gene_1417,gene_1839,gene_2055,gene_290,gene_3460,gene_3461,gene_6913,gene_9714,gene_9882
+rxn00213_c0	4	gene_2877,gene_5082,gene_6644,gene_7969
+rxn00216_c0	14	gene_10261,gene_1149,gene_1811,gene_3330,gene_3839,gene_435,gene_4890,gene_7361,gene_819,gene_8661,gene_9070,gene_9299,gene_9518,gene_9840
+rxn00237_c0	6	gene_10768,gene_2253,gene_3765,gene_5763,gene_6559,gene_9670
+rxn00247_c0	5	gene_4427,gene_4847,gene_893,gene_9187,gene_9678
+rxn00248_c0	7	gene_11766,gene_144,gene_3689,gene_3744,gene_7240,gene_7947,gene_9985
+rxn00248_m0	12	gene_11766,gene_144,gene_159,gene_3689,gene_3744,gene_4936,gene_6450,gene_7240,gene_7947,gene_7976,gene_8894,gene_9985
+rxn00250_c0	12	gene_167,gene_168,gene_2024,gene_261,gene_2982,gene_321,gene_3345,gene_3662,gene_456,gene_5701,gene_9152,gene_9365
+rxn00260_m0	21	gene_10224,gene_12020,gene_1387,gene_1792,gene_2029,gene_2115,gene_2225,gene_314,gene_320,gene_3754,gene_4407,gene_4946,gene_5197,gene_5488,gene_551,gene_560,gene_6232,gene_763,gene_9485,gene_9701,gene_9872
+rxn00285_m0	10	gene_11732,gene_12241,gene_1704,gene_386,gene_5775,gene_5878,gene_5909,gene_8296,gene_8526,gene_902
+rxn00288_m0	36	gene_10877,gene_11294,gene_11918,gene_1543,gene_2507,gene_2561,gene_3182,gene_3712,gene_3768,gene_3819,gene_3898,gene_3962,gene_4573,gene_5547,gene_5609,gene_6000,gene_6024,gene_6094,gene_6106,gene_6147,gene_6270,gene_6392,gene_662,gene_6896,gene_7347,gene_7791,gene_8110,gene_8323,gene_8361,gene_8434,gene_8532,gene_8890,gene_8913,gene_9205,gene_9424,gene_975
+rxn00289_m0	14	gene_1743,gene_3511,gene_359,gene_4151,gene_4330,gene_5183,gene_5953,gene_6203,gene_6431,gene_6685,gene_6722,gene_6853,gene_7900,gene_8276
+rxn00336_c0	16	gene_1743,gene_3511,gene_359,gene_4151,gene_4330,gene_5183,gene_5953,gene_6203,gene_6431,gene_668,gene_6685,gene_6722,gene_6853,gene_7048,gene_7900,gene_8276
+rxn00355_c0	7	gene_1793,gene_2060,gene_2202,gene_2345,gene_3755,gene_5095,gene_9422
+rxn00371_c0	3	gene_11048,gene_7231,gene_9578
+rxn00459_c0	3	gene_5493,gene_6486,gene_9428
+rxn00505_m0	9	gene_1085,gene_2066,gene_2342,gene_406,gene_4207,gene_5965,gene_7147,gene_7184,gene_8469
+rxn00506_m0	29	gene_10021,gene_10371,gene_11250,gene_11382,gene_11847,gene_12151,gene_1352,gene_1409,gene_1609,gene_179,gene_1823,gene_2135,gene_2445,gene_2491,gene_3034,gene_3588,gene_3857,gene_4199,gene_458,gene_5654,gene_6076,gene_6257,gene_6428,gene_779,gene_8169,gene_8639,gene_9011,gene_9056,gene_9725
+rxn00507_c0	18	gene_10976,gene_11250,gene_12151,gene_1352,gene_1409,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_6257,gene_7045,gene_779,gene_8169,gene_9011,gene_9725
+rxn00507_m0	16	gene_10976,gene_11250,gene_12151,gene_1352,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_6257,gene_7045,gene_779,gene_8169,gene_9725
+rxn00509_c0	19	gene_10371,gene_10761,gene_1096,gene_1970,gene_2040,gene_2292,gene_2445,gene_3524,gene_355,gene_3620,gene_455,gene_4921,gene_5555,gene_6212,gene_6428,gene_7400,gene_812,gene_864,gene_9552
+rxn00515_c0	1	gene_2253
+rxn00543_c0	40	gene_1020,gene_10706,gene_10709,gene_1077,gene_10973,gene_110,gene_11273,gene_11511,gene_11770,gene_11771,gene_12406,gene_2144,gene_2226,gene_2264,gene_2290,gene_2471,gene_2560,gene_3099,gene_3477,gene_3504,gene_4564,gene_4843,gene_5149,gene_5199,gene_5618,gene_5681,gene_573,gene_5746,gene_5923,gene_6099,gene_6145,gene_6429,gene_6490,gene_6854,gene_7529,gene_8810,gene_9055,gene_9310,gene_966,gene_9974
+rxn00543_m0	36	gene_1020,gene_10706,gene_11273,gene_11770,gene_11771,gene_12406,gene_1313,gene_2019,gene_2144,gene_2207,gene_2208,gene_2264,gene_2471,gene_3477,gene_376,gene_4564,gene_4843,gene_5149,gene_5199,gene_5534,gene_5618,gene_5681,gene_573,gene_5923,gene_6099,gene_6145,gene_6291,gene_6429,gene_6506,gene_6672,gene_8810,gene_9310,gene_9445,gene_966,gene_9676,gene_9974
+rxn00545_c0	11	gene_11513,gene_1232,gene_1651,gene_2045,gene_2076,gene_2937,gene_5096,gene_6367,gene_7417,gene_8534,gene_9707
+rxn00547_c0	6	gene_1811,gene_3839,gene_4890,gene_7361,gene_819,gene_9840
+rxn00549_c0	6	gene_10197,gene_11685,gene_1807,gene_2230,gene_9077,gene_9127
+rxn00558_c0	2	gene_10208,gene_11920
+rxn00559_c0	7	gene_11613,gene_3516,gene_3922,gene_6468,gene_7415,gene_7536,gene_9124
+rxn00575_e0	18	gene_10080,gene_10830,gene_11798,gene_1675,gene_1751,gene_2156,gene_2664,gene_3346,gene_3517,gene_3730,gene_4187,gene_4432,gene_5013,gene_516,gene_5658,gene_7578,gene_7649,gene_866
+rxn00604_c0	18	gene_11078,gene_1663,gene_2206,gene_222,gene_263,gene_4429,gene_4679,gene_5081,gene_536,gene_5457,gene_5523,gene_558,gene_6062,gene_6097,gene_6593,gene_7497,gene_7815,gene_8106
+rxn00605_c0	16	gene_10667,gene_10700,gene_2110,gene_3675,gene_3703,gene_6404,gene_6708,gene_6920,gene_694,gene_7450,gene_8079,gene_899,gene_9007,gene_9247,gene_9571,gene_9814
+rxn00609_c0	4	gene_10135,gene_2546,gene_7032,gene_8375
+rxn00616_m0	8	gene_11288,gene_1171,gene_12355,gene_4820,gene_5519,gene_7896,gene_8149,gene_8884
+rxn00634_c0	16	gene_11770,gene_12034,gene_12290,gene_1313,gene_2019,gene_2144,gene_2207,gene_2208,gene_376,gene_5534,gene_6291,gene_6506,gene_6672,gene_8810,gene_9445,gene_9676
+rxn00641_c0	11	gene_10336,gene_4393,gene_493,gene_5055,gene_5091,gene_5886,gene_6305,gene_7363,gene_8400,gene_9358,gene_9429
+rxn00701_c0	7	gene_1793,gene_2060,gene_2202,gene_2345,gene_3755,gene_5095,gene_9422
+rxn00704_c0	8	gene_11225,gene_12461,gene_2316,gene_3377,gene_6219,gene_6818,gene_8273,gene_8458
+rxn00741_c0	0	
+rxn00747_c0	2	gene_7457,gene_8384
+rxn00748_c0	1	gene_2184
+rxn00781_c0	9	gene_1017,gene_10870,gene_10961,gene_11795,gene_1749,gene_3849,gene_389,gene_571,gene_8275
+rxn00785_c0	20	gene_10490,gene_11811,gene_12029,gene_12031,gene_1766,gene_2130,gene_2162,gene_2250,gene_2282,gene_2339,gene_2542,gene_4722,gene_5021,gene_5479,gene_562,gene_6038,gene_6695,gene_9165,gene_9386,gene_9704
+rxn00786_c0	1	gene_9367
+rxn00881_c0	8	gene_10378,gene_12091,gene_4286,gene_5911,gene_6105,gene_6466,gene_9351,gene_9959
+rxn00908_m0	23	gene_11224,gene_1155,gene_11601,gene_1482,gene_1730,gene_1854,gene_2016,gene_3184,gene_3221,gene_3477,gene_3582,gene_3716,gene_4069,gene_4226,gene_5957,gene_6074,gene_664,gene_8115,gene_8169,gene_8996,gene_9010,gene_9472,gene_9559
+rxn00973_c0	33	gene_10023,gene_1040,gene_10668,gene_11131,gene_11733,gene_11917,gene_1194,gene_1222,gene_12314,gene_1583,gene_1900,gene_1985,gene_1987,gene_2096,gene_2629,gene_3222,gene_3260,gene_3319,gene_341,gene_3669,gene_3679,gene_5051,gene_5179,gene_5548,gene_5865,gene_6059,gene_6080,gene_6961,gene_6982,gene_9490,gene_9750,gene_9814,gene_9918
+rxn00973_m0	33	gene_10023,gene_1040,gene_10668,gene_11131,gene_11733,gene_11917,gene_1194,gene_1222,gene_12314,gene_1583,gene_1900,gene_1985,gene_1987,gene_2096,gene_2629,gene_3222,gene_3260,gene_3319,gene_341,gene_3669,gene_3679,gene_5051,gene_5179,gene_5548,gene_5865,gene_6059,gene_6080,gene_6961,gene_6982,gene_9490,gene_9750,gene_9814,gene_9918
+rxn01053_c0	17	gene_1069,gene_11250,gene_1164,gene_12151,gene_1352,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_431,gene_6257,gene_779,gene_8169,gene_9725
+rxn01100_c0	6	gene_2355,gene_2491,gene_2968,gene_3782,gene_4842,gene_6395
+rxn01101_c0	13	gene_1245,gene_12453,gene_1762,gene_3172,gene_3871,gene_5630,gene_5723,gene_5769,gene_5973,gene_6865,gene_7231,gene_7348,gene_8376
+rxn01106_c0	5	gene_11379,gene_2136,gene_4177,gene_939,gene_9440
+rxn01115_c0	8	gene_3750,gene_3771,gene_5970,gene_6500,gene_7040,gene_82,gene_9383,gene_9743
+rxn01116_c0	1	gene_5765
+rxn01241_m0	33	gene_11224,gene_1155,gene_11601,gene_11943,gene_1217,gene_1482,gene_1730,gene_1854,gene_2016,gene_2451,gene_2907,gene_3184,gene_3221,gene_3477,gene_3582,gene_3716,gene_4069,gene_4226,gene_5103,gene_5941,gene_5957,gene_6074,gene_664,gene_7116,gene_7723,gene_809,gene_8115,gene_8169,gene_8996,gene_9010,gene_933,gene_9472,gene_9559
+rxn01243_m0	20	gene_11224,gene_11601,gene_11943,gene_1217,gene_1854,gene_2016,gene_2451,gene_2907,gene_3477,gene_3582,gene_4069,gene_5103,gene_5941,gene_664,gene_7116,gene_7723,gene_809,gene_8115,gene_8996,gene_933
+rxn01274_c0	14	gene_10573,gene_11307,gene_1763,gene_2452,gene_2599,gene_3529,gene_3647,gene_4717,gene_4822,gene_5771,gene_592,gene_6132,gene_7883,gene_9218
+rxn01332_c0	13	gene_1016,gene_10286,gene_10544,gene_1421,gene_1607,gene_3931,gene_533,gene_7854,gene_8410,gene_9447,gene_9496,gene_9591,gene_9608
+rxn01332_m0	6	gene_1016,gene_10544,gene_1607,gene_8410,gene_9496,gene_9591
+rxn01333_c0	15	gene_11306,gene_11483,gene_11513,gene_12141,gene_1232,gene_1947,gene_2937,gene_3370,gene_4313,gene_448,gene_6367,gene_6843,gene_7417,gene_8008,gene_8029
+rxn01334_c0	1	gene_9367
+rxn01343_c0	69	gene_10178,gene_10295,gene_1036,gene_1038,gene_10407,gene_10645,gene_1084,gene_1088,gene_11275,gene_11490,gene_11597,gene_12365,gene_12377,gene_1311,gene_1422,gene_1473,gene_1478,gene_1600,gene_1651,gene_1817,gene_1870,gene_1976,gene_2045,gene_2063,gene_2141,gene_221,gene_2214,gene_2225,gene_2351,gene_350,gene_3759,gene_3917,gene_3937,gene_412,gene_4502,gene_4603,gene_4609,gene_4825,gene_4900,gene_5096,gene_513,gene_5254,gene_5317,gene_5603,gene_5888,gene_5899,gene_5989,gene_6148,gene_6372,gene_672,gene_6805,gene_6839,gene_6984,gene_7078,gene_7235,gene_7244,gene_7276,gene_7577,gene_7827,gene_7875,gene_8004,gene_8139,gene_836,gene_8871,gene_8901,gene_9346,gene_9350,gene_9509,gene_9707
+rxn01476_c0	10	gene_10548,gene_10964,gene_2289,gene_3658,gene_4114,gene_5964,gene_7865,gene_8142,gene_8365,gene_9450
+rxn01492_c0	0	
+rxn01618_c0	27	gene_10231,gene_1025,gene_11214,gene_11827,gene_1663,gene_2034,gene_2068,gene_2174,gene_2241,gene_263,gene_2704,gene_432,gene_515,gene_536,gene_5457,gene_5523,gene_5568,gene_6062,gene_6097,gene_6593,gene_749,gene_7497,gene_8603,gene_8667,gene_871,gene_9020,gene_9289
+rxn01731_m0	10	gene_11732,gene_12241,gene_1704,gene_386,gene_5775,gene_5878,gene_5909,gene_8296,gene_8526,gene_902
+rxn01834_c0	5	gene_1808,gene_4527,gene_5404,gene_559,gene_6184
+rxn01851_m0	14	gene_11250,gene_12151,gene_1352,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_6257,gene_779,gene_8169,gene_9725
+rxn01870_c0	1	gene_9367
+rxn01977_c0	3	gene_10208,gene_11920,gene_5538
+rxn02004_c0	16	gene_10667,gene_10700,gene_2110,gene_3675,gene_3703,gene_6404,gene_6708,gene_6920,gene_694,gene_7450,gene_8079,gene_899,gene_9007,gene_9247,gene_9571,gene_9814
+rxn02113_c0	0	
+rxn02185_c0	0	
+rxn02380_c0	2	gene_10208,gene_11920
+rxn03956_c0	9	gene_10973,gene_11770,gene_2144,gene_2226,gene_2560,gene_3099,gene_3504,gene_6490,gene_8810
+rxn05211_c0	0	
+rxn05217_m0	0	
+rxn05232_c0	6	gene_10101,gene_1045,gene_4702,gene_4744,gene_6151,gene_968
+rxn05236_c0	6	gene_10101,gene_1045,gene_4702,gene_4744,gene_6151,gene_968
+rxn05289_c0	2	gene_8635,gene_9172
+rxn05319_c0	0	
+rxn05467_c0	0	
+rxn05468_c0	0	
+rxn05469_c0	0	
+rxn05469_m0	0	
+rxn05488_c0	0	
+rxn05511_c0	0	
+rxn05561_c0	0	
+rxn05605_c0	0	
+rxn05745_m0	2	gene_4963,gene_6480
+rxn08032_c0	0	
+rxn08032_m0	0	
+rxn08063_m0	0	
+rxn08067_c0	8	gene_1643,gene_2111,gene_2352,gene_2576,gene_5326,gene_5833,gene_6092,gene_7755
+rxn08173_m0	88	gene_10005,gene_1035,gene_10395,gene_10548,gene_10593,gene_11152,gene_11428,gene_11498,gene_11552,gene_11754,gene_11947,gene_12022,gene_12056,gene_12158,gene_1505,gene_1580,gene_1629,gene_2056,gene_2065,gene_2283,gene_2330,gene_2338,gene_2574,gene_2605,gene_2863,gene_2900,gene_291,gene_3270,gene_3297,gene_3306,gene_3528,gene_3713,gene_3908,gene_4036,gene_4437,gene_465,gene_4777,gene_4834,gene_5033,gene_5071,gene_510,gene_5145,gene_52,gene_523,gene_5239,gene_5315,gene_5462,gene_5573,gene_5626,gene_5844,gene_5949,gene_5997,gene_6210,gene_6231,gene_6234,gene_6323,gene_6489,gene_6490,gene_6759,gene_689,gene_6952,gene_7264,gene_7452,gene_7833,gene_8046,gene_8095,gene_818,gene_8248,gene_8263,gene_8389,gene_8404,gene_8420,gene_8464,gene_8569,gene_86,gene_8653,gene_876,gene_8779,gene_8858,gene_8920,gene_8968,gene_930,gene_931,gene_9562,gene_9859,gene_9868,gene_9915,gene_9989
+rxn08350_m0	0	
+rxn08428_c0	0	
+rxn08428_m0	0	
+rxn08617_c0	17	gene_11995,gene_1747,gene_3329,gene_4118,gene_4795,gene_4907,gene_54,gene_5560,gene_583,gene_6403,gene_6541,gene_7316,gene_8206,gene_849,gene_8573,gene_8979,gene_9364
+rxn08633_m0	11	gene_1222,gene_12483,gene_3181,gene_543,gene_6498,gene_6820,gene_696,gene_7020,gene_719,gene_9146,gene_9738
+rxn08643_m0	0	
+rxn09121_c0	0	
+rxn09121_m0	0	
+rxn09243_c0	0	
+rxn09273_c0	9	gene_11201,gene_12253,gene_1908,gene_487,gene_5143,gene_7060,gene_8624,gene_9285,gene_9449
+rxn09397_c0	6	gene_11828,gene_1309,gene_2400,gene_2798,gene_8386,gene_969
+rxn09399_c0	4	gene_10588,gene_382,gene_4965,gene_539
+rxn09400_c0	49	gene_10362,gene_10784,gene_1141,gene_1238,gene_1249,gene_1480,gene_1555,gene_1710,gene_1712,gene_1753,gene_1827,gene_1893,gene_1954,gene_1960,gene_2091,gene_2200,gene_3079,gene_3278,gene_3806,gene_4138,gene_468,gene_5001,gene_5105,gene_5188,gene_5347,gene_5498,gene_5537,gene_5550,gene_5610,gene_5777,gene_5806,gene_5873,gene_5874,gene_5978,gene_6043,gene_606,gene_7385,gene_7637,gene_7793,gene_820,gene_8426,gene_861,gene_8741,gene_8930,gene_9134,gene_9448,gene_9514,gene_9864,gene_9980
+rxn09417_m0	19	gene_10877,gene_11294,gene_11918,gene_1543,gene_2507,gene_3182,gene_3768,gene_3962,gene_5547,gene_5609,gene_6094,gene_6147,gene_6270,gene_6896,gene_7347,gene_8110,gene_8323,gene_8434,gene_8532
+rxn09507_g0	0	
+rxn09522_m0	30	gene_10192,gene_10877,gene_10885,gene_11294,gene_11711,gene_11918,gene_12040,gene_1543,gene_2507,gene_3182,gene_3768,gene_3890,gene_3962,gene_4292,gene_4698,gene_4753,gene_5491,gene_5547,gene_5609,gene_6094,gene_6147,gene_6270,gene_6896,gene_7347,gene_8110,gene_8323,gene_8434,gene_8532,gene_8579,gene_886
+rxn09523_m0	10	gene_11355,gene_334,gene_4206,gene_4230,gene_4641,gene_5122,gene_5541,gene_6473,gene_7573,gene_9004
+rxn09524_m0	10	gene_11355,gene_334,gene_4206,gene_4230,gene_4641,gene_5122,gene_5541,gene_6473,gene_7573,gene_9004
+rxn09525_m0	0	
+rxn09681_c0	0	
+rxn09713_m0	1	gene_11201
+rxn09730_m0	2	gene_11634,gene_6300
+rxn09733_c0	19	gene_1006,gene_1015,gene_11203,gene_11851,gene_1314,gene_1860,gene_1865,gene_2677,gene_321,gene_3523,gene_3568,gene_6169,gene_6401,gene_7308,gene_805,gene_8247,gene_8395,gene_851,gene_993
+rxn09739_m0	1	gene_11201
+rxn09753_c0	16	gene_2561,gene_3712,gene_3898,gene_4573,gene_6000,gene_6024,gene_6106,gene_6392,gene_662,gene_7791,gene_8361,gene_8890,gene_8913,gene_9205,gene_9424,gene_975
+rxn09765_m0	0	
+rxn09771_m0	0	
+rxn09777_c0	7	gene_10941,gene_11678,gene_1306,gene_1742,gene_3508,gene_769,gene_892
+rxn09778_c0	1	gene_11678
+rxn09779_c0	7	gene_10941,gene_11678,gene_1306,gene_1742,gene_3508,gene_769,gene_892
+rxn09780_c0	2	gene_3615,gene_5612
+rxn09882_c0	16	gene_10976,gene_11250,gene_12151,gene_1352,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_6257,gene_7045,gene_779,gene_8169,gene_9725
+rxn09882_m0	16	gene_10976,gene_11250,gene_12151,gene_1352,gene_1609,gene_179,gene_1823,gene_2135,gene_3588,gene_3857,gene_4199,gene_6257,gene_7045,gene_779,gene_8169,gene_9725
+rxn11219_c0	0	
+rxn11319_c0	0	
+rxn12777_m0	10	gene_11943,gene_1217,gene_2451,gene_2907,gene_5103,gene_5941,gene_7116,gene_7723,gene_809,gene_933
+rxn13211_c0	8	gene_10987,gene_2155,gene_2175,gene_3326,gene_3381,gene_4525,gene_6502,gene_7753
+rxn13215_c0	1	gene_2508
+rxn13216_c0	1	gene_2508
+rxn13222_m0	12	gene_10373,gene_10517,gene_11770,gene_1606,gene_1684,gene_2144,gene_6124,gene_626,gene_8433,gene_852,gene_8810,gene_9499
+rxn13223_c0	10	gene_1025,gene_10973,gene_2174,gene_2226,gene_2560,gene_3099,gene_3504,gene_6490,gene_8667,gene_871
+rxn13224_m0	14	gene_11770,gene_1313,gene_2019,gene_2144,gene_2207,gene_2208,gene_376,gene_5534,gene_6291,gene_6506,gene_6672,gene_8810,gene_9445,gene_9676
+rxn13225_c0	13	gene_1025,gene_10973,gene_11770,gene_2144,gene_2174,gene_2226,gene_2560,gene_3099,gene_3504,gene_6490,gene_8667,gene_871,gene_8810
+rxn13247_m0	0	
+rxn13300_c0	6	gene_11828,gene_1309,gene_2400,gene_2798,gene_8386,gene_969
+rxn13377_c0	0	
+rxn15115_c0	6	gene_11225,gene_12461,gene_3377,gene_6219,gene_6818,gene_8458
+rxn18921_x0	4	gene_1792,gene_314,gene_3754,gene_551
+rxn19316_m0	12	gene_1049,gene_11348,gene_12045,gene_12054,gene_1869,gene_4081,gene_7411,gene_7808,gene_9188,gene_9355,gene_9673,gene_9989
+rxn19316_x0	6	gene_11348,gene_1869,gene_7808,gene_9188,gene_9355,gene_9989
+rxn20162_c0	12	gene_11638,gene_1495,gene_2152,gene_3312,gene_4005,gene_4649,gene_5510,gene_6150,gene_6464,gene_7216,gene_7626,gene_9568
+rxn28352_m0	18	gene_11770,gene_1313,gene_2019,gene_2144,gene_2207,gene_2208,gene_3477,gene_376,gene_5534,gene_5681,gene_6291,gene_6429,gene_6506,gene_6672,gene_8810,gene_9445,gene_966,gene_9676
+rxn30081_m0	7	gene_2179,gene_2532,gene_3957,gene_4246,gene_6653,gene_8636,gene_952
+rxn30206_m0	2	gene_10836,gene_6826
+rxn30341_m0	0	
+rxn30381_c0	5	gene_4677,gene_5543,gene_5811,gene_7772,gene_9526
+rxn30407_m0	0	
+rxn30674_c0	5	gene_6037,gene_6060,gene_7397,gene_7440,gene_9354
+rxn30674_m0	5	gene_6037,gene_6060,gene_7397,gene_7440,gene_9354
+rxn32754_c0	11	gene_10109,gene_10699,gene_12023,gene_12308,gene_2316,gene_3613,gene_5609,gene_5723,gene_5892,gene_6512,gene_8273
+rxn34273_c0	13	gene_10490,gene_11811,gene_12029,gene_12031,gene_2162,gene_2250,gene_2282,gene_2542,gene_4722,gene_5021,gene_5479,gene_6038,gene_9386
+rxn35242_c0	5	gene_10768,gene_3765,gene_5763,gene_6559,gene_9670
+rxn35347_m0	4	gene_5434,gene_5767,gene_6694,gene_9635

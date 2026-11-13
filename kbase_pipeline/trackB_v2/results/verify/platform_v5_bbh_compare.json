@@ -1,0 +1,41 @@
+{
+ "emulated_bbh_stats": {
+  "n_hsp": 257102,
+  "n_targets_with_hit": 5165,
+  "n_cg_with_hit": 38392,
+  "n_cg_mapped": 3706,
+  "n_bbh_pairs": 3738,
+  "n_targets_mapped": 3389,
+  "n_near_tie_hsp_0.98_1.0": 895
+ },
+ "n_pairs_emulated": 3738,
+ "n_pairs_platform": 3738,
+ "n_pairs_identical": 3738,
+ "pairs_only_emulated": [],
+ "pairs_only_platform": [],
+ "near_tie_info_for_differing_pairs": {},
+ "n_cg_with_different_target_order": 2,
+ "hits": "/scratch/afreiburger/biot_poplar/verify/platform_v5/work/blast/blast229/Phchr4_2_kbase/Phchr4_2_kbase.blast229.tsv",
+ "blast_manifest": {
+  "label": "Phchr4_2_kbase",
+  "engine": "blast229",
+  "engine_version": "blastp: 2.2.29+",
+  "command_template": "/scratch/afreiburger/opt/blast-2.2.29/ncbi-blast-2.2.29+/bin/blastp -query {q} -db /scratch/afreiburger/biot_poplar/verify/platform_v5/work/blastdb/blast229/CG_169876_257_2.faa -out {o} -outfmt 6 -evalue 1e-10",
+  "app_command": "blastp -query <target> -db <CG> -out <f> -outfmt 6 -evalue 1e-10 (BLAST+ 2.2.29 in the app image)",
+  "query": "/scratch/afreiburger/biot_poplar/verify/platform_v5/in/kbase_target_276551_7_1.faa",
+  "query_sha256": "a594c3b91c8ff17204cb2f3ce38656befcec3293d75d440fe46178c43d247fb0",
+  "n_query": 11939,
+  "db_fasta": "/scratch/afreiburger/biot_poplar/verify/platform_v5/in/v5_template_genome_276551_3_1.faa",
+  "db_sha256": "9b21ebc3c5032c1558f0ab1de0faddaf2cde984ae6c356b9bca5af599b7c63d6",
+  "n_db": 44697,
+  "n_chunks": 120,
+  "chunk_size": 100,
+  "max_parallel": 32,
+  "n_hsp_lines": 257102,
+  "n_query_with_hit": 5165,
+  "started": "2026-11-13T14:10:38+00:00",
+  "finished": "2026-11-13T14:16:13+00:00",
+  "hits": "/scratch/afreiburger/biot_poplar/verify/platform_v5/work/blast/blast229/Phchr4_2_kbase/Phchr4_2_kbase.blast229.tsv",
+  "hits_sha256": "a10f3256e7b712b3b53d597ab13d9e1880b13173300b59542341683216dead7f"
+ }
+}

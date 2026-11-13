@@ -1,0 +1,33 @@
+{
+ "db": "/scratch/fliu/hub_home/janakae/claude_projects/fungi_biochemistry_recon/data/derived/fungi_recon.sqlite",
+ "fra_rows_by_rxn": {
+  "rxn00146": 64,
+  "rxn00147": 2,
+  "rxn00148": 36,
+  "rxn00151": 0,
+  "rxn00157": 0,
+  "rxn00159": 14,
+  "rxn00161": 20,
+  "rxn00171": 5,
+  "rxn00247": 20,
+  "rxn00248": 79,
+  "rxn00284": 3,
+  "rxn00285": 36,
+  "rxn00305": 1,
+  "rxn00500": 11,
+  "rxn00543": 154,
+  "rxn00799": 31,
+  "rxn05759": 0,
+  "rxn05938": 0,
+  "rxn16350": 0,
+  "rxn25164": 1,
+  "rxn30674": 3
+ },
+ "fra_rows_iNlan20": 0,
+ "n_annotation_rows": 514239,
+ "n_genomes": 46,
+ "open_mode": "mode=ro&immutable=1",
+ "piromyces_db_genes": 3989,
+ "piromyces_db_genes_not_in_faa": 0,
+ "piromyces_faa_n": 5983
+}

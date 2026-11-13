@@ -1,0 +1,3 @@
+cg_added_features.tsv <- /scratch/fliu/hub_home/janakae/claude_projects/core-model-project/deliverables/cg_added_features.tsv (copied 2026-11-13T07:51:58Z; read-only source; J. Edirisinghe authorised) sha256 095b64ceb94aa7b27dccd39af32495d9fcbe1592ce2c2ff80b367a4c92927761
+cfcmm_site_reactions.json <- /scratch/fliu/hub_home/janakae/claude_projects/core-model-project/site/data/reactions.json (copied 2026-11-13T07:51:58Z; read-only source; J. Edirisinghe authorised) sha256 8d43952f9db2ebf690df704fbee6e8890acf77c9474e57de0280375b28669adb
+gene_ko_{Phchr4_2,Caecom1}.tsv <- local kbase_pipeline/full_annotation/pfam_kofam/results (KOfam 2025-11-03, our own annotation)

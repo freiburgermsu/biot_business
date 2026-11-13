@@ -1,0 +1,25 @@
+# source: kbase_pipeline/hydrogenosome_cc/results/Caecom1_cc_final_bio1_nosterol.json md5 18bf7bff4a8ca92ca4db4b01205144b4
+reaction	lower_bound	upper_bound	gpr
+rxn00147_c0	0.0	1000.0	gene_15484
+rxn00147_m0	0.0	1000.0	gene_15484
+rxn00157_c0	-1000.0	0.0	(gene_50 or gene_85 or gene_935 or gene_2851 or gene_2852 or gene_2853 or gene_2854 or gene_2855 or gene_3984 or gene_3985 or gene_3986 or gene_3987 or gene_6123 or gene_8587 or gene_9086 or gene_9433 or gene_10494 or gene_10495 or gene_10498 or gene_10500 or gene_10501 or gene_10681 or gene_11804 or gene_11805 or gene_20066 or gene_20067 or gene_20068 or gene_20069 or gene_20518 or gene_20637 or gene_24325 or gene_24326) and (gene_2307 or gene_3538 or gene_5038)
+rxn00157_m0	-1000.0	0.0	(gene_50 or gene_85 or gene_935 or gene_2851 or gene_2852 or gene_2853 or gene_2854 or gene_2855 or gene_3984 or gene_3985 or gene_3986 or gene_3987 or gene_6123 or gene_8587 or gene_9086 or gene_9433 or gene_10494 or gene_10495 or gene_10498 or gene_10500 or gene_10501 or gene_10681 or gene_11804 or gene_11805 or gene_20066 or gene_20067 or gene_20068 or gene_20069 or gene_20518 or gene_20637 or gene_24325 or gene_24326) and (gene_2307 or gene_3538 or gene_5038)
+rxn00159_m0	0.0	1000.0	gene_5291 or gene_6307 or gene_12257
+rxn00161_m0	0.0	1000.0	gene_5291 or gene_6307 or gene_12257
+rxn00171_c0	-1000.0	1000.0	gene_1740 or gene_27389
+rxn00247_c0	0.0	0.0	
+rxn00248_c0	-1000.0	1000.0	gene_8579 or gene_9746 or gene_11949
+rxn00248_m0	-1000.0	1000.0	gene_11949
+rxn00284_m0	-1000.0	0.0	gene_7807 or gene_10964 or (gene_6751 and gene_2680)
+rxn00285_m0	-1000.0	1000.0	(gene_3139 or gene_6874) and gene_5864
+rxn00305_c0	-1000.0	1000.0	gene_561 or gene_1599 or gene_6820 or gene_11494
+rxn00500_c0	-1000.0	1000.0	gene_6051 or gene_6893 or gene_6987 or gene_7143
+rxn00543_c0	-1000.0	1000.0	gene_1740 or gene_27389
+rxn05759_m0	0.0	1000.0	gene_12921
+rxn05938_m0	-1000.0	0.0	gene_10504
+rxn16350_m0	-1000.0	0.0	gene_12921 and gene_15205 and gene_7306
+rxn25164_m0	-1000.0	1000.0	gene_6719
+rxn30674_c0	-1000.0	1000.0	gene_1426
+rxn30674_m0	-1000.0	1000.0	gene_1426
+rxn31087_m0	0.0	0.0	gene_6874
+rxn34265_c0	0.0	0.0	

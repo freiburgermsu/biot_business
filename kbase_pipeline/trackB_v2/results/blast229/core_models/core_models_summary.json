@@ -1,0 +1,2602 @@
+{
+ "engine": "blast229",
+ "template_primary": "169876/393/1 (CFCMM_expanded_v1_CIcorrected_v3)",
+ "cg": "169876/257/2",
+ "n_template_reactions": 218,
+ "organisms": {
+  "Phchr4_2": {
+   "genome": "Phanerochaete chrysosporium RP-78 v2.2 (JGI Phchr4_2)",
+   "bbh": {
+    "n_hsp": 289273,
+    "n_targets_with_hit": 5726,
+    "n_cg_with_hit": 43332,
+    "n_cg_mapped": 4201,
+    "n_bbh_pairs": 4236,
+    "n_targets_mapped": 3867,
+    "n_near_tie_hsp_0.98_1.0": 1026
+   },
+   "blast_manifest": {
+    "engine_version": "blastp: 2.2.29+",
+    "n_query": 12256,
+    "n_db": 54602,
+    "n_hsp_lines": 289273,
+    "n_query_with_hit": 5726,
+    "started": "2026-11-13T07:50:26+00:00",
+    "finished": "2026-11-13T07:54:40+00:00",
+    "hits_sha256": "49ae77f66ccd2a2aff629f5488ba325cc7dcc8753448f1d79609ff494e801597"
+   },
+   "replicate": {
+    "rep_hits": "/scratch/afreiburger/biot_poplar/rep_targets/work/trackB_v2/blast/blast229/Phchr4_2/Phchr4_2.blast229.tsv",
+    "n_hsp_main": 289273,
+    "n_hsp_rep": 289272,
+    "n_bbh_pairs_main": 4236,
+    "n_bbh_pairs_rep": 4236,
+    "pairs_only_main": [],
+    "pairs_only_rep": [],
+    "target_genes_affected": []
+   },
+   "builds": {
+    "t393_platform": {
+     "template": "169876/393/1",
+     "rule": "platform",
+     "n_reactions": 203,
+     "n_gpr_reactions": 157,
+     "n_geneless_kept": 46,
+     "n_genes": 1569,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_11791",
+      "gene_147",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_9484"
+     ],
+     "n_removed": 15,
+     "removed": [
+      "rxn01216_c0",
+      "rxn15114_c0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 8.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_platform.fbamodel.json",
+     "cobra_json_bytes": 170184
+    },
+    "t393_janaka": {
+     "template": "169876/393/1",
+     "rule": "janaka",
+     "n_reactions": 203,
+     "n_gpr_reactions": 157,
+     "n_geneless_kept": 46,
+     "n_genes": 1569,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_11791",
+      "gene_147",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_9484"
+     ],
+     "n_removed": 15,
+     "removed": [
+      "rxn01216_c0",
+      "rxn15114_c0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 8.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_janaka.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_janaka.fbamodel.json",
+     "cobra_json_bytes": 170182,
+     "janaka_changes": {},
+     "identical_to_platform_same_template": true
+    },
+    "t393_strict": {
+     "template": "169876/393/1",
+     "rule": "strict",
+     "n_reactions": 153,
+     "n_gpr_reactions": 107,
+     "n_geneless_kept": 46,
+     "n_genes": 196,
+     "ci_present": false,
+     "ci_genes": [],
+     "n_removed": 65,
+     "removed": [
+      "rxn00247_c0",
+      "rxn00505_m0",
+      "rxn01333_c0",
+      "rxn30674_m0",
+      "rxn00545_c0",
+      "rxn00786_c0",
+      "rxn01216_c0",
+      "rxn01100_c0",
+      "rxn01106_c0",
+      "rxn15114_c0",
+      "rxn09417_m0",
+      "rxn30206_m0",
+      "rxn01870_c0",
+      "rxn00575_e0",
+      "rxn01334_c0",
+      "rxn00288_m0",
+      "rxn09522_m0",
+      "rxn00001_c0",
+      "rxn00001_m0",
+      "rxn00068_c0",
+      "rxn00159_m0",
+      "rxn00179_c0",
+      "rxn00604_c0",
+      "rxn00609_c0",
+      "rxn00616_m0",
+      "rxn00641_c0",
+      "rxn01274_m0",
+      "rxn01343_c0",
+      "rxn01851_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn08633_m0",
+      "rxn09397_c0",
+      "rxn09730_m0",
+      "rxn09753_c0",
+      "rxn09882_m0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13222_m0",
+      "rxn13300_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn18921_x0",
+      "rxn19316_m0",
+      "rxn20162_c0",
+      "rxn28987_c0",
+      "rxn30674_c0",
+      "rxn35242_c0",
+      "frxn35348_m0",
+      "rxn35347_m0",
+      "frxn13726_m0",
+      "rxn00083_m0",
+      "rxn00102_c0",
+      "rxn00102_m0",
+      "rxn00003_m0",
+      "rxn00003_c0",
+      "rxn19316_x0",
+      "rxn09780_c0",
+      "rxn08173_m0",
+      "rxn09273_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 0.0,
+      "anaerobic": 0.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 0.0,
+      "anaerobic": 0.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": null,
+     "etc_fluxes_aerobic": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_strict.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t393_strict.fbamodel.json",
+     "cobra_json_bytes": 75824
+    },
+    "t281_platform": {
+     "template": "169876/281/1",
+     "rule": "platform",
+     "n_reactions": 203,
+     "n_gpr_reactions": 157,
+     "n_geneless_kept": 46,
+     "n_genes": 1577,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_1065",
+      "gene_11230",
+      "gene_11791",
+      "gene_11938",
+      "gene_147",
+      "gene_1818",
+      "gene_2403",
+      "gene_3719",
+      "gene_4707",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_8762",
+      "gene_9484"
+     ],
+     "n_removed": 15,
+     "removed": [
+      "rxn01216_c0",
+      "rxn15114_c0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 8.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t281_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t281_platform.fbamodel.json",
+     "cobra_json_bytes": 170680
+    },
+    "t258_platform": {
+     "template": "169876/258/2",
+     "rule": "platform",
+     "n_reactions": 203,
+     "n_gpr_reactions": 157,
+     "n_geneless_kept": 46,
+     "n_genes": 1604,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_1063",
+      "gene_1065",
+      "gene_11230",
+      "gene_11297",
+      "gene_11300",
+      "gene_11661",
+      "gene_11791",
+      "gene_11818",
+      "gene_11938",
+      "gene_12138",
+      "gene_147",
+      "gene_1818",
+      "gene_1914",
+      "gene_2058",
+      "gene_2109",
+      "gene_214",
+      "gene_2217",
+      "gene_2403",
+      "gene_3036",
+      "gene_3243",
+      "gene_3621",
+      "gene_3719",
+      "gene_400",
+      "gene_4707",
+      "gene_4747",
+      "gene_4894",
+      "gene_511",
+      "gene_5187",
+      "gene_5611",
+      "gene_5920",
+      "gene_5961",
+      "gene_6268",
+      "gene_645",
+      "gene_677",
+      "gene_7599",
+      "gene_7627",
+      "gene_7693",
+      "gene_7930",
+      "gene_796",
+      "gene_8096",
+      "gene_8762",
+      "gene_9250",
+      "gene_9484",
+      "gene_9821"
+     ],
+     "n_removed": 15,
+     "removed": [
+      "rxn01216_c0",
+      "rxn15114_c0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 8.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t258_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t258_platform.fbamodel.json",
+     "cobra_json_bytes": 172429
+    },
+    "t258_janaka": {
+     "template": "169876/258/2",
+     "rule": "janaka",
+     "n_reactions": 203,
+     "n_gpr_reactions": 157,
+     "n_geneless_kept": 46,
+     "n_genes": 1577,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_1065",
+      "gene_11230",
+      "gene_11791",
+      "gene_11938",
+      "gene_147",
+      "gene_1818",
+      "gene_2403",
+      "gene_3719",
+      "gene_4707",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_8762",
+      "gene_9484"
+     ],
+     "n_removed": 15,
+     "removed": [
+      "rxn01216_c0",
+      "rxn15114_c0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 30.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 8.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t258_janaka.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Phchr4_2/Phchr4_2_t258_janaka.fbamodel.json",
+     "cobra_json_bytes": 170678,
+     "janaka_changes": {
+      "frxn13726_m0": {
+       "retained": true,
+       "genes_in_genuine": [
+        "gene_1065",
+        "gene_11230",
+        "gene_11791",
+        "gene_11938",
+        "gene_147",
+        "gene_1818",
+        "gene_2403",
+        "gene_3719",
+        "gene_4707",
+        "gene_4747",
+        "gene_5920",
+        "gene_6268",
+        "gene_645",
+        "gene_7599",
+        "gene_8096",
+        "gene_8762",
+        "gene_9484"
+       ],
+       "genes_artifact_only": [
+        "gene_1063",
+        "gene_11297",
+        "gene_11300",
+        "gene_11661",
+        "gene_11818",
+        "gene_12138",
+        "gene_1914",
+        "gene_2058",
+        "gene_2109",
+        "gene_214",
+        "gene_2217",
+        "gene_3036",
+        "gene_3243",
+        "gene_3621",
+        "gene_400",
+        "gene_4894",
+        "gene_511",
+        "gene_5187",
+        "gene_5611",
+        "gene_5961",
+        "gene_677",
+        "gene_7627",
+        "gene_7693",
+        "gene_7930",
+        "gene_796",
+        "gene_9250",
+        "gene_9821"
+       ]
+      }
+     },
+     "identical_to_platform_same_template": false
+    }
+   },
+   "primary_gene_reaction_pairs": {
+    "n_pairs": 2258,
+    "n_pairs_cfx_only": 1740,
+    "n_reactions_all_genes_cfx_only": 1
+   },
+   "lost_by_pathway": {
+    "t393_platform": {
+     "n_removed": 15,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn13217_c0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0"
+      ],
+      "Butanoate metabolism": [
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "Galactose metabolism": [
+       "rxn02093_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn01216_c0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn01274_m0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    },
+    "t258_janaka": {
+     "n_removed": 15,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn13217_c0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0"
+      ],
+      "Butanoate metabolism": [
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "Galactose metabolism": [
+       "rxn02093_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn01216_c0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn01274_m0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    },
+    "t393_strict": {
+     "n_removed": 65,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn13217_c0",
+       "rxn13222_m0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0"
+      ],
+      "Oxidative phosphorylation / respiratory chain": [
+       "frxn13726_m0",
+       "frxn35348_m0",
+       "rxn08173_m0",
+       "rxn09417_m0",
+       "rxn09522_m0",
+       "rxn09780_c0",
+       "rxn35347_m0"
+      ],
+      "Transport": [
+       "rxn08633_m0",
+       "rxn09273_c0",
+       "rxn09730_m0",
+       "rxn09753_c0",
+       "rxn19316_x0",
+       "rxn20162_c0"
+      ],
+      "(unassigned)": [
+       "rxn00001_c0",
+       "rxn00001_m0",
+       "rxn00609_c0",
+       "rxn09397_c0",
+       "rxn13300_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn00247_c0",
+       "rxn01100_c0",
+       "rxn01106_c0",
+       "rxn01216_c0"
+      ],
+      "Butanoate metabolism": [
+       "rxn00288_m0",
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01333_c0",
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "Arginine and proline metabolism": [
+       "rxn00179_c0",
+       "rxn01851_m0"
+      ],
+      "Citrate cycle (TCA cycle) (manual)": [
+       "rxn30674_c0",
+       "rxn30674_m0"
+      ],
+      "Fructose and mannose metabolism": [
+       "rxn00641_c0",
+       "rxn01870_c0"
+      ],
+      "Galactose metabolism": [
+       "rxn00575_e0",
+       "rxn02093_c0"
+      ],
+      "Glycolysis / Gluconeogenesis (manual)": [
+       "rxn00545_c0",
+       "rxn35242_c0"
+      ],
+      "Nitrogen metabolism": [
+       "rxn00102_c0",
+       "rxn00102_m0"
+      ],
+      "Pantothenate and CoA biosynthesis": [
+       "rxn00003_c0",
+       "rxn00003_m0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn00159_m0",
+       "rxn01274_m0"
+      ],
+      "Carbon fixation in photosynthetic organisms": [
+       "rxn01334_c0"
+      ],
+      "Citrate cycle (TCA cycle)": [
+       "rxn00505_m0"
+      ],
+      "Glycerophospholipid metabolism": [
+       "rxn00616_m0"
+      ],
+      "Lysine biosynthesis (homocitrate; manual)": [
+       "rxn30206_m0"
+      ],
+      "MetaCyc:4-Hydroxyproline-Degradation": [
+       "rxn18921_x0"
+      ],
+      "MetaCyc:ANAEROBIC-RESPIRATION": [
+       "rxn19316_m0"
+      ],
+      "MetaCyc:Amino-Acid-Degradation": [
+       "rxn09882_m0"
+      ],
+      "MetaCyc:Biosynthesis": [
+       "rxn00068_c0"
+      ],
+      "MetaCyc:Energy-Metabolism": [
+       "rxn01343_c0"
+      ],
+      "Methane metabolism": [
+       "rxn00786_c0"
+      ],
+      "Nicotinate and nicotinamide metabolism": [
+       "rxn00083_m0"
+      ],
+      "Pentose phosphate pathway (manual)": [
+       "rxn00604_c0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    }
+   },
+   "primary_bbh_partner_sources": {
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 135,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 128,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 117,
+    "Laccaria_bicolor": 109,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 106,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 103,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 100,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 99,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 94,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 90,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 77,
+    "Cryptococcus_neoformans_var_grubii_H99": 73,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 66,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 62,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 45,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 41,
+    "Ustilago_maydis_521_GCF_000328475_2": 29,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 25,
+    "Mucor_circinelloides_CBS277_49_v2_0": 21,
+    "Neurospora_crassa_OR74A": 19,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 15,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 12,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 11,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 11,
+    "Aspergillus_nidulans": 7,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 7,
+    "Tuber_melanosporum_Mel28": 6,
+    "Colletotrichum_higginsianum_IMI_349063": 6,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 5,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 4,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 3,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 3,
+    "Rhizophagus_irregularis": 3,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 3,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 2,
+    "Rhizoclosmatium_globosum": 2,
+    "Schizosaccharomyces_pombe": 1,
+    "Piromyces_finnis": 1,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 1,
+    "Mortierella_elongata": 1
+   },
+   "ci_summary": {
+    "t393_platform": {
+     "ci_present": true,
+     "n_genes": 9,
+     "n_alternatives_with_any_mapped": 17,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_11791",
+      "gene_147",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_9484"
+     ]
+    },
+    "t393_strict": {
+     "ci_present": false,
+     "n_genes": 0,
+     "n_alternatives_with_any_mapped": 17,
+     "n_alternatives_complete": 0,
+     "genes": []
+    },
+    "t281_platform": {
+     "ci_present": true,
+     "n_genes": 17,
+     "n_alternatives_with_any_mapped": 17,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_1065",
+      "gene_11230",
+      "gene_11791",
+      "gene_11938",
+      "gene_147",
+      "gene_1818",
+      "gene_2403",
+      "gene_3719",
+      "gene_4707",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_8762",
+      "gene_9484"
+     ]
+    },
+    "t258_platform": {
+     "ci_present": true,
+     "n_genes": 44,
+     "n_alternatives_with_any_mapped": 24,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_1063",
+      "gene_1065",
+      "gene_11230",
+      "gene_11297",
+      "gene_11300",
+      "gene_11661",
+      "gene_11791",
+      "gene_11818",
+      "gene_11938",
+      "gene_12138",
+      "gene_147",
+      "gene_1818",
+      "gene_1914",
+      "gene_2058",
+      "gene_2109",
+      "gene_214",
+      "gene_2217",
+      "gene_2403",
+      "gene_3036",
+      "gene_3243",
+      "gene_3621",
+      "gene_3719",
+      "gene_400",
+      "gene_4707",
+      "gene_4747",
+      "gene_4894",
+      "gene_511",
+      "gene_5187",
+      "gene_5611",
+      "gene_5920",
+      "gene_5961",
+      "gene_6268",
+      "gene_645",
+      "gene_677",
+      "gene_7599",
+      "gene_7627",
+      "gene_7693",
+      "gene_7930",
+      "gene_796",
+      "gene_8096",
+      "gene_8762",
+      "gene_9250",
+      "gene_9484",
+      "gene_9821"
+     ]
+    },
+    "t258_janaka": {
+     "ci_present": true,
+     "n_genes": 17,
+     "n_alternatives_with_any_mapped": 24,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_1065",
+      "gene_11230",
+      "gene_11791",
+      "gene_11938",
+      "gene_147",
+      "gene_1818",
+      "gene_2403",
+      "gene_3719",
+      "gene_4707",
+      "gene_4747",
+      "gene_5920",
+      "gene_6268",
+      "gene_645",
+      "gene_7599",
+      "gene_8096",
+      "gene_8762",
+      "gene_9484"
+     ]
+    }
+   },
+   "n_target_genes_with_ci_ko": 24,
+   "aox": {
+    "in_template_393": false,
+    "propagated": false,
+    "kofam_K17893_genes": [
+     "gene_8346"
+    ],
+    "kofam_desc": {
+     "gene_8346": "ubiquinol oxidase [EC:1.10.3.11]"
+    },
+    "note": "frxn16346_m0 is not in 169876/393/1 (nor 281/1, 258/2); its only CFCMM source 251530/107/1 has an empty GPR, so the emulator cannot propagate AOX. Status from our KOfam 2025-11-03 annotation (K17893)."
+   },
+   "atp_matrix": {
+    "t393_platform|glpk|as_built|glucose_aerobic": 30.0,
+    "t393_platform|glpk|as_built|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|as_built|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|as_built|acetate_aerobic": 8.25,
+    "t393_platform|glpk|as_built|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|noCI|glucose_aerobic": 22.0,
+    "t393_platform|glpk|noCI|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|noCI|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|noCI|acetate_aerobic": 5.25,
+    "t393_platform|glpk|noCI|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t393_platform|glpk|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t393_platform|glpk|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|AOX_added|glucose_aerobic": 30.0,
+    "t393_platform|glpk|AOX_added|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|AOX_added|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|AOX_added|acetate_aerobic": 8.25,
+    "t393_platform|glpk|AOX_added|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|as_built|glucose_aerobic": 30.0,
+    "t393_platform|gurobi|as_built|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|as_built|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|as_built|acetate_aerobic": 8.25,
+    "t393_platform|gurobi|as_built|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|noCI|glucose_aerobic": 22.0,
+    "t393_platform|gurobi|noCI|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|noCI|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|noCI|acetate_aerobic": 5.25,
+    "t393_platform|gurobi|noCI|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t393_platform|gurobi|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t393_platform|gurobi|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|AOX_added|glucose_aerobic": 30.0,
+    "t393_platform|gurobi|AOX_added|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|AOX_added|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_added|acetate_aerobic": 8.25,
+    "t393_platform|gurobi|AOX_added|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|as_built|glucose_aerobic": 30.0,
+    "t258_janaka|glpk|as_built|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|as_built|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|as_built|acetate_aerobic": 8.25,
+    "t258_janaka|glpk|as_built|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|noCI|glucose_aerobic": 22.0,
+    "t258_janaka|glpk|noCI|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|noCI|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|noCI|acetate_aerobic": 5.25,
+    "t258_janaka|glpk|noCI|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t258_janaka|glpk|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t258_janaka|glpk|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|AOX_added|glucose_aerobic": 30.0,
+    "t258_janaka|glpk|AOX_added|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|AOX_added|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|AOX_added|acetate_aerobic": 8.25,
+    "t258_janaka|glpk|AOX_added|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|as_built|glucose_aerobic": 30.0,
+    "t258_janaka|gurobi|as_built|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|as_built|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|as_built|acetate_aerobic": 8.25,
+    "t258_janaka|gurobi|as_built|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|noCI|glucose_aerobic": 22.0,
+    "t258_janaka|gurobi|noCI|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|noCI|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI|acetate_aerobic": 5.25,
+    "t258_janaka|gurobi|noCI|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t258_janaka|gurobi|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t258_janaka|gurobi|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|AOX_added|glucose_aerobic": 30.0,
+    "t258_janaka|gurobi|AOX_added|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|AOX_added|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|AOX_added|acetate_aerobic": 8.25,
+    "t258_janaka|gurobi|AOX_added|acetate_anaerobic": 0.0
+   },
+   "etc_map": {
+    "frxn13726_m0": {
+     "status": "kept_gpr",
+     "n_genes": 9,
+     "n_genes_ko_supported": 9,
+     "gpr_ko_supported": "(gene_11791 and gene_4747 and gene_5920 and gene_6268 and gene_7599 and gene_9484) or (gene_147 and gene_4747 and gene_5920 and gene_6268 and gene_645 and gene_8096) or (gene_4747 and gene_5920 and gene_6268 and gene_8096) or (gene_4747 and gene_5920 and gene_6268)",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "frxn35348_m0": {
+     "status": "kept_gpr",
+     "n_genes": 24,
+     "n_genes_ko_supported": 6,
+     "gpr_ko_supported": "(gene_11254 and gene_2252 and gene_3622 and gene_5436 and gene_6694 and gene_938)",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn35347_m0": {
+     "status": "kept_gpr",
+     "n_genes": 4,
+     "n_genes_ko_supported": 3,
+     "gpr_ko_supported": "(gene_5767 and gene_6694 and gene_9635)",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn08173_m0": {
+     "status": "kept_gpr",
+     "n_genes": 88,
+     "n_genes_ko_supported": 8,
+     "gpr_ko_supported": "(gene_1505 and gene_3270 and gene_3713 and gene_4834 and gene_5033 and gene_818 and gene_8653 and gene_9868) or (gene_3270 and gene_4834 and gene_8653 and gene_9868) or (gene_3270 and gene_4834 and gene_9868) or gene_8653",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09780_c0": {
+     "status": "kept_gpr",
+     "n_genes": 2,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_5612",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09523_m0": {
+     "status": "kept_gpr",
+     "n_genes": 10,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_7573",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09524_m0": {
+     "status": "kept_gpr",
+     "n_genes": 10,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_7573",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09417_m0": {
+     "status": "kept_gpr",
+     "n_genes": 19,
+     "n_genes_ko_supported": 2,
+     "gpr_ko_supported": "(gene_2507 and gene_7347)",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09121_c0": {
+     "status": "kept_geneless_template",
+     "n_genes": 0,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "template geneless"
+    },
+    "frxn16346_m0": {
+     "status": "not_in_template",
+     "n_genes": 1,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_8346",
+     "source": "KOfam_K17893"
+    }
+   }
+  },
+  "Caecom1": {
+   "genome": "Caecomyces churrovis (JGI Caecom1)",
+   "bbh": {
+    "n_hsp": 253217,
+    "n_targets_with_hit": 5820,
+    "n_cg_with_hit": 30883,
+    "n_cg_mapped": 3176,
+    "n_bbh_pairs": 3264,
+    "n_targets_mapped": 2942,
+    "n_near_tie_hsp_0.98_1.0": 657
+   },
+   "blast_manifest": {
+    "engine_version": "blastp: 2.2.29+",
+    "n_query": 15009,
+    "n_db": 54602,
+    "n_hsp_lines": 253217,
+    "n_query_with_hit": 5820,
+    "started": "2026-11-13T08:03:34+00:00",
+    "finished": "2026-11-13T08:03:35+00:00",
+    "hits_sha256": "5774b6b5ddf602e0ceb5490b846c6585200caeb7e17de8d12d28ea4f73862e92"
+   },
+   "replicate": {
+    "rep_hits": "/scratch/afreiburger/biot_poplar/rep_targets/work/trackB_v2/blast/blast229/Caecom1/Caecom1.blast229.tsv",
+    "n_hsp_main": 253217,
+    "n_hsp_rep": 253211,
+    "n_bbh_pairs_main": 3264,
+    "n_bbh_pairs_rep": 3264,
+    "pairs_only_main": [],
+    "pairs_only_rep": [],
+    "target_genes_affected": []
+   },
+   "builds": {
+    "t393_platform": {
+     "template": "169876/393/1",
+     "rule": "platform",
+     "n_reactions": 194,
+     "n_gpr_reactions": 148,
+     "n_geneless_kept": 46,
+     "n_genes": 1555,
+     "ci_present": false,
+     "ci_genes": [],
+     "n_removed": 24,
+     "removed": [
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn15114_c0",
+      "rxn05745_m0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn09713_m0",
+      "rxn09739_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn35347_m0",
+      "frxn13726_m0",
+      "rxn09778_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": null,
+     "etc_fluxes_aerobic": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_platform.fbamodel.json",
+     "cobra_json_bytes": 166652
+    },
+    "t393_janaka": {
+     "template": "169876/393/1",
+     "rule": "janaka",
+     "n_reactions": 194,
+     "n_gpr_reactions": 148,
+     "n_geneless_kept": 46,
+     "n_genes": 1555,
+     "ci_present": false,
+     "ci_genes": [],
+     "n_removed": 24,
+     "removed": [
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn15114_c0",
+      "rxn05745_m0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn09713_m0",
+      "rxn09739_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn35347_m0",
+      "frxn13726_m0",
+      "rxn09778_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": null,
+     "etc_fluxes_aerobic": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_janaka.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_janaka.fbamodel.json",
+     "cobra_json_bytes": 166650,
+     "janaka_changes": {},
+     "identical_to_platform_same_template": true
+    },
+    "t393_strict": {
+     "template": "169876/393/1",
+     "rule": "strict",
+     "n_reactions": 137,
+     "n_gpr_reactions": 91,
+     "n_geneless_kept": 46,
+     "n_genes": 170,
+     "ci_present": false,
+     "ci_genes": [],
+     "n_removed": 81,
+     "removed": [
+      "rxn00248_m0",
+      "rxn00506_m0",
+      "rxn00507_c0",
+      "rxn00247_c0",
+      "rxn00505_m0",
+      "rxn00248_c0",
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn01053_c0",
+      "rxn00547_c0",
+      "rxn09882_c0",
+      "rxn00250_c0",
+      "rxn00216_c0",
+      "rxn15114_c0",
+      "rxn00507_m0",
+      "rxn05745_m0",
+      "rxn00068_c0",
+      "rxn00078_c0",
+      "rxn00078_m0",
+      "rxn00146_m0",
+      "rxn00159_m0",
+      "rxn00175_c0",
+      "rxn00175_m0",
+      "rxn00289_m0",
+      "rxn00336_c0",
+      "rxn00371_c0",
+      "rxn00549_c0",
+      "rxn00604_c0",
+      "rxn00616_m0",
+      "rxn00634_c0",
+      "rxn01274_c0",
+      "rxn01274_m0",
+      "rxn01332_m0",
+      "rxn01476_c0",
+      "rxn01834_c0",
+      "rxn01851_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn03956_c0",
+      "rxn05232_c0",
+      "rxn05236_c0",
+      "rxn05289_c0",
+      "rxn08633_m0",
+      "rxn09713_m0",
+      "rxn09730_m0",
+      "rxn09739_m0",
+      "rxn09753_c0",
+      "rxn09882_m0",
+      "rxn12777_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13222_m0",
+      "rxn13224_m0",
+      "rxn13225_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn19316_m0",
+      "rxn20162_c0",
+      "rxn28352_m0",
+      "rxn28987_c0",
+      "rxn35242_c0",
+      "frxn35348_m0",
+      "rxn35347_m0",
+      "frxn13726_m0",
+      "rxn00083_m0",
+      "rxn00102_c0",
+      "rxn00102_m0",
+      "rxn00003_m0",
+      "rxn19316_x0",
+      "rxn09779_c0",
+      "rxn09778_c0",
+      "rxn09777_c0",
+      "rxn09733_c0",
+      "rxn09273_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 0.0,
+      "anaerobic": 0.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 0.0,
+      "anaerobic": 0.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": null,
+     "etc_fluxes_aerobic": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_strict.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_strict.fbamodel.json",
+     "cobra_json_bytes": 69656
+    },
+    "t281_platform": {
+     "template": "169876/281/1",
+     "rule": "platform",
+     "n_reactions": 195,
+     "n_gpr_reactions": 149,
+     "n_geneless_kept": 46,
+     "n_genes": 1557,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_1346",
+      "gene_2011"
+     ],
+     "n_removed": 23,
+     "removed": [
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn15114_c0",
+      "rxn05745_m0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn09713_m0",
+      "rxn09739_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn35347_m0",
+      "rxn09778_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 0.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_platform.fbamodel.json",
+     "cobra_json_bytes": 167021
+    },
+    "t258_platform": {
+     "template": "169876/258/2",
+     "rule": "platform",
+     "n_reactions": 195,
+     "n_gpr_reactions": 149,
+     "n_geneless_kept": 46,
+     "n_genes": 1583,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_10543",
+      "gene_1151",
+      "gene_12549",
+      "gene_12904",
+      "gene_1346",
+      "gene_15205",
+      "gene_17741",
+      "gene_18293",
+      "gene_2011",
+      "gene_2035",
+      "gene_20399",
+      "gene_2561",
+      "gene_2632",
+      "gene_3498",
+      "gene_3642",
+      "gene_3644",
+      "gene_3779",
+      "gene_3851",
+      "gene_4700",
+      "gene_572",
+      "gene_6742",
+      "gene_6744",
+      "gene_7306",
+      "gene_756",
+      "gene_7696",
+      "gene_7912",
+      "gene_8321",
+      "gene_8986"
+     ],
+     "n_removed": 23,
+     "removed": [
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn15114_c0",
+      "rxn05745_m0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn09713_m0",
+      "rxn09739_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn35347_m0",
+      "rxn09778_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 0.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_platform.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_platform.fbamodel.json",
+     "cobra_json_bytes": 168282
+    },
+    "t258_janaka": {
+     "template": "169876/258/2",
+     "rule": "janaka",
+     "n_reactions": 195,
+     "n_gpr_reactions": 149,
+     "n_geneless_kept": 46,
+     "n_genes": 1557,
+     "ci_present": true,
+     "ci_genes": [
+      "gene_1346",
+      "gene_2011"
+     ],
+     "n_removed": 23,
+     "removed": [
+      "rxn01216_c0",
+      "rxn00748_c0",
+      "rxn15114_c0",
+      "rxn05745_m0",
+      "rxn01274_m0",
+      "rxn01987_c0",
+      "rxn02093_c0",
+      "rxn09713_m0",
+      "rxn09739_m0",
+      "rxn13215_c0",
+      "rxn13216_c0",
+      "rxn13217_c0",
+      "rxn13218_c0",
+      "rxn13367_c0",
+      "rxn13368_c0",
+      "rxn13369_c0",
+      "rxn13370_c0",
+      "rxn13371_c0",
+      "rxn28987_c0",
+      "rxn35347_m0",
+      "rxn09778_c0",
+      "rxn02112_c0",
+      "rxn01685_c0"
+     ],
+     "bio1_glpk": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "bio1_gurobi": {
+      "aerobic": 2.0,
+      "anaerobic": 2.0,
+      "nocarbon": 0.0
+     },
+     "ci_flux_aerobic": 0.0,
+     "etc_fluxes_aerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "etc_fluxes_anaerobic": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     },
+     "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_janaka.cobra.json",
+     "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_janaka.fbamodel.json",
+     "cobra_json_bytes": 167019,
+     "janaka_changes": {
+      "frxn13726_m0": {
+       "retained": true,
+       "genes_in_genuine": [
+        "gene_1346",
+        "gene_2011"
+       ],
+       "genes_artifact_only": [
+        "gene_10543",
+        "gene_1151",
+        "gene_12549",
+        "gene_12904",
+        "gene_15205",
+        "gene_17741",
+        "gene_18293",
+        "gene_2035",
+        "gene_20399",
+        "gene_2561",
+        "gene_2632",
+        "gene_3498",
+        "gene_3642",
+        "gene_3644",
+        "gene_3779",
+        "gene_3851",
+        "gene_4700",
+        "gene_572",
+        "gene_6742",
+        "gene_6744",
+        "gene_7306",
+        "gene_756",
+        "gene_7696",
+        "gene_7912",
+        "gene_8321",
+        "gene_8986"
+       ]
+      }
+     },
+     "identical_to_platform_same_template": false
+    }
+   },
+   "primary_gene_reaction_pairs": {
+    "n_pairs": 2262,
+    "n_pairs_cfx_only": 2032,
+    "n_reactions_all_genes_cfx_only": 49
+   },
+   "lost_by_pathway": {
+    "t393_platform": {
+     "n_removed": 24,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn13215_c0",
+       "rxn13216_c0",
+       "rxn13217_c0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0"
+      ],
+      "Transport": [
+       "rxn09713_m0",
+       "rxn09739_m0",
+       "rxn09778_c0"
+      ],
+      "Butanoate metabolism": [
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Oxidative phosphorylation / respiratory chain": [
+       "frxn13726_m0",
+       "rxn35347_m0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn00748_c0",
+       "rxn01274_m0"
+      ],
+      "Galactose metabolism": [
+       "rxn02093_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn01216_c0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "Propanoate metabolism (methylcitrate cycle; manual)": [
+       "rxn05745_m0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    },
+    "t258_janaka": {
+     "n_removed": 23,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn13215_c0",
+       "rxn13216_c0",
+       "rxn13217_c0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0"
+      ],
+      "Transport": [
+       "rxn09713_m0",
+       "rxn09739_m0",
+       "rxn09778_c0"
+      ],
+      "Butanoate metabolism": [
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn00748_c0",
+       "rxn01274_m0"
+      ],
+      "Galactose metabolism": [
+       "rxn02093_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn01216_c0"
+      ],
+      "Oxidative phosphorylation / respiratory chain": [
+       "rxn35347_m0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "Propanoate metabolism (methylcitrate cycle; manual)": [
+       "rxn05745_m0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    },
+    "t393_strict": {
+     "n_removed": 81,
+     "by_category": {
+      "Fusel alcohol / acetate ester metabolism": [
+       "rxn03956_c0",
+       "rxn13215_c0",
+       "rxn13216_c0",
+       "rxn13217_c0",
+       "rxn13222_m0",
+       "rxn13224_m0",
+       "rxn13225_c0",
+       "rxn13367_c0",
+       "rxn13368_c0",
+       "rxn13369_c0",
+       "rxn13370_c0",
+       "rxn13371_c0",
+       "rxn28352_m0"
+      ],
+      "Transport": [
+       "rxn08633_m0",
+       "rxn09273_c0",
+       "rxn09713_m0",
+       "rxn09730_m0",
+       "rxn09733_c0",
+       "rxn09739_m0",
+       "rxn09753_c0",
+       "rxn09777_c0",
+       "rxn09778_c0",
+       "rxn09779_c0",
+       "rxn19316_x0",
+       "rxn20162_c0"
+      ],
+      "Glycolysis / Gluconeogenesis": [
+       "rxn00175_c0",
+       "rxn00175_m0",
+       "rxn00247_c0",
+       "rxn00506_m0",
+       "rxn00507_c0",
+       "rxn00507_m0",
+       "rxn01216_c0"
+      ],
+      "Pyruvate metabolism": [
+       "rxn00146_m0",
+       "rxn00159_m0",
+       "rxn00748_c0",
+       "rxn01053_c0",
+       "rxn01274_c0",
+       "rxn01274_m0",
+       "rxn01834_c0"
+      ],
+      "Citrate cycle (TCA cycle)": [
+       "rxn00248_c0",
+       "rxn00248_m0",
+       "rxn00250_c0",
+       "rxn00505_m0"
+      ],
+      "MetaCyc:Biosynthesis": [
+       "rxn00068_c0",
+       "rxn00078_c0",
+       "rxn00078_m0"
+      ],
+      "Oxidative phosphorylation / respiratory chain": [
+       "frxn13726_m0",
+       "frxn35348_m0",
+       "rxn35347_m0"
+      ],
+      "Pentose phosphate pathway": [
+       "rxn01476_c0",
+       "rxn01987_c0",
+       "rxn15114_c0"
+      ],
+      "(unassigned)": [
+       "rxn00547_c0",
+       "rxn12777_m0"
+      ],
+      "Butanoate metabolism": [
+       "rxn01685_c0",
+       "rxn02112_c0"
+      ],
+      "Glyoxylate and dicarboxylate metabolism": [
+       "rxn00336_c0",
+       "rxn00371_c0"
+      ],
+      "MetaCyc:Amino-Acid-Degradation": [
+       "rxn09882_c0",
+       "rxn09882_m0"
+      ],
+      "Nitrogen metabolism": [
+       "rxn00102_c0",
+       "rxn00102_m0"
+      ],
+      "Pyrimidine metabolism": [
+       "rxn05236_c0",
+       "rxn05289_c0"
+      ],
+      "Arginine and proline metabolism": [
+       "rxn01851_m0"
+      ],
+      "Fructose and mannose metabolism": [
+       "rxn00634_c0"
+      ],
+      "Galactose metabolism": [
+       "rxn02093_c0"
+      ],
+      "Glycerophospholipid metabolism": [
+       "rxn00616_m0"
+      ],
+      "Glycolysis / Gluconeogenesis (manual)": [
+       "rxn35242_c0"
+      ],
+      "MetaCyc:ANAEROBIC-RESPIRATION": [
+       "rxn19316_m0"
+      ],
+      "Methane metabolism": [
+       "rxn00549_c0"
+      ],
+      "Nicotinate and nicotinamide metabolism": [
+       "rxn00083_m0"
+      ],
+      "Pantothenate and CoA biosynthesis": [
+       "rxn00003_m0"
+      ],
+      "Pentose phosphate pathway (manual)": [
+       "rxn00604_c0"
+      ],
+      "Phenylalanine, tyrosine and tryptophan biosynthesis": [
+       "rxn01332_m0"
+      ],
+      "Porphyrin metabolism (siroheme; manual)": [
+       "rxn28987_c0"
+      ],
+      "Propanoate metabolism": [
+       "rxn00289_m0"
+      ],
+      "Propanoate metabolism (methylcitrate cycle; manual)": [
+       "rxn05745_m0"
+      ],
+      "Purine metabolism": [
+       "rxn05232_c0"
+      ],
+      "Streptomycin biosynthesis": [
+       "rxn00216_c0"
+      ],
+      "trans-aconitate methylation (manual)": [
+       "rxn13218_c0"
+      ]
+     }
+    }
+   },
+   "primary_bbh_partner_sources": {
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 197,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 147,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 126,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 115,
+    "Piromyces_finnis": 114,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 110,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 108,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 106,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 97,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 86,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 79,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 74,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 43,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 40,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 37,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 32,
+    "Mucor_circinelloides_CBS277_49_v2_0": 32,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 26,
+    "Rhizophagus_irregularis": 16,
+    "Mortierella_elongata": 10,
+    "Rhizoclosmatium_globosum": 6,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 6,
+    "Tuber_melanosporum_Mel28": 3,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 3,
+    "Neurospora_crassa_OR74A": 2,
+    "Ustilago_maydis_521_GCF_000328475_2": 2,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 2,
+    "Cryptococcus_neoformans_var_grubii_H99": 2,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 2,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 2,
+    "Aspergillus_nidulans": 1,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 1,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 1,
+    "Laccaria_bicolor": 1,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 1,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 1,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 1,
+    "Schizosaccharomyces_pombe_yGEM_SeqN": 1
+   },
+   "ci_summary": {
+    "t393_platform": {
+     "ci_present": false,
+     "n_genes": 0,
+     "n_alternatives_with_any_mapped": 0,
+     "n_alternatives_complete": 0,
+     "genes": []
+    },
+    "t393_strict": {
+     "ci_present": false,
+     "n_genes": 0,
+     "n_alternatives_with_any_mapped": 0,
+     "n_alternatives_complete": 0,
+     "genes": []
+    },
+    "t281_platform": {
+     "ci_present": true,
+     "n_genes": 2,
+     "n_alternatives_with_any_mapped": 17,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_1346",
+      "gene_2011"
+     ]
+    },
+    "t258_platform": {
+     "ci_present": true,
+     "n_genes": 28,
+     "n_alternatives_with_any_mapped": 24,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_10543",
+      "gene_1151",
+      "gene_12549",
+      "gene_12904",
+      "gene_1346",
+      "gene_15205",
+      "gene_17741",
+      "gene_18293",
+      "gene_2011",
+      "gene_2035",
+      "gene_20399",
+      "gene_2561",
+      "gene_2632",
+      "gene_3498",
+      "gene_3642",
+      "gene_3644",
+      "gene_3779",
+      "gene_3851",
+      "gene_4700",
+      "gene_572",
+      "gene_6742",
+      "gene_6744",
+      "gene_7306",
+      "gene_756",
+      "gene_7696",
+      "gene_7912",
+      "gene_8321",
+      "gene_8986"
+     ]
+    },
+    "t258_janaka": {
+     "ci_present": true,
+     "n_genes": 2,
+     "n_alternatives_with_any_mapped": 24,
+     "n_alternatives_complete": 0,
+     "genes": [
+      "gene_1346",
+      "gene_2011"
+     ]
+    }
+   },
+   "n_target_genes_with_ci_ko": 1,
+   "aox": {
+    "in_template_393": false,
+    "propagated": false,
+    "kofam_K17893_genes": [],
+    "kofam_desc": {},
+    "note": "frxn16346_m0 is not in 169876/393/1 (nor 281/1, 258/2); its only CFCMM source 251530/107/1 has an empty GPR, so the emulator cannot propagate AOX. Status from our KOfam 2025-11-03 annotation (K17893)."
+   },
+   "atp_matrix": {
+    "t393_platform|glpk|as_built|glucose_aerobic": 2.0,
+    "t393_platform|glpk|as_built|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|as_built|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|as_built|acetate_aerobic": 0.0,
+    "t393_platform|glpk|as_built|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|glpk|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|glpk|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|glpk|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|glpk|AOX_added|glucose_aerobic": 4.0,
+    "t393_platform|glpk|AOX_added|glucose_anaerobic": 2.0,
+    "t393_platform|glpk|AOX_added|no_carbon_aerobic": 0.0,
+    "t393_platform|glpk|AOX_added|acetate_aerobic": 0.0,
+    "t393_platform|glpk|AOX_added|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|as_built|glucose_aerobic": 2.0,
+    "t393_platform|gurobi|as_built|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|as_built|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|as_built|acetate_aerobic": 0.0,
+    "t393_platform|gurobi|as_built|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|gurobi|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t393_platform|gurobi|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t393_platform|gurobi|AOX_added|glucose_aerobic": 4.0,
+    "t393_platform|gurobi|AOX_added|glucose_anaerobic": 2.0,
+    "t393_platform|gurobi|AOX_added|no_carbon_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_added|acetate_aerobic": 0.0,
+    "t393_platform|gurobi|AOX_added|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|as_built|glucose_aerobic": 2.0,
+    "t258_janaka|glpk|as_built|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|as_built|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|as_built|acetate_aerobic": 0.0,
+    "t258_janaka|glpk|as_built|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|noCI|glucose_aerobic": 2.0,
+    "t258_janaka|glpk|noCI|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|noCI|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|noCI|acetate_aerobic": 0.0,
+    "t258_janaka|glpk|noCI|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t258_janaka|glpk|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t258_janaka|glpk|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t258_janaka|glpk|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|glpk|AOX_added|glucose_aerobic": 12.0,
+    "t258_janaka|glpk|AOX_added|glucose_anaerobic": 2.0,
+    "t258_janaka|glpk|AOX_added|no_carbon_aerobic": 0.0,
+    "t258_janaka|glpk|AOX_added|acetate_aerobic": 2.25,
+    "t258_janaka|glpk|AOX_added|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|as_built|glucose_aerobic": 2.0,
+    "t258_janaka|gurobi|as_built|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|as_built|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|as_built|acetate_aerobic": 0.0,
+    "t258_janaka|gurobi|as_built|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|noCI|glucose_aerobic": 2.0,
+    "t258_janaka|gurobi|noCI|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|noCI|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI|acetate_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|AOX_CIIIko|glucose_aerobic": 12.0,
+    "t258_janaka|gurobi|AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|AOX_CIIIko|acetate_aerobic": 2.25,
+    "t258_janaka|gurobi|AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|glucose_aerobic": 4.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|acetate_aerobic": 0.0,
+    "t258_janaka|gurobi|noCI_AOX_CIIIko|acetate_anaerobic": 0.0,
+    "t258_janaka|gurobi|AOX_added|glucose_aerobic": 12.0,
+    "t258_janaka|gurobi|AOX_added|glucose_anaerobic": 2.0,
+    "t258_janaka|gurobi|AOX_added|no_carbon_aerobic": 0.0,
+    "t258_janaka|gurobi|AOX_added|acetate_aerobic": 2.25,
+    "t258_janaka|gurobi|AOX_added|acetate_anaerobic": 0.0
+   },
+   "etc_map": {
+    "frxn13726_m0": {
+     "status": "removed_no_bbh",
+     "n_genes": 0,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "none"
+    },
+    "frxn35348_m0": {
+     "status": "kept_gpr",
+     "n_genes": 17,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn35347_m0": {
+     "status": "removed_no_bbh",
+     "n_genes": 0,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "none"
+    },
+    "rxn08173_m0": {
+     "status": "kept_gpr",
+     "n_genes": 85,
+     "n_genes_ko_supported": 2,
+     "gpr_ko_supported": "(gene_1083 and gene_414)",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09780_c0": {
+     "status": "kept_gpr",
+     "n_genes": 2,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_3501",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09523_m0": {
+     "status": "kept_gpr",
+     "n_genes": 4,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09524_m0": {
+     "status": "kept_gpr",
+     "n_genes": 4,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09417_m0": {
+     "status": "kept_gpr",
+     "n_genes": 14,
+     "n_genes_ko_supported": 1,
+     "gpr_ko_supported": "gene_2680",
+     "source": "trackB_v2 BBH 393/1 platform rule"
+    },
+    "rxn09121_c0": {
+     "status": "kept_geneless_template",
+     "n_genes": 0,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "template geneless"
+    },
+    "frxn16346_m0": {
+     "status": "not_in_template",
+     "n_genes": 0,
+     "n_genes_ko_supported": 0,
+     "gpr_ko_supported": "",
+     "source": "none"
+    }
+   }
+  }
+ },
+ "notes": {
+  "aox_in_template_393": false,
+  "aox_in_template_258": false,
+  "ci_ko_set": "ci_family_purge_v3.json canonical_ci_ko minus K03885 (NDH-2)",
+  "laccaria_cfx_features_in_cg": 0,
+  "piromyces_cfx_features_in_cg": 42
+ },
+ "template393_etc_gpr_sources": {
+  "frxn13726_m0": {
+   "n_features": 130,
+   "by_source": {
+    "Neurospora_crassa_OR74A": 17,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 15,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 14,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 11,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 10,
+    "Aspergillus_nidulans": 7,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 7,
+    "Colletotrichum_higginsianum_IMI_349063": 6,
+    "Cryptococcus_neoformans_var_grubii_H99": 5,
+    "Tuber_melanosporum_Mel28": 5,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 5,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 5,
+    "Ustilago_maydis_521_GCF_000328475_2": 5,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 4,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 4,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 4,
+    "Rhizoclosmatium_globosum": 2,
+    "Rhizophagus_irregularis": 1,
+    "Mucor_circinelloides_CBS277_49_v2_0": 1,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 1,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 1
+   }
+  },
+  "frxn35348_m0": {
+   "n_features": 224,
+   "by_source": {
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 14,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 13,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 10,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 10,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 10,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 10,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 9,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 9,
+    "Mucor_circinelloides_CBS277_49_v2_0": 8,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 8,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 7,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 7,
+    "Neurospora_crassa_OR74A": 7,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 7,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 6,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 6,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 6,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 6,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 6,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 5,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 5,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 5,
+    "Aspergillus_nidulans": 4,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 4,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 4,
+    "Rhizophagus_irregularis": 3,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 3,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 3,
+    "Colletotrichum_higginsianum_IMI_349063": 3,
+    "Cryptococcus_neoformans_var_grubii_H99": 3,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 3,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 3,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 3,
+    "Mortierella_elongata": 2,
+    "Rhizoclosmatium_globosum": 2,
+    "Tuber_melanosporum_Mel28": 2,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 2,
+    "Schizosaccharomyces_pombe": 2,
+    "Ustilago_maydis_521_GCF_000328475_2": 2,
+    "Laccaria_bicolor": 1,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 1
+   }
+  },
+  "rxn35347_m0": {
+   "n_features": 102,
+   "by_source": {
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 16,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 13,
+    "Neurospora_crassa_OR74A": 10,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 8,
+    "Aspergillus_nidulans": 6,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 6,
+    "Mucor_circinelloides_CBS277_49_v2_0": 4,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 4,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 4,
+    "Cryptococcus_neoformans_var_grubii_H99": 4,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 4,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 3,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 3,
+    "Schizosaccharomyces_pombe": 3,
+    "Laccaria_bicolor": 2,
+    "Rhizophagus_irregularis": 1,
+    "Mortierella_elongata": 1,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 1,
+    "Rhizoclosmatium_globosum": 1,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 1,
+    "Colletotrichum_higginsianum_IMI_349063": 1,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 1,
+    "Tuber_melanosporum_Mel28": 1,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 1,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 1,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 1,
+    "Ustilago_maydis_521_GCF_000328475_2": 1
+   }
+  },
+  "rxn08173_m0": {
+   "n_features": 878,
+   "by_source": {
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 58,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 45,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 44,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 43,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 42,
+    "Mucor_circinelloides_CBS277_49_v2_0": 41,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 37,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 34,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 33,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 32,
+    "Neurospora_crassa_OR74A": 30,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 29,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 29,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 22,
+    "Colletotrichum_higginsianum_IMI_349063": 20,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 20,
+    "Aspergillus_nidulans": 19,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 19,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 19,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 18,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 18,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 15,
+    "Tuber_melanosporum_Mel28": 15,
+    "Laccaria_bicolor": 12,
+    "Cryptococcus_neoformans_var_grubii_H99": 12,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 12,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 11,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 11,
+    "Ustilago_maydis_521_GCF_000328475_2": 11,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 11,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 11,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 11,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 11,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 11,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 10,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 10,
+    "Rhizoclosmatium_globosum": 9,
+    "Schizosaccharomyces_pombe": 9,
+    "Rhizophagus_irregularis": 8,
+    "Piromyces_finnis": 8,
+    "Mortierella_elongata": 7,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 7,
+    "NOT_IN_CG": 4
+   }
+  },
+  "rxn09780_c0": {
+   "n_features": 58,
+   "by_source": {
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 4,
+    "Mucor_circinelloides_CBS277_49_v2_0": 3,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 3,
+    "Colletotrichum_higginsianum_IMI_349063": 3,
+    "Cryptococcus_neoformans_var_grubii_H99": 3,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 3,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 3,
+    "Aspergillus_nidulans": 2,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 2,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 2,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 2,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 2,
+    "Neurospora_crassa_OR74A": 2,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 2,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 2,
+    "Tuber_melanosporum_Mel28": 2,
+    "Ustilago_maydis_521_GCF_000328475_2": 2,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 2,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 2,
+    "Laccaria_bicolor": 1,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 1,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 1,
+    "Piromyces_finnis": 1,
+    "Rhizoclosmatium_globosum": 1,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 1,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 1,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 1,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 1,
+    "Schizosaccharomyces_pombe": 1,
+    "NOT_IN_CG": 1,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 1
+   }
+  },
+  "rxn09523_m0": {
+   "n_features": 125,
+   "by_source": {
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 8,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 8,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 6,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 6,
+    "Mucor_circinelloides_CBS277_49_v2_0": 5,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 5,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 5,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 4,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 4,
+    "Colletotrichum_higginsianum_IMI_349063": 4,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 4,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 4,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 3,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 3,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 3,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 3,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 3,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 3,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 3,
+    "Tuber_melanosporum_Mel28": 3,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 3,
+    "Neurospora_crassa_OR74A": 3,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 3,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 3,
+    "Schizosaccharomyces_pombe": 3,
+    "Rhizoclosmatium_globosum": 2,
+    "Aspergillus_nidulans": 2,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 2,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 2,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 2,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 2,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 2,
+    "Laccaria_bicolor": 1,
+    "Mortierella_elongata": 1,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 1,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 1,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 1,
+    "Schizosaccharomyces_pombe_yGEM_SeqN": 1,
+    "Cryptococcus_neoformans_var_grubii_H99": 1,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 1,
+    "Ustilago_maydis_521_GCF_000328475_2": 1
+   }
+  },
+  "rxn09524_m0": {
+   "n_features": 125,
+   "by_source": {
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 8,
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 8,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 6,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 6,
+    "Mucor_circinelloides_CBS277_49_v2_0": 5,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 5,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 5,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 4,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 4,
+    "Colletotrichum_higginsianum_IMI_349063": 4,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 4,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 4,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 3,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 3,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 3,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 3,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 3,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 3,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 3,
+    "Tuber_melanosporum_Mel28": 3,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 3,
+    "Neurospora_crassa_OR74A": 3,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 3,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 3,
+    "Schizosaccharomyces_pombe": 3,
+    "Rhizoclosmatium_globosum": 2,
+    "Aspergillus_nidulans": 2,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 2,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 2,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 2,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 2,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 2,
+    "Laccaria_bicolor": 1,
+    "Mortierella_elongata": 1,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 1,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 1,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 1,
+    "Schizosaccharomyces_pombe_yGEM_SeqN": 1,
+    "Cryptococcus_neoformans_var_grubii_H99": 1,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 1,
+    "Ustilago_maydis_521_GCF_000328475_2": 1
+   }
+  },
+  "rxn09417_m0": {
+   "n_features": 149,
+   "by_source": {
+    "Allma1_Allomyces_macrogynus_ATCC_38327": 8,
+    "Zoorad1_Zoophthora_radicans_ATCC_208865_v1_0": 7,
+    "Mucor_circinelloides_f_lusitanicus_CBS277_49": 7,
+    "Saccharomyces_cerevisiae_S288c_GCF_000146045_2": 7,
+    "Mucor_circinelloides_CBS277_49_v2_0": 6,
+    "1006165_Colsu1_Colletotrichum_sublineola_CBS_131301": 6,
+    "20210226_Colsub1_Colletotrichum_sublineola_TX430BB_DRAM": 6,
+    "Catan2_Catenaria_anguillulae_PL171_v2_0": 6,
+    "Conco1_Conidiobolus_coronatus_NRRL28638_v1_0": 6,
+    "Synfus1_Syncephalis_fuscata_S228_v1_0": 5,
+    "Zancul2_Zancudomyces_culisetae_COL_18_3": 5,
+    "Laccaria_bicolor": 4,
+    "Coere1_Coemansia_reversa_NRRL_1564_v1_0": 4,
+    "Colletotrichum_higginsianum_IMI_349063": 4,
+    "Linpe1_Linderina_pennispora_ATCC_12442_v1_0": 4,
+    "Piptie1_Piptocephalis_tieghemiana_RSA_1565_v1_0": 4,
+    "Smimuc2_Smittium_mucronatum_ALG_7_W6": 4,
+    "Thasp1_Thamnocephalis_sphaerospora_RSA_1356_single_cell_v1_0": 4,
+    "Aspergillus_nidulans": 3,
+    "Aspergillus_oryzae_RIB40_GCF_000184455_2": 3,
+    "Aspergillus_terreus_NIH2624_GCF_000149615_1": 3,
+    "Candida_glabrata_CBS_138_GCF_000002545_3": 3,
+    "Rozal_Rozella_allomycis_CSF55_single_cell_v1_0": 3,
+    "Cryptococcus_neoformans_var_grubii_H99": 3,
+    "Candida_tropicalis_MYA_3404_GCF_000006335_2": 3,
+    "Penicillium_rubens_Wisconsin_54_1255_GCF_000226395_1": 3,
+    "Ustilago_maydis_521_GCF_000328475_2": 3,
+    "Eremothecium_gossypii_ATCC_10895_GCF_000091025_4": 2,
+    "Enccu1_Encephalitozoon_cuniculi_GB_M1": 2,
+    "Rhizophagus_irregularis_iRi1574_GLOIN": 2,
+    "Tuber_melanosporum_Mel28": 2,
+    "Kluyveromyces_lactis_NRRL_Y_1140_GCF_000002515_2": 2,
+    "Neurospora_crassa_OR74A": 2,
+    "Komagataella_phaffii_GS115_GCF_000027005_1": 2,
+    "Scheffersomyces_stipitis_CBS_6054_GCF_000209165_1": 2,
+    "Rhodotorula_toruloides_NP11_GCF_000320785_1": 2,
+    "Schizosaccharomyces_pombe": 2,
+    "Yarrowia_lipolytica_CLIB122_GCF_000002525_2": 2,
+    "Mortierella_elongata": 1,
+    "Rhizophagus_irregularis": 1,
+    "Rhizoclosmatium_globosum": 1
+   }
+  },
+  "rxn09121_c0": {
+   "n_features": 0,
+   "by_source": {}
+  }
+ }
+}

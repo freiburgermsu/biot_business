@@ -1,0 +1,24 @@
+role	source	genes	gpr	complete	confidence	domains_queried	description
+PFOR	energy_markers_Caecom1.tsv	gene_10504	gene_10504	True	medium (gene_10504 is a 4,431-aa gene model: possible fusion/misassembly)		
+PFL	energy_markers_Caecom1.tsv	gene_50;gene_85;gene_935;gene_2307;gene_2851;gene_2852;gene_2853;gene_2854;gene_2855;gene_3538;gene_3984;gene_3985;gene_3986;gene_3987;gene_5038;gene_6123;gene_8587;gene_9086;gene_9433;gene_10494;gene_10495;gene_10498;gene_10500;gene_10501;gene_10681;gene_11804;gene_11805;gene_20066;gene_20067;gene_20068;gene_20069;gene_20518;gene_20637;gene_24325;gene_24326	(gene_50 or gene_85 or gene_935 or gene_2851 or gene_2852 or gene_2853 or gene_2854 or gene_2855 or gene_3984 or gene_3985 or gene_3986 or gene_3987 or gene_6123 or gene_8587 or gene_9086 or gene_9433 or gene_10494 or gene_10495 or gene_10498 or gene_10500 or gene_10501 or gene_10681 or gene_11804 or gene_11805 or gene_20066 or gene_20067 or gene_20068 or gene_20069 or gene_20518 or gene_20637 or gene_24325 or gene_24326) and (gene_2307 or gene_3538 or gene_5038)	True	high (COG1882 PFL + COG1180 activase)		
+HYD_FD	energy_markers_Caecom1.tsv	gene_12921	gene_12921	True	medium (PF02906+PF02256 with extra Fe-S/NuoEF modules; NAR1-like gene_7959 excluded)		
+HYD_BIFURC	energy_markers_Caecom1.tsv	gene_7306;gene_12921;gene_15205	gene_12921 and gene_15205 and gene_7306	True	low (subunit assignment inferred from orphan NuoF/NuoE homologs)		
+ASCT	energy_markers_Caecom1.tsv	gene_6719	gene_6719	True	medium (Ach1 family; ASCT activity inferred)		
+SCS	energy_markers_Caecom1.tsv	gene_3139;gene_5864;gene_6874	(gene_3139 or gene_6874) and gene_5864	True	high		
+ME	energy_markers_Caecom1.tsv	gene_5291;gene_6307;gene_12257	gene_5291 or gene_6307 or gene_12257	True	high (compartment not resolved)		
+ADHE	energy_markers_Caecom1.tsv	gene_1740;gene_27389	gene_1740 or gene_27389	True	medium		
+FRD	energy_markers_Caecom1.tsv	gene_7807;gene_10964	gene_7807 or gene_10964	True	low (FRD vs SDH flavoprotein not resolvable by Pfam)		
+FRD_PAIR	energy_markers_Caecom1.tsv	gene_2680;gene_6751	gene_6751 and gene_2680	True			
+PEPCK_GTP	domain_annotation_supplement (KBase 255060/29/1)	gene_561;gene_1599;gene_6820;gene_11494	gene_561 or gene_1599 or gene_6820 or gene_11494	True	medium (domain/family hit only)	cd00819;PF00821;COG1274	GTP-dependent PEPCK (EC 4.1.1.32)
+PEPCK_ATP	domain_annotation_supplement (KBase 255060/29/1)			False	absent	PF01293;COG1866;cd00484	ATP-dependent PEPCK (EC 4.1.1.49)
+MDH	domain_annotation_supplement (KBase 255060/29/1)	gene_8579;gene_9746;gene_11949	gene_8579 or gene_9746 or gene_11949	True	medium (domain/family hit only)	PRK05086;cd01337	malate dehydrogenase (PRK05086 / cd01337)
+DLDH	domain_annotation_supplement (KBase 255060/29/1)	gene_6051;gene_6893;gene_6987;gene_7143	gene_6051 or gene_6893 or gene_6987 or gene_7143	True	medium (domain/family hit only)	PRK08410	D-lactate dehydrogenase (PRK08410; D-2-hydroxyacid DH family)
+FUM	domain_annotation_supplement (KBase 255060/29/1)	gene_1426	gene_1426	True	medium (domain/family hit only)	PRK00485;COG1027;cd01362	class II fumarase (FumC)
+PPDK	domain_annotation_supplement (KBase 255060/29/1)	gene_8444;gene_8804;gene_12803;gene_14758;gene_15484	gene_8444 or gene_8804 or gene_12803 or gene_14758 or gene_15484	True	medium (domain/family hit only)	PRK09279;COG0574;PF01326	PEP synthase / PPDK family (PF01326/COG0574); best CDD hit PRK06241 = PEP synthase, so PPDK itself is NOT supported
+absence_check:pyruvate_kinase	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	cd00288;PRK05826;PRK06247;TIGR01064;COG0469;PF00224;PF02887	
+absence_check:PDH_E1beta	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	PRK09212;COG0022	
+absence_check:PDH/OGDH_E2	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	COG0508;PF00198	
+absence_check:acetate_kinase	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	COG0282;PF00871	
+absence_check:phosphotransacetylase	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	COG0280;PF01515	
+absence_check:ATP_PEPCK	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	PF01293;COG1866;cd00484	
+absence_check:class_I_fumarase	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	PF05681;PF05683;COG1951;COG1838	

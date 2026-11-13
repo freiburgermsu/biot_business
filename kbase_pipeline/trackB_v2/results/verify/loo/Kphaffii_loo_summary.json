@@ -1,0 +1,82 @@
+{
+ "org": "Kphaffii",
+ "n_cg_removed": 1184,
+ "n_cg_left": 53418,
+ "bbh": {
+  "n_hsp": 157822,
+  "n_targets_with_hit": 4072,
+  "n_cg_with_hit": 39367,
+  "n_cg_mapped": 4128,
+  "n_bbh_pairs": 4136,
+  "n_targets_mapped": 3827,
+  "n_near_tie_hsp_0.98_1.0": 1024
+ },
+ "builds": {
+  "t281_platform": {
+   "n_reactions": 204,
+   "n_genes": 517,
+   "ci_present": true,
+   "ci_genes": [
+    "PAS_chr1-1_0124",
+    "PAS_chr1-1_0172",
+    "PAS_chr1-3_0117",
+    "PAS_chr1-3_0210",
+    "PAS_chr1-4_0039",
+    "PAS_chr1-4_0371",
+    "PAS_chr1-4_0575",
+    "PAS_chr2-1_0152",
+    "PAS_chr2-1_0359",
+    "PAS_chr2-1_0456",
+    "PAS_chr2-2_0035",
+    "PAS_chr2-2_0169",
+    "PAS_chr2-2_0235",
+    "PAS_chr2-2_0366",
+    "PAS_chr2-2_0462",
+    "PAS_chr3_0585",
+    "PAS_chr3_0619",
+    "PAS_chr3_0808",
+    "PAS_chr3_1188",
+    "PAS_chr3_1199",
+    "PAS_chr4_0120",
+    "PAS_chr4_0142",
+    "PAS_chr4_0283",
+    "PAS_chr4_0535"
+   ],
+   "bio1": {
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": 8.0
+  },
+  "t393_platform": {
+   "n_reactions": 204,
+   "n_genes": 509,
+   "ci_present": true,
+   "ci_genes": [
+    "PAS_chr1-1_0124",
+    "PAS_chr1-1_0172",
+    "PAS_chr1-4_0039",
+    "PAS_chr1-4_0371",
+    "PAS_chr1-4_0575",
+    "PAS_chr2-1_0456",
+    "PAS_chr2-2_0169",
+    "PAS_chr2-2_0235",
+    "PAS_chr2-2_0366",
+    "PAS_chr3_0585",
+    "PAS_chr3_0619",
+    "PAS_chr3_0808",
+    "PAS_chr3_1188",
+    "PAS_chr4_0120",
+    "PAS_chr4_0142",
+    "PAS_chr4_0535"
+   ],
+   "bio1": {
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": 8.0
+  }
+ }
+}

@@ -1,0 +1,46 @@
+organism	build	CI_exp	CI_got	aer_exp	aer_got	ana_got	noC_got	CI_flux	n_CI_genes	outcome_match	n_rxn_pred	n_rxn_truth	rxn_set_equal	only_pred	only_truth	rxn_gene_exact	n_compared	genes_pred	genes_truth	genes_jaccard	harness_glc_aer	harness_glc_ana	harness_noC	harness_ace_aer
+Klactis	t281_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	208	208	True			208	208	356	356	1.0	22.0	2.0	0.0	5.25
+Klactis	t281_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	208	208	True			208	208	356	356	1.0	22.0	2.0	0.0	5.25
+Klactis	t281_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	200	208	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	146	200	269	356	0.7556	2.0	2.0	0.0	0.0
+Klactis	t393_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	208	208	True			208	208	356	356	1.0	22.0	2.0	0.0	5.25
+Klactis	t393_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	208	208	True			208	208	356	356	1.0	22.0	2.0	0.0	5.25
+Klactis	t393_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	200	208	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	146	200	269	356	0.7556	2.0	2.0	0.0	0.0
+Klactis	t258_platform	False	True	22.0	30.0	2.0	0.0	8.0	1	False	209	208	False	frxn13726_m0		208	208	357	356	0.9972	30.0	2.0	0.0	8.25
+Klactis	t258_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	208	208	True			208	208	356	356	1.0	22.0	2.0	0.0	5.25
+Klactis	t258_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	200	208	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	146	200	269	356	0.7556	2.0	2.0	0.0	0.0
+Egossypii	t281_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	200	200	True			200	200	336	336	1.0	22.0	2.0	0.0	5.25
+Egossypii	t281_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	200	200	True			200	200	336	336	1.0	22.0	2.0	0.0	5.25
+Egossypii	t281_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	192	200	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	135	192	242	336	0.7202	2.0	2.0	0.0	0.0
+Egossypii	t393_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	200	200	True			200	200	336	336	1.0	22.0	2.0	0.0	5.25
+Egossypii	t393_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	200	200	True			200	200	336	336	1.0	22.0	2.0	0.0	5.25
+Egossypii	t393_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	192	200	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	135	192	242	336	0.7202	2.0	2.0	0.0	0.0
+Egossypii	t258_platform	False	True	22.0	30.0	2.0	0.0	8.0	1	False	201	200	False	frxn13726_m0		200	200	337	336	0.997	30.0	2.0	0.0	8.25
+Egossypii	t258_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	200	200	True			200	200	336	336	1.0	22.0	2.0	0.0	5.25
+Egossypii	t258_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	192	200	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	135	192	242	336	0.7202	2.0	2.0	0.0	0.0
+Kphaffii	t281_platform	True	True	30.0	30.0	2.0	0.0	8.0	16	True	201	201	True			201	201	517	517	1.0	30.0	2.0	0.0	8.25
+Kphaffii	t281_janaka	True	True	30.0	30.0	2.0	0.0	8.0	16	True	201	201	True			201	201	517	517	1.0	30.0	2.0	0.0	8.25
+Kphaffii	t281_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	189	201	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn00237_c0,rxn00881_c0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	94	189	244	517	0.472	2.0	2.0	0.0	0.0
+Kphaffii	t393_platform	True	True	30.0	30.0	2.0	0.0	8.0	8	True	201	201	True			201	201	509	509	1.0	30.0	2.0	0.0	8.25
+Kphaffii	t393_janaka	True	True	30.0	30.0	2.0	0.0	8.0	8	True	201	201	True			201	201	509	509	1.0	30.0	2.0	0.0	8.25
+Kphaffii	t393_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	189	201	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn00237_c0,rxn00881_c0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	94	189	244	509	0.4794	2.0	2.0	0.0	0.0
+Kphaffii	t258_platform	True	True	30.0	30.0	2.0	0.0	8.0	19	True	201	201	True			200	201	520	517	0.9942	30.0	2.0	0.0	8.25
+Kphaffii	t258_janaka	True	True	30.0	30.0	2.0	0.0	8.0	16	True	201	201	True			201	201	517	517	1.0	30.0	2.0	0.0	8.25
+Kphaffii	t258_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	189	201	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn00237_c0,rxn00881_c0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	94	189	244	517	0.472	2.0	2.0	0.0	0.0
+Ylipolytica	t281_platform	True	True	30.0	30.0	2.0	0.0	8.0	22	True	203	203	True			203	203	845	845	1.0	30.0	2.0	0.0	8.25
+Ylipolytica	t281_janaka	True	True	30.0	30.0	2.0	0.0	8.0	22	True	203	203	True			203	203	845	845	1.0	30.0	2.0	0.0	8.25
+Ylipolytica	t281_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	193	203	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	77	193	328	845	0.3882	2.0	2.0	0.0	0.0
+Ylipolytica	t393_platform	True	True	30.0	30.0	2.0	0.0	8.0	13	True	203	203	True			203	203	836	836	1.0	30.0	2.0	0.0	8.25
+Ylipolytica	t393_janaka	True	True	30.0	30.0	2.0	0.0	8.0	13	True	203	203	True			203	203	836	836	1.0	30.0	2.0	0.0	8.25
+Ylipolytica	t393_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	193	203	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	77	193	328	836	0.3923	2.0	2.0	0.0	0.0
+Ylipolytica	t258_platform	True	True	30.0	30.0	2.0	0.0	8.0	30	True	203	203	True			202	203	852	845	0.9918	30.0	2.0	0.0	8.25
+Ylipolytica	t258_janaka	True	True	30.0	30.0	2.0	0.0	8.0	22	True	203	203	True			203	203	845	845	1.0	30.0	2.0	0.0	8.25
+Ylipolytica	t258_strict	True	False	30.0	2.0	2.0	0.0	None	0	False	193	203	False		frxn13726_m0,frxn35348_m0,rxn00083_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	77	193	328	845	0.3882	2.0	2.0	0.0	0.0
+Scerevisiae	t281_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t281_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t281_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	208	216	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	175	208	349	426	0.8192	2.0	2.0	0.0	0.0
+Scerevisiae	t393_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t393_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t393_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	208	216	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	175	208	349	426	0.8192	2.0	2.0	0.0	0.0
+Scerevisiae	t258_platform	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t258_janaka	False	False	22.0	22.0	2.0	0.0	None	0	True	216	216	True			216	216	426	426	1.0	22.0	2.0	0.0	5.25
+Scerevisiae	t258_strict	False	False	22.0	2.0	2.0	0.0	None	0	False	208	216	False		frxn35348_m0,rxn00102_c0,rxn00102_m0,rxn08633_m0,rxn09273_c0,rxn09730_m0,rxn09753_c0,rxn35347_m0	175	208	349	426	0.8192	2.0	2.0	0.0	0.0

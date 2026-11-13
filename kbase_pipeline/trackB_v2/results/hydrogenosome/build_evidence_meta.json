@@ -1,0 +1,53 @@
+{
+ "control_homology": {
+  "ACT": {
+   "caecom1": "94%id",
+   "piromyces": "95%id"
+  },
+  "ENO": {
+   "caecom1": "78%id",
+   "piromyces": "absent"
+  },
+  "FBA_II": {
+   "caecom1": "76%id",
+   "piromyces": "66%id"
+  },
+  "GAPDH": {
+   "caecom1": "75%id",
+   "piromyces": "75%id"
+  },
+  "HXK": {
+   "caecom1": "58%id",
+   "piromyces": "56%id"
+  },
+  "NDK": {
+   "caecom1": "70%id",
+   "piromyces": "24%id"
+  },
+  "PFK": {
+   "caecom1": "64%id",
+   "piromyces": "64%id"
+  },
+  "PGK": {
+   "caecom1": "71%id",
+   "piromyces": "70%id"
+  },
+  "RPL3": {
+   "caecom1": "77%id",
+   "piromyces": "77%id"
+  },
+  "TPI": {
+   "caecom1": "72%id",
+   "piromyces": "absent"
+  }
+ },
+ "evalue": 1e-10,
+ "n_caecom1_with_pf_besthit": 9999,
+ "n_cc2pf_pairs": 211780,
+ "n_fw46_pairs": 393203,
+ "n_pf2cc_pairs": 197329,
+ "n_rbh_caecom1_piromyces": 4051,
+ "n_rows": 151,
+ "n_rv46_pairs": 11159,
+ "n_rvpf_pairs": 6699
+}

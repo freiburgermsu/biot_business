@@ -1,0 +1,1724 @@
+{
+ "Aoryzae": {
+  "AO090001000300": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "AO090001000459": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]; oxidoreductase, 23 kDa subunit"
+  },
+  "AO090001000553": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "AO090001000661": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 4; NADH-ubiquinone oxidoreductase 18 kDa subunit"
+  },
+  "AO090003000400": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH-ubiquinone oxidoreductase 39 kDa subunit"
+  },
+  "AO090003001313": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; NADH-ubiquinone oxidoreductase"
+  },
+  "AO090011000578": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5; NADH-ubiquinone oxidoreductase 299 kDa subunit"
+  },
+  "AO090026000229": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "AO090038000615": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  },
+  "AO090102000645": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "AO090672000005": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  }
+ },
+ "Aterreus": {
+  "ATEG_00428": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "ATEG_01355": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "ATEG_01513": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5; NADH-ubiquinone oxidoreductase 299 kDa subunit"
+  },
+  "ATEG_01868": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH ubiquinone oxidoreductase 20.1kD subunit"
+  },
+  "ATEG_02961": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]; oxidoreductase, 23 kDa subunit"
+  },
+  "ATEG_03315": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NADH-ubiquinone oxidoreductase 39 kDa subunit"
+  },
+  "ATEG_04040": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit"
+  },
+  "ATEG_06737": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 4; NADH-ubiquinone oxidoreductase 18 kDa subunit"
+  },
+  "ATEG_06833": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "ATEG_06987": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "ATEG_07830": {
+   "kos": [
+    "K03966"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 10; NADH-ubiquinone oxidoreductase 12 kda subunit"
+  },
+  "ATEG_07974": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "ATEG_08104": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit"
+  },
+  "ATEG_09826": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; NADH-ubiquinone oxidoreductase"
+  },
+  "ATEG_09864": {
+   "kos": [
+    "K03943"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "24 kDa subunit"
+  }
+ },
+ "Chigginsianum": {
+  "CH63R_00424": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "CH63R_01748": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]; Nadh-ubiquinone oxidoreductase 23 kda subunit"
+  },
+  "CH63R_02351": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6; NADH-ubiquinone oxidoreductase 14.8 kDa subunit"
+  },
+  "CH63R_02497": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; Zinc-finger domain-containing protein"
+  },
+  "CH63R_02695": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; Nadh-ubiquinone oxidoreductase b12"
+  },
+  "CH63R_04531": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5"
+  },
+  "CH63R_04932": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 4; Nadh-ubiquinone oxidoreductase 18 kDa"
+  },
+  "CH63R_06392": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "CH63R_08223": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "CH63R_08586": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit"
+  },
+  "CH63R_09083": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "CH63R_09875": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2; Nadh-ubiquinone oxidoreductase 105 kda subunit"
+  },
+  "CH63R_10164": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "CH63R_11091": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH ubiquinone oxidoreductase 20.1kD subunit"
+  },
+  "CH63R_11916": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NADH-ubiquinone oxidoreductase 40 kDa subunit"
+  },
+  "CH63R_12974": {
+   "kos": [
+    "K03938"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 5; NADH ubiquinone oxidoreductase 11.5kD subunit"
+  }
+ },
+ "Ctropicalis": {
+  "CTRG_00851": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5"
+  },
+  "CTRG_01110": {
+   "kos": [
+    "K00334",
+    "K03943"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]; Thioredoxin-like [2Fe-2S] ferredoxin"
+  },
+  "CTRG_01700": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  },
+  "CTRG_01863": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; nadh-ubiquinone oxidoreductase"
+  },
+  "CTRG_02150": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  },
+  "CTRG_02172": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "CTRG_03245": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "4Fe-4S dicluster domain; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]"
+  },
+  "CTRG_04374": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "CTRG_04402": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) Fe-S protein 4"
+  },
+  "CTRG_04848": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mitochondrial ribosomal protein L51 / S25 / CI-B8 domain; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2"
+  },
+  "CTRG_05173": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "CTRG_05643": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "CTRG_05748": {
+   "kos": [
+    "K03965"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 9"
+  },
+  "CTRG_05824": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  }
+ },
+ "Egossypii": {
+  "AGOS_AAR003W": {
+   "kos": [
+    "K11323"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Cupin-like domain; histone arginine demethylase JMJD6 [EC:1.14.11.-]"
+  }
+ },
+ "Klactis": {
+  "KLLA0F12804g": {
+   "kos": [
+    "K11323"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Cupin-like domain; histone arginine demethylase JMJD6 [EC:1.14.11.-]"
+  }
+ },
+ "Kphaffii": {
+  "PAS_chr1-1_0124": {
+   "kos": [
+    "K03966"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 10; NADH-ubiquinone oxidoreductase 12 kda subunit"
+  },
+  "PAS_chr1-1_0160": {
+   "kos": [
+    "K09584"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Protein disulfide isomerase"
+  },
+  "PAS_chr1-1_0172": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; Nadh-ubiquinone oxidoreductase b18 subunit"
+  },
+  "PAS_chr1-3_0117": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "NADH-ubiquinone oxidoreductase 9.5 kDa subunit"
+  },
+  "PAS_chr1-3_0210": {
+   "kos": [
+    "K11352"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1"
+  },
+  "PAS_chr2-1_0152": {
+   "kos": [
+    "K10686"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "NEDD8-activating enzyme E1 [EC:6.2.1.64]; Protein that acts together with Ula1p to activate Rub1p befo"
+  },
+  "PAS_chr2-1_0359": {
+   "kos": [
+    "K00334",
+    "K03943"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]; Thioredoxin-like [2Fe-2S] ferredoxin"
+  },
+  "PAS_chr2-1_0456": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "PAS_chr2-2_0035": {
+   "kos": [
+    "K11353"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "GRIM-19 protein; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1"
+  },
+  "PAS_chr2-2_0169": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit family"
+  },
+  "PAS_chr2-2_0462": {
+   "kos": [
+    "K03942"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Core subunit of the mitochondrial membrane respiratory chain; NADH dehydrogenase (ubiquinone) flavoprotein 1 [EC:7.1.1.2]"
+  },
+  "PAS_chr3_0035": {
+   "kos": [
+    "K11323"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Cupin-like domain; histone arginine demethylase JMJD6 [EC:1.14.11.-]"
+  },
+  "PAS_chr3_0585": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "PAS_chr3_0619": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "4Fe-4S dicluster domain; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]"
+  },
+  "PAS_chr3_0808": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "PAS_chr3_1188": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  },
+  "PAS_chr3_1199": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "nadh-ubiquinone oxidoreductase"
+  },
+  "PAS_chr4_0120": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "PAS_chr4_0283": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "C-terminal of NADH-ubiquinone oxidoreductase 21 kDa subunit"
+  }
+ },
+ "Mcircinelloides233": {
+  "MUCCIDRAFT_115895": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_144857": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_154765": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_154900": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_157362": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_24017": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_34515": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_39278": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_50661": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_90140": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "MUCCIDRAFT_90548": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  }
+ },
+ "Mcircinelloides77": {
+  "115895": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mortierella verticillata NRRL 6337 NADH dehydrogenase (ubiqu; NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7"
+  },
+  "144857": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]; Respiratory-chain NADH dehydrogenase, 49 Kd subunit"
+  },
+  "154765": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH ubiquinone oxidoreductase, 20 Kd subunit; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "154900": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Complex1_LYR-like; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "157362": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mortierella verticillata NRRL 6337 NADH dehydrogenase (ubiqu; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "24017": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) Fe-S protein 4"
+  },
+  "34515": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "39278": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mitochondrial ribosomal protein L51 / S25 / CI-B8 domain; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2"
+  },
+  "50661": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "90140": {
+   "kos": [
+    "K00336",
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit G [EC:7.1.1.2]; NADH-ubiquinone oxidoreductase-G iron-sulfur binding region"
+  },
+  "90548": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  }
+ },
+ "Ncrassa": {
+  "NCU00418": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "NCU00484": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; Zinc-finger domain"
+  },
+  "NCU01360": {
+   "kos": [
+    "K03938"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 5; NADH:ubiquinone oxidoreductase, NDUFS5-15kDa"
+  },
+  "NCU01765": {
+   "kos": [
+    "K00336",
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit G [EC:7.1.1.2]"
+  },
+  "NCU02373": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NADH-ubiquinone oxidoreductase 40 kDa subunit, mitochondrial"
+  },
+  "NCU02472": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "NCU02534": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "49 kDa subunit; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "NCU03093": {
+   "kos": [
+    "K03966"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 10; NADH-ubiquinone oxidoreductase 12 kDa subunit, mitochondrial"
+  },
+  "NCU03156": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mitochondrial ribosomal protein L51 / S25 / CI-B8 domain; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2"
+  },
+  "NCU03953": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "NCU04074": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "NCU04781": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "NCU05009": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Ferredoxin-like iron-sulfur subunit of mitochondrial complex; NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]"
+  },
+  "NCU05221": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 4; NADH-ubiquinone oxidoreductase 21 kDa subunit, mitochondrial"
+  },
+  "NCU05299": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5; NADH-ubiquinone oxidoreductase 29.9 kDa subunit, mitochondri"
+  },
+  "NCU09002": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit family"
+  },
+  "NCU09460": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  },
+  "NCU11348": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit (NDUFB7)"
+  }
+ },
+ "Prubens": {
+  "Pc12g01050": {
+   "kos": [
+    "K03966"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 10; NADH-ubiquinone oxidoreductase 12 kda subunit"
+  },
+  "Pc12g08820": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "Pc12g12260": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "Pc13g02320": {
+   "kos": [
+    "K03938"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 5; NADH ubiquinone oxidoreductase 11.5kD subunit"
+  },
+  "Pc13g12820": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "Pc13g15390": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit"
+  },
+  "Pc18g03280": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]; oxidoreductase, 23 kDa subunit"
+  },
+  "Pc20g00390": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "Pc20g11780": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6; NADH-ubiquinone oxidoreductase B14 subunit"
+  },
+  "Pc21g11710": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  },
+  "Pc21g14680": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; NADH-ubiquinone oxidoreductase"
+  },
+  "Pc21g22510": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "Pc22g01610": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NADH-ubiquinone oxidoreductase 39 kDa subunit"
+  },
+  "Pc22g06850": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "Pc22g09110": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 4; NADH-ubiquinone oxidoreductase 18 kDa subunit"
+  },
+  "Pc22g11120": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "Pc22g14880": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit family"
+  },
+  "Pc22g20850": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5"
+  },
+  "Pc22g22950": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2; NADH-ubiquinone oxidoreductase 105 kDa subunit"
+  }
+ },
+ "Rirregularis": {
+  "117988_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "278289_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "335726_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "336975_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "69426_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  },
+  "80026_gene": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": false,
+   "desc": ""
+  }
+ },
+ "Rtoruloides": {
+  "RHTO_00167": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]; Respiratory-chain NADH dehydrogenase, 49 Kd subunit"
+  },
+  "RHTO_00455": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH ubiquinone oxidoreductase 20.1kD subunit"
+  },
+  "RHTO_01265": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]; Respiratory-chain NADH dehydrogenase, 30 Kd subunit"
+  },
+  "RHTO_01597": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]; NADH-ubiquinone oxidoreductase-G iron-sulfur binding region"
+  },
+  "RHTO_02070": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH ubiquinone oxidoreductase, 20 Kd subunit; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "RHTO_02799": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NAD(P)H-binding; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9"
+  },
+  "RHTO_03358": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "RHTO_03588": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit (NDUFB7)"
+  },
+  "RHTO_05244": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "RHTO_05283": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "RHTO_07863": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) Fe-S protein 4"
+  }
+ },
+ "Sstipitis": {
+  "PICST_46630": {
+   "kos": [
+    "K03949"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5"
+  },
+  "PICST_58506": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; nadh-ubiquinone oxidoreductase"
+  },
+  "PICST_62206": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) Fe-S protein 4"
+  },
+  "PICST_63166": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit family"
+  },
+  "PICST_65836": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mitochondrial ribosomal protein L51 / S25 / CI-B8 domain; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2"
+  },
+  "PICST_68160": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "PICST_69376": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; Nadh-ubiquinone oxidoreductase b18 subunit"
+  },
+  "PICST_74163": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "PICST_75518": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "PICST_76018": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  },
+  "PICST_77954": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "PICST_79236": {
+   "kos": [
+    "K03965"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 9"
+  },
+  "PICST_81272": {
+   "kos": [
+    "K03938"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 5; NADH:ubiquinone oxidoreductase, NDUFS5-15kDa"
+  },
+  "PICST_84570": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I LYR family; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "PICST_85822": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "PICST_88630": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "4Fe-4S dicluster domain; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]"
+  },
+  "PICST_90638": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  }
+ },
+ "Umaydis": {
+  "UMAG_00381": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  },
+  "UMAG_00512": {
+   "kos": [
+    "K03937"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "ETC complex I subunit conserved region; NADH dehydrogenase (ubiquinone) Fe-S protein 4"
+  },
+  "UMAG_02437": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Complex1_LYR-like; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "UMAG_05598": {
+   "kos": [
+    "K03952"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8"
+  },
+  "UMAG_10695": {
+   "kos": [
+    "K00336",
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit G [EC:7.1.1.2]"
+  },
+  "UMAG_10820": {
+   "kos": [
+    "K03946"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Mitochondrial ribosomal protein L51 / S25 / CI-B8 domain; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2"
+  },
+  "UMAG_11038": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "UMAG_11162": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]; Respiratory-chain NADH dehydrogenase, 49 Kd subunit"
+  },
+  "UMAG_11217": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; NADH-ubiquinone oxidoreductase B18 subunit (NDUFB7)"
+  },
+  "UMAG_11896": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]; Respiratory-chain NADH dehydrogenase, 30 Kd subunit"
+  },
+  "UMAG_12206": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "NADH-ubiquinone oxidoreductase MWFE subunit"
+  }
+ },
+ "Ylipolytica": {
+  "YALI0A01419g": {
+   "kos": [
+    "K03950"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Complex1_LYR-like; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 6"
+  },
+  "YALI0A02651g": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "nadh-ubiquinone oxidoreductase"
+  },
+  "YALI0A17946g": {
+   "kos": [
+    "K03966"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 10; NADH-ubiquinone oxidoreductase 12 kda subunit"
+  },
+  "YALI0B00792g": {
+   "kos": [
+    "K11352",
+    "K18160"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Accessory subunit of the mitochondrial membrane respiratory ; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1"
+  },
+  "YALI0B20372g": {
+   "kos": [
+    "K03942"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Core subunit of the mitochondrial membrane respiratory chain; NADH dehydrogenase (ubiquinone) flavoprotein 1 [EC:7.1.1.2]"
+  },
+  "YALI0C00165g": {
+   "kos": [
+    "K11866"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "JAB/MPN domain"
+  },
+  "YALI0C19682g": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Cupin-like domain"
+  },
+  "YALI0C21789g": {
+   "kos": [
+    "K03945"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1; NADH-ubiquinone oxidoreductase MWFE subunit"
+  },
+  "YALI0D00737g": {
+   "kos": [
+    "K00334",
+    "K03943"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]; Thioredoxin-like [2Fe-2S] ferredoxin"
+  },
+  "YALI0D04939g": {
+   "kos": [
+    "K03964"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 8; NADH-ubiquinone oxidoreductase ASHI subunit (CI-ASHI or NDUF"
+  },
+  "YALI0D05467g": {
+   "kos": [
+    "K03934"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 75 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]"
+  },
+  "YALI0D07348g": {
+   "kos": [
+    "K13108"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "smad nuclear-interacting protein 1; to Saccharomyces cerevisiae PML1 (YLR016C)"
+  },
+  "YALI0D10274g": {
+   "kos": [
+    "K03959"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3; NADH-ubiquinone oxidoreductase B12 subunit family"
+  },
+  "YALI0D19030g": {
+   "kos": [
+    "K03939"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 6; Zinc-finger domain"
+  },
+  "YALI0D24585g": {
+   "kos": [
+    "K03953"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9; NmrA-like family"
+  },
+  "YALI0E11033g": {
+   "kos": [
+    "K17424"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "large subunit ribosomal protein L43; to uniprot Q06090 Saccharomyces cerevisiae YPR100W MRPL51 Mi"
+  },
+  "YALI0E15642g": {
+   "kos": [
+    "K07466"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "As part of the replication protein A (RPA RP-A), a single-st; replication factor A1"
+  },
+  "YALI0E23749g": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "NADH-ubiquinone oxidoreductase 9.5 kDa subunit"
+  },
+  "YALI0E28424g": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "C-terminal of NADH-ubiquinone oxidoreductase 21 kDa subunit"
+  },
+  "YALI0E28930g": {
+   "kos": [
+    "K11353"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "GRIM-19 protein; NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1"
+  },
+  "YALI0E31766g": {
+   "kos": [
+    "K03963"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7; Nadh-ubiquinone oxidoreductase b18 subunit"
+  },
+  "YALI0F00924g": {
+   "kos": [
+    "K00338",
+    "K03941"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "4Fe-4S dicluster domain; NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]"
+  },
+  "YALI0F02123g": {
+   "kos": [
+    "K00332",
+    "K03936"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 30 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]"
+  },
+  "YALI0F04147g": {
+   "kos": [
+    "K10686"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "NEDD8-activating enzyme E1 [EC:6.2.1.64]; Protein that acts together with Ula1p to activate Rub1p befo"
+  },
+  "YALI0F06050g": {
+   "kos": [
+    "K00331",
+    "K03940"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 20 kDa subunit family; NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]"
+  },
+  "YALI0F13805g": {
+   "kos": [],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "to Saccharomyces cerevisiae SLI15 (YBR156C)"
+  },
+  "YALI0F17248g": {
+   "kos": [
+    "K00333",
+    "K03935"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "Belongs to the complex I 49 kDa subunit family; NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]; NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]"
+  },
+  "YALI0F18359g": {
+   "kos": [
+    "K03938"
+   ],
+   "ci_ko": true,
+   "annotated": true,
+   "desc": "NADH dehydrogenase (ubiquinone) Fe-S protein 5; NADH:ubiquinone oxidoreductase, NDUFS5-15kDa"
+  },
+  "YALI0F27489g": {
+   "kos": [
+    "K23802"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "SAC3 family protein LENG8/THP3; Saccharomyces cerevisiae YPR045c"
+  },
+  "YALI0F27533g": {
+   "kos": [
+    "K11340",
+    "K11400",
+    "K11652"
+   ],
+   "ci_ko": false,
+   "annotated": true,
+   "desc": "Belongs to the actin family; actin-related protein 4"
+  }
+ }
+}

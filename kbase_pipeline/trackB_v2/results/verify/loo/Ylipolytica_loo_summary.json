@@ -1,0 +1,80 @@
+{
+ "org": "Ylipolytica",
+ "n_cg_removed": 1370,
+ "n_cg_left": 53232,
+ "bbh": {
+  "n_hsp": 209203,
+  "n_targets_with_hit": 4559,
+  "n_cg_with_hit": 40896,
+  "n_cg_mapped": 4268,
+  "n_bbh_pairs": 4282,
+  "n_targets_mapped": 3847,
+  "n_near_tie_hsp_0.98_1.0": 1820
+ },
+ "builds": {
+  "t281_platform": {
+   "n_reactions": 205,
+   "n_genes": 803,
+   "ci_present": true,
+   "ci_genes": [
+    "YALI0A01419g",
+    "YALI0A02651g",
+    "YALI0A17946g",
+    "YALI0B00792g",
+    "YALI0B20372g",
+    "YALI0C21789g",
+    "YALI0D00737g",
+    "YALI0D04939g",
+    "YALI0D05467g",
+    "YALI0D10274g",
+    "YALI0D19030g",
+    "YALI0D24585g",
+    "YALI0E11033g",
+    "YALI0E23749g",
+    "YALI0E28424g",
+    "YALI0E28930g",
+    "YALI0E31766g",
+    "YALI0F00924g",
+    "YALI0F02123g",
+    "YALI0F04147g",
+    "YALI0F06050g",
+    "YALI0F17248g",
+    "YALI0F18359g"
+   ],
+   "bio1": {
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": 8.0
+  },
+  "t393_platform": {
+   "n_reactions": 205,
+   "n_genes": 795,
+   "ci_present": true,
+   "ci_genes": [
+    "YALI0A01419g",
+    "YALI0A17946g",
+    "YALI0C21789g",
+    "YALI0D00737g",
+    "YALI0D04939g",
+    "YALI0D05467g",
+    "YALI0D10274g",
+    "YALI0D19030g",
+    "YALI0D24585g",
+    "YALI0E31766g",
+    "YALI0F00924g",
+    "YALI0F02123g",
+    "YALI0F06050g",
+    "YALI0F17248g",
+    "YALI0F18359g"
+   ],
+   "bio1": {
+    "aerobic": 30.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": 8.0
+  }
+ }
+}

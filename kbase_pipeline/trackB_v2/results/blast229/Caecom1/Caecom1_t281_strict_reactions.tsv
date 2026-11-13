@@ -1,0 +1,138 @@
+reaction	n_genes	genes
+ACALDCD_c0	0	
+ACtr_c0	0	
+CO2tm_m0	0	
+CO2tn_g0	0	
+H2Otm_c0	0	
+HACNHm_m0	0	
+O2tm_m0	0	
+PIt2r_c0	0	
+bio1_m0	0	
+bio2_m0	0	
+rxn00001_c0	2	gene_13319,gene_2723
+rxn00001_m0	2	gene_13319,gene_2723
+rxn00003_c0	1	gene_13851
+rxn00006_c0	1	gene_5636
+rxn00014_m0	2	gene_1105,gene_13792
+rxn00062_c0	50	gene_10102,gene_10537,gene_10577,gene_10961,gene_11050,gene_1115,gene_1126,gene_11344,gene_11403,gene_1171,gene_12055,gene_12235,gene_1259,gene_13046,gene_16419,gene_1664,gene_18450,gene_1907,gene_2274,gene_24288,gene_3201,gene_3259,gene_3502,gene_3504,gene_3823,gene_383,gene_3904,gene_402,gene_4272,gene_4285,gene_4444,gene_5106,gene_5153,gene_5205,gene_5358,gene_5409,gene_6657,gene_7161,gene_7266,gene_7299,gene_7393,gene_7844,gene_8375,gene_9003,gene_925,gene_926,gene_9290,gene_9704,gene_9711,gene_9958
+rxn00077_c0	1	gene_5648
+rxn00077_m0	1	gene_5648
+rxn00097_c0	2	gene_1010,gene_10693
+rxn00097_m0	1	gene_10693
+rxn00134_c0	2	gene_10488,gene_3319
+rxn00145_m0	1	gene_13441
+rxn00154_m0	1	gene_839
+rxn00161_m0	1	gene_6307
+rxn00168_c0	1	gene_919
+rxn00179_c0	2	gene_19885,gene_2733
+rxn00184_c0	2	gene_3071,gene_6436
+rxn00187_c0	6	gene_15501,gene_2559,gene_2966,gene_5380,gene_6314,gene_7588
+rxn00191_c0	2	gene_10596,gene_3036
+rxn00191_m0	2	gene_10596,gene_3036
+rxn00192_m0	3	gene_11252,gene_15265,gene_7878
+rxn00198_c0	1	gene_3000
+rxn00198_m0	1	gene_3000
+rxn00213_c0	1	gene_2818
+rxn00237_c0	1	gene_729
+rxn00260_m0	2	gene_1213,gene_8784
+rxn00285_m0	3	gene_3139,gene_5864,gene_6874
+rxn00288_m0	1	gene_6751
+rxn00355_c0	1	gene_2300
+rxn00459_c0	1	gene_4954
+rxn00509_c0	1	gene_2630
+rxn00515_c0	1	gene_729
+rxn00543_c0	5	gene_1740,gene_1859,gene_27389,gene_4066,gene_5542
+rxn00543_m0	5	gene_1740,gene_1859,gene_27389,gene_4066,gene_5542
+rxn00545_c0	3	gene_2292,gene_3764,gene_6453
+rxn00558_c0	1	gene_12255
+rxn00559_c0	1	gene_1660
+rxn00575_e0	2	gene_1139,gene_5165
+rxn00605_c0	3	gene_11969,gene_13576,gene_3355
+rxn00609_c0	1	gene_7168
+rxn00641_c0	1	gene_723
+rxn00701_c0	1	gene_2300
+rxn00704_c0	2	gene_3217,gene_9492
+rxn00741_c0	0	
+rxn00747_c0	1	gene_5629
+rxn00781_c0	3	gene_12326,gene_12946,gene_5814
+rxn00785_c0	1	gene_11763
+rxn00786_c0	1	gene_450
+rxn00881_c0	1	gene_1909
+rxn00908_m0	3	gene_7254,gene_839,gene_8568
+rxn00973_c0	2	gene_15839,gene_895
+rxn00973_m0	2	gene_15839,gene_895
+rxn01100_c0	1	gene_9652
+rxn01101_c0	2	gene_2025,gene_6987
+rxn01106_c0	1	gene_3120
+rxn01115_c0	2	gene_12630,gene_19993
+rxn01116_c0	1	gene_2399
+rxn01241_m0	3	gene_7254,gene_839,gene_8568
+rxn01243_m0	1	gene_839
+rxn01332_c0	2	gene_1385,gene_6410
+rxn01333_c0	1	gene_2076
+rxn01334_c0	1	gene_450
+rxn01343_c0	3	gene_2292,gene_3764,gene_6453
+rxn01492_c0	0	
+rxn01618_c0	3	gene_12307,gene_2801,gene_4027
+rxn01731_m0	3	gene_3139,gene_5864,gene_6874
+rxn01870_c0	1	gene_450
+rxn01977_c0	2	gene_12255,gene_5979
+rxn02004_c0	3	gene_11969,gene_13576,gene_3355
+rxn02113_c0	0	
+rxn02185_c0	0	
+rxn02380_c0	1	gene_12255
+rxn05211_c0	0	
+rxn05217_m0	0	
+rxn05319_c0	0	
+rxn05467_c0	0	
+rxn05468_c0	0	
+rxn05469_c0	0	
+rxn05469_m0	0	
+rxn05488_c0	0	
+rxn05511_c0	0	
+rxn05561_c0	0	
+rxn05605_c0	0	
+rxn08032_c0	0	
+rxn08032_m0	0	
+rxn08063_m0	0	
+rxn08067_c0	1	gene_10693
+rxn08173_m0	1	gene_16097
+rxn08350_m0	0	
+rxn08428_c0	0	
+rxn08428_m0	0	
+rxn08617_c0	18	gene_1009,gene_13233,gene_15811,gene_1782,gene_2712,gene_273,gene_3377,gene_3995,gene_4112,gene_4672,gene_5038,gene_569,gene_5931,gene_6228,gene_7302,gene_733,gene_8160,gene_9396
+rxn08643_m0	0	
+rxn09121_c0	0	
+rxn09121_m0	0	
+rxn09243_c0	0	
+rxn09397_c0	3	gene_11468,gene_769,gene_8872
+rxn09399_c0	1	gene_6787
+rxn09400_c0	2	gene_1800,gene_8473
+rxn09417_m0	1	gene_6751
+rxn09507_g0	0	
+rxn09522_m0	1	gene_6751
+rxn09523_m0	4	gene_13790,gene_1718,gene_2706,gene_3754
+rxn09524_m0	4	gene_13790,gene_1718,gene_2706,gene_3754
+rxn09525_m0	0	
+rxn09681_c0	0	
+rxn09765_m0	0	
+rxn09771_m0	0	
+rxn09780_c0	1	gene_3501
+rxn11219_c0	0	
+rxn11319_c0	0	
+rxn13211_c0	1	gene_919
+rxn13223_c0	3	gene_12307,gene_2801,gene_4027
+rxn13247_m0	0	
+rxn13300_c0	3	gene_11468,gene_769,gene_8872
+rxn13377_c0	0	
+rxn15115_c0	1	gene_3217
+rxn18921_x0	2	gene_1213,gene_8784
+rxn30081_m0	1	gene_7878
+rxn30206_m0	1	gene_2642
+rxn30341_m0	0	
+rxn30381_c0	1	gene_290
+rxn30407_m0	0	
+rxn30674_c0	1	gene_1426
+rxn30674_m0	1	gene_1426
+rxn32754_c0	2	gene_5410,gene_9492
+rxn34273_c0	1	gene_11763

@@ -1,0 +1,174 @@
+{
+ "label": "Ncrassa",
+ "engine": "blast229",
+ "blast": {
+  "engine_version": "blastp: 2.2.29+",
+  "command_template": "/scratch/afreiburger/opt/blast-2.2.29/ncbi-blast-2.2.29+/bin/blastp -query {q} -db /scratch/afreiburger/biot_poplar/work/trackB_v2/blastdb/blast229/CG_169876_257_2.faa -out {o} -outfmt 6 -evalue 1e-10",
+  "n_query": 9757,
+  "n_db": 54602,
+  "n_hsp_lines": 242356,
+  "hits_sha256": "72fbbcd5ee79c470a9c80c6850f14fac022bbac796bb32282ae19eaa3300c71e"
+ },
+ "bbh": {
+  "n_hsp": 242356,
+  "n_targets_with_hit": 5545,
+  "n_cg_with_hit": 45636,
+  "n_cg_mapped": 4641,
+  "n_bbh_pairs": 4645,
+  "n_targets_mapped": 4520,
+  "n_near_tie_hsp_0.98_1.0": 314
+ },
+ "builds": {
+  "t393_platform": {
+   "template": "169876/393/1",
+   "rule": "platform",
+   "n_reactions": 197,
+   "n_gpr_reactions": 151,
+   "n_geneless_kept": 46,
+   "n_genes": 1426,
+   "ci_present": true,
+   "ci_genes": [
+    "NCU00418",
+    "NCU00484",
+    "NCU01360",
+    "NCU01765",
+    "NCU02373",
+    "NCU02472",
+    "NCU02534",
+    "NCU03093",
+    "NCU03156",
+    "NCU03953",
+    "NCU04074",
+    "NCU04781",
+    "NCU05009",
+    "NCU05221",
+    "NCU05299",
+    "NCU09002",
+    "NCU09460",
+    "NCU11348"
+   ],
+   "removed_gpr_reactions": [
+    "rxn00515_c0",
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 30.0,
+     "ci_flux": 8.0,
+     "fluxes": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 30.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 30.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 8.25,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Ncrassa/Ncrassa_t393_platform.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Ncrassa/Ncrassa_t393_platform.cobra.json",
+    "cobra_json_bytes": 160428
+   }
+  }
+ },
+ "generated": "2026-11-13T06:41:11+00:00"
+}

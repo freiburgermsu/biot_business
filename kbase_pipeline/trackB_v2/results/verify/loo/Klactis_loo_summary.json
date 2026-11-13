@@ -1,0 +1,40 @@
+{
+ "org": "Klactis",
+ "n_cg_removed": 1266,
+ "n_cg_left": 53336,
+ "bbh": {
+  "n_hsp": 157980,
+  "n_targets_with_hit": 4588,
+  "n_cg_with_hit": 39674,
+  "n_cg_mapped": 4650,
+  "n_bbh_pairs": 4671,
+  "n_targets_mapped": 4453,
+  "n_near_tie_hsp_0.98_1.0": 624
+ },
+ "builds": {
+  "t281_platform": {
+   "n_reactions": 210,
+   "n_genes": 350,
+   "ci_present": false,
+   "ci_genes": [],
+   "bio1": {
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": null
+  },
+  "t393_platform": {
+   "n_reactions": 210,
+   "n_genes": 350,
+   "ci_present": false,
+   "ci_genes": [],
+   "bio1": {
+    "aerobic": 22.0,
+    "anaerobic": 2.0,
+    "nocarbon": 0.0
+   },
+   "ci_flux": null
+  }
+ }
+}

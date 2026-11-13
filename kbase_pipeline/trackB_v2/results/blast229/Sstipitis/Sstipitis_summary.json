@@ -1,0 +1,164 @@
+{
+ "label": "Sstipitis",
+ "engine": "blast229",
+ "blast": {
+  "engine_version": "blastp: 2.2.29+",
+  "command_template": "/scratch/afreiburger/opt/blast-2.2.29/ncbi-blast-2.2.29+/bin/blastp -query {q} -db /scratch/afreiburger/biot_poplar/work/trackB_v2/blastdb/blast229/CG_169876_257_2.faa -out {o} -outfmt 6 -evalue 1e-10",
+  "n_query": 5816,
+  "n_db": 54602,
+  "n_hsp_lines": 209903,
+  "hits_sha256": "fffba2cdd1f8d82a2545ddf58e4b769bd1fd1131625d00b2c3aef7df4498329a"
+ },
+ "bbh": {
+  "n_hsp": 209903,
+  "n_targets_with_hit": 4573,
+  "n_cg_with_hit": 41764,
+  "n_cg_mapped": 4240,
+  "n_bbh_pairs": 4261,
+  "n_targets_mapped": 4154,
+  "n_near_tie_hsp_0.98_1.0": 254
+ },
+ "builds": {
+  "t393_platform": {
+   "template": "169876/393/1",
+   "rule": "platform",
+   "n_reactions": 206,
+   "n_gpr_reactions": 160,
+   "n_geneless_kept": 46,
+   "n_genes": 540,
+   "ci_present": true,
+   "ci_genes": [
+    "PICST_46630",
+    "PICST_58506",
+    "PICST_62206",
+    "PICST_63166",
+    "PICST_65836",
+    "PICST_68160",
+    "PICST_69376",
+    "PICST_74163",
+    "PICST_75518",
+    "PICST_76018",
+    "PICST_77954",
+    "PICST_79236",
+    "PICST_81272",
+    "PICST_84570",
+    "PICST_85822",
+    "PICST_88630",
+    "PICST_90638"
+   ],
+   "removed_gpr_reactions": [
+    "rxn00748_c0",
+    "rxn05745_m0",
+    "rxn02093_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn00083_m0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 30.0,
+     "ci_flux": 8.0,
+     "fluxes": {
+      "frxn13726_m0": 8.0,
+      "frxn35348_m0": 12.0,
+      "rxn35347_m0": 6.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 2.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": -6.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": -0.0,
+     "fluxes": {
+      "frxn13726_m0": -0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn35347_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 30.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 30.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 8.25,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Sstipitis/Sstipitis_t393_platform.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Sstipitis/Sstipitis_t393_platform.cobra.json",
+    "cobra_json_bytes": 119348
+   }
+  }
+ },
+ "generated": "2026-11-13T06:19:07+00:00"
+}

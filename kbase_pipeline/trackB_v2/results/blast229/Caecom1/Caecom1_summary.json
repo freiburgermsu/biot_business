@@ -1,0 +1,1426 @@
+{
+ "label": "Caecom1",
+ "engine": "blast229",
+ "blast": {
+  "engine_version": "blastp: 2.2.29+",
+  "command_template": "/scratch/afreiburger/opt/blast-2.2.29/ncbi-blast-2.2.29+/bin/blastp -query {q} -db /scratch/afreiburger/biot_poplar/work/trackB_v2/blastdb/blast229/CG_169876_257_2.faa -out {o} -outfmt 6 -evalue 1e-10",
+  "n_query": 15009,
+  "n_db": 54602,
+  "n_hsp_lines": 253217,
+  "hits_sha256": "5774b6b5ddf602e0ceb5490b846c6585200caeb7e17de8d12d28ea4f73862e92"
+ },
+ "bbh": {
+  "n_hsp": 253217,
+  "n_targets_with_hit": 5820,
+  "n_cg_with_hit": 30883,
+  "n_cg_mapped": 3176,
+  "n_bbh_pairs": 3264,
+  "n_targets_mapped": 2942,
+  "n_near_tie_hsp_0.98_1.0": 657
+ },
+ "builds": {
+  "t393_platform": {
+   "template": "169876/393/1",
+   "rule": "platform",
+   "n_reactions": 194,
+   "n_gpr_reactions": 148,
+   "n_geneless_kept": 46,
+   "n_genes": 1555,
+   "ci_present": false,
+   "ci_genes": [],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "frxn13726_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_platform.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_platform.cobra.json",
+    "cobra_json_bytes": 166652
+   }
+  },
+  "t393_janaka": {
+   "template": "169876/393/1",
+   "rule": "janaka",
+   "n_reactions": 194,
+   "n_gpr_reactions": 148,
+   "n_geneless_kept": 46,
+   "n_genes": 1555,
+   "ci_present": false,
+   "ci_genes": [],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "frxn13726_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "janaka_changes": {},
+   "janaka_identical_to_platform_same_template": true,
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_janaka.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_janaka.cobra.json",
+    "cobra_json_bytes": 166650
+   }
+  },
+  "t393_strict": {
+   "template": "169876/393/1",
+   "rule": "strict",
+   "n_reactions": 137,
+   "n_gpr_reactions": 91,
+   "n_geneless_kept": 46,
+   "n_genes": 170,
+   "ci_present": false,
+   "ci_genes": [],
+   "removed_gpr_reactions": [
+    "rxn00248_m0",
+    "rxn00506_m0",
+    "rxn00507_c0",
+    "rxn00247_c0",
+    "rxn00505_m0",
+    "rxn00248_c0",
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn01053_c0",
+    "rxn00547_c0",
+    "rxn09882_c0",
+    "rxn00250_c0",
+    "rxn00216_c0",
+    "rxn15114_c0",
+    "rxn00507_m0",
+    "rxn05745_m0",
+    "rxn00068_c0",
+    "rxn00078_c0",
+    "rxn00078_m0",
+    "rxn00146_m0",
+    "rxn00159_m0",
+    "rxn00175_c0",
+    "rxn00175_m0",
+    "rxn00289_m0",
+    "rxn00336_c0",
+    "rxn00371_c0",
+    "rxn00549_c0",
+    "rxn00604_c0",
+    "rxn00616_m0",
+    "rxn00634_c0",
+    "rxn01274_c0",
+    "rxn01274_m0",
+    "rxn01332_m0",
+    "rxn01476_c0",
+    "rxn01834_c0",
+    "rxn01851_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn03956_c0",
+    "rxn05232_c0",
+    "rxn05236_c0",
+    "rxn05289_c0",
+    "rxn08633_m0",
+    "rxn09713_m0",
+    "rxn09730_m0",
+    "rxn09739_m0",
+    "rxn09753_c0",
+    "rxn09882_m0",
+    "rxn12777_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13222_m0",
+    "rxn13224_m0",
+    "rxn13225_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn19316_m0",
+    "rxn20162_c0",
+    "rxn28352_m0",
+    "rxn28987_c0",
+    "rxn35242_c0",
+    "frxn35348_m0",
+    "rxn35347_m0",
+    "frxn13726_m0",
+    "rxn00083_m0",
+    "rxn00102_c0",
+    "rxn00102_m0",
+    "rxn00003_m0",
+    "rxn19316_x0",
+    "rxn09779_c0",
+    "rxn09778_c0",
+    "rxn09777_c0",
+    "rxn09733_c0",
+    "rxn09273_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 0.0,
+     "anaerobic": 0.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_strict.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t393_strict.cobra.json",
+    "cobra_json_bytes": 69656
+   }
+  },
+  "t281_platform": {
+   "template": "169876/281/1",
+   "rule": "platform",
+   "n_reactions": 195,
+   "n_gpr_reactions": 149,
+   "n_geneless_kept": 46,
+   "n_genes": 1557,
+   "ci_present": true,
+   "ci_genes": [
+    "gene_1346",
+    "gene_2011"
+   ],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_platform.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_platform.cobra.json",
+    "cobra_json_bytes": 167021
+   }
+  },
+  "t281_janaka": {
+   "template": "169876/281/1",
+   "rule": "janaka",
+   "n_reactions": 195,
+   "n_gpr_reactions": 149,
+   "n_geneless_kept": 46,
+   "n_genes": 1557,
+   "ci_present": true,
+   "ci_genes": [
+    "gene_1346",
+    "gene_2011"
+   ],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "janaka_changes": {},
+   "janaka_identical_to_platform_same_template": true,
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_janaka.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_janaka.cobra.json",
+    "cobra_json_bytes": 167019
+   }
+  },
+  "t281_strict": {
+   "template": "169876/281/1",
+   "rule": "strict",
+   "n_reactions": 137,
+   "n_gpr_reactions": 91,
+   "n_geneless_kept": 46,
+   "n_genes": 170,
+   "ci_present": false,
+   "ci_genes": [],
+   "removed_gpr_reactions": [
+    "rxn00248_m0",
+    "rxn00506_m0",
+    "rxn00507_c0",
+    "rxn00247_c0",
+    "rxn00505_m0",
+    "rxn00248_c0",
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn01053_c0",
+    "rxn00547_c0",
+    "rxn09882_c0",
+    "rxn00250_c0",
+    "rxn00216_c0",
+    "rxn15114_c0",
+    "rxn00507_m0",
+    "rxn05745_m0",
+    "rxn00068_c0",
+    "rxn00078_c0",
+    "rxn00078_m0",
+    "rxn00146_m0",
+    "rxn00159_m0",
+    "rxn00175_c0",
+    "rxn00175_m0",
+    "rxn00289_m0",
+    "rxn00336_c0",
+    "rxn00371_c0",
+    "rxn00549_c0",
+    "rxn00604_c0",
+    "rxn00616_m0",
+    "rxn00634_c0",
+    "rxn01274_c0",
+    "rxn01274_m0",
+    "rxn01332_m0",
+    "rxn01476_c0",
+    "rxn01834_c0",
+    "rxn01851_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn03956_c0",
+    "rxn05232_c0",
+    "rxn05236_c0",
+    "rxn05289_c0",
+    "rxn08633_m0",
+    "rxn09713_m0",
+    "rxn09730_m0",
+    "rxn09739_m0",
+    "rxn09753_c0",
+    "rxn09882_m0",
+    "rxn12777_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13222_m0",
+    "rxn13224_m0",
+    "rxn13225_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn19316_m0",
+    "rxn20162_c0",
+    "rxn28352_m0",
+    "rxn28987_c0",
+    "rxn35242_c0",
+    "frxn35348_m0",
+    "rxn35347_m0",
+    "frxn13726_m0",
+    "rxn00083_m0",
+    "rxn00102_c0",
+    "rxn00102_m0",
+    "rxn00003_m0",
+    "rxn19316_x0",
+    "rxn09779_c0",
+    "rxn09778_c0",
+    "rxn09777_c0",
+    "rxn09733_c0",
+    "rxn09273_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 0.0,
+     "anaerobic": 0.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_strict.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t281_strict.cobra.json",
+    "cobra_json_bytes": 69656
+   }
+  },
+  "t258_platform": {
+   "template": "169876/258/2",
+   "rule": "platform",
+   "n_reactions": 195,
+   "n_gpr_reactions": 149,
+   "n_geneless_kept": 46,
+   "n_genes": 1583,
+   "ci_present": true,
+   "ci_genes": [
+    "gene_10543",
+    "gene_1151",
+    "gene_12549",
+    "gene_12904",
+    "gene_1346",
+    "gene_15205",
+    "gene_17741",
+    "gene_18293",
+    "gene_2011",
+    "gene_2035",
+    "gene_20399",
+    "gene_2561",
+    "gene_2632",
+    "gene_3498",
+    "gene_3642",
+    "gene_3644",
+    "gene_3779",
+    "gene_3851",
+    "gene_4700",
+    "gene_572",
+    "gene_6742",
+    "gene_6744",
+    "gene_7306",
+    "gene_756",
+    "gene_7696",
+    "gene_7912",
+    "gene_8321",
+    "gene_8986"
+   ],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_platform.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_platform.cobra.json",
+    "cobra_json_bytes": 168282
+   }
+  },
+  "t258_janaka": {
+   "template": "169876/258/2",
+   "rule": "janaka",
+   "n_reactions": 195,
+   "n_gpr_reactions": 149,
+   "n_geneless_kept": 46,
+   "n_genes": 1557,
+   "ci_present": true,
+   "ci_genes": [
+    "gene_1346",
+    "gene_2011"
+   ],
+   "removed_gpr_reactions": [
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn15114_c0",
+    "rxn05745_m0",
+    "rxn01274_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn09713_m0",
+    "rxn09739_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn28987_c0",
+    "rxn35347_m0",
+    "rxn09778_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 2.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": -1.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": 0.0,
+     "fluxes": {
+      "frxn13726_m0": 0.0,
+      "frxn35348_m0": 0.0,
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 2.0,
+     "anaerobic": 2.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 2.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "janaka_changes": {
+    "frxn13726_m0": {
+     "retained": true,
+     "genes_in_genuine": [
+      "gene_1346",
+      "gene_2011"
+     ],
+     "genes_artifact_only": [
+      "gene_10543",
+      "gene_1151",
+      "gene_12549",
+      "gene_12904",
+      "gene_15205",
+      "gene_17741",
+      "gene_18293",
+      "gene_2035",
+      "gene_20399",
+      "gene_2561",
+      "gene_2632",
+      "gene_3498",
+      "gene_3642",
+      "gene_3644",
+      "gene_3779",
+      "gene_3851",
+      "gene_4700",
+      "gene_572",
+      "gene_6742",
+      "gene_6744",
+      "gene_7306",
+      "gene_756",
+      "gene_7696",
+      "gene_7912",
+      "gene_8321",
+      "gene_8986"
+     ]
+    }
+   },
+   "janaka_identical_to_platform_same_template": false,
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_janaka.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_janaka.cobra.json",
+    "cobra_json_bytes": 167019
+   }
+  },
+  "t258_strict": {
+   "template": "169876/258/2",
+   "rule": "strict",
+   "n_reactions": 137,
+   "n_gpr_reactions": 91,
+   "n_geneless_kept": 46,
+   "n_genes": 170,
+   "ci_present": false,
+   "ci_genes": [],
+   "removed_gpr_reactions": [
+    "rxn00248_m0",
+    "rxn00506_m0",
+    "rxn00507_c0",
+    "rxn00247_c0",
+    "rxn00505_m0",
+    "rxn00248_c0",
+    "rxn01216_c0",
+    "rxn00748_c0",
+    "rxn01053_c0",
+    "rxn00547_c0",
+    "rxn09882_c0",
+    "rxn00250_c0",
+    "rxn00216_c0",
+    "rxn15114_c0",
+    "rxn00507_m0",
+    "rxn05745_m0",
+    "rxn00068_c0",
+    "rxn00078_c0",
+    "rxn00078_m0",
+    "rxn00146_m0",
+    "rxn00159_m0",
+    "rxn00175_c0",
+    "rxn00175_m0",
+    "rxn00289_m0",
+    "rxn00336_c0",
+    "rxn00371_c0",
+    "rxn00549_c0",
+    "rxn00604_c0",
+    "rxn00616_m0",
+    "rxn00634_c0",
+    "rxn01274_c0",
+    "rxn01274_m0",
+    "rxn01332_m0",
+    "rxn01476_c0",
+    "rxn01834_c0",
+    "rxn01851_m0",
+    "rxn01987_c0",
+    "rxn02093_c0",
+    "rxn03956_c0",
+    "rxn05232_c0",
+    "rxn05236_c0",
+    "rxn05289_c0",
+    "rxn08633_m0",
+    "rxn09713_m0",
+    "rxn09730_m0",
+    "rxn09739_m0",
+    "rxn09753_c0",
+    "rxn09882_m0",
+    "rxn12777_m0",
+    "rxn13215_c0",
+    "rxn13216_c0",
+    "rxn13217_c0",
+    "rxn13218_c0",
+    "rxn13222_m0",
+    "rxn13224_m0",
+    "rxn13225_c0",
+    "rxn13367_c0",
+    "rxn13368_c0",
+    "rxn13369_c0",
+    "rxn13370_c0",
+    "rxn13371_c0",
+    "rxn19316_m0",
+    "rxn20162_c0",
+    "rxn28352_m0",
+    "rxn28987_c0",
+    "rxn35242_c0",
+    "frxn35348_m0",
+    "rxn35347_m0",
+    "frxn13726_m0",
+    "rxn00083_m0",
+    "rxn00102_c0",
+    "rxn00102_m0",
+    "rxn00003_m0",
+    "rxn19316_x0",
+    "rxn09779_c0",
+    "rxn09778_c0",
+    "rxn09777_c0",
+    "rxn09733_c0",
+    "rxn09273_c0",
+    "rxn02112_c0",
+    "rxn01685_c0"
+   ],
+   "fba": {
+    "solver": "glpk",
+    "cobra": "0.29.1",
+    "glucose_transporter": true,
+    "aerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "anaerobic": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "nocarbon": {
+     "status": "optimal",
+     "bio1": 0.0,
+     "ci_flux": null,
+     "fluxes": {
+      "rxn09523_m0": 0.0,
+      "rxn09524_m0": 0.0,
+      "EX_cpd00027_e0": 0.0,
+      "EX_cpd00007_e0": 0.0
+     }
+    },
+    "media_refs": {
+     "aerobic": "169876/91/1",
+     "anaerobic": "169876/100/5"
+    },
+    "gurobi_bio1": {
+     "aerobic": 0.0,
+     "anaerobic": 0.0,
+     "nocarbon": 0.0
+    }
+   },
+   "atp_harness": [
+    {
+     "condition": "glucose_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "glucose_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "no_carbon_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "optimal",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_aerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    },
+    {
+     "condition": "acetate_anaerobic",
+     "ATP_per_carbon": 0.0,
+     "status": "substrate_not_catabolized",
+     "flag": "ok",
+     "C_in_minus_out": 0.0
+    }
+   ],
+   "files": {
+    "fbamodel_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_strict.fbamodel.json",
+    "cobra_json": "/scratch/afreiburger/biot_poplar/work/trackB_v2/models/blast229/Caecom1/Caecom1_t258_strict.cobra.json",
+    "cobra_json_bytes": 69656
+   }
+  }
+ },
+ "generated": "2026-11-13T08:03:40+00:00"
+}

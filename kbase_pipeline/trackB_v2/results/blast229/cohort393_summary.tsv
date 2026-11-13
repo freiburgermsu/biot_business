@@ -1,0 +1,21 @@
+organism	rebuild_ref	n_rxn_rebuild	n_rxn_emul	diff	CI_rebuild	CI_emul	n_CI_genes_emul	aer_rebuild	aer_emul	ana_emul	noC_emul	CIflux_emul
+Aoryzae	169876/444/1	199	199	0	True	True	11	30.0	30.0	2.0	0.0	8.0
+Aterreus	169876/441/1	199	199	0	True	True	15	30.0	30.0	2.0	0.0	8.0
+Cglabrata	169876/410/1	212	212	0	False	False	0	22.0	22.0	2.0	0.0	None
+Chigginsianum	169876/459/1	197	197	0	True	True	16	30.0	30.0	2.0	0.0	8.0
+Csublineola	169876/453/1	not_run
+Ctropicalis	169876/435/1	207	207	0	True	True	14	30.0	30.0	2.0	0.0	8.0
+Egossypii	169876/401/1	200	200	0	False	False	0	22.0	22.0	2.0	0.0	None
+Klactis	169876/407/1	208	208	0	False	False	0	22.0	22.0	2.0	0.0	None
+Kphaffii	169876/429/1	201	201	0	True	True	8	30.0	30.0	2.0	0.0	8.0
+Mcircinelloides233	169876/438/1	201	201	0	True	True	11	30.0	30.0	2.0	0.0	8.0
+Mcircinelloides77	169876/456/1	201	201	0	True	True	11	30.0	30.0	2.0	0.0	8.0
+Ncrassa	169876/448/1	197	197	0	True	True	18	30.0	30.0	2.0	0.0	8.0
+Prubens	169876/447/1	199	199	0	True	True	19	30.0	30.0	2.0	0.0	8.0
+Rirregularis	169876/419/1	193	193	0	True	True	6	30.0	30.0	2.0	0.0	8.0
+Rtoruloides	169876/426/1	199	199	0	True	True	11	30.0	30.0	2.0	0.0	8.0
+Scerevisiae	169876/413/1	216	216	0	False	False	0	22.0	22.0	2.0	0.0	None
+Spombe	169876/402/1	202	202	0	False	False	0	22.0	22.0	2.0	0.0	None
+Sstipitis	169876/432/1	206	206	0	True	True	17	30.0	30.0	2.0	0.0	8.0
+Umaydis	169876/423/1	202	202	0	True	True	11	30.0	30.0	2.0	0.0	8.0
+Ylipolytica	169876/416/1	203	203	0	True	True	13	30.0	30.0	2.0	0.0	8.0

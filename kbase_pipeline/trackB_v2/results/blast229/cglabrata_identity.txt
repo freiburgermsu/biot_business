@@ -1,0 +1,1 @@
+kbase prot features 5213 faa 5213 id overlap 5213 identical 5213 genome Candida glabrata CBS 138
