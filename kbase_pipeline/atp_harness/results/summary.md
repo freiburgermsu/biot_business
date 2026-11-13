@@ -35,7 +35,7 @@ Reactions: 2835. KBase `direction` field counts: {'=': 2036, '<=>': 108}.
 | C directions restored | 1000 | 1000 | 1000 | 0 | 0 |
 | C curated (audits), pre-graft | 4 | 3.5 | 0 | 0 | 0 |
 
-ETC variants after the CFCMM graft (D) and after the greedy fix (E):
+ETC variants after the CFCMM graft (D), after the un-fitted mechanistic stage E (default: global m0 H+ bookkeeping + audits + PPi-energy audit, no benchmark target) and, only with --greedy, after the FITTED greedy stage E' (targets = CFCMM values):
 
 | stage | variant | glc aer (target) | glc anaer | no C aer | acetate aer* | acetate anaer* |
 |---|---|---|---|---|---|---|
@@ -43,14 +43,14 @@ ETC variants after the CFCMM graft (D) and after the greedy fix (E):
 | D graft+audits | noCI | 26 (22) | 2.06897 | 0 | n/a | n/a |
 | D graft+audits | AOX_CIIIko | 16 (12) | 2.41667 | 0 | n/a | n/a |
 | D graft+audits | noCI_AOX_CIIIko | 11 (4) | 2.06897 | 0 | n/a | n/a |
-| E final | CI | 30.5 (30) | 2 | 0 | 8.5 | 0 |
-| E final | noCI | 22.5 (22) | 2 | 0 | 7 | 0 |
-| E final | AOX_CIIIko | 12.5 (12) | 2 | 0 | 2.5 | 0 |
-| E final | noCI_AOX_CIIIko | 4.5 (4) | 2 | 0 | 1 | 0 |
+| E' greedy FITTED (--greedy) | CI | 30.5 (30) | 2 | 0 | 9.25 | 0 |
+| E' greedy FITTED (--greedy) | noCI | 22.5 (22) | 2 | 0 | 7.75 | 0 |
+| E' greedy FITTED (--greedy) | AOX_CIIIko | 12.5 (12) | 2 | 0 | 3.25 | 0 |
+| E' greedy FITTED (--greedy) | noCI_AOX_CIIIko | 4.5 (4) | 2 | 0 | 1.75 | 0 |
 
 *acetate after adding, TEST-ONLY, the CFCMM acetate module (every CFCMM reaction on cpd00029 absent from the model: ACtr_c0 uptake, c0<->m0 transport, ACS) PLUS the CFCMM inorganic pyrophosphatase rxn00001 (absent from the draft); the draft itself has no acetate uptake route (0 = substrate not catabolized). See E_*_acetate_with_testonly_transport.tsv.
 
-H-fixed model (`Phch4_2_curated_grafted_Hfix.json`): matrix H-unbalanced route reactions rebalanced ['rxn00616_m0', 'rxn00097_m0', 'rxn12212_m0'] and acetate-route greedy constraints [('rxn00506_m0', 'forbid_reverse')] (see E_*_Hfix_changes.tsv):
+H-fixed model (`Phch4_2_curated_grafted_Hfix.json`): matrix H-unbalanced route reactions rebalanced ['rxn00616_m0', 'rxn00097_m0'] and acetate-route greedy constraints [('rxn00379_c0', 'forbid_reverse'), ('rxn00506_m0', 'forbid_reverse')] (see E_*_Hfix_changes.tsv):
 
 | variant | glc aer (target) | glc anaer | no C aer | acetate aer* (CFCMM) | acetate anaer* |
 |---|---|---|---|---|---|
@@ -73,4 +73,4 @@ Reactions: 2471. KBase `direction` field counts: {'=': 1679, '<=>': 101}.
 | C directions restored | 1000 | 1000 | 1000 | 0 | 0 |
 | C curated (audits), pre-graft | 0 | 0 | 0 | 0 | 0 |
 
-Direction rules applied: {'none(left reversible)': 1180, 'metacyc_token:L2R': 200, 'hydrolysis_rule:general_hydrolase': 110, 'hydrolysis_rule': 64, 'fungi_template_12998/5/7:>': 59, 'cfcmm_251530/2/2': 48, 'pump_rule:adenylation(ATP->AMP+PPi)': 47, 'etc_redox_rule': 28, 'fungi_template_12998/5/7:<': 16, 'pump_rule:NTP-hydrolysis-coupled_transport': 9, 'cfcmm_251530/2/2(stored reversed)': 6, 'metacyc_token:R2L': 6, 'pump_rule:mito_F1Fo_synthesis_direction': 4, 'cfcmm:stoichiometry_differs': 1}
+Direction rules applied: {'none(left reversible)': 1180, 'metacyc_token:L2R': 200, 'hydrolysis_rule:general_hydrolase': 110, 'hydrolysis_rule': 64, 'fungi_template_12998/5/7:>': 59, 'cfcmm_251530/2/2': 48, 'pump_rule:adenylation(ATP->AMP+PPi)': 47, 'etc_redox_rule': 28, 'fungi_template_12998/5/7:<': 16, 'pump_rule:NTP-hydrolysis-coupled_transport': 9, 'metacyc_token:R2L': 6, 'cfcmm_251530/2/2(stored reversed)': 6, 'pump_rule:mito_F1Fo_synthesis_direction': 4, 'cfcmm:stoichiometry_differs': 1}

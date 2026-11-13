@@ -2,12 +2,12 @@ carbon	aerobic	kos	ATP_per_carbon	status	C_balance	pFBA_H2	pFBA_formate	pFBA_ace
 cpd00027	False		4.0	optimal	0.0	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988	full_module
 cpd00027	False	rxn05938_m0	3.0	optimal	0.0	0.0	0.9997	0.9997	0.0	0.0	0.0	0.9997	-1.0003	PFOR_off(PFL_only)
 cpd00027	False	rxn00157_m0;rxn00157_c0	4.0	optimal	0.0	3.9992	0.0	1.9996	0.0	0.0	0.0	0.0	1.9992	PFL_off(PFOR_only)
-cpd00027	False	rxn16350_m0	3.0	optimal	-0.0	0.9997	0.0	0.9997	0.0	0.0	0.0	0.9997	-0.0006	bifurcating_Hyd_off
+cpd00027	False	rxn16350_m0	3.0	optimal	0.0	0.9997	0.0	0.9997	0.0	0.0	0.0	0.9997	-0.0006	bifurcating_Hyd_off
 cpd00027	False	rxn16350_m0;rxn05759_m0	3.0	optimal	0.0	0.0	0.9997	0.9997	0.0	0.0	0.0	0.9997	-1.0003	all_hydrogenases_off
 cpd00027	False	rxn00284_m0	4.0	optimal	0.0	3.9992	0.0	1.9996	0.0	0.0	0.0	0.0	1.9992	FRD_placeholder_off
 cpd00027	False	rxn25164_m0	2.0	optimal	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-1.9998	ASCT_off
-cpd00027	False	rxn00285_m0	2.0	optimal	-0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-1.9998	SCS_off
-cpd00027	False	rxn00247_c0;rxn00305_c0	0.0	optimal	0.0	0.0	1.0	0.0	0.0	0.0	0.0	0.0	-1.0	PEPCK_off(both)
+cpd00027	False	rxn00285_m0	2.0	optimal	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-1.9998	SCS_off
+cpd00027	False	rxn00247_c0;rxn00305_c0	0.0	optimal	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	PEPCK_off(both)
 cpd00027	False	rxn00500_c0	4.0	optimal	0.0	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988	D-LDH_off
 cpd00027	False	rxn00171_c0;rxn00543_c0	4.0	optimal	0.0	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988	ADHE_off
 cpd00027	True		4.0	optimal	0.0	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988	full_module_O2_offered

@@ -1,0 +1,5 @@
+biomass	reaction	direction	kind	ec	step	specific_domain_genes	gene_supported	name	equation	completion_accepted
+bio1_nosterol	rxn01257_c0	>	new	2.6.1.85	aminodeoxychorismate synthase (PabB/ABZ1)		False	chorismate:L-glutamine aminotransferase	L-Glutamine + Chorismate <=> L-Glutamate + ADC	False
+bio1_nosterol	rxn03167_c0	>	new	3.1.3.1	no pathway-specific domain model for this EC		False	2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydropteridine 	3 H2O + 7,8-Dihydroneopterin 3'-triphosphate --> 3 Phosphate + 3 H+ + Dihydroneopterin	False
+bio1_ergosterol	rxn01257_c0	>	new	2.6.1.85	aminodeoxychorismate synthase (PabB/ABZ1)		False	chorismate:L-glutamine aminotransferase	L-Glutamine + Chorismate <=> L-Glutamate + ADC	False
+bio1_ergosterol	rxn03167_c0	>	new	3.1.3.1	no pathway-specific domain model for this EC		False	2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydropteridine 	3 H2O + 7,8-Dihydroneopterin 3'-triphosphate --> 3 Phosphate + 3 H+ + Dihydroneopterin	False

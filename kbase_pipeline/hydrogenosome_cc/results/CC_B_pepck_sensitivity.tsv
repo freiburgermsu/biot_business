@@ -1,0 +1,8 @@
+case	bounds	ATP_per_glucose_anaerobic	status	pFBA_H2	pFBA_formate	pFBA_acetate	pFBA_ethanol	pFBA_D-lactate	pFBA_L-lactate	pFBA_succinate	pFBA_CO2
+as_curated(GTP-PEPCK reversible, ATP-PEPCK blocked)	{}	4.0	optimal	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988
+GTP-PEPCK carboxylating only	"{""rxn00305_c0"": [-1000, 0]}"	4.0	optimal	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988
+GTP-PEPCK gluconeogenic only (CFCMM-style)	"{""rxn00305_c0"": [0, 1000]}"	0.0	optimal	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+both PEPCK off	"{""rxn00305_c0"": [0, 0], ""rxn00247_c0"": [0, 0]}"	0.0	optimal	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+ATP-PEPCK re-opened (round-1 state)	"{""rxn00247_c0"": [-1000, 1000]}"	4.0	optimal	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988
+NDK rxn00237_c0 off	"{""rxn00237_c0"": [0, 0]}"	4.0	optimal	3.9984	0.0004	1.9996	0.0	0.0	0.0	0.0004	1.9988
+bifurcating hydrogenase off	"{""rxn16350_m0"": [0, 0]}"	3.0	optimal	0.9997	0.0	0.9997	0.0	0.0	0.0	0.9997	-0.0006

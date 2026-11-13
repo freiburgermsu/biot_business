@@ -1,0 +1,19 @@
+biomass	test	value	expected	n_tests	detail
+bio1_nosterol	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0	92	
+bio1_nosterol	electron creation: no carbon + 10 free ATP, max reduced-product export	0.0	0	6	"{""D-lactate"": 0.0, ""H2"": 0.0, ""acetate"": 0.0, ""ethanol"": 0.0, ""formate"": 0.0, ""succinate"": 0.0}"
+bio1_nosterol	growth on inorganic ions only (no CO2, no organics)	0.0	0	1	
+bio1_nosterol	anaerobic glucose ATP yield (CFCMM ATP test)	4.0	2-4 (>4 = artifact; 4 = 4 H2 + 2 acetate ceiling)	1	C_in-C_out=0.0; EX_cpd00001_e0:-1.9992;EX_cpd00011_e0:1.9988;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:1.9996;EX_cpd00036_e0:0.0004;EX_cpd00047_e0:0.0004;EX_cpd00067_e0:2.0004;EX_cpd11640_e0:3.9984
+bio1_nosterol	anaerobic glucose ATP yield without the (inferred) bifurcating hydrogenase	3.0	3	1	EX_cpd00011_e0:-0.0006;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9997;EX_cpd00036_e0:0.9997;EX_cpd00067_e0:2.0;EX_cpd00130_e0:0.0006;EX_cpd11640_e0:0.9997
+bio1_nosterol	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6) unless chemically justified	514	top5: EX_cpd00027_e0 4.0/6C; EX_cpd00105_e0 3.333333/5C; EX_cpd00157_e0 2.0/3C; EX_cpd00259_e0 3.333333/5C; EX_cpd00276_e0 4.0/6C; n_flagged=0; n_catabolised=13
+bio1_nosterol	carbon balance at max ATP (glucose; C_in - C_out)	0.0	0	1	
+bio1_nosterol	carbon balance at max growth, pFBA (C_in - C_out - mu x biomass C)	-0.0001	~0 (formula-less species not counted)	1	"{""growth_h-1"": 0.000143, ""C_uptake"": 0.0405, ""C_secreted"": 0.0359, ""C_to_biomass"": 0.0046, ""biomass_formula_less_species"": 4, ""formula_less_boundary_flux"": ""SK_cpd11416_c0;rxn13782_c0;rxn13783_c0;rxn13784_c0""}"
+bio1_nosterol	carbon created by C-unbalanced reactions at max growth (pFBA, gapfill medium)	0.00201	~0	7	r646_c0:-0.01589; r647_c0:-0.00805; r650_c0:-0.00947; r652_c0:0.0382; r__DASH__1021_c0:0.01112; r__DASH__1022_c0:-0.01112; rxn06023_c0:-0.00278
+bio1_ergosterol	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0	92	
+bio1_ergosterol	electron creation: no carbon + 10 free ATP, max reduced-product export	0.0	0	6	"{""D-lactate"": 0.0, ""H2"": 0.0, ""acetate"": 0.0, ""ethanol"": 0.0, ""formate"": 0.0, ""succinate"": 0.0}"
+bio1_ergosterol	growth on inorganic ions only (no CO2, no organics)	0.0	0	1	
+bio1_ergosterol	anaerobic glucose ATP yield (CFCMM ATP test)	4.0	2-4 (>4 = artifact; 4 = 4 H2 + 2 acetate ceiling)	1	C_in-C_out=0.0; EX_cpd00001_e0:-1.9992;EX_cpd00011_e0:1.9988;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:1.9996;EX_cpd00036_e0:0.0004;EX_cpd00047_e0:0.0004;EX_cpd00067_e0:2.0004;EX_cpd11640_e0:3.9984
+bio1_ergosterol	anaerobic glucose ATP yield without the (inferred) bifurcating hydrogenase	3.0	3	1	EX_cpd00011_e0:-0.0006;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9997;EX_cpd00036_e0:0.9997;EX_cpd00067_e0:2.0;EX_cpd00130_e0:0.0006;EX_cpd11640_e0:0.9997
+bio1_ergosterol	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6) unless chemically justified	514	top5: EX_cpd00027_e0 4.0/6C; EX_cpd00105_e0 3.333333/5C; EX_cpd00157_e0 2.0/3C; EX_cpd00259_e0 3.333333/5C; EX_cpd00276_e0 4.0/6C; n_flagged=0; n_catabolised=13
+bio1_ergosterol	carbon balance at max ATP (glucose; C_in - C_out)	0.0	0	1	
+bio1_ergosterol	carbon balance at max growth, pFBA (C_in - C_out - mu x biomass C)	-0.0001	~0 (formula-less species not counted)	1	"{""growth_h-1"": 0.000143, ""C_uptake"": 0.0408, ""C_secreted"": 0.0359, ""C_to_biomass"": 0.0049, ""biomass_formula_less_species"": 4, ""formula_less_boundary_flux"": ""SK_cpd11416_c0;rxn13782_c0;rxn13783_c0;rxn13784_c0""}"
+bio1_ergosterol	carbon created by C-unbalanced reactions at max growth (pFBA, gapfill medium)	0.00201	~0	7	r646_c0:-0.01589; r647_c0:-0.00805; r650_c0:-0.00947; r652_c0:0.0382; r__DASH__1021_c0:0.01112; r__DASH__1022_c0:-0.01112; rxn06023_c0:-0.00278

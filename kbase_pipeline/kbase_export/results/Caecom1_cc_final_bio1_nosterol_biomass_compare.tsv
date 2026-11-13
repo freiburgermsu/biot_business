@@ -1,0 +1,10 @@
+biomass	bounds	curated_max	roundtrip_max	identical
+bio1	curated model's stored EX_/SK_/DM_ bounds	0.0	0.0	True
+bio1_ergosterol	curated model's stored EX_/SK_/DM_ bounds	40.161631599102094	40.1616315991021	True
+bio1_nosterol	curated model's stored EX_/SK_/DM_ bounds	40.161631599102094	40.16163159910209	True
+bio1	../media/out/MaltExtract_anaerobic.json	0.0	0.0	True
+bio1_ergosterol	../media/out/MaltExtract_anaerobic.json	0.0	0.0	True
+bio1_nosterol	../media/out/MaltExtract_anaerobic.json	0.00014265486978723343	0.00014265486978723343	True
+bio1	../media/out/MaltExtract_anaerobic_gapfill.json	0.0	0.0	True
+bio1_ergosterol	../media/out/MaltExtract_anaerobic_gapfill.json	0.0	0.0	True
+bio1_nosterol	../media/out/MaltExtract_anaerobic_gapfill.json	0.05160136763741419	0.05160136763741388	True

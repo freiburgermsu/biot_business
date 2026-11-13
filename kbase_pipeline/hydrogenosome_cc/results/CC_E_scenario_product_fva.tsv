@@ -1,0 +1,257 @@
+scenario	biomass	fraction_of_max_growth	product	pFBA_at_max	FVA_min	FVA_max
+blank (no extracellular layer)	bio1_nosterol	1.0	H2	0.00017	0.0	4.177
+blank (no extracellular layer)	bio1_nosterol	1.0	formate	8e-05	0.0	1.40045
+blank (no extracellular layer)	bio1_nosterol	1.0	acetate	0.00017	0.0	2.08864
+blank (no extracellular layer)	bio1_nosterol	1.0	ethanol	0.0	0.0	0.70609
+blank (no extracellular layer)	bio1_nosterol	1.0	D-lactate	0.0	0.0	0.70609
+blank (no extracellular layer)	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+blank (no extracellular layer)	bio1_nosterol	1.0	succinate	0.0	0.0	1.39233
+blank (no extracellular layer)	bio1_nosterol	1.0	CO2	-0.00894	-2.08865	100.0
+blank (no extracellular layer)	bio1_nosterol	0.9	H2	0.00017	0.0	4.17725
+blank (no extracellular layer)	bio1_nosterol	0.9	formate	8e-05	0.0	1.40052
+blank (no extracellular layer)	bio1_nosterol	0.9	acetate	0.00017	0.0	2.08875
+blank (no extracellular layer)	bio1_nosterol	0.9	ethanol	0.0	0.0	0.70613
+blank (no extracellular layer)	bio1_nosterol	0.9	D-lactate	0.0	0.0	0.70613
+blank (no extracellular layer)	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+blank (no extracellular layer)	bio1_nosterol	0.9	succinate	0.0	0.0	1.39242
+blank (no extracellular layer)	bio1_nosterol	0.9	CO2	-0.00894	-2.08876	100.0
+blank + extracellular dextrin layer	bio1_nosterol	1.0	H2	0.00017	0.0	39.22141
+blank + extracellular dextrin layer	bio1_nosterol	1.0	formate	8e-05	0.0	13.08192
+blank + extracellular dextrin layer	bio1_nosterol	1.0	acetate	0.00017	0.0	19.61085
+blank + extracellular dextrin layer	bio1_nosterol	1.0	ethanol	0.0	0.0	6.54683
+blank + extracellular dextrin layer	bio1_nosterol	1.0	D-lactate	0.0	0.0	6.54683
+blank + extracellular dextrin layer	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+blank + extracellular dextrin layer	bio1_nosterol	1.0	succinate	0.0	0.0	13.0738
+blank + extracellular dextrin layer	bio1_nosterol	1.0	CO2	-0.00894	-19.61086	100.0
+blank + extracellular dextrin layer	bio1_nosterol	0.9	H2	0.00017	0.0	39.22166
+blank + extracellular dextrin layer	bio1_nosterol	0.9	formate	8e-05	0.0	13.08199
+blank + extracellular dextrin layer	bio1_nosterol	0.9	acetate	0.00017	0.0	19.61096
+blank + extracellular dextrin layer	bio1_nosterol	0.9	ethanol	0.0	0.0	6.54687
+blank + extracellular dextrin layer	bio1_nosterol	0.9	D-lactate	0.0	0.0	6.54687
+blank + extracellular dextrin layer	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+blank + extracellular dextrin layer	bio1_nosterol	0.9	succinate	0.0	0.0	13.07389
+blank + extracellular dextrin layer	bio1_nosterol	0.9	CO2	-0.00894	-19.61097	100.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	H2	0.00017	0.0	79.22141
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	formate	8e-05	0.0	26.41526
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	acetate	0.00017	0.0	39.61085
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	ethanol	0.0	0.0	13.2135
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	D-lactate	0.0	0.0	13.2135
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	succinate	0.0	0.0	26.40714
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	1.0	CO2	-0.00894	-39.61086	100.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	H2	0.00017	0.0	79.22166
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	formate	8e-05	0.0	26.41532
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	acetate	0.00017	0.0	39.61096
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	ethanol	0.0	0.0	13.21353
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	D-lactate	0.0	0.0	13.21353
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	succinate	0.0	0.0	26.40722
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol	0.9	CO2	-0.00894	-39.61097	100.0
++cellulose, dextrin layer off	bio1_nosterol	1.0	H2	0.00017	0.0	44.177
++cellulose, dextrin layer off	bio1_nosterol	1.0	formate	8e-05	0.0	14.73379
++cellulose, dextrin layer off	bio1_nosterol	1.0	acetate	0.00017	0.0	22.08864
++cellulose, dextrin layer off	bio1_nosterol	1.0	ethanol	0.0	0.0	7.37276
++cellulose, dextrin layer off	bio1_nosterol	1.0	D-lactate	0.0	0.0	7.37276
++cellulose, dextrin layer off	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
++cellulose, dextrin layer off	bio1_nosterol	1.0	succinate	0.0	0.0	14.72567
++cellulose, dextrin layer off	bio1_nosterol	1.0	CO2	-0.00894	-22.08865	100.0
++cellulose, dextrin layer off	bio1_nosterol	0.9	H2	0.00017	0.0	44.17725
++cellulose, dextrin layer off	bio1_nosterol	0.9	formate	8e-05	0.0	14.73385
++cellulose, dextrin layer off	bio1_nosterol	0.9	acetate	0.00017	0.0	22.08875
++cellulose, dextrin layer off	bio1_nosterol	0.9	ethanol	0.0	0.0	7.3728
++cellulose, dextrin layer off	bio1_nosterol	0.9	D-lactate	0.0	0.0	7.3728
++cellulose, dextrin layer off	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
++cellulose, dextrin layer off	bio1_nosterol	0.9	succinate	0.0	0.0	14.72575
++cellulose, dextrin layer off	bio1_nosterol	0.9	CO2	-0.00894	-22.08876	100.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	H2	3.21121	3.21121	3.27444
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	formate	0.09226	0.02903	0.09226
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	acetate	1.66861	1.66861	1.66861
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	ethanol	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	D-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	succinate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	1.0	CO2	1.51865	1.51865	100.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	H2	3.21121	1.63624	3.36494
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	formate	0.09226	0.0	0.50098
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	acetate	1.66861	1.29278	1.72969
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	ethanol	0.0	0.0	0.15829
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	D-lactate	0.0	0.0	0.15829
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	succinate	0.0	0.0	0.41795
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_nosterol	0.9	CO2	1.51865	0.32191	100.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	H2	12.59083	9.04993	31.9418
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	formate	4.56761	0.0	6.33806
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	acetate	10.62771	10.62771	16.39307
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	ethanol	0.0	0.0	2.03484
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	D-lactate	0.0	0.0	2.03484
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	succinate	3.82533	0.0	5.59578
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	1.0	CO2	0.0	-1.77045	82.48976
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	H2	12.59083	0.0	32.67001
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	formate	4.56761	0.0	9.62665
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	acetate	10.62771	7.60374	16.71496
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	ethanol	0.0	0.0	3.13882
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	D-lactate	0.0	0.0	3.13882
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	succinate	3.82533	0.0	8.35489
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_nosterol	0.9	CO2	0.0	-9.58827	88.701
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	H2	0.50696	0.0	71.9418
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	formate	0.23532	0.0	24.5533
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	acetate	0.50696	0.0	36.39307
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	ethanol	0.0	0.0	12.15988
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	D-lactate	0.0	0.0	12.15988
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	succinate	0.0	0.0	23.9806
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	1.0	CO2	-26.02996	-36.41617	100.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	H2	0.50696	0.0	72.67001
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	formate	0.23532	0.0	24.74311
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	acetate	0.50696	0.0	36.71496
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	ethanol	0.0	0.0	12.26528
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	D-lactate	0.0	0.0	12.26528
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	succinate	0.0	0.0	24.22334
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_nosterol	0.9	CO2	-26.02996	-36.73574	100.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	H2	16.19126	0.0	36.89739
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	formate	0.23532	0.0	11.29365
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	acetate	8.34911	8.14991	18.87086
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	ethanol	0.0	0.0	3.6867
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	D-lactate	0.0	0.0	3.6867
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	succinate	0.0	0.0	9.5819
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	1.0	CO2	-2.50349	-11.25101	94.75437
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	H2	16.19126	0.0	37.6256
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	formate	0.23532	0.0	13.06164
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	acetate	8.34911	5.12595	19.19275
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	ethanol	0.0	0.0	4.79068
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	D-lactate	0.0	0.0	4.79068
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	succinate	0.0	0.0	10.83268
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_nosterol	0.9	CO2	-2.50349	-14.54386	100.0
+blank (no extracellular layer)	bio1_ergosterol	1.0	H2	0.00017	0.0	4.177
+blank (no extracellular layer)	bio1_ergosterol	1.0	formate	8e-05	0.0	1.40045
+blank (no extracellular layer)	bio1_ergosterol	1.0	acetate	0.00017	0.0	2.08864
+blank (no extracellular layer)	bio1_ergosterol	1.0	ethanol	0.0	0.0	0.70609
+blank (no extracellular layer)	bio1_ergosterol	1.0	D-lactate	0.0	0.0	0.70609
+blank (no extracellular layer)	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+blank (no extracellular layer)	bio1_ergosterol	1.0	succinate	0.0	0.0	1.39233
+blank (no extracellular layer)	bio1_ergosterol	1.0	CO2	-0.00894	-2.08865	100.0
+blank (no extracellular layer)	bio1_ergosterol	0.9	H2	0.00017	0.0	4.17725
+blank (no extracellular layer)	bio1_ergosterol	0.9	formate	8e-05	0.0	1.40052
+blank (no extracellular layer)	bio1_ergosterol	0.9	acetate	0.00017	0.0	2.08875
+blank (no extracellular layer)	bio1_ergosterol	0.9	ethanol	0.0	0.0	0.70613
+blank (no extracellular layer)	bio1_ergosterol	0.9	D-lactate	0.0	0.0	0.70613
+blank (no extracellular layer)	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+blank (no extracellular layer)	bio1_ergosterol	0.9	succinate	0.0	0.0	1.39242
+blank (no extracellular layer)	bio1_ergosterol	0.9	CO2	-0.00894	-2.08876	100.0
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	H2	0.00017	0.0	39.22141
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	formate	8e-05	0.0	13.08192
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	acetate	0.00017	0.0	19.61085
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	ethanol	0.0	0.0	6.54683
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	D-lactate	0.0	0.0	6.54683
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	succinate	0.0	0.0	13.0738
+blank + extracellular dextrin layer	bio1_ergosterol	1.0	CO2	-0.00894	-19.61086	100.0
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	H2	0.00017	0.0	39.22166
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	formate	8e-05	0.0	13.08199
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	acetate	0.00017	0.0	19.61096
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	ethanol	0.0	0.0	6.54687
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	D-lactate	0.0	0.0	6.54687
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	succinate	0.0	0.0	13.07389
+blank + extracellular dextrin layer	bio1_ergosterol	0.9	CO2	-0.00894	-19.61097	100.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	H2	0.00017	0.0	79.22141
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	formate	8e-05	0.0	26.41526
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	acetate	0.00017	0.0	39.61085
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	ethanol	0.0	0.0	13.2135
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	D-lactate	0.0	0.0	13.2135
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	succinate	0.0	0.0	26.40714
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	1.0	CO2	-0.00894	-39.61086	100.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	H2	0.00017	0.0	79.22166
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	formate	8e-05	0.0	26.41532
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	acetate	0.00017	0.0	39.61096
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	ethanol	0.0	0.0	13.21353
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	D-lactate	0.0	0.0	13.21353
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	succinate	0.0	0.0	26.40722
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol	0.9	CO2	-0.00894	-39.61097	100.0
++cellulose, dextrin layer off	bio1_ergosterol	1.0	H2	0.00017	0.0	44.177
++cellulose, dextrin layer off	bio1_ergosterol	1.0	formate	8e-05	0.0	14.73379
++cellulose, dextrin layer off	bio1_ergosterol	1.0	acetate	0.00017	0.0	22.08864
++cellulose, dextrin layer off	bio1_ergosterol	1.0	ethanol	0.0	0.0	7.37276
++cellulose, dextrin layer off	bio1_ergosterol	1.0	D-lactate	0.0	0.0	7.37276
++cellulose, dextrin layer off	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
++cellulose, dextrin layer off	bio1_ergosterol	1.0	succinate	0.0	0.0	14.72567
++cellulose, dextrin layer off	bio1_ergosterol	1.0	CO2	-0.00894	-22.08865	100.0
++cellulose, dextrin layer off	bio1_ergosterol	0.9	H2	0.00017	0.0	44.17725
++cellulose, dextrin layer off	bio1_ergosterol	0.9	formate	8e-05	0.0	14.73385
++cellulose, dextrin layer off	bio1_ergosterol	0.9	acetate	0.00017	0.0	22.08875
++cellulose, dextrin layer off	bio1_ergosterol	0.9	ethanol	0.0	0.0	7.3728
++cellulose, dextrin layer off	bio1_ergosterol	0.9	D-lactate	0.0	0.0	7.3728
++cellulose, dextrin layer off	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
++cellulose, dextrin layer off	bio1_ergosterol	0.9	succinate	0.0	0.0	14.72575
++cellulose, dextrin layer off	bio1_ergosterol	0.9	CO2	-0.00894	-22.08876	100.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	H2	3.21121	3.21121	3.27444
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	formate	0.09226	0.02903	0.09226
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	acetate	1.66861	1.66861	1.66861
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	ethanol	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	D-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	succinate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	1.0	CO2	1.51865	1.51865	100.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	H2	3.21121	1.63624	3.36494
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	formate	0.09226	0.0	0.50098
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	acetate	1.66861	1.29278	1.72969
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	ethanol	0.0	0.0	0.15829
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	D-lactate	0.0	0.0	0.15829
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	succinate	0.0	0.0	0.41795
+DIAGNOSTIC vitamins@1: blank (no extracellular layer)	bio1_ergosterol	0.9	CO2	1.51865	0.32191	100.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	H2	12.59083	9.04993	31.9418
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	formate	4.56761	0.0	6.33806
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	acetate	10.62771	10.62771	16.39307
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	ethanol	0.0	0.0	2.03484
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	D-lactate	0.0	0.0	2.03484
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	succinate	3.82533	0.0	5.59578
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	1.0	CO2	0.0	-1.77045	82.48976
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	H2	12.59083	0.0	32.67001
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	formate	4.56761	0.0	9.62665
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	acetate	10.62771	7.60374	16.71496
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	ethanol	0.0	0.0	3.13882
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	D-lactate	0.0	0.0	3.13882
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	succinate	3.82533	0.0	8.35489
+DIAGNOSTIC vitamins@1: blank + dextrin layer	bio1_ergosterol	0.9	CO2	0.0	-9.58827	88.701
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	H2	0.50696	0.0	71.9418
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	formate	0.23532	0.0	24.5533
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	acetate	0.50696	0.0	36.39307
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	ethanol	0.0	0.0	12.15988
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	D-lactate	0.0	0.0	12.15988
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	succinate	0.0	0.0	23.9806
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	1.0	CO2	-26.02996	-36.41617	100.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	H2	0.50696	0.0	72.67001
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	formate	0.23532	0.0	24.74311
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	acetate	0.50696	0.0	36.71496
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	ethanol	0.0	0.0	12.26528
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	D-lactate	0.0	0.0	12.26528
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	succinate	0.0	0.0	24.22334
+DIAGNOSTIC vitamins@1: +cellulose (<= 10 glc-eq, PLACEHOLDER)	bio1_ergosterol	0.9	CO2	-26.02996	-36.73574	100.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	H2	16.19126	0.0	36.89739
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	formate	0.23532	0.0	11.29365
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	acetate	8.34911	8.14991	18.87086
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	ethanol	0.0	0.0	3.6867
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	D-lactate	0.0	0.0	3.6867
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	succinate	0.0	0.0	9.5819
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	1.0	CO2	-2.50349	-11.25101	94.75437
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	H2	16.19126	0.0	37.6256
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	formate	0.23532	0.0	13.06164
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	acetate	8.34911	5.12595	19.19275
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	ethanol	0.0	0.0	4.79068
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	D-lactate	0.0	0.0	4.79068
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	L-lactate	0.0	0.0	0.0
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	succinate	0.0	0.0	10.83268
+DIAGNOSTIC vitamins@1: +cellulose, dextrin layer off	bio1_ergosterol	0.9	CO2	-2.50349	-14.54386	100.0

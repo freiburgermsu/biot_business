@@ -1,0 +1,7 @@
+reaction	plain_bounds	plain_rule	cc_bounds	cc_rule
+rxn00147_c0	(0, 1000)	fungi_template_12998/5/7:>	(0, 1000)	fungi_template_12998/5/7:>
+rxn00157_m0	(-1000, 1000)	none(left reversible)	(-1000, 0)	cc_chain:excluded_from_direction_layers(gut-fungal PEPCK/PFOR/PFL/PPDK)
+rxn00247_c0	(0, 1000)	cfcmm_251530/2/2	(0, 0)	cc_chain:excluded_from_direction_layers(gut-fungal PEPCK/PFOR/PFL/PPDK)
+rxn00305_c0	(0, 1000)	fungi_template_12998/5/7:>	(-1000, 1000)	cc_chain:excluded_from_direction_layers(gut-fungal PEPCK/PFOR/PFL/PPDK)
+rxn05938_m0	(-1000, 1000)	none(left reversible)	(-1000, 0)	cc_chain:excluded_from_direction_layers(gut-fungal PEPCK/PFOR/PFL/PPDK)
+rxn34265_c0	(-1000, 1000)	none(left reversible)	(0, 0)	cc_chain:excluded_from_direction_layers(gut-fungal PEPCK/PFOR/PFL/PPDK)

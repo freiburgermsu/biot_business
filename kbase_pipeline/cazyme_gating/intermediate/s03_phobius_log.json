@@ -1,6 +1,6 @@
 {
  "api": "https://phobius.sbc.su.se/api/predict",
- "run_utc": "2026-11-13T01:16:10+00:00",
+ "run_utc": "2026-11-13T06:54:09+00:00",
  "orgs": {
   "Phchr4_2": {
    "n_seqs": 157,

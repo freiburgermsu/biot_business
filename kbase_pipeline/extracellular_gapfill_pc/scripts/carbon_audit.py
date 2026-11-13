@@ -26,6 +26,10 @@ CURRENCY = {"cpd00001", "cpd00067", "cpd00012", "cpd00009"}   # H2O, H+, PPi, Pi
 POLYMER_UNIT_C = {"cpd00155": 6.0, "cpd11685": 6.0}   # glycogen (C24 formula), mannan (C18 formula)
 
 
+# round 2: 'Cellodextrins' cpd26683 (C24H40O19R2) is a defined oligomer used as C24 by the draft (R346.._e0:
+# cellodextrins + 2 H2O -> 2 cellobiose); the name rule 'dextrin' wrongly counted it as one C6 unit.
+OLIGOMER_EXACT = {"cpd26683"}
+
 POLYMER_NAME_UNIT_C = [("xylan", 5.0), ("chitin", 8.0), ("glucan", 6.0), ("starch", 6.0), ("glycogen", 6.0),
                        ("mannan", 6.0), ("cellulose", 6.0), ("dextrin", 6.0), ("amylose", 6.0)]
 
@@ -34,6 +38,8 @@ def polymer_unit_c(met):
     """Monomer-unit carbon for polymer species stored with oligomer or mangled formulas, else None."""
     if met.id.startswith(("ca_unit_", "glucan_unit")):
         return None                      # pseudo-compounds carry exact per-unit formulas
+    if base_id(met.id) in OLIGOMER_EXACT:
+        return None                      # round 2: defined oligomer, its formula is used consistently
     if base_id(met.id) in POLYMER_UNIT_C:
         return POLYMER_UNIT_C[base_id(met.id)]
     nm = (met.name or "").lower()

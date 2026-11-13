@@ -1,0 +1,3 @@
+kind	id	curated	roundtrip	note
+biomass_bounds(not exportable)	bio1	(0.0, 0.0)	(0.0, 1000.0)	KBase biomass has no bounds
+biomass_bounds(not exportable)	bio1_nosterol	(0.0, 0.0)	(0.0, 1000.0)	KBase biomass has no bounds

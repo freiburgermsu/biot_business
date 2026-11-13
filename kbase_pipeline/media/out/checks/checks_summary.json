@@ -1,7 +1,7 @@
 {
- "modelseed_db": "/home/freiburger/Documents/ModelSEEDDatabase/Biochemistry @ 5389554a Fri Oct 30 16:45:50 2026 -0500",
+ "modelseed_db": "/home/freiburger/Documents/biot_business/kbase_pipeline/atp_harness/cache/ModelSEEDDatabase_5389554a/Biochemistry @ 5389554a Fri Oct 30 16:45:50 2026 -0500",
  "tsv": {
-  "tsv_rows_checked": 168,
+  "tsv_rows_checked": 282,
   "tsv_rows_failed": 0
  },
  "modelseed": {
@@ -155,7 +155,20 @@
     "cpd00149 Co2+",
     "cpd00254 Mg",
     "cpd10516 Fe+3"
-   ]
+   ],
+   "vitamin_ceiling_min_simulation": [
+    0.000143,
+    "Folate"
+   ],
+   "vitamin_ceiling_min_gapfill": [
+    68.0709,
+    "Folate"
+   ],
+   "aa_ceiling_min_simulation_and_gapfill": [
+    0.4294,
+    "Glycine"
+   ],
+   "kbase_gapfill_minimum_target_flux": 0.1
   },
   "Caesom1_255060_34_1": {
    "bio1_inorganic_precursors": 12,
@@ -169,7 +182,20 @@
     "cpd00149 Co2+",
     "cpd00254 Mg",
     "cpd10516 Fe+3"
-   ]
+   ],
+   "vitamin_ceiling_min_simulation": [
+    0.000143,
+    "Folate"
+   ],
+   "vitamin_ceiling_min_gapfill": [
+    68.0709,
+    "Folate"
+   ],
+   "aa_ceiling_min_simulation_and_gapfill": [
+    0.4294,
+    "Glycine"
+   ],
+   "kbase_gapfill_minimum_target_flux": 0.1
   }
  },
  "vitamin_ceiling": [
@@ -247,6 +273,98 @@
    "Caesom1_255060_34_1",
    "Folate",
    0.000143
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "BIOT",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "L-Inositol",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Choline",
+   "n/a"
+  ]
+ ],
+ "vitamin_ceiling_gapfill": [
+  [
+   "Phch4_2_255060_31_1",
+   "Thiamin",
+   204.2128
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Riboflavin",
+   102.1064
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Niacin",
+   102.1064
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "PAN",
+   102.1064
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Pyridoxol",
+   204.2128
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Folate",
+   68.0709
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "BIOT",
+   "n/a"
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "L-Inositol",
+   "n/a"
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Choline",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Thiamin",
+   204.2128
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Riboflavin",
+   102.1064
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Niacin",
+   102.1064
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "PAN",
+   102.1064
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Pyridoxol",
+   204.2128
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Folate",
+   68.0709
   ],
   [
    "Caesom1_255060_34_1",
@@ -403,6 +521,64 @@
     ]
    ],
    "different_bounds": []
+  }
+ },
+ "gapfill_vs_simulation": {
+  "MaltExtract_aerobic_gapfill": {
+   "simulation_counterpart": "MaltExtract_aerobic",
+   "n_rows": 57,
+   "n_rows_changed": 9,
+   "changed": [
+    "cpd00098",
+    "cpd00104",
+    "cpd00121",
+    "cpd00218",
+    "cpd00220",
+    "cpd00263",
+    "cpd00305",
+    "cpd00393",
+    "cpd00644"
+   ],
+   "only_maxFlux_of_csv_vitamin_rows_changed": true,
+   "gapfill_maxFlux": [
+    1.0
+   ],
+   "max_carbon_from_opened_Cmmol_per_gDW_h": {
+    "simulation": 0.01761439727,
+    "gapfill": 92.0
+   },
+   "max_carbon_from_opened_glc_eq_per_gDW_h": {
+    "simulation": 0.002935732878333333,
+    "gapfill": 15.333333333333334
+   }
+  },
+  "MaltExtract_anaerobic_gapfill": {
+   "simulation_counterpart": "MaltExtract_anaerobic",
+   "n_rows": 57,
+   "n_rows_changed": 9,
+   "changed": [
+    "cpd00098",
+    "cpd00104",
+    "cpd00121",
+    "cpd00218",
+    "cpd00220",
+    "cpd00263",
+    "cpd00305",
+    "cpd00393",
+    "cpd00644"
+   ],
+   "only_maxFlux_of_csv_vitamin_rows_changed": true,
+   "gapfill_maxFlux": [
+    1.0
+   ],
+   "max_carbon_from_opened_Cmmol_per_gDW_h": {
+    "simulation": 0.01761439727,
+    "gapfill": 92.0
+   },
+   "max_carbon_from_opened_glc_eq_per_gDW_h": {
+    "simulation": 0.002935732878333333,
+    "gapfill": 15.333333333333334
+   }
   }
  }
 }

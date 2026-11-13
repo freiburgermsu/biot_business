@@ -1,0 +1,8 @@
+base_id	in_CFCMM_251530/2/2	in_current_model
+rxn00247	rxn00247_c0(0, 1000)	rxn00247_c0(0, 0)
+rxn00305	absent	rxn00305_c0(-1000.0, 1000.0)
+rxn05938	absent	rxn05938_m0(-1000.0, 0.0)
+rxn34265	absent	rxn34265_c0(0.0, 0.0)
+rxn35453	absent	absent
+rxn00157	absent	rxn00157_c0(-1000.0, 0.0);rxn00157_m0(-1000.0, 0.0)
+rxn00151	absent	absent

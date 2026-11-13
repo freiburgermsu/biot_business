@@ -1,0 +1,5 @@
+ref	n_reactions	stored_direction_counts	n_reversible('='/'<=>')	n_forward('>')	n_reverse('<')	n_unknown	frac_reversible	flag
+255060/31/1	2144	"{""<=>"": 108, ""="": 2036}"	2144	0	0	0	1.0	ALL_REVERSIBLE
+255060/34/1	1780	"{""<=>"": 101, ""="": 1679}"	1780	0	0	0	1.0	ALL_REVERSIBLE
+25992/245/2	11083	"{""="": 11083}"	11083	0	0	0	1.0	ALL_REVERSIBLE
+251530/2/2	218	"{""<"": 16, ""="": 100, "">"": 102}"	100	102	16	0	0.4587	ok

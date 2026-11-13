@@ -1,0 +1,210 @@
+{
+ "Phchr4_2": {
+  "per_mechanism": {
+   "CBH": {
+    "secreted": 8,
+    "secreted_core_only": 8,
+    "secreted_incl_cell_surface": 8,
+    "secreted_dbcan_strict": 8,
+    "family_only": 8,
+    "family_only_core_only": 8,
+    "secreted_dockerin": 0,
+    "recommended": 8,
+    "applicable": "Y",
+    "secreted_by_family": "GH6:1;GH7:7"
+   },
+   "EG": {
+    "secreted": 5,
+    "secreted_core_only": 5,
+    "secreted_incl_cell_surface": 6,
+    "secreted_dbcan_strict": 4,
+    "family_only": 8,
+    "family_only_core_only": 7,
+    "secreted_dockerin": 0,
+    "recommended": 5,
+    "applicable": "Y",
+    "secreted_by_family": "GH12:2;GH45:1;GH5:2"
+   },
+   "BGL": {
+    "secreted": 4,
+    "secreted_core_only": 4,
+    "secreted_incl_cell_surface": 4,
+    "secreted_dbcan_strict": 4,
+    "family_only": 13,
+    "family_only_core_only": 13,
+    "secreted_dockerin": 0,
+    "recommended": 3,
+    "applicable": "Y",
+    "secreted_by_family": "GH3:4"
+   },
+   "LPMO": {
+    "secreted": 14,
+    "secreted_core_only": 14,
+    "secreted_incl_cell_surface": 14,
+    "secreted_dbcan_strict": 14,
+    "family_only": 16,
+    "family_only_core_only": 16,
+    "secreted_dockerin": 0,
+    "recommended": 14,
+    "applicable": "Y",
+    "secreted_by_family": "AA9:14"
+   },
+   "LPMO_electron_donor_CDH": {
+    "secreted": 1,
+    "secreted_core_only": 1,
+    "secreted_incl_cell_surface": 1,
+    "secreted_dbcan_strict": 1,
+    "family_only": 1,
+    "family_only_core_only": 1,
+    "secreted_dockerin": 0,
+    "recommended": 1,
+    "applicable": "Y",
+    "secreted_by_family": "AA3:1"
+   },
+   "dextrin": {
+    "secreted": 7,
+    "secreted_core_only": 7,
+    "secreted_incl_cell_surface": 9,
+    "secreted_dbcan_strict": 7,
+    "family_only": 14,
+    "family_only_core_only": 14,
+    "secreted_dockerin": 0,
+    "recommended": 6,
+    "applicable": "Y",
+    "secreted_by_family": "GH13:1;GH15:1;GH31:5"
+   },
+   "CE_acetyl_esterase": {
+    "secreted": 6,
+    "secreted_core_only": 6,
+    "secreted_incl_cell_surface": 9,
+    "secreted_dbcan_strict": 4,
+    "family_only": 13,
+    "family_only_core_only": 9,
+    "secreted_dockerin": 0,
+    "recommended": 6,
+    "applicable": "Y",
+    "secreted_by_family": "CE1:2;CE16:4"
+   }
+  },
+  "secreted_genes_in_any_mechanism": 45,
+  "recommended_genes_in_any_mechanism": 43,
+  "consistency_with_step4_gate_pass": {
+   "cellulose_endo_exo == CBH|EG|LPMO": true,
+   "beta_glucosidase == BGL": true,
+   "dextrin_hydrolysis == dextrin": true,
+   "acetyl_esterase_CA_deacetylation == CE_acetyl_esterase": true,
+   "cellulose_auxiliary_oxidative == LPMO_electron_donor_CDH": true,
+   "no gene in two of CBH/EG/LPMO (secreted)": true
+  },
+  "rule_differences_vs_group_map": [
+   {
+    "mechanism": "dextrin",
+    "family": "GH13",
+    "gene_id": "gene_1893",
+    "subfamily": "GH13_22",
+    "mechanism_rule": false,
+    "group_map_rule": true,
+    "expected": true
+   }
+  ]
+ },
+ "Caecom1": {
+  "per_mechanism": {
+   "CBH": {
+    "secreted": 15,
+    "secreted_core_only": 9,
+    "secreted_incl_cell_surface": 15,
+    "secreted_dbcan_strict": 15,
+    "family_only": 23,
+    "family_only_core_only": 16,
+    "secreted_dockerin": 13,
+    "recommended": 15,
+    "applicable": "Y",
+    "secreted_by_family": "GH48:6;GH6:9"
+   },
+   "EG": {
+    "secreted": 29,
+    "secreted_core_only": 21,
+    "secreted_incl_cell_surface": 29,
+    "secreted_dbcan_strict": 29,
+    "family_only": 42,
+    "family_only_core_only": 33,
+    "secreted_dockerin": 26,
+    "recommended": 29,
+    "applicable": "Y",
+    "secreted_by_family": "GH45:10;GH5:11;GH9:8"
+   },
+   "BGL": {
+    "secreted": 13,
+    "secreted_core_only": 13,
+    "secreted_incl_cell_surface": 13,
+    "secreted_dbcan_strict": 13,
+    "family_only": 16,
+    "family_only_core_only": 16,
+    "secreted_dockerin": 1,
+    "recommended": 13,
+    "applicable": "Y",
+    "secreted_by_family": "GH1:6;GH3:7"
+   },
+   "LPMO": {
+    "secreted": 0,
+    "secreted_core_only": 0,
+    "secreted_incl_cell_surface": 0,
+    "secreted_dbcan_strict": 0,
+    "family_only": 0,
+    "family_only_core_only": 0,
+    "secreted_dockerin": 0,
+    "recommended": 0,
+    "applicable": "N (needs O2; organism is anaerobic)",
+    "secreted_by_family": ""
+   },
+   "LPMO_electron_donor_CDH": {
+    "secreted": 0,
+    "secreted_core_only": 0,
+    "secreted_incl_cell_surface": 0,
+    "secreted_dbcan_strict": 0,
+    "family_only": 0,
+    "family_only_core_only": 0,
+    "secreted_dockerin": 0,
+    "recommended": 0,
+    "applicable": "N (needs O2; organism is anaerobic)",
+    "secreted_by_family": ""
+   },
+   "dextrin": {
+    "secreted": 2,
+    "secreted_core_only": 2,
+    "secreted_incl_cell_surface": 3,
+    "secreted_dbcan_strict": 2,
+    "family_only": 8,
+    "family_only_core_only": 8,
+    "secreted_dockerin": 0,
+    "recommended": 2,
+    "applicable": "Y",
+    "secreted_by_family": "GH13:1;GH31:1"
+   },
+   "CE_acetyl_esterase": {
+    "secreted": 26,
+    "secreted_core_only": 21,
+    "secreted_incl_cell_surface": 30,
+    "secreted_dbcan_strict": 26,
+    "family_only": 50,
+    "family_only_core_only": 41,
+    "secreted_dockerin": 5,
+    "recommended": 21,
+    "applicable": "Y",
+    "secreted_by_family": "CE1:15;CE16:6;CE4:5"
+   }
+  },
+  "secreted_genes_in_any_mechanism": 85,
+  "recommended_genes_in_any_mechanism": 80,
+  "consistency_with_step4_gate_pass": {
+   "cellulose_endo_exo == CBH|EG|LPMO": true,
+   "beta_glucosidase == BGL": true,
+   "dextrin_hydrolysis == dextrin": true,
+   "acetyl_esterase_CA_deacetylation == CE_acetyl_esterase": true,
+   "cellulose_auxiliary_oxidative == LPMO_electron_donor_CDH": true,
+   "no gene in two of CBH/EG/LPMO (secreted)": true
+  },
+  "rule_differences_vs_group_map": []
+ }
+}

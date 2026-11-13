@@ -4,12 +4,52 @@ This package runs the CFCMM ATP-yield test on any KBase FBAModel. It also restor
 
 All KBase access is **read-only**. It uses Workspace `get_objects2` through `cobrakbase.KBaseAPI` and caches the result in `cache/`. Nothing is saved to KBase and no job is submitted. The token is read from `~/.kbase/token` inside `biot_model_tools._kbase_api()` and is never printed or stored.
 
+## Round 2 (2026-11-12): greedy fit is opt-in; un-fitted mechanistic stage; new QC/audit functions
+
+**Why.** The round-1 review found that the "reproduces every CFCMM benchmark" result was a calibration: `greedy_overyield_fix` used the CFCMM values themselves as targets. Some of the constraints it applied are contradicted by the ModelSEED DB (rxn00379), or rest on formula artifacts (rxn00145 cyt c R groups).
+
+**`run_atp_tests.py` (changed).**
+- Default stage E is now **un-fitted**. It runs `rebalance_h_compartment(m0)`, then the 3 audits again, then the new PPi-energy audit. No benchmark value is used as a target.
+  - It writes `E_<label>_unfitted_m0_H_rebalance.tsv`, `E_<label>_unfitted_audit_log.tsv`, `E_<label>_unfitted_matrix.tsv` and `<label>_curated_grafted_unfitted.json`.
+  - `<label>_curated_grafted.json` is now the graft + audits model.
+- The round-1 greedy stage runs only with `--greedy`, as an **opt-in diagnostic**. Everything it writes is FITTED: `*_Hfix.json`, and the greedy model as `*_greedy_FITTED.json`.
+- New options:
+  - `--results-dir DIR`;
+  - `--skip-caecom`, which leaves `Caesom1_curated.json` alone (hydrogenosome_cc reads it) and copies the previous Caesom1 section into the summary.
+- Fixtures load with `sort=True`: sorted ids, single-thread dual-simplex Gurobi with a fixed seed. This makes the audit picks reproducible.
+
+**This folder's `results/` still holds the round-1 run, with greedy (FITTED).** It was not regenerated, so that `results/Caesom1_curated.json`, which hydrogenosome_cc consumes, stays untouched.
+- The new default path was run with `--skip-caecom --results-dir <scratch>`.
+- Stage E un-fitted gives Phch4_2 glucose 31 / 25 / 16 / 11 (CI / noCI / AOX+CIII-KO / noCI+AOX+CIII-KO), 2.42 anaerobic and 0 without carbon. This is identical to `pc_chain` stage a1.
+- The full P. chrysosporium chain, from un-fitted to final model, is `../pc_pipeline.py`; see `../extracellular_gapfill_pc/README.md`, section "Round 2".
+
+**New in `biot_model_tools.py`.** Existing signatures are unchanged; only keyword arguments with defaults were added.
+
+| function | purpose |
+|---|---|
+| `load_kbase_model(..., sort=False)`, `sort_model`, `make_deterministic` | deterministic ids and solver settings (default off, for existing callers) |
+| `_setup_atp_problem` / `atp_yield(..., compartment="c0", h_exchange=True)` | ATP objective in any compartment; H+ exchange closable |
+| `direction_report(fbamodel_obj)` + CLI `direction_qc.py` | step-2 QC: counts stored '=', '>', '<'; flags ALL_REVERSIBLE / MOSTLY_REVERSIBLE (exit status 2) |
+| `rebalance_h_compartment(model, "m0")` | H+ bookkeeping on every single-compartment m0 reaction unbalanced only in H (model formulas). Replaces the route-selected Hfix; multi-compartment reactions are only listed |
+| `constraint_evidence(model, rid, sign)` | independent evidence (DB direction and orientation, obsolete, genes, ferredoxin, formula-less or custom species, balances) for a proposed direction constraint |
+| `audit_ppi_energy` | a free PPi source must not make ATP. Found the rxn00379 (DB '<') + rxn00380 forward (DB '<' forbids) loop ADP + PPi -> ATP + Pi, the real cause of the round-1 noCI over-yield |
+| `atp_from_nothing_by_compartment` | no-carbon ATP hydrolysis in every compartment with ATP/ADP/Pi, aerobic/anaerobic, H+ exchange open/closed (closes the review's m0 blind spot) |
+| `redox_creation_report` | no-carbon drains of NAD(P)H/ubiquinols/QH2/FADH2 in every compartment, plus H2/formate export, CO2 open/closed |
+| `electron_count`, `substrate_ceiling`, `nadh_po`, `atp_per_carbon_scan`, `joint_screens`, `carbon_exchanges`, `carbon_balance_cc` | per-exchange ATP-per-carbon scan with an electron-based ceiling, and the joint co-feeding and carbon-creation LPs used as gapfill acceptance |
+
+**Caesom1.** Nothing was changed for C. churrovis.
+- The new `atp_from_nothing_by_compartment` is the tool the review asked for to find the m0 POS5-2/U105 cycle.
+- It was not run on `Caesom1_curated.json` here, because hydrogenosome_cc owns that model.
+
 ## Usage
 
 ```bash
 PY=~/Documents/py_venv/bin/python
 $PY fetch_fixtures.py            # once: cache the KBase objects (read-only) into cache/
-$PY run_atp_tests.py             # full run (~1.5 min with Gurobi); writes results/
+$PY run_atp_tests.py             # full run (~1.5 min with Gurobi); writes results/ (round 2: un-fitted stage E)
+$PY run_atp_tests.py --greedy    # + the round-1 greedy fit as an OPT-IN DIAGNOSTIC (FITTED to CFCMM values)
+$PY run_atp_tests.py --skip-caecom --results-dir /some/dir   # do not touch Caesom1_curated.json
+$PY direction_qc.py 255060/31/1 255060/34/1   # step-2 QC of stored directions (exit 2 if all-reversible)
 $PY selftest.py                  # after run_atp_tests.py
 $PY run_atp_tests.py --only validate
 $PY run_atp_tests.py --phchr <ws/obj/ver> --caecom <ws/obj/ver>   # e.g. the new Track A drafts
@@ -49,7 +89,7 @@ g = bt.graft_cfcmm_etc(m, cf, gene_map=None, add_aox=False)   # gene_map = Track
 | `results/E_Phch4_2_residual_overyield_diagnostic.tsv`, `E_Phch4_2_matrix_H_imbalances_glucose_aerobic.tsv`, `E_Phch4_2_final_with_testonly_H_rebalance.tsv` | Diagnosis of the residual +0.5 |
 | `results/E_Phch4_2_acetate_with_testonly_transport.tsv` | Acetate tests with test-only CFCMM reactions |
 | `results/Phch4_2_curated_grafted.json` | Final curated and grafted Phch4_2 (cobra JSON) |
-| `results/Phch4_2_curated_grafted_Hfix.json` | The same plus 3 matrix-H bookkeeping fixes and 1 direction (see E). **Reproduces every CFCMM benchmark** |
+| `results/Phch4_2_curated_grafted_Hfix.json` | The same plus 3 matrix-H bookkeeping fixes and 1 direction (see E). Matches every CFCMM benchmark **because the greedy step targeted them (FITTED, round 1; now only with `--greedy`)** |
 | `results/E_Phch4_2_Hfix_changes.tsv`, `E_Phch4_2_Hfix_matrix.tsv` | Changes made for the H-fixed model, and its matrix |
 | `results/Caesom1_curated.json` | Curated Caesom1 |
 
@@ -120,7 +160,7 @@ Result:
 - None of the 6 listed bacterial ids (rxn10122/10806/10042/10113/13726/06108) is present in either draft.
 - After the graft the audits ran again (9 more fixes in the reference run). Result: **32 / 26 / 16 / 11** for CI / noCI / AOX+CIII-KO / noCI+AOX+CIII-KO, 2.42 anaerobic, 0 without carbon.
 
-**E. Greedy over-yield fix (`greedy_overyield_fix`).** This is not guaranteed minimal. It only changes reactions in an evidence-backed suspect category, forbidding the direction they ran in. Five constraints were applied:
+**E. Greedy over-yield fix (`greedy_overyield_fix`), round 1. Round 2: OPT-IN DIAGNOSTIC only (`--greedy`); the results are FITTED. Re-evaluation of each constraint against independent evidence: `../extracellular_gapfill_pc/results/pc_chain/a2_round1_constraint_evidence.tsv` (kept: rxn00690, rxn34265, rxn00506_m0; dropped: rxn00379, rxn00145, r-1182).** This is not guaranteed minimal. It only changes reactions in an evidence-backed suspect category, forbidding the direction they ran in. Five constraints were applied:
 
 | reaction | change | justification | effect |
 |---|---|---|---|
@@ -139,7 +179,7 @@ Result:
 - With `rxn00616_m0` H-rebalanced the result is exactly **30 / 22 / 12 / 4, 2 anaerobic, 0 without carbon**.
 - The unrestricted single-reaction scan found no single direction change that removes the +0.5.
 
-**H-fixed model (`*_Hfix.json`): every CFCMM benchmark reproduced.** The fixes are derived generically: the H-imbalance scan runs on the glucose and acetate routes, and the suspect-restricted greedy runs on acetate against CFCMM values with the test-only acetate module present.
+**H-fixed model (`*_Hfix.json`): every CFCMM benchmark matched (FITTED: targets were the benchmarks).** The fixes are derived generically: the H-imbalance scan runs on the glucose and acetate routes, and the suspect-restricted greedy runs on acetate against CFCMM values with the test-only acetate module present.
 - `rxn00616_m0`: remove 1 H+_m0.
 - `rxn00097_m0` (matrix adenylate kinase): remove the extra H+_m0.
 - `rxn12212_m0` (FADH2:Q6): remove the extra H+_m0.
@@ -197,3 +237,35 @@ Result:
   - c0 keeps a dead-end mixed pool: Q6_c0 → generic QH2_c0, whose only re-oxidiser rxn36851_c0 is quarantined.
   - `_m0` succinate:Q reactions use c0 quinones (RTRANS...h27387978_m0 and h196682a2_m0).
   - Caesom1 is not merged at all, so r-1002_m0 (FADH2 + Q6 → FAD + generic QH2) stays elementally unbalanced (C −20).
+
+## End-to-end rerun from empty outputs (top-level `run_all.sh`, 2026-11-12)
+- **Change:** the 6 `cobra.io.save_json_model` calls in `run_atp_tests.py` now pass `sort=True`. Reason: cobra builds a
+  model's genes from a *set* of GPR gene ids, so the gene order in a saved JSON depended on the per-process hash seed
+  (the same bug the round-2 verifiers fixed in `pc_pipeline.py` and `hydrogenosome_cc`). Content is unchanged.
+- **How it is run now:** `../run_all.sh` calls `run_atp_tests.py --greedy` (full, Caesom1 included) and then `selftest.py`.
+  `--greedy` is needed because `selftest.py`, `extracellular_gapfill_pc/scripts/test_extracellular.py` and
+  `kbase_export` step 1 read `results/Phch4_2_curated_grafted_Hfix.json`. That model stays **FITTED**; the round-2
+  chains do not use it. With `--greedy` the un-fitted stage E is not run (the two paths are exclusive); its result is
+  the same as `pc_pipeline.py` stage a1 (`extracellular_gapfill_pc/results/pc_chain/a1_*`).
+- **Finding: the greedy fit is order-dependent.** With the fixtures now loaded in canonical order (`sort=True`, round 2),
+  the greedy picks different reactions than round 1 and still reaches the same targets:
+  - glucose anaerobic 2.42 -> 2: `ADH3_m0` forbid_forward (round 1: `rxn00690_c0` forbid_reverse).
+  - glucose aerobic 32 -> 30.5: `r-0328_m0` forbid_reverse (round 1: `rxn34265_c0` forbid_forward).
+  - noCI 23 -> 22.5: `rxn00429_c0` forbid_reverse (round 1: `rxn00379_c0` forbid_reverse, 24 -> 22.5).
+  - the `r-1182_m0` step of round 1 is not taken.
+  The Hfix ATP matrix values are unchanged. The pre-graft audit picks also differ (`C_D_Phch4_2_audit_log.tsv` 54 -> 52
+  rows; e.g. `rxn00763_c0`/`rxn00765_c0` stay reversible). Because pFBA ties decide which reaction is picked, the round-1
+  constraint set is one of several that fit the targets. This supports labelling every greedy result FITTED.
+  `results/Caesom1_curated.json` is content-identical (canonical comparison) to `hydrogenosome_cc/cache/Caesom1_curated.pinned.json`.
+- **Change (determinism):** stage A now loads the CFCMM 251530/2/2 with `sort=True` and the S11-derived template model
+  through `bt.sort_model`. Two runs of the same code differed in the pFBA route reported in `A_validation_cfcmm.tsv`
+  (`exchanges` column) and `A_validation_cfcmm_energy_fluxes.tsv` (92 vs 93 rows), because the CFCMM was loaded in
+  hash-seed-dependent order with tied pFBA optima. The ATP yields were identical in both runs.
+
+- **ModelSEED DB pin (2026-11-13, top-level `run_all.sh`).** `MSDB_DIR` now honours the environment variable
+  `BIOT_MSDB_DIR`; the default (the live checkout `~/Documents/ModelSEEDDatabase/Biochemistry`) is unchanged. `../run_all.sh`
+  sets it to a read-only snapshot of the DB TSVs at commit `5389554a` (branch `ferredoxin-one-electron`), made with
+  `git archive` into `atp_harness/cache/ModelSEEDDatabase_5389554a/Biochemistry/` (gitignored, with a `REVISION` file).
+  Reason: the shared checkout switched branches at 00:25 during a pipeline run. That halved the PFOR ferredoxin
+  coefficient in the DB, and a run reading the live checkout produced different C. churrovis results (glucose ATP
+  4.0 -> 3.33; gapfill-medium growth 0.0516 -> 0.0446).

@@ -1,7 +1,7 @@
 modelseedpy 0.4.3
 cobrakbase 0.4.0
-Phchr4_2: cached /tmp/claude-1000/-home-freiburger-Documents-biot-business/306f63df-eecc-5942-9b70-1601b88e91b9/scratchpad/pipeline/cazyme_gating/cache/domain_Phchr4_2.json
-Caecom1: cached /tmp/claude-1000/-home-freiburger-Documents-biot-business/306f63df-eecc-5942-9b70-1601b88e91b9/scratchpad/pipeline/cazyme_gating/cache/domain_Caecom1.json
+Phchr4_2: cached /home/freiburger/Documents/biot_business/kbase_pipeline/cazyme_gating/cache/domain_Phchr4_2.json
+Caecom1: cached /home/freiburger/Documents/biot_business/kbase_pipeline/cazyme_gating/cache/domain_Caecom1.json
 Phchr4_2 proteins 12256 domain rows 336 genes 240
 Caecom1 proteins 15009 domain rows 1244 genes 646
 {
@@ -191,7 +191,7 @@ Caecom1 proteins 15009 domain rows 1244 genes 646
 }
 {
  "api": "https://phobius.sbc.su.se/api/predict",
- "run_utc": "2026-11-12T22:51:40+00:00",
+ "run_utc": "2026-11-13T06:54:09+00:00",
  "orgs": {
   "Phchr4_2": {
    "n_seqs": 157,
@@ -239,8 +239,8 @@ Phchr4_2         hemicellulose_xyloglucan                     2                 
   respiration_alternative                 AOX_alternative_oxidase           1                    1                                             domain_match:1          0                   0                                                                       
          complexI_nuclear                         CI_49kDa_NDUFS2           1                    1                                             domain_match:1          0                   0                                                                       
          complexI_nuclear                         CI_30kDa_NDUFS3           1                    1                                             domain_match:1          0                   0                                                                       
-         complexI_nuclear                         CI_51kDa_NDUFV1           1                    1                                             with PF10589:1          1                   1                                                         with PF10589:1
-         complexI_nuclear                         CI_24kDa_NDUFV2           1                    1                                             domain_match:1          1                   1                                                         domain_match:1
+         complexI_nuclear                         CI_51kDa_NDUFV1           1                    1                                             with PF10589:1          1                   0                                               standalone_NuoF/E-like:1
+         complexI_nuclear                         CI_24kDa_NDUFV2           1                    1                                             domain_match:1          1                   0                                               standalone_NuoF/E-like:1
          complexI_nuclear                         CI_75kDa_NDUFS1           1                    1                                                 specific:1          1                   0                           NuoG-like Fe-S module of an Fe-hydrogenase:1
          complexI_nuclear                          CI_PSST_NDUFS7           1                    1                                             domain_match:1          0                   0                                                                       
          complexI_nuclear                          CI_TYKY_NDUFS8           1                    1                                                     TYKY:1          2                   0                                                    other_FeS_protein:2
@@ -287,5 +287,25 @@ ATP_synthase_mito_encoded                  F0_a_ATP6_mito_encoded           0   
             hydrogenosome                        ASCT_Ach1_family           0                    0                                                                     1                   1                                                          Ach1_family:1
             hydrogenosome                          acetate_kinase           1                    1                                             domain_match:1          0                   0                                                                       
             hydrogenosome                   phosphotransacetylase           0                    0                                                                     0                   0                                                                       
+Phchr4_2
+  CBH                      secreted=  8 core_only=  8 cell_surface=  8 dbcan_strict=  8 family_only=  8 dockerin=  0 recommended=  8  [GH6:1;GH7:7] Y
+  EG                       secreted=  5 core_only=  5 cell_surface=  6 dbcan_strict=  4 family_only=  8 dockerin=  0 recommended=  5  [GH12:2;GH45:1;GH5:2] Y
+  BGL                      secreted=  4 core_only=  4 cell_surface=  4 dbcan_strict=  4 family_only= 13 dockerin=  0 recommended=  3  [GH3:4] Y
+  LPMO                     secreted= 14 core_only= 14 cell_surface= 14 dbcan_strict= 14 family_only= 16 dockerin=  0 recommended= 14  [AA9:14] Y
+  LPMO_electron_donor_CDH  secreted=  1 core_only=  1 cell_surface=  1 dbcan_strict=  1 family_only=  1 dockerin=  0 recommended=  1  [AA3:1] Y
+  dextrin                  secreted=  7 core_only=  7 cell_surface=  9 dbcan_strict=  7 family_only= 14 dockerin=  0 recommended=  6  [GH13:1;GH15:1;GH31:5] Y
+  CE_acetyl_esterase       secreted=  6 core_only=  6 cell_surface=  9 dbcan_strict=  4 family_only= 13 dockerin=  0 recommended=  6  [CE1:2;CE16:4] Y
+  checks: {'cellulose_endo_exo == CBH|EG|LPMO': True, 'beta_glucosidase == BGL': True, 'dextrin_hydrolysis == dextrin': True, 'acetyl_esterase_CA_deacetylation == CE_acetyl_esterase': True, 'cellulose_auxiliary_oxidative == LPMO_electron_donor_CDH': True, 'no gene in two of CBH/EG/LPMO (secreted)': True}
+  rule differences vs group_map: [{'mechanism': 'dextrin', 'family': 'GH13', 'gene_id': 'gene_1893', 'subfamily': 'GH13_22', 'mechanism_rule': False, 'group_map_rule': True, 'expected': True}]
+Caecom1
+  CBH                      secreted= 15 core_only=  9 cell_surface= 15 dbcan_strict= 15 family_only= 23 dockerin= 13 recommended= 15  [GH48:6;GH6:9] Y
+  EG                       secreted= 29 core_only= 21 cell_surface= 29 dbcan_strict= 29 family_only= 42 dockerin= 26 recommended= 29  [GH45:10;GH5:11;GH9:8] Y
+  BGL                      secreted= 13 core_only= 13 cell_surface= 13 dbcan_strict= 13 family_only= 16 dockerin=  1 recommended= 13  [GH1:6;GH3:7] Y
+  LPMO                     secreted=  0 core_only=  0 cell_surface=  0 dbcan_strict=  0 family_only=  0 dockerin=  0 recommended=  0  [] N (needs O2; organism is anaerobic)
+  LPMO_electron_donor_CDH  secreted=  0 core_only=  0 cell_surface=  0 dbcan_strict=  0 family_only=  0 dockerin=  0 recommended=  0  [] N (needs O2; organism is anaerobic)
+  dextrin                  secreted=  2 core_only=  2 cell_surface=  3 dbcan_strict=  2 family_only=  8 dockerin=  0 recommended=  2  [GH13:1;GH31:1] Y
+  CE_acetyl_esterase       secreted= 26 core_only= 21 cell_surface= 30 dbcan_strict= 26 family_only= 50 dockerin=  5 recommended= 21  [CE1:15;CE16:6;CE4:5] Y
+  checks: {'cellulose_endo_exo == CBH|EG|LPMO': True, 'beta_glucosidase == BGL': True, 'dextrin_hydrolysis == dextrin': True, 'acetyl_esterase_CA_deacetylation == CE_acetyl_esterase': True, 'cellulose_auxiliary_oxidative == LPMO_electron_donor_CDH': True, 'no gene in two of CBH/EG/LPMO (secreted)': True}
+  rule differences vs group_map: []
 Phchr4_2: 12256/12256 DomainAnnotation features inside their GFF gene span (GFF genes: 12256)
 Caecom1: 15009/15009 DomainAnnotation features inside their GFF gene span (GFF genes: 15009)

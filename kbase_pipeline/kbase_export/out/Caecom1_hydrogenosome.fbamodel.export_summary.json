@@ -1,0 +1,82 @@
+{
+ "biomasses": [
+  "bio1",
+  "bio1_ergosterol",
+  "bio1_nosterol"
+ ],
+ "change_counts": {
+  "biomass_added": 2,
+  "bounds_note": 2,
+  "compound_added": 5,
+  "direction_changed": 546,
+  "exchange_bounds_not_exported": 1,
+  "gpr_changed": 2,
+  "reaction_added": 26
+ },
+ "drain_list": {
+  "cpd02701_c0": [
+   0.0,
+   1000.0
+  ],
+  "cpd03091_c0": [
+   0.0,
+   1000.0
+  ],
+  "cpd11416_c0": [
+   0.0,
+   1000.0
+  ]
+ },
+ "edit_metabolic_model_limitations": [
+  "biomass bio1_ergosterol: biomasses_to_add builds it from the TEMPLATE biomass (fba_tools addBioToModel) under an id fba_tools assigns (expected bio2); the rows below set the curated coefficients but template compounds absent from the curated variant cannot be zeroed offline -> check the result, or use the full FBAModel save for biomass variants",
+  "biomass bio1_nosterol: biomasses_to_add builds it from the TEMPLATE biomass (fba_tools addBioToModel) under an id fba_tools assigns (expected bio3); the rows below set the curated coefficients but template compounds absent from the curated variant cannot be zeroed offline -> check the result, or use the full FBAModel save for biomass variants",
+  "drain_list (SK_/DM_ bounds) cannot be set by edit_metabolic_model",
+  "reaction rxn00157_c0: template reaction rxn00157_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00157_m0: not in the template but 'rxn00157' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00010_c0, cpd00020_c0, cpd00022_c0, cpd00047_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn00159_m0: not in the template but 'rxn00159' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00011_c0, cpd00020_c0, cpd00130_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn00171_c0: template reaction rxn00171_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00247_c0: template reaction rxn00247_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00248_c0: template reaction rxn00248_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00284_m0: not in the template but 'rxn00284' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00036_c0, cpd00067_c0, cpd00106_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn00305_c0: template reaction rxn00305_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00500_c0: template reaction rxn00500_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05319_c0: template reaction rxn05319_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05488_c0: template reaction rxn05488_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05488_m0: not in the template but 'rxn05488' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00029_c0, cpd00029_e0, cpd00067_c0, cpd00067_e0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn05559_c0: template reaction rxn05559_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05559_m0: not in the template but 'rxn05559' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00047_c0, cpd00047_e0, cpd00067_c0, cpd00067_e0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn05654_m0: not in the template but 'rxn05654' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00036_c0, cpd00036_e0, cpd00067_c0, cpd00067_e0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn05759_m0: not in the template but 'rxn05759' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00067_c0, cpd11620_c0, cpd11621_c0, cpd11640_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn05938_m0: not in the template but 'rxn05938' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00010_c0, cpd00011_c0, cpd00020_c0, cpd00022_c0, cpd00067_c0, cpd11620_c0, cpd11621_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08350_c0: fba_tools creates modelcompound(s) cpd00067_p0, cpd00221_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08350_c0: not in the template but 'rxn08350' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00067_c0, cpd00067_p0, cpd00221_c0, cpd00221_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08691_c0: fba_tools creates modelcompound(s) cpd11640_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08691_c0: not in the template but 'rxn08691' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd11640_e0, cpd11640_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08691_m0: fba_tools creates modelcompound(s) cpd11640_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08691_m0: not in the template but 'rxn08691' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd11640_e0, cpd11640_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08730_m0: fba_tools creates modelcompound(s) cpd00067_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08730_m0: not in the template but 'rxn08730' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00067_e0, cpd00067_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09121_c0: not in the template but 'rxn09121' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00009_e0, cpd00009_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09646_c0: not in the template but 'rxn09646' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd01170_c0, cpd01170_r0); stoichiometry rows zero the ones absent from the curated reaction"
+ ],
+ "edit_metabolic_model_rows": {
+  "biomass_compounds_to_change": 137,
+  "biomasses_to_add": 2,
+  "compounds_to_add": 5,
+  "compounds_to_change": 0,
+  "edit_compound_stoichiometry": 105,
+  "reactions_to_add": 26,
+  "reactions_to_change": 547,
+  "reactions_to_remove": 32
+ },
+ "exported_compounds": 9214,
+ "exported_reactions": 1774,
+ "quarantine_mode": "remove",
+ "removed_absent": 0,
+ "removed_reactions": 32,
+ "removed_zero_bounds": 32,
+ "source_compounds": 9209,
+ "source_reactions": 1780,
+ "source_ref": "255060/34/1",
+ "warnings": []
+}

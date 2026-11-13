@@ -76,7 +76,10 @@ def main():
             gl.append({"group": grp, "n": row["n_gate_pass"],
                        "gpr_or_list_gate_pass": " or ".join(sorted(sub[sub.gate_pass].gene_id.unique(), key=lambda x: int(x.split('_')[1]))),
                        "gpr_or_list_incl_cell_surface": " or ".join(sorted(sub[sub.gate_pass_incl_cell_surface].gene_id.unique(), key=lambda x: int(x.split('_')[1])))})
-        write_tsv(pd.DataFrame(gl), INTERMEDIATE / f"gpr_gene_lists_{org}.tsv", f"{org}: OR-lists of gated genes per reaction group (for GPR strings).")
+        write_tsv(pd.DataFrame(gl), INTERMEDIATE / f"gpr_gene_lists_{org}.tsv",
+                  f"{org}: OR-lists of gated genes per reaction group (for GPR strings).\n"
+                  "DEPRECATED for model GPRs (kept for backward compatibility): cellulose_endo_exo mixes AA9 LPMOs and the GH9/GH48\n"
+                  "extension families with the hydrolases. Use reaction_mechanism_gprs_<org>.tsv (step 6, one OR-list per mechanism).")
     sm = pd.DataFrame(summ)
     write_tsv(sm, INTERMEDIATE / "group_summary.tsv", "Per organism x reaction group gene counts at each gating level.")
     print(sm.to_string(index=False))

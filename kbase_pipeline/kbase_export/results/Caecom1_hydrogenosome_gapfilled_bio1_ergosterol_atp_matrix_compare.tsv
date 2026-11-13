@@ -1,0 +1,6 @@
+variant	condition	curated_ATP	roundtrip_ATP	curated_status	roundtrip_status	identical	flag_curated
+base	glucose_anaerobic	4.0	4.0	optimal	optimal	True	ok
+base	glucose_aerobic(O2 offered)	4.0	4.0	optimal	optimal	True	ok
+base	no_carbon_anaerobic	0.0	0.0	optimal	optimal	True	ok
+base	no_carbon_aerobic	0.0	0.0	optimal	optimal	True	ok
+base	acetate_anaerobic	0.0	0.0	substrate_not_catabolized	substrate_not_catabolized	True	ok

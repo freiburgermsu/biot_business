@@ -1,0 +1,65 @@
+biomass	objective	fraction	product	pFBA	FVA_min	FVA_max	known_in_anaerobic_gut_fungi
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	H2	3.9984	4.0	4.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	formate	0.0004	0.0	0.0	yes (major in Neocallimastigomycota)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	acetate	1.9996	2.0	2.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	ethanol	0.0	0.0	0.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	D-lactate	0.0	0.0	0.0	yes (D-isomer)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	succinate	0.0004	0.0	0.0	yes (minor)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	1.0	CO2	1.9988	2.0	2.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	H2	3.9984	0.0	4.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	formate	0.0004	0.0	1.3333	yes (major in Neocallimastigomycota)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	acetate	1.9996	0.0	2.0	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	ethanol	0.0	0.0	0.6667	yes
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	D-lactate	0.0	0.0	0.6667	yes (D-isomer)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	succinate	0.0004	0.0	1.3333	yes (minor)
+bio1_nosterol	max ATP (glucose 1, ATP-test medium)	0.5	CO2	1.9988	-2.0	2.0	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	H2	0.00017	0.0	4.177	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	formate	8e-05	0.0	1.40045	yes (major in Neocallimastigomycota)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	acetate	0.00017	0.0	2.08864	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	ethanol	0.0	0.0	0.70609	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	D-lactate	0.0	0.0	0.70609	yes (D-isomer)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	succinate	0.0	0.0	1.39233	yes (minor)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	1.0	CO2	-0.00894	-2.08865	100.0	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	H2	0.00017	0.0	4.17725	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	formate	8e-05	0.0	1.40052	yes (major in Neocallimastigomycota)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	acetate	0.00017	0.0	2.08875	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	ethanol	0.0	0.0	0.70613	yes
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	D-lactate	0.0	0.0	0.70613	yes (D-isomer)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	succinate	0.0	0.0	1.39242	yes (minor)
+bio1_nosterol	max growth (MaltExtract_anaerobic)	0.9	CO2	-0.00894	-2.08876	100.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	H2	3.9984	4.0	4.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	formate	0.0004	0.0	0.0	yes (major in Neocallimastigomycota)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	acetate	1.9996	2.0	2.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	ethanol	0.0	0.0	0.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	D-lactate	0.0	0.0	0.0	yes (D-isomer)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	succinate	0.0004	0.0	0.0	yes (minor)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	1.0	CO2	1.9988	2.0	2.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	H2	3.9984	0.0	4.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	formate	0.0004	0.0	1.3333	yes (major in Neocallimastigomycota)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	acetate	1.9996	0.0	2.0	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	ethanol	0.0	0.0	0.6667	yes
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	D-lactate	0.0	0.0	0.6667	yes (D-isomer)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	succinate	0.0004	0.0	1.3333	yes (minor)
+bio1_ergosterol	max ATP (glucose 1, ATP-test medium)	0.5	CO2	1.9988	-2.0	2.0	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	H2	0.00017	0.0	4.177	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	formate	8e-05	0.0	1.40045	yes (major in Neocallimastigomycota)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	acetate	0.00017	0.0	2.08864	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	ethanol	0.0	0.0	0.70609	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	D-lactate	0.0	0.0	0.70609	yes (D-isomer)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	succinate	0.0	0.0	1.39233	yes (minor)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	1.0	CO2	-0.00894	-2.08865	100.0	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	H2	0.00017	0.0	4.17725	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	formate	8e-05	0.0	1.40052	yes (major in Neocallimastigomycota)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	acetate	0.00017	0.0	2.08875	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	ethanol	0.0	0.0	0.70613	yes
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	D-lactate	0.0	0.0	0.70613	yes (D-isomer)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	L-lactate	0.0	0.0	0.0	not expected (D-LDH genes)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	succinate	0.0	0.0	1.39242	yes (minor)
+bio1_ergosterol	max growth (MaltExtract_anaerobic)	0.9	CO2	-0.00894	-2.08876	100.0	yes

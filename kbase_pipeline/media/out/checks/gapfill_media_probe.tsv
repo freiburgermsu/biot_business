@@ -1,0 +1,53 @@
+model	objective	run	medium	extra_uptake	opened_cpd	opened_name	max_objective
+Phch4_2_gapfilled_A_maltextract	bio1	simulation	MaltExtract_aerobic				0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	gapfill	MaltExtract_aerobic_gapfill				0.702872
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00098	MaltExtract_aerobic		cpd00098	Choline	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00104	MaltExtract_aerobic		cpd00104	BIOT	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00121	MaltExtract_aerobic		cpd00121	L-Inositol	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00218	MaltExtract_aerobic		cpd00218	Niacin	0.660539
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00220	MaltExtract_aerobic		cpd00220	Riboflavin	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00263	MaltExtract_aerobic		cpd00263	Pyridoxol	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00305	MaltExtract_aerobic		cpd00305	Thiamin	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00393	MaltExtract_aerobic		cpd00393	Folate	0.702872
+Phch4_2_gapfilled_A_maltextract	bio1	simulation+open:cpd00644	MaltExtract_aerobic		cpd00644	PAN	0.560518
+Phch4_2_gapfilled_A_maltextract	bio1	gapfill_no_carbohydrate_no_aa	MaltExtract_aerobic_gapfill				0.0
+Phch4_2_gapfilled_A_maltextract	bio1	simulation_no_carbohydrate_no_aa	MaltExtract_aerobic				0.0
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation	MaltExtract_aerobic				1.859124
+Phch4_2_gapfilled_B_malt_minimal	bio1	gapfill	MaltExtract_aerobic_gapfill				1.905364
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00098	MaltExtract_aerobic		cpd00098	Choline	1.859124
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00104	MaltExtract_aerobic		cpd00104	BIOT	1.859124
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00121	MaltExtract_aerobic		cpd00121	L-Inositol	1.859124
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00218	MaltExtract_aerobic		cpd00218	Niacin	1.861298
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00220	MaltExtract_aerobic		cpd00220	Riboflavin	1.867276
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00263	MaltExtract_aerobic		cpd00263	Pyridoxol	1.859124
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00305	MaltExtract_aerobic		cpd00305	Thiamin	1.877563
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00393	MaltExtract_aerobic		cpd00393	Folate	1.871901
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation+open:cpd00644	MaltExtract_aerobic		cpd00644	PAN	1.863012
+Phch4_2_gapfilled_B_malt_minimal	bio1	gapfill_no_carbohydrate_no_aa	MaltExtract_aerobic_gapfill				0.0
+Phch4_2_gapfilled_B_malt_minimal	bio1	simulation_no_carbohydrate_no_aa	MaltExtract_aerobic				0.0
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation	MaltExtract_anaerobic				0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	gapfill	MaltExtract_anaerobic_gapfill				0.055475
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00098	MaltExtract_anaerobic		cpd00098	Choline	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00104	MaltExtract_anaerobic		cpd00104	BIOT	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00121	MaltExtract_anaerobic		cpd00121	L-Inositol	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00218	MaltExtract_anaerobic		cpd00218	Niacin	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00220	MaltExtract_anaerobic		cpd00220	Riboflavin	0.055217
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00263	MaltExtract_anaerobic		cpd00263	Pyridoxol	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00305	MaltExtract_anaerobic		cpd00305	Thiamin	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00393	MaltExtract_anaerobic		cpd00393	Folate	0.055332
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation+open:cpd00644	MaltExtract_anaerobic		cpd00644	PAN	0.055076
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	gapfill_no_carbohydrate_no_aa	MaltExtract_anaerobic_gapfill				0.0
+Caecom1_gapfilled_bio1_nosterol	bio1_nosterol	simulation_no_carbohydrate_no_aa	MaltExtract_anaerobic				0.0
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation	MaltExtract_anaerobic	cpd01170:1			0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	gapfill	MaltExtract_anaerobic_gapfill	cpd01170:1			0.056247
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00098	MaltExtract_anaerobic	cpd01170:1	cpd00098	Choline	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00104	MaltExtract_anaerobic	cpd01170:1	cpd00104	BIOT	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00121	MaltExtract_anaerobic	cpd01170:1	cpd00121	L-Inositol	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00218	MaltExtract_anaerobic	cpd01170:1	cpd00218	Niacin	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00220	MaltExtract_anaerobic	cpd01170:1	cpd00220	Riboflavin	0.055982
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00263	MaltExtract_anaerobic	cpd01170:1	cpd00263	Pyridoxol	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00305	MaltExtract_anaerobic	cpd01170:1	cpd00305	Thiamin	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00393	MaltExtract_anaerobic	cpd01170:1	cpd00393	Folate	0.0561
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation+open:cpd00644	MaltExtract_anaerobic	cpd01170:1	cpd00644	PAN	0.055837
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	gapfill_no_carbohydrate_no_aa	MaltExtract_anaerobic_gapfill	cpd01170:1			0.0
+Caecom1_gapfilled_bio1_ergosterol	bio1_ergosterol	simulation_no_carbohydrate_no_aa	MaltExtract_anaerobic	cpd01170:1			0.0

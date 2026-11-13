@@ -1,0 +1,27 @@
+iter	condition	atp_before	action	stage	reaction	kbase_id	category	bounds_before	bounds_after	equation	route_size	route
+0	no_carbon_aerobic	0.0	clean	post-a1								
+0	no_carbon_anaerobic	0.0	clean	post-a1								
+0	redox_sink:cpd00004_c0	0.0	clean	post-a1								
+0	redox_sink:cpd00005_c0	0.0	clean	post-a1								
+0	redox_sink:cpd00004_m0	0.0	clean	post-a1								
+0	redox_sink:cpd15291_m0	0.0	clean	post-a1								
+0	shuttle:NADH_c->NADH_m	0.0	clean	post-a1								
+0	shuttle:NADPH_c->NADH_m	0.0	clean	post-a1								
+0	shuttle:NADH_c->NADPH_m	0.0	clean	post-a1								
+0	shuttle:NADPH_m->NADPH_c+H+out	1000.0	forbid_reverse	post-a1	r0589_c0	R-r0589_c0	custom-id reaction without ModelSEED direction	(-1000.0, 1000.0)	(0, 1000.0)	cpd00007_c0 + cpd00100_c0 --> cpd00025_c0 + cpd00448_c0	16	RTRANS45RXN2T4521845L2R91CCO45_h001dfd61_m0:1.0 frxn13726_m0:1.0 r0589_c0:-1.0 r0590_c0:1.0 r__DASH__1226_m0:-1.0 r__DASH__1301_m0:-1.0 rxn00083_m0:1.0 rxn00288_m0:1.0 rxn00610_c0:1.0 rxn00616_m0:-1.0 rxn00744_c0:1.0 rxn00765_c0:-1.0 rxn08173_m0:1.0 rxn09121_c0:1.0 rxn09417_m0:-1.0 rxn09780_c0:1.0
+1	shuttle:NADPH_m->NADPH_c+H+out	1000.0	forbid_reverse	post-a1	r0588_c0	R-r0588_c0	custom-id reaction without ModelSEED direction	(-1000.0, 1000.0)	(0, 1000.0)	cpd00007_c0 + cpd00363_c0 --> cpd00025_c0 + cpd00071_c0	16	RTRANS45RXN2T4521845L2R91CCO45_h001dfd61_m0:1.0 frxn13726_m0:1.0 r0588_c0:-1.0 r0590_c0:1.0 r__DASH__1226_m0:-1.0 r__DASH__1301_m0:-1.0 rxn00083_m0:1.0 rxn00288_m0:1.0 rxn00536_c0:1.0 rxn00610_c0:1.0 rxn00616_m0:-1.0 rxn00744_c0:1.0 rxn08173_m0:1.0 rxn09121_c0:1.0 rxn09417_m0:-1.0 rxn09780_c0:1.0
+2	shuttle:NADPH_m->NADPH_c+H+out	1000.0	forbid_reverse	post-a1	rxn02358_c0	rxn02358_c0	ModelSEED DB reversibility '<' forbids the cycle direction	(-1000.0, 1000.0)	(0, 1000.0)	cpd00005_c0 + 2 cpd00067_c0 + cpd02625_c0 --> cpd00006_c0 + cpd00851_c0	16	RTRANS45RXN2T4521845L2R91CCO45_h001dfd61_m0:1.0 frxn13726_m0:1.0 r__DASH__1226_m0:-1.0 r__DASH__1301_m0:-1.0 rxn00083_m0:1.0 rxn00288_m0:1.0 rxn00610_c0:1.0 rxn00616_m0:-1.0 rxn00744_c0:1.0 rxn00762_c0:1.0 rxn02356_c0:1.0 rxn02358_c0:-1.0 rxn08173_m0:1.0 rxn09121_c0:1.0 rxn09417_m0:-1.0 rxn09780_c0:1.0
+3	shuttle:NADPH_m->NADPH_c+H+out	1000.0	forbid_forward	post-a1	rxn00762_c0	rxn00762_c0	ModelSEED reversibility '?'	(-1000.0, 1000.0)	(-1000.0, 0)	cpd00003_c0 + cpd00100_c0 <-- cpd00004_c0 + cpd00067_c0 + cpd00157_c0	16	RTRANS45RXN2T4521845L2R91CCO45_h001dfd61_m0:1.0 frxn13726_m0:1.0 r__DASH__1226_m0:-1.0 r__DASH__1301_m0:-1.0 rxn00083_m0:1.0 rxn00288_m0:1.0 rxn00610_c0:1.0 rxn00616_m0:-1.0 rxn00744_c0:1.0 rxn00762_c0:1.0 rxn01301_c0:1.0 rxn01302_c0:-1.0 rxn08173_m0:1.0 rxn09121_c0:1.0 rxn09417_m0:-1.0 rxn09780_c0:1.0
+4	shuttle:NADPH_m->NADPH_c+H+out	1000.0	forbid_reverse	post-a1	rxn11631_c0	rxn11631_c0	ModelSEED DB reversibility '>' forbids the cycle direction	(-1000.0, 1000.0)	(0, 1000.0)	cpd00001_c0 + cpd00007_c0 + cpd03345_c0 --> cpd00025_c0 + cpd00067_c0 + cpd03346_c0	18	RTRANS45RXN2T4521845L2R91CCO45_h001dfd61_m0:1.0 frxn13726_m0:1.0 r0590_c0:1.0 r__DASH__1226_m0:-1.0 r__DASH__1301_m0:-1.0 rxn00083_m0:1.0 rxn00288_m0:1.0 rxn00536_c0:1.0 rxn00543_c0:-1.0 rxn00610_c0:1.0 rxn00616_m0:-1.0 rxn00744_c0:1.0 rxn03354_c0:1.0 rxn08173_m0:1.0 rxn09121_c0:1.0 rxn09417_m0:-1.0 rxn09780_c0:1.0 rxn11631_c0:-1.0
+5	shuttle:NADPH_m->NADPH_c+H+out	0.0	clean	post-a1								
+5	shuttle:NADH_m->NADH_c+H+out	0.0	clean	post-a1								
+5	shuttle:NADH_m->NADPH_c+H+out	0.0	clean	post-a1								
+0	ppi_energy:cpd00012_c0	1.0	forbid_forward	post-a1	rxn00380_c0	rxn00380_c0	ModelSEED DB reversibility '<' forbids the cycle direction	(-1000.0, 1000.0)	(-1000.0, 0)	cpd00008_c0 + cpd00048_c0 + cpd00067_c0 <-- cpd00009_c0 + cpd00193_c0	8	ADH1_c0:-1.0 FUN63_c0:1.0 rxn00062_c0:1.0 rxn00379_c0:-1.0 rxn00380_c0:1.0 rxn00543_c0:1.0 rxn00834_c0:-1.0 tr__DASH__pi_e0:-2.0
+1	ppi_energy:cpd00012_c0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_e0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_m0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_n0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_p0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_r0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_x0	0.0	clean	post-a1								
+1	ppi_energy:cpd00012_z0	0.0	clean	post-a1								

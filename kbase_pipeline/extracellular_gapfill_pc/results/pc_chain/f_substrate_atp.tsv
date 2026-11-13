@@ -1,0 +1,16 @@
+model	condition	carbon	aerobic	ATP_per_molecule	glc_eq_per_molecule	ATP_per_glc_eq	status	C_in_minus_out
+f_after_extracellular	glucose_aerobic	cpd00027	True	30.0	1	30.0	optimal	0.0
+f_after_extracellular	glucose_anaerobic	cpd00027	False	2.0	1	2.0	optimal	0.0
+f_after_extracellular	maltose_aerobic	cpd00179	True	60.0	2	30.0	optimal	0.0
+f_after_extracellular	maltotriose_aerobic	cpd01262	True	90.0	3	30.0	optimal	0.0
+f_after_extracellular	maltohexaose_aerobic	cpd01329	True	180.0	6	30.0	optimal	0.0
+f_after_extracellular	cellobiose_aerobic	cpd00158	True	60.0	2	30.0	optimal	0.0
+f_after_extracellular	glucan_unit_aerobic	glucan_unit	True	30.0	1	30.0	optimal	0.0
+f_after_extracellular	glucan_unit_anaerobic	glucan_unit	False	2.0	1	2.0	optimal	0.0
+f_after_extracellular	ca_unit_GFCA_aerobic	ca_unit_GFCA	True	44.4	1	44.4	optimal	0.0
+f_after_extracellular	ca_unit_GFCA_anaerobic	ca_unit_GFCA	False	2.0	1	2.0	optimal	0.0
+f_after_extracellular	ca_unit_SACA_aerobic	ca_unit_SACA	True	49.6	1	49.6	optimal	0.0
+f_after_extracellular	ca_unit_SACA_anaerobic	ca_unit_SACA	False	2.0	1	2.0	optimal	0.0
+f_after_extracellular	acetate_aerobic	cpd00029	True	8.0	0		optimal	0.0
+f_after_extracellular	acetate_anaerobic	cpd00029	False	0.0	0		substrate_not_catabolized	0.0
+f_after_extracellular	no_carbon_aerobic	none	True	0.0	0		optimal	0.0

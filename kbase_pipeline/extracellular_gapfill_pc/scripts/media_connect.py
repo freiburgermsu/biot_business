@@ -136,7 +136,7 @@ def direct_transporters(model, cpd):
         return []
     me = model.metabolites.get_by_id(mid)
     out = []
-    for r in me.reactions:
+    for r in sorted(me.reactions, key=lambda x: x.id):   # round 2: stable order
         if r.boundary:
             continue
         ins = [m for m in r.metabolites if m.compartment in INTRACELLULAR and base_id(m.id) == cpd]
@@ -157,7 +157,7 @@ def audit_routes(model, media):
         indirect = []
         if has_e0 and not up:
             me = model.metabolites.get_by_id(mid)
-            for r in me.reactions:
+            for r in sorted(me.reactions, key=lambda x: x.id):   # round 2: stable order
                 if r.boundary or not all(m.compartment == "e0" for m in r.metabolites) or not _uptake_ok(r, me):
                     continue
                 prods = [m for m, c in r.metabolites.items() if (c > 0) == (r.metabolites[me] < 0)

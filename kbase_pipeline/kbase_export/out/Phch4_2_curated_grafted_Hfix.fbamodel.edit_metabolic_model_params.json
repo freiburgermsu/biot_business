@@ -1,0 +1,3115 @@
+{
+ "_comment": "fba_tools EditMetabolicModelParams; add workspace, fbamodel_id (the SOURCE object) and fbamodel_output_id. reactions_to_remove is a comma-separated string (fba_tools functions.pm splits it on ',').",
+ "_limitations": [
+  "drain_list (SK_/DM_ bounds) cannot be set by edit_metabolic_model",
+  "reaction rxn08173_m0: fba_tools creates modelcompound(s) cpd00067_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08173_m0: not in the template but 'rxn08173' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00001_c0, cpd00002_c0, cpd00008_c0, cpd00009_c0, cpd00067_c0, cpd00067_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09121_c0: not in the template but 'rxn09121' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00009_e0, cpd00009_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09523_m0: fba_tools creates modelcompound(s) cpd15291_c0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn09523_m0: not in the template but 'rxn09523' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_c0, cpd15291_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09524_m0: not in the template but 'rxn09524' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_m0, cpd15291_m0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09780_c0: not in the template but 'rxn09780' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00002_c0, cpd00002_m0, cpd00008_c0, cpd00008_m0, cpd00067_c0, cpd00067_m0); stoichiometry rows zero the ones absent from the curated reaction"
+ ],
+ "biomass_compounds_to_change": [],
+ "biomasses_to_add": [],
+ "compounds_to_add": [],
+ "compounds_to_change": [],
+ "edit_compound_stoichiometry": [
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00003_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00004_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-5.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00109_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00110_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00001_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00002_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00002_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00008_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00008_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00009_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "3.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_p0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00009_c0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_e0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00009_m0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_p0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00003_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00003_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00004_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00004_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd15290_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd15291_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00007_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-8.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00109_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-4.0",
+   "stoich_compound_id": "cpd00110_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-0363_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-0363_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-0477_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-0477_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-0571_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-0571_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-1002_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-1002_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00097_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00616_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11669_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11669_m0",
+   "stoich_reaction_id": "rxn06942_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn06942_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11669_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn13083_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn13083_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn38995_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn38995_m0"
+  }
+ ],
+ "reactions_to_add": [
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "frxn13726",
+   "add_reaction_name": "NADH dehydrogenase-Complex-I (ubiquinone-6)",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "frxn35348",
+   "add_reaction_name": "ubiquinol-cytochrome c oxidoreductase Complex III",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn08173",
+   "add_reaction_name": "F(1)-ATPase",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn09121",
+   "add_reaction_name": "phosphate transport cytosol/mito",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn09523",
+   "add_reaction_name": "Mitochondrial matrix NADH dehydrogenase",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn09524",
+   "add_reaction_name": "NADH dehydrogenase, cytosolic/mitochondrial",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn09780",
+   "add_reaction_name": "ADP/ATP transporter, mitochondrial_c0",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn35347",
+   "add_reaction_name": "cytochrome c oxidase Complex IV",
+   "reaction_compartment_id": "m0"
+  }
+ ],
+ "reactions_to_change": [
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-2-45-OCTAPRENYL-45-6-45-METHOXYPHENOL-45-HYDROX-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-2-45-OCTAPRENYL-45-METHOXY-45-BENZOQ-45-METH-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-45-HYDROXYISOBUTYRATE-45-DEHYDROGENASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-45-HYDROXYISOBUTYRYL-45-COA-45-HYDROLASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-2-46-1-46-91-45-RXN-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-13394-47-WATER-47--47-L-45-ALPHA-45-ALANINE-47-ASN-46-37-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-210-47-WATER-47--47-ARG-47-TYR-46-23-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-GLYCYLGLYCINE-47-WATER-47--47-GLY-47-GLY-46-29-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-4-46-3-46-1-46-4-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ADENINE-45-DEAMINASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ADENODEAMIN-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-ADH3_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ARYLFORMAMIDASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ASPARAGHYD-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-ATPS3g_g0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-ATPSYN-45-RXN-45-L2R-91-CCO-45-VAC-45-LUM-93_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ATPSYN-45-RXN-45-R2L-91-CCO-45-EXTRACELLULAR-93_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ATPS_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-CYSTATHIONASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-CYSTATHIONINE-45-BETA-45-LYASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-DCMP-45-DEAMINASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-DCTP-45-DEAM-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-DHHB-45-METHYLTRANSFER-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-FATTY-45-ACYL-45-COA-45-SYNTHASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GCVMULTI-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GLUCISOM-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GLUTAMINESYN-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-NICOTINAMID-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-NMNAMIDOHYDRO-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-PFK26_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-R128-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-R13-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RIBONUCLEOSIDE-45-DIP-45-REDUCTII-45-RXN-45-R2L_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-10058-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-11811-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-11811-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-11811-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-2043-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-7566-45-R2L_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-7644-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-8772-45-BETA-45-L-45-ARABINOSE-47-NADPH-47-PROTON-47--47-L-45-ARABITOL-47-NADP-46-47-46--45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-8888-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9243-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9277-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9278-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9601-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9615-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9615-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9644-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9673-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN0-45-722-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN0-45-747-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-100-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-116-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-121-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-122-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-123-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-132-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-133-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-134-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-135-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-160-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-233-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-234-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-235-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-236-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-237-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-238-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-239-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-240-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-241-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-242-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-243-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-244-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-245-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-246-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-247-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-249-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-250-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-251-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-252-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-253-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-254-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-255-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-256-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-257-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-258-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-259-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-260-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-261-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-262-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-263-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-264-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-265-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-266-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-267-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-278-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-315-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-316-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-317-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-318-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-319-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-320-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-321-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-322-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-323-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-324-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-325-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-326-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-327-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-328-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-329-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-330-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-331-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-332-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-333-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-334-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-335-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-336-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-337-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-338-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-339-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-340-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-341-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-41-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-450-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-451-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-452-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-501-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-503-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-505-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-506-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-509-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-511-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-515-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-519-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-54-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-541-45-L2R_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-55-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-67-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-68-45-R2L-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-69-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-69-45-L2R-91-CCO-45-NUC-45-LUM-93_n0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-69-45-R2L-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-7-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-70-45-R2L-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-70-45-R2L_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-74-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-75-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-77-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-78-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-79-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-80-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-81-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-82-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-83-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-84-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-85-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-86-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-87-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-88-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-89-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-9-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-90-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-91-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-92-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-93-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-94-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-95-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-96-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-97-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-98-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-99-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN3O-45-12-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN-45-198-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN-45-199-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-15-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-ALPHA-45-D-45-GALACTOSE-47-PROTON-47--47-ALPHA-45-D-45-GALACTOSE-47-PROTON-46-51-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-BETA-45-D-45-FRUCTOSE-47-PROTON-47--47-BETA-45-D-45-FRUCTOSE-47-PROTON-46-47-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-BETA-45-L-45-ARABINOSE-47-PROTON-47--47-BETA-45-L-45-ARABINOSE-47-PROTON-46-49-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-10330-47-PROTON-47--47-CPD-45-10330-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-10723-47-PROTON-47--47-CPD-45-10723-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-10725-47-PROTON-47--47-CPD-45-10725-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-10726-47-PROTON-47--47-CPD-45-10726-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-12601-47-PROTON-47--47-CPD-45-12601-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD-45-9569-47-PROTON-47--47-CPD-45-9569-47-PROTON-46-33-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD0-45-1108-47-PROTON-47--47-CPD0-45-1108-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-CPD0-45-1110-47-PROTON-47--47-CPD0-45-1110-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-D-45-XYLULOSE-47-PROTON-47--47-D-45-XYLULOSE-47-PROTON-46-37-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-DIHYDROXYACETONE-47-PROTON-47--47-DIHYDROXYACETONE-47-PROTON-46-49-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-GALACTOSE-47-PROTON-47--47-GALACTOSE-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-GLYCERALD-47-PROTON-47--47-GLYCERALD-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-L-45-XYLULOSE-47-PROTON-47--47-L-45-XYLULOSE-47-PROTON-46-37-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-18-45-N-45-ACETYL-45-D-45-GLUCOSAMINE-45-1-45-P-47-PROTON-47--47-N-45-ACETYL-45-D-45-GLUCOSAMINE-45-1-45-P-47-PROTON-46-69-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-218-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-218-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-218-45-R2L-91-CCO-45-NUC-45-LUM-93_n0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-223-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-NUC-45-LUM-93_n0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-231-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-231-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-232-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-232-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-243-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-243-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-244-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-245-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-246-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-247-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-248-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-250-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-251-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-252-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-253-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-254-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-256-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-257-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-258-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-260-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-262-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-263-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-264-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-267-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-346-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-347-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-347-45-L2R-91-CCO-45-VAC-45-MEM-93_v0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-48-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-50-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-73-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-91-45-GLUCONATE-47-PROTON-47--47-GLUCONATE-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-92-45-MANNITOL-47--47-MANNITOL-46-19-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-92-45-SORBITOL-47--47-SORBITOL-46-19-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-U105_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-UREASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0197_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0211_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0232_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0239_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0241_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0247_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0248_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0261_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0264_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0323_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0326_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0379_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0430_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0440_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0450_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0451_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0627_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0628_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0629_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0630_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0690_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0763_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0772_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0775_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0777_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0782_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0791_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0806_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0807_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0808_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0823_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0824_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0826_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0854_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0857_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0861_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0863_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0864_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0866_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0867_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0868_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1018_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1020_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1053_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1076_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1077_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1078_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1087_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-r1093_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1134_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1135_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1161_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r246_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r316_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r646_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r651_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r756_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-r910_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r92_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-tr-cu_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-tr-fum/succ_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-tr-k_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-tr-mal/pi_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0014_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0069_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0079_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0083_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0103_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0104_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0107_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0231_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0234_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0239_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0240_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0259_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0260_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0328_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0337_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0339_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0343_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0363_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0407_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0408_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0409_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0410_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0411_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0412_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0413_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0477_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0651_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0704_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0788_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0826_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0944_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1-bb_g0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1002_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1014_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1016_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1023_n0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1028_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1044_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1161_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1199_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1267_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1268_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1269_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1270_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1271_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1272_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1273_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1513_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1531_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-2-bb_v0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00002_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00006_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00020_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00022_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00029_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00048_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00060_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00062_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00065_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00076_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00077_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00095_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00116_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00120_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00121_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00126_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00127_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00130_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00132_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00134_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00137_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00138_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00138_n0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00139_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00141_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00154_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00161_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00165_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00168_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00175_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00178_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00179_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00183_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00184_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00187_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00189_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00192_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00194_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00205_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00208_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00209_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00216_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00220_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00221_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00236_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00244_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00247_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00257_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00262_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00269_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00289_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00299_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00300_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00302_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00333_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00338_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00346_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00350_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00351_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00359_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00363_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00377_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00379_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00391_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00394_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00408_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00412_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00414_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00416_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00420_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00423_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00429_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00436_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00470_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00478_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00484_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00506_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00506_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00508_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00509_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00545_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00549_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00550_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00575_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00599_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00605_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00610_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00615_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00634_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00646_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00649_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00689_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00708_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00710_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00711_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00717_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00727_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00728_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00729_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00737_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00740_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00743_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00775_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00789_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00790_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00791_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00792_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00829_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00831_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00836_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00838_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00863_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00872_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00873_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00881_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00913_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00917_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00927_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00932_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00947_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00947_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00953_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00959_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00979_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00988_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01000_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01018_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01069_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01101_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01115_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01145_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01213_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01217_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01218_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01225_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01226_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01252_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01256_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01274_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01286_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01303_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01332_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01360_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01362_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01437_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01445_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01450_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01466_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01476_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01486_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01501_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01507_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01514_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01519_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01520_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01521_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01603_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01618_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01670_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01677_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01746_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01791_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01800_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01833_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01842_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01844_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01851_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01858_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01961_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01964_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01971_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01975_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02004_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02063_r0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02160_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02166_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02173_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn02200_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02212_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02213_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02222_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn02224_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02297_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02400_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02435_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02473_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02507_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02596_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02834_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn02866_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02895_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02938_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03084_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn03174_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03392_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03419_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03446_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03841_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03891_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03892_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03912_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03974_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04376_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04377_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04382_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04453_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05028_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05063_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05092_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05144_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05229_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05231_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05232_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05233_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05234_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05235_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05236_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05239_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05351_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05352_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05353_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05354_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05355_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05357_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05733_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05736_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05736_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05913_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05957_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06078_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06138_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06151_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06280_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06367_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06434_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06437_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06438_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06441_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06443_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06445_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06446_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06673_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06682_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06937_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn06942_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08448_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08448_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08449_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08454_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08454_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08456_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08457_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08599_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08775_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09400_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09420_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09421_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn09471_x0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn09472_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09516_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09532_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09632_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09753_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10075_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10583_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10584_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn11747_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn12008_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12212_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12633_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12635_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12637_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12639_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12641_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12642_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12643_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12646_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12918_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12947_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13011_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13083_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13171_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13182_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13300_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13311_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13341_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13399_r0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13808_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn14395_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15001_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15001_e0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn15113_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18039_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18041_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18042_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18044_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18045_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn19316_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn25625_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn25762_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26129_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26746_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26776_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26892_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26894_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26896_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn29991_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30074_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30381_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30392_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30439_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30654_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn32436_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn35242_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn37323_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn38877_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn38902_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn38903_c0"
+  }
+ ],
+ "reactions_to_remove": "R-1-46-10-46-2-46-2-45-RXN-45-L2R-91-CCO-45-MIT-93_c0,R-ATPS3m_m0,R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-CYTOCHROME-45-C-45-OXIDASE-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-FNADH_c0,R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0,R-f-atpase_m0,R-nadh-q-cyto_m0,R-nadh-q-mito_m0,R-q-cyto-c_m0,R-r0116_m0,R-r0117_m0,R-r0119_m0,R-r0120_m0,R-r0122_m0,R-r0128_m0,R-r0826_m0,R-r247_m0,R-r253_c0,R-r281_m0,r-0246_m0,r-0470_m0,r-0471_m0,rxn00145_m0,rxn01790_c0,rxn33889_m0,rxn36851_c0"
+}

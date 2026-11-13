@@ -1,0 +1,408 @@
+{
+ "DS": {
+  "SACA": 2.45,
+  "GFCA": 1.8
+ },
+ "DS_status": "PLACEHOLDER DS (not measured; collaborator to provide)",
+ "cobra": "0.29.1",
+ "solver": "builtins",
+ "a0": {
+  "audit_fixes_pre_graft": 19,
+  "audit_fixes_post_graft": 9,
+  "graft_counts": {
+   "added": 9,
+   "replaced": 1,
+   "quinone": 30,
+   "quarantined": 25,
+   "constrained": 0,
+   "support_transport": 4,
+   "new_metabolites": 0,
+   "missing_in_cfcmm": 0
+  },
+  "n_changes": 92,
+  "seconds": 23.1
+ },
+ "a1": {
+  "post_audit_fixes": [
+   "r0589_c0:forbid_reverse:custom-id reaction without ModelSEED direction",
+   "r0588_c0:forbid_reverse:custom-id reaction without ModelSEED direction",
+   "rxn02358_c0:forbid_reverse:ModelSEED DB reversibility '<' forbids the cycle direction",
+   "rxn00762_c0:forbid_forward:ModelSEED reversibility '?'",
+   "rxn11631_c0:forbid_reverse:ModelSEED DB reversibility '>' forbids the cycle direction",
+   "rxn00380_c0:forbid_forward:ModelSEED DB reversibility '<' forbids the cycle direction"
+  ],
+  "n_rebalanced": 18,
+  "n_listed_multicompartment": 3,
+  "round1_Hfix_covered": [
+   "rxn00097_m0",
+   "rxn00616_m0",
+   "rxn12212_m0"
+  ],
+  "n_changes": 24,
+  "seconds": 6.4
+ },
+ "a2": {
+  "kept": [
+   "rxn00690_c0",
+   "rxn34265_c0",
+   "rxn00506_m0"
+  ],
+  "dropped": [
+   "rxn00379_c0",
+   "rxn00145_m0",
+   "r__DASH__1182_m0"
+  ],
+  "n_changes": 3,
+  "post_audit_fixes": [],
+  "seconds": 11.2
+ },
+ "b": {
+  "n_changes": 8,
+  "post_audit_fixes": [],
+  "closed": [
+   "RTRANS45RXN2T4526445L2R91CCO45_h27387978_m0",
+   "RXN2T__DASH__45__DASH__505__DASH__45__DASH__L2R_c0",
+   "rxn06942_m0",
+   "rxn13083_m0",
+   "rxn38877_c0",
+   "RTRANS45RXN2T4526245L2R91CCO45_h2cbf5226_m0",
+   "RTRANS45RXN2T4526345L2R91CCO45_h196682a2_m0"
+  ],
+  "seconds": 4.0
+ },
+ "c": {
+  "post_audit_fixes": [
+   "r__DASH__1444_m0:forbid_reverse:non-respiratory H+ export from the matrix (m0->c0 uphill; fr"
+  ],
+  "n_changes": 7,
+  "ppase_genes": [
+   "gene_6149"
+  ],
+  "cat_genes": [
+   "gene_3307"
+  ],
+  "acs_gpr": "gene_9961 or gene_12334",
+  "seconds": 7.3
+ },
+ "d": {
+  "prep": {
+   "class_pool_fixed": 78,
+   "exchanges_added": [
+    "EX_cpd15495_e0",
+    "EX_cpd01329_e0",
+    "EX_cpd00030_e0",
+    "EX_cpd00034_e0",
+    "EX_cpd11574_e0",
+    "EX_cpd00149_e0"
+   ],
+   "transporters_added": [
+    "rxn09657_c0",
+    "rxn05616_c0",
+    "rxn08473_c0",
+    "rxn05292_c0",
+    "rxn05618_c0",
+    "rxn09390_c0",
+    "rxn05212_c0",
+    "rxn10474_c0"
+   ],
+   "closed_polymer": [
+    "RXN__DASH__45__DASH__2043__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__EXTRACELLULAR__DASH__93_e0"
+   ],
+   "closed_db_mass_imbalanced": [
+    "rxn05941_c0",
+    "rxn13146_c0"
+   ]
+  },
+  "gapfill_info": {
+   "build_s": 8.8,
+   "gf_model_reactions": 11939,
+   "candidates": 9078,
+   "reopenings_reverted": 493,
+   "seconds_gapfill": 13.2,
+   "po_NADH_m0": 3.0,
+   "seconds_total": 185.4
+  },
+  "baseline_profile": {
+   "joint_atp_excess_aerobic": 0.0,
+   "joint_carbon_excess": 0.0,
+   "joint_atp_excess_anaerobic": 0.0,
+   "growth_no_carbon": 0.0,
+   "glucose_aerobic": 30.0,
+   "glucose_aerobic_noCI": 22.0,
+   "glucose_anaerobic": 2.0,
+   "no_carbon_aerobic": 0.0,
+   "no_carbon_anaerobic": 0.0,
+   "acetate_aerobic": 8.0
+  },
+  "rounds": [
+   {
+    "round": 1,
+    "status": "solution",
+    "n_items": 31,
+    "n_new": 31,
+    "n_reversed": 0,
+    "n_rejected": 0,
+    "rejected": "",
+    "seconds": 13.2
+   }
+  ],
+  "n_added": 31,
+  "n_rejected": 0,
+  "evidence_classes": {
+   "E0_no_evidence": 6,
+   "E2_template_role_linked": 24,
+   "E1_same_reaction_gene_linked_in_draft": 1
+  },
+  "growth_gapfill_medium": 0.7114157060403612,
+  "C_residual_gapfill_medium": 0.1351,
+  "growth_simulation_medium": 0.00014265486978723392,
+  "C_residual_simulation_medium": 0.0,
+  "scan_new_violations": [],
+  "scan_pre_violations": 0,
+  "post_audit_fixes": [],
+  "n_changes": 120,
+  "seconds": 392.9
+ },
+ "e": {
+  "atp_from_nothing_fail": [],
+  "atp_from_nothing_compartments": [
+   "c0",
+   "e0",
+   "g0",
+   "m0",
+   "n0",
+   "r0",
+   "v0",
+   "x0",
+   "z0"
+  ],
+  "redox_creation_fail": [],
+  "n_redox_tests": 96,
+  "scan_rows": 966,
+  "scan_violations": [],
+  "scan_flag_gt5.5_within_ceiling": [],
+  "scan_negative_C_balance": [],
+  "joint_screens": {
+   "aerobic": {
+    "atp_excess": 0.0,
+    "carbon_excess": 0.0
+   },
+   "anaerobic": {
+    "atp_excess": 0.0,
+    "carbon_excess": 0.0
+   }
+  },
+  "growth_simulation_medium": 0.00014265486804770704,
+  "C_residual_simulation_medium": 0.0,
+  "growth_gapfill_medium": 0.7114157060406746,
+  "C_residual_gapfill_medium": 0.1351,
+  "growth_without_carbon": 0.0,
+  "po_e_used": 1.5,
+  "seconds": 167.0
+ },
+ "f": {
+  "n_reactions": 14,
+  "all_balanced_db": true,
+  "skipped": [],
+  "unbalanced": [],
+  "n_changes": 14,
+  "post_audit_fixes": [],
+  "deacetylation_check": [
+   [
+    "SACA",
+    "aerobic",
+    0.0
+   ],
+   [
+    "SACA",
+    "anaerobic",
+    0.0
+   ],
+   [
+    "GFCA",
+    "aerobic",
+    0.0
+   ],
+   [
+    "GFCA",
+    "anaerobic",
+    0.0
+   ]
+  ],
+  "substrate_atp": {
+   "glucose_aerobic": 30.0,
+   "glucose_anaerobic": 2.0,
+   "maltose_aerobic": 30.0,
+   "maltotriose_aerobic": 30.0,
+   "maltohexaose_aerobic": 30.0,
+   "cellobiose_aerobic": 30.0,
+   "glucan_unit_aerobic": 30.0,
+   "glucan_unit_anaerobic": 2.0,
+   "ca_unit_GFCA_aerobic": 44.4,
+   "ca_unit_GFCA_anaerobic": 2.0,
+   "ca_unit_SACA_aerobic": 49.6,
+   "ca_unit_SACA_anaerobic": 2.0,
+   "acetate_aerobic": null,
+   "acetate_anaerobic": null,
+   "no_carbon_aerobic": null
+  },
+  "post_f_audits": {
+   "atp_from_nothing_fail": [],
+   "atp_from_nothing_compartments": [
+    "c0",
+    "e0",
+    "g0",
+    "m0",
+    "n0",
+    "r0",
+    "v0",
+    "x0",
+    "z0"
+   ],
+   "redox_creation_fail": [],
+   "n_redox_tests": 96,
+   "scan_rows": 972,
+   "scan_violations": [],
+   "scan_flag_gt5.5_within_ceiling": [],
+   "scan_negative_C_balance": [],
+   "joint_screens": {
+    "aerobic": {
+     "atp_excess": 0.0,
+     "carbon_excess": 0.0
+    },
+    "anaerobic": {
+     "atp_excess": 0.0,
+     "carbon_excess": -0.0
+    }
+   },
+   "growth_simulation_medium": 0.000142654868047707,
+   "C_residual_simulation_medium": 0.0,
+   "growth_gapfill_medium": 0.7114157060406746,
+   "C_residual_gapfill_medium": 0.1282,
+   "growth_without_carbon": 0.0,
+   "po_e_used": 1.5
+  },
+  "seconds": 317.2
+ },
+ "g": {
+  "pfba": {
+   "simulation(MaltExtract_a|bio1|acet=True|blank": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=True|cellulose": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=True|GFCA": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=True|SACA": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=False|blank": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=False|cellulose": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=False|GFCA": 0.000143,
+   "simulation(MaltExtract_a|bio1|acet=False|SACA": 0.000143,
+   "simulation(MaltExtract_a|ATP_|acet=True|blank": 324.476004,
+   "simulation(MaltExtract_a|ATP_|acet=True|cellulose": 624.476004,
+   "simulation(MaltExtract_a|ATP_|acet=True|GFCA": 768.476004,
+   "simulation(MaltExtract_a|ATP_|acet=True|SACA": 820.476004,
+   "simulation(MaltExtract_a|ATP_|acet=False|blank": 324.476004,
+   "simulation(MaltExtract_a|ATP_|acet=False|cellulose": 624.476004,
+   "simulation(MaltExtract_a|ATP_|acet=False|GFCA": 624.476004,
+   "simulation(MaltExtract_a|ATP_|acet=False|SACA": 624.476004,
+   "SENSITIVITY:vitamins_at_|bio1|acet=True|blank": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=True|cellulose": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=True|GFCA": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=True|SACA": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=False|blank": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=False|cellulose": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=False|GFCA": 0.711416,
+   "SENSITIVITY:vitamins_at_|bio1|acet=False|SACA": 0.711416,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=True|blank": 324.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=True|cellulose": 624.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=True|GFCA": 768.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=True|SACA": 820.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=False|blank": 324.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=False|cellulose": 624.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=False|GFCA": 624.476004,
+   "SENSITIVITY:vitamins_at_|ATP_|acet=False|SACA": 624.476004
+  },
+  "eflux": {
+   "simulation(MaltExtract_a|vmax100|blank": 0.00014265486978779618,
+   "simulation(MaltExtract_a|vmax100|cellulose": 0.00014265486978723397,
+   "simulation(MaltExtract_a|vmax100|GFCA": 0.00014265486978723397,
+   "simulation(MaltExtract_a|vmax100|SACA": 0.00014265486978826857,
+   "simulation(MaltExtract_a|vmax1000|blank": 0.0001426548697821282,
+   "simulation(MaltExtract_a|vmax1000|cellulose": 0.00014265486978590685,
+   "simulation(MaltExtract_a|vmax1000|GFCA": 0.00014265486980102166,
+   "simulation(MaltExtract_a|vmax1000|SACA": 0.00014265486978723397,
+   "simulation(MaltExtract_a|vmax10000|blank": 0.00014265486977079218,
+   "simulation(MaltExtract_a|vmax10000|cellulose": 0.00014265486978723392,
+   "simulation(MaltExtract_a|vmax10000|GFCA": 0.00014265486978723392,
+   "simulation(MaltExtract_a|vmax10000|SACA": 0.00014265486974056248,
+   "SENSITIVITY:vitamins_at_|vmax100|blank": 0.02756465082074838,
+   "SENSITIVITY:vitamins_at_|vmax100|cellulose": 0.02735054133398499,
+   "SENSITIVITY:vitamins_at_|vmax100|GFCA": 0.02600477732493636,
+   "SENSITIVITY:vitamins_at_|vmax100|SACA": 0.026522608201039726,
+   "SENSITIVITY:vitamins_at_|vmax1000|blank": 0.23674733062537123,
+   "SENSITIVITY:vitamins_at_|vmax1000|cellulose": 0.22059621803319523,
+   "SENSITIVITY:vitamins_at_|vmax1000|GFCA": 0.17669629109172127,
+   "SENSITIVITY:vitamins_at_|vmax1000|SACA": 0.22671990652679166,
+   "SENSITIVITY:vitamins_at_|vmax10000|blank": 0.7114157060406746,
+   "SENSITIVITY:vitamins_at_|vmax10000|cellulose": 0.7114157060406746,
+   "SENSITIVITY:vitamins_at_|vmax10000|GFCA": 0.7114157060406746,
+   "SENSITIVITY:vitamins_at_|vmax10000|SACA": 0.7114157060406746
+  },
+  "normaliser": {
+   "stat": "max",
+   "linear": true,
+   "n_pooled": 4940,
+   "value": 17587.700000000004,
+   "argmax_reaction": "tr__DASH__pi_e0",
+   "argmax_condition": "GFCA"
+  },
+  "seconds": 220.2
+ },
+ "h": {
+  "direction_reports": [
+   {
+    "ref": "255060/31/1",
+    "n_reactions": 2144,
+    "stored_direction_counts": "{\"<=>\": 108, \"=\": 2036}",
+    "n_reversible('='/'<=>')": 2144,
+    "n_forward('>')": 0,
+    "n_reverse('<')": 0,
+    "n_unknown": 0,
+    "frac_reversible": 1.0,
+    "flag": "ALL_REVERSIBLE"
+   },
+   {
+    "ref": "255060/34/1",
+    "n_reactions": 1780,
+    "stored_direction_counts": "{\"<=>\": 101, \"=\": 1679}",
+    "n_reversible('='/'<=>')": 1780,
+    "n_forward('>')": 0,
+    "n_reverse('<')": 0,
+    "n_unknown": 0,
+    "frac_reversible": 1.0,
+    "flag": "ALL_REVERSIBLE"
+   },
+   {
+    "ref": "25992/245/2",
+    "n_reactions": 11083,
+    "stored_direction_counts": "{\"=\": 11083}",
+    "n_reversible('='/'<=>')": 11083,
+    "n_forward('>')": 0,
+    "n_reverse('<')": 0,
+    "n_unknown": 0,
+    "frac_reversible": 1.0,
+    "flag": "ALL_REVERSIBLE"
+   },
+   {
+    "ref": "251530/2/2",
+    "n_reactions": 218,
+    "stored_direction_counts": "{\"<\": 16, \"=\": 100, \">\": 102}",
+    "n_reversible('='/'<=>')": 100,
+    "n_forward('>')": 102,
+    "n_reverse('<')": 16,
+    "n_unknown": 0,
+    "frac_reversible": 0.4587,
+    "flag": "ok"
+   }
+  ],
+  "seconds": 2.1
+ },
+ "runtime_s": 1209.6
+}

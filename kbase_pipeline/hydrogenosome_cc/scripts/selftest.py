@@ -123,19 +123,19 @@ def main():
     diff = [r.id for r in m.reactions if m2.reactions.get_by_id(r.id).bounds != r.bounds
             or m2.reactions.get_by_id(r.id).notes.get("gpr_status") != r.notes.get("gpr_status")]
     check("JSON round trip keeps bounds and notes", not diff, diff[:5])
-    # 9 gapfilled models: growth and ATP safety
+    # 9 gapfilled models (round 2: cc_chain.py final models): growth and ATP safety
     for v in ("bio1_nosterol", "bio1_ergosterol"):
-        p = os.path.join(RES, f"Caecom1_hydrogenosome_gapfilled_{v}.json")
+        p = os.path.join(RES, f"Caecom1_cc_final_{v}.json")
         if not os.path.exists(p):
             check(f"gapfilled {v} exists", False, p)
             continue
         g = cobra.io.load_json_model(p)
         import build_cc_model as bm
-        media = bm.load_media_bounds("MaltExtract_anaerobic")
+        media = bm.load_media_bounds("MaltExtract_anaerobic_gapfill")
         if v == "bio1_ergosterol":
             media["cpd01170"] = (-1.0, 1000)
         mu = bm.growth(g, media, v)
-        check(f"gapfilled {v}: growth > 0 on MaltExtract_anaerobic", mu > 1e-6, mu)
+        check(f"gapfilled {v}: growth > 0 on MaltExtract_anaerobic_gapfill (gapfill medium)", mu > 1e-6, mu)
         a1, _ = atp(g, bt.GLUCOSE, False)
         a0, _ = atp(g, None, True)
         check(f"gapfilled {v}: ATP-safe (glc anaerobic <= 4, no carbon 0)", a1 <= 4 + 1e-6 and a0 < 1e-6, (a1, a0))
@@ -144,6 +144,33 @@ def main():
               all(x < 1e-6 for x in ecg.values()), ecg)
         reopened = [rid for rid in ("FNADH_c0", "rxn38903_c0") if rid in g.reactions and g.reactions.get_by_id(rid).bounds != (0, 0)]
         check(f"gapfilled {v}: S1 review blocks not re-opened by the gapfill", not reopened, reopened)
+        # [round 2] cc_chain stage (a)-(d) checks
+        import cc_audits as ca
+        import cc_curation as cc
+        import cc_gapfill as cg
+        aud = ca.audit_compartments(g, route=False)
+        bad = [(x["kind"], x["compartment"], x["H_exchange_open"], x["O2_offered"]) for x in aud if x["artifact"]]
+        check(f"final {v}: no ATP/GTP/PPi from nothing in any compartment (H+ open/closed, O2 closed/offered)",
+              not bad and len(aud) > 0, f"{len(aud)} tests; artifacts {bad[:4]}")
+        check(f"final {v}: no growth on inorganic ions only", ca.growth_without_carbon(g, v) < 1e-9)
+        a2, _ = atp(g, bt.GLUCOSE, False)
+        check(f"final {v}: anaerobic glucose ATP in 2..4", 2 - 1e-6 <= a2 <= 4 + 1e-6, a2)
+        open_ns = [rid for rid, *_ in cc.AUDIT_FIXES if rid in g.reactions and g.reactions.get_by_id(rid).bounds != (0, 0)]
+        check(f"final {v}: custom NAD(+) namespace reactions blocked (stage a)", not open_ns, open_ns)
+        pk = g.reactions.get_by_id("rxn00305_c0")
+        check(f"final {v}: GTP-PEPCK reversible with GPR, ATP-PEPCK blocked (stage b)",
+              pk.bounds == (-1000, 1000) and bool(pk.gene_reaction_rule)
+              and g.reactions.get_by_id("rxn00247_c0").bounds == (0, 0), (pk.bounds, g.reactions.get_by_id("rxn00247_c0").bounds))
+        gf = [r for r in g.reactions if "cc_chain C" in r.notes.get("gapfill", "")]
+        against = []
+        for r in gf:
+            d = cg.db_direction(r)
+            if (d == ">" and r.lower_bound < 0) or (d == "<" and r.upper_bound > 0):
+                against.append(r.id)
+        check(f"final {v}: no gapfilled reaction runs against its ModelSEED DB direction", not against and len(gf) > 0,
+              f"{len(gf)} gapfilled; against {against[:5]}")
+        mu_sim = bm.growth(g, bm.load_media_bounds("MaltExtract_anaerobic") | ({"cpd01170": (-1.0, 1000)} if v == "bio1_ergosterol" else {}), v)
+        check(f"final {v}: growth > 0 on the SIMULATION medium MaltExtract_anaerobic", mu_sim > 1e-6, mu_sim)
     bt.write_tsv(rows, os.path.join(RES, "selftest.tsv"))
     n = sum(r["pass"] for r in rows)
     print(f"{n}/{len(rows)} checks passed")

@@ -19,6 +19,7 @@ gapfill). Offending reactions are isolated by recursive bisection (add halves in
 accepted set), blocked in the gapfilling model in the offending direction, and gapfill is re-run.
 """
 import json
+import re
 import logging
 import time
 
@@ -52,11 +53,30 @@ def load_fungi_template():
     return MSTemplateBuilder.from_dict(data).build(), data
 
 
-def build_blacklist(tpl, tpl_data):
+# round 2 (pc_chain): reactions blacklisted for P. chrysosporium with the evidence for each (checked in the
+# Phchr4_2 DomainAnnotation 255060/27/1 and the JGI product names; see README 'pc_chain')
+PC_EXTRA_BLACKLIST = {
+    "rxn00399": "NO synthase (animal type): no PF02898 NO_synthase domain in Phchr4_2; was forced only by bio1's Q8 demand",
+    "rxn03990": "NO dioxygenase: no flavohemoglobin architecture in Phchr4_2 (only a lone PF00042 globin, gene_10653, "
+                "42 bits; no PF00970/PF00175 reductase domains in the same protein); only disposed of NO from rxn00399",
+    "rxn13647": "bacterial nitrite reductase (ubiquinol-8, periplasm); Q8 is not the respiratory quinone (Q6/m0 strategy)",
+    "rxn00551": "PPi-dependent PFK: the only PF00365 gene (gene_9707, '6-phosphofructokinase') is the ATP-PFK; with FBPase "
+                "it formed the round-1 pyrophosphatase surrogate cycle",
+    "rxn34265": "pyruvate synthase / PFOR (ferredoxin): obsolete in the ModelSEED DB, no PF01558/PF01855 gene; anaerobe-type",
+}
+BACTERIAL_QUINONES = {"cpd15560", "cpd15561", "cpd15500", "cpd15499", "cpd15352", "cpd15353"}  # Q8, MK8, DMK8 (+ reduced)
+
+
+def build_blacklist(tpl, tpl_data, pc_extra=False):
     """Rows {reference_id, template_id, reason, ...}. Reasons: listed bacterial ETC; obsolete in the
     ModelSEED DB; cytosolic (plasma-membrane) proton-pumping respiration (H+ moved between c and e
     together with a quinone/cyt c/O2/NAD(P)H/FAD/ferredoxin); H+-translocating ATPase/ATP synthase
-    in c (H+ c<->e coupled to ATP/ADP)."""
+    in c (H+ c<->e coupled to ATP/ADP).
+    pc_extra=True (round 2, P. chrysosporium chain) adds: PC_EXTRA_BLACKLIST; every template reaction using a
+    bacterial respiratory quinone (ubiquinone-8, menaquinone-8, demethylmenaquinone-8 and their reduced forms;
+    the model keeps one Q6 pool in m0); every template reaction that is carbon-unbalanced under template
+    formulas (R groups tolerated; 'carbon-creating polymer reactions', e.g. one C6 cellulose unit -> C24
+    cellodextrin)."""
     db = msdb_reactions()
     cpd_formula = {c["id"]: c.get("formula", "") for c in tpl_data["compounds"]}
     rows = []
@@ -84,10 +104,31 @@ def build_blacklist(tpl, tpl_data):
             reasons.append("cytosolic_proton_pumping_respiration")
         if h_moves and "cpd00002_c" in reag and "cpd00008_c" in reag:
             reasons.append("H+-translocating_ATPase/ATP_synthase_in_c")
+        if pc_extra:
+            if ref in PC_EXTRA_BLACKLIST:
+                reasons.append("pc_chain:" + PC_EXTRA_BLACKLIST[ref])
+            if any(k.rsplit("_", 1)[0] in BACTERIAL_QUINONES for k in reag):
+                reasons.append("pc_chain:bacterial_respiratory_quinone(Q8/MK8)")
+            dc = _template_carbon_imbalance(reag, cpd_formula)
+            if dc is not None and abs(dc) > 1e-6:
+                reasons.append(f"pc_chain:carbon_unbalanced_template_formulas(dC={dc:g})")
         if reasons:
             rows.append({"reference_id": ref, "template_id": tid, "type": r["type"], "name": r["name"][:80],
                          "reason": ";".join(reasons)})
     return rows
+
+
+def _template_carbon_imbalance(reag, cpd_formula):
+    """Carbon balance (products - substrates) under template formulas, counting C even when a formula has R
+    groups; None if any reagent has no formula."""
+    tot = 0.0
+    for cc, coef in reag.items():
+        f = cpd_formula.get(cc.rsplit("_", 1)[0], "") or ""
+        if not f or "*" in f:
+            return None
+        n = sum(int(x) if x else 1 for x in re.findall(r"C(\d*)(?![a-z])", f))
+        tot += coef * n
+    return round(tot, 6)
 
 
 def _template_element_imbalance(reag, cpd_formula):
@@ -145,8 +186,21 @@ def growth_carbon_residual(model, growth_media, target="bio1"):
         return float(g), carbon_residual(model, f, target)["C_residual"]
 
 
+# round 2: joint co-feeding / carbon-creation screens (biot_model_tools.joint_screens) added to every profile
+# when SCREEN is configured (pc_chain sets po_e = the network's own NADH P/O / 2, and a polymer-aware carbon
+# counter). Their values are compared with the pre-gapfill baseline (not with any benchmark).
+SCREEN = {}
+
+
 def atp_profile(model, checks=ATP_CHECKS, mass_check=True, growth_media=None):
     out = {}
+    if SCREEN:
+        for aer in (True, False):
+            js = bt.joint_screens(model, SCREEN["po_e"], carbon_count=SCREEN.get("carbon_count"), aerobic=aer,
+                                  pseudo=SCREEN.get("pseudo"))
+            out[f"joint_atp_excess_{'aerobic' if aer else 'anaerobic'}"] = js["atp_excess"]
+            if aer:
+                out["joint_carbon_excess"] = js["carbon_excess"]
     if mass_check:
         out["growth_no_carbon"] = round(growth_without_carbon(model), 9)
     if growth_media is not None:
@@ -163,11 +217,17 @@ def atp_profile(model, checks=ATP_CHECKS, mass_check=True, growth_media=None):
 def atp_violations(prof, baseline, tol=1e-6):
     bad = {}
     for k, v in prof.items():
-        if v != v or k == "growth_on_gapfill_medium":
+        if v is None or v != v or k == "growth_on_gapfill_medium":
             continue
         if k.startswith("C_residual"):
             if v < -C_RESIDUAL_TOL:
                 bad[k] = (v, -C_RESIDUAL_TOL)
+            continue
+        if k.startswith("joint_"):
+            ref = baseline.get(k)
+            cap = max(0.0, ref if (ref is not None and ref == ref) else 0.0)
+            if v is not None and v > cap + 1e-6:
+                bad[k] = (v, cap)
             continue
         cap = ACETATE_CAP if k.startswith("acetate") else baseline.get(k, 0.0)
         if cap != cap:

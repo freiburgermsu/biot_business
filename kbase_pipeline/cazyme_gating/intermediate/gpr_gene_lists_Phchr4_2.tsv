@@ -1,4 +1,6 @@
 # Phchr4_2: OR-lists of gated genes per reaction group (for GPR strings).
+# DEPRECATED for model GPRs (kept for backward compatibility): cellulose_endo_exo mixes AA9 LPMOs and the GH9/GH48
+# extension families with the hydrolases. Use reaction_mechanism_gprs_<org>.tsv (step 6, one OR-list per mechanism).
 group	n	gpr_or_list_gate_pass	gpr_or_list_incl_cell_surface
 acetyl_esterase_CA_deacetylation	6	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903	gene_232 or gene_2190 or gene_3322 or gene_4994 or gene_4996 or gene_5874 or gene_6514 or gene_7027 or gene_7903
 beta_glucosidase	4	gene_20 or gene_1062 or gene_5980 or gene_10423	gene_20 or gene_1062 or gene_5980 or gene_10423

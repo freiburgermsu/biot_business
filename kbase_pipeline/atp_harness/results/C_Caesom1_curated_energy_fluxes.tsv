@@ -1,7 +1,11 @@
 model	variant	condition	reaction	flux	tags	name	kbase_id	equation
-Caesom1_curated	base	glucose_aerobic	r__DASH__1488_e0	-2.0	H+_translocating	CustomReaction_e0	r-1488_e0	cpd00067_e0 + cpd00220_e0 <=> cpd00067_c0 + cpd00220_c0
 Caesom1_curated	base	glucose_aerobic	RTRANS45RXN2T451845ALPHA45GLUCO_hf70fc60e_e0	1.0	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00027_e0 + cpd00067_e0 --> cpd00027_c0 + cpd00067_c0
-Caesom1_curated	base	glucose_anaerobic	rxn00772_c0	-1.2	NTP_kinase/ligase	ATP:D-ribose 5-phosphotransferase_c0	rxn00772_c0	cpd00002_c0 + cpd00105_c0 <=> cpd00008_c0 + cpd00067_c0 + cpd00101_c0
-Caesom1_curated	base	glucose_anaerobic	r__DASH__1489_e0	-1.2	H+_translocating	CustomReaction_e0	r-1489_e0	cpd00067_e0 + cpd00105_e0 <=> cpd00067_c0 + cpd00105_c0
-Caesom1_curated	base	glucose_anaerobic	r__DASH__1488_e0	1.2	H+_translocating	CustomReaction_e0	r-1488_e0	cpd00067_e0 + cpd00220_e0 <=> cpd00067_c0 + cpd00220_c0
-Caesom1_curated	base	glucose_anaerobic	rxn00545_c0	0.2	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+Caesom1_curated	base	glucose_aerobic	rxn00077_c0	0.5	NTP_kinase/ligase	ATP:NAD+ 2'-phosphotransferase_c0	rxn00077_c0	cpd00002_c0 + cpd00003_c0 --> cpd00006_c0 + cpd00008_c0 + cpd00067_c0
+Caesom1_curated	base	glucose_aerobic	rxn00078_c0	-0.5	NTP_kinase/ligase	ATP:NADH 2'-phosphotransferase_c0	rxn00078_c0	cpd00002_c0 + cpd00004_c0 <=> cpd00005_c0 + cpd00008_c0 + cpd00067_c0
+Caesom1_curated	base	glucose_anaerobic	POS5__DASH__2_m0	-1.0	NTP_kinase/ligase	CustomReaction_m0	R-POS5-2_m0	cpd00002_m0 + m36_m0 <=> cpd00006_m0 + cpd00008_m0
+Caesom1_curated	base	glucose_anaerobic	rxn01439_c0	-1.0	NTP_kinase/ligase	ATP:D-glucosamine 6-phosphotransferase_c0	rxn01439_c0	cpd00002_c0 + cpd00276_c0 <=> cpd00008_c0 + cpd00067_c0 + cpd00288_c0
+Caesom1_curated	base	glucose_anaerobic	r__DASH__1002_m0	0.5	other_Q_reductase	CustomReaction_m0	r-1002_m0	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd11665_m0
+Caesom1_curated	base	glucose_anaerobic	rxn00001_m0	0.5	phospho-hydrolase	CustomReaction_m0	rxn00001_m0	cpd00001_m0 + cpd00012_m0 --> 2 cpd00009_m0 + cpd00067_m0
+Caesom1_curated	base	glucose_anaerobic	rxn00097_m0	-0.5	NTP_kinase/ligase	CustomReaction_m0	rxn00097_m0	2 cpd00008_m0 <=> cpd00002_m0 + cpd00018_m0 + cpd00067_m0
+Caesom1_curated	base	glucose_anaerobic	rxn02503_m0	0.5	NTP_kinase/ligase	CustomReaction_m0	rxn02503_m0	cpd00002_m0 + cpd00954_m0 <=> cpd00018_m0 + cpd00067_m0 + cpd02920_m0
+Caesom1_curated	base	glucose_anaerobic	rxn38995_m0	-0.5	other_Q_reductase	CustomReaction_m0	rxn38995_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd11665_m0

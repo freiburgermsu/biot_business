@@ -39,7 +39,9 @@ def load_inlan20():
         if bad.search(x.id):
             x.id = bad.sub("_", x.id)
     m.repair()
-    return m
+    # [run_all rerun] canonical order + pinned solver settings: the reported pFBA route (exchanges column) was
+    # hash-seed dependent at the 4th decimal (tied optima); the ATP values were not affected
+    return bt.sort_model(m)
 
 
 def main():
@@ -62,7 +64,7 @@ def main():
                 r = bt.atp_yield(m, carbon, aer, kos=kos)
                 rows.append({"model": name, "condition": cond, "kos": ";".join(kos), "forward_only": ";".join(fwd),
                              "ATP_per_carbon": r.get("yield_"), "status": r.get("status"),
-                             "exchanges": r.get("exchanges", "")})
+                             "exchanges": ";".join(sorted(x for x in r.get("exchanges", "").split(";") if x))})  # sorted (verifier fix)
     bt.write_tsv(rows, os.path.join(RES, "R_iNlan20_reference_atp.tsv"))
     for row in rows:
         print(row["model"], row["condition"], row["ATP_per_carbon"], row["status"], row["exchanges"][:200])

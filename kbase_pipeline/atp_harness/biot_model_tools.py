@@ -34,7 +34,9 @@ logger = logging.getLogger("biot_model_tools")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(HERE, "cache")
-MSDB_DIR = os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
+# BIOT_MSDB_DIR (set by ../run_all.sh) points at a pinned snapshot of the ModelSEED DB TSVs; the live checkout below
+# is shared with other projects and its branch can change during a run
+MSDB_DIR = os.environ.get("BIOT_MSDB_DIR") or os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
 
 # --------------------------------------------------------------------------------------
 # constants
@@ -173,11 +175,40 @@ def _shorten_reaction_ids(data, max_len=120):
     return id_map
 
 
-def load_kbase_model(name_or_id, ws=None, use_cache=True, solver=None):
+def make_deterministic(model):
+    """Round 2: pin solver settings that make LP vertices (and hence the audit picks, which depend on
+    pFBA ties) reproducible: Gurobi single thread + dual simplex (the default 'automatic' LP method
+    may run the non-deterministic concurrent optimizer). No-op for other solvers. Must be re-applied
+    after model.copy() (a copy gets a new solver object). Returns the model."""
+    try:
+        if "gurobi" in type(model.solver).__module__:
+            p = model.solver.problem.Params
+            p.Threads = 1
+            p.Method = 1
+            p.Seed = 0
+            p.OutputFlag = 0
+    except Exception as e:  # pragma: no cover
+        logger.warning("make_deterministic: %s", e)
+    return model
+
+
+def sort_model(model):
+    """Round 2: canonical reaction/metabolite/gene order (model_from_dict(model_to_dict(m, sort=True)))
+    so that solver ties are broken identically in every run. Keeps model.notes."""
+    from cobra.io import model_to_dict, model_from_dict
+    notes = dict(model.notes)
+    m2 = model_from_dict(model_to_dict(model, sort=True))
+    m2.notes.update(notes)
+    return make_deterministic(m2)
+
+
+def load_kbase_model(name_or_id, ws=None, use_cache=True, solver=None, sort=False):
     """Load a KBaseFBA.FBAModel as a cobra.Model through cobrakbase.
 
     Keeps: original KBase ids in reaction.notes['kbase_id'] (all reactions),
     model.notes['kbase_ref'] / ['kbase_name'] / ['template_ref'].
+    sort=True (round 2; default False keeps round-1 behaviour for existing callers): return
+    sort_model(model), i.e. sorted ids and deterministic solver settings.
     """
     from cobrakbase.core.kbasefba.fbamodel_builder import FBAModelBuilder
     from cobrakbase.kbase_object_info import KBaseObjectInfo
@@ -219,6 +250,8 @@ def load_kbase_model(name_or_id, ws=None, use_cache=True, solver=None):
             m.notes["kbase_id"] = m.id
             m.id = bad.sub("_", m.id)
     model.repair()
+    if sort:
+        return sort_model(model)
     return model
 
 
@@ -533,19 +566,30 @@ def relax_maintenance(model, exclude=()):
 # --------------------------------------------------------------------------------------
 # ATP yield
 # --------------------------------------------------------------------------------------
-def _setup_atp_problem(model, carbon_cpd, aerobic, uptake, kos, extra_media=None):
-    """Mutates model (call inside `with model:`). Returns (atp_rxn, sign, media_info)."""
+def _setup_atp_problem(model, carbon_cpd, aerobic, uptake, kos, extra_media=None, compartment="c0",
+                       h_exchange=True):
+    """Mutates model (call inside `with model:`). Returns (atp_rxn, sign, media_info).
+    compartment (round 2): ATP hydrolysis is maximised in this compartment (default c0; a test reaction
+    'rxn00062_<cmp>' is added inside the caller's context if the compartment has none).
+    h_exchange (round 2): False closes the H+ exchange (both directions) instead of the CFCMM +-1000."""
     relax_maintenance(model)
-    atp_rxn, sign = find_or_add_atp_hydrolysis(model)
+    atp_rxn, sign = find_or_add_atp_hydrolysis(model, compartment=compartment,
+                                               rxn_id="rxn00062_c0" if compartment == "c0" else f"rxn00062_{compartment}")
     atp_rxn.bounds = (0, 1000) if sign > 0 else (-1000, 0)
     # close biomass-like pseudo reactions; they are not part of the ATP test
     for r in model.reactions:
         if r is not atp_rxn and (r.id.startswith("bio") or "biomass" in (r.name or "").lower()):
             r.bounds = (0, 0)
     media = atp_test_media(carbon_cpd, aerobic, uptake)
+    if not h_exchange:
+        media.pop(HPLUS, None)
     if extra_media:
         media.update(extra_media)
     info = apply_media(model, media)
+    if not h_exchange:
+        ex = _exchange_for(model, HPLUS)
+        if ex is not None:
+            ex.bounds = (0, 0)
     for k in kos:
         if k in model.reactions:
             model.reactions.get_by_id(k).bounds = (0, 0)
@@ -570,7 +614,7 @@ def _energy_flux_table(model, fluxes, top=25, tol=1e-6):
 
 
 def atp_yield(model, carbon_cpd=GLUCOSE, aerobic=True, uptake=1.0, kos=(), pfba=True,
-              top=25, extra_media=None, cap=999.0):
+              top=25, extra_media=None, cap=999.0, compartment="c0", h_exchange=True):
     """Max ATP hydrolysis (c0) per unit carbon uptake under the CFCMM ATP-test medium.
 
     Carbon uptake is fixed at exactly `uptake` (default 1). If that is infeasible (the substrate
@@ -581,7 +625,8 @@ def atp_yield(model, carbon_cpd=GLUCOSE, aerobic=True, uptake=1.0, kos=(), pfba=
     """
     res = {"carbon": carbon_cpd, "aerobic": aerobic, "kos": ";".join(kos)}
     with model:
-        atp_rxn, sign, info = _setup_atp_problem(model, carbon_cpd, aerobic, uptake, kos, extra_media)
+        atp_rxn, sign, info = _setup_atp_problem(model, carbon_cpd, aerobic, uptake, kos, extra_media,
+                                                 compartment=compartment, h_exchange=h_exchange)
         res["missing_media"] = ";".join(info["missing"])
         if carbon_cpd and carbon_cpd in info["missing"]:
             res.update(status="no_exchange_for_carbon", atp=float("nan"), yield_=float("nan"))
@@ -644,7 +689,7 @@ def carbon_balance(model, fluxes, tol=1e-6):
             c_in += -v * n
         else:
             c_out += v * n
-    return round(c_in - c_out, 4), ";".join(unknown)
+    return round(c_in - c_out, 4) + 0.0, ";".join(unknown)   # + 0.0: no signed zero in tables
 
 
 def run_atp_matrix(model, conditions=None, kos=(), label="", variants=None, keep_fluxes=False):
@@ -1436,7 +1481,7 @@ def graft_cfcmm_etc(model, cfcmm_model, gene_map=None, add_aox=False, aox_source
             new, created = _copy_metabolite(cfcmm_model.metabolites.get_by_id(q6), model)
             if created:
                 log["new_metabolites"].append(new.id)
-            for r in list(old.reactions):
+            for r in sorted(old.reactions, key=lambda x: x.id):   # round 2: sorted (set order is not stable)
                 c = r.metabolites[old]
                 r.add_metabolites({old: -c, new: c})
                 log["quinone"].append({"reaction": r.id, "change": f"{generic} -> {q6} (coef {c})",
@@ -1799,3 +1844,488 @@ def model_from_mstemplate(path):
     with open(path) as fh:
         tpl = MSTemplateBuilder.from_dict(json.load(fh)).build()
     return MSBuilder.build_full_template_model(tpl, model_id="CFCMM_from_S11")
+
+
+# ======================================================================================
+# Round 2 (pc_chain): direction QC, evidence for direction constraints, global H bookkeeping,
+# acceptance audits (ATP from nothing in every compartment, redox creation, per-exchange
+# ATP-per-carbon scan with an electron-based ceiling, joint co-feeding screens).
+# None of these functions uses a benchmark value as a target.
+# ======================================================================================
+_DIR_CLASS = {"=": "reversible", "<=>": "reversible", ">": "forward", "=>": "forward", "->": "forward",
+              "<": "reverse", "<=": "reverse", "<-": "reverse"}
+
+
+def direction_report(fbamodel_obj, flag_frac=0.9):
+    """Count the STORED direction field of a KBase FBAModel ('=', '>', '<'; '<=>' etc. normalised).
+
+    fbamodel_obj: a 'ws/obj/ver' ref (read through the cache, read-only), a fetch_kbase_object() result
+    ({'info','data'}), the FBAModel data dict itself, or a cobra.Model loaded by load_kbase_model (uses
+    notes['kbase_direction']). Returns a dict; flag = 'ALL_REVERSIBLE' when no reaction is stored
+    irreversible (the default_temp drafts 255060/31/1 and 34/1 are 100 % '='/'<=>' because their source
+    master_fungal_template_fix 25992/245/2 is), 'MOSTLY_REVERSIBLE' when the reversible share is
+    >= flag_frac, else 'ok'. Step-2 QC on new Track A drafts should stop on either flag: every
+    ATP/FBA number of such a model is unbounded until restore_directions + audits are run."""
+    ref = None
+    dirs = []
+    if isinstance(fbamodel_obj, str):
+        ref = fbamodel_obj
+        fbamodel_obj = fetch_kbase_object(fbamodel_obj)
+    if isinstance(fbamodel_obj, cobra.Model):
+        ref = fbamodel_obj.notes.get("kbase_ref", fbamodel_obj.id)
+        dirs = [r.notes.get("kbase_direction") for r in fbamodel_obj.reactions
+                if not r.boundary and r.notes.get("kbase_direction") is not None]
+    else:
+        data = fbamodel_obj.get("data", fbamodel_obj)
+        if "info" in fbamodel_obj and ref is None:
+            i = fbamodel_obj["info"]
+            ref = f"{i[6]}/{i[0]}/{i[4]}"
+        dirs = [r.get("direction", "") for r in data.get("modelreactions", [])]
+    raw = {}
+    cls = {"reversible": 0, "forward": 0, "reverse": 0, "unknown": 0}
+    for d in dirs:
+        raw[d] = raw.get(d, 0) + 1
+        cls[_DIR_CLASS.get(d, "unknown")] += 1
+    n = len(dirs)
+    n_irr = cls["forward"] + cls["reverse"]
+    frac = cls["reversible"] / n if n else float("nan")
+    flag = "no_reactions" if n == 0 else ("ALL_REVERSIBLE" if n_irr == 0 else
+                                          ("MOSTLY_REVERSIBLE" if frac >= flag_frac else "ok"))
+    return {"ref": ref, "n_reactions": n, "stored_direction_counts": dict(sorted(raw.items())),
+            "n_reversible('='/'<=>')": cls["reversible"], "n_forward('>')": cls["forward"],
+            "n_reverse('<')": cls["reverse"], "n_unknown": cls["unknown"],
+            "frac_reversible": round(frac, 4) if n else None, "flag": flag}
+
+
+def _formula_ok(f):
+    return bool(f) and "*" not in f and "R" not in re.sub(r"(Rb|Ru|Rh|Re|Ra|Rn|Rf|Rg)", "", f)
+
+
+def rebalance_h_compartment(model, compartment="m0", skip_ids=()):
+    """Mechanistic H+ bookkeeping, NOT route-selected: every non-boundary reaction whose species are ALL in
+    `compartment`, all have usable formulas, and that is unbalanced ONLY in H under the model's OWN formulas
+    (charges ignored: the KBase objects store charge 1 for most compounds) gets its `compartment` H+
+    coefficient adjusted so H balances. Multi-compartment reactions are NOT touched (which side the H+
+    belongs to is ambiguous; they are listed with action 'listed_only'). Model formulas, not DB formulas,
+    are used because the KBase objects follow one older, internally consistent protonation convention
+    (mixing in DB formulas breaks NAD(H)/FADH2 bookkeeping; see README). Returns rows (also for the
+    listed-only reactions) with the DB-formula H balance for comparison."""
+    hp_id = f"{HPLUS}_{compartment}"
+    if hp_id not in model.metabolites:
+        return []
+    hp = model.metabolites.get_by_id(hp_id)
+    rows = []
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if r.boundary or r.id in skip_ids or r.id.startswith("bio"):
+            continue
+        cmps = reaction_compartments(r)
+        if compartment not in cmps:
+            continue
+        if not all(_formula_ok(m.formula) for m in r.metabolites):
+            continue
+        mb = r.check_mass_balance()
+        if not mb or set(mb) - {"H", "charge"} or abs(mb.get("H", 0)) < 1e-9:
+            continue
+        h = mb["H"]
+        row = {"reaction": r.id, "kbase_id": r.notes.get("kbase_id", r.id), "compartments": ",".join(sorted(cmps)),
+               "bounds": str(r.bounds), "H_imbalance_model_formulas": h, "H_imbalance_DB_formulas": h_balance_db(r),
+               "gpr": r.gene_reaction_rule[:60], "equation_before": r.build_reaction_string()[:200]}
+        if cmps == {compartment}:
+            r.add_metabolites({hp: -h})
+            r.notes["h_rebalanced"] = f"rebalance_h_compartment({compartment}): H+ coef {-h:+g} (model formulas)"
+            row.update(action="rebalanced", H_added_to_coef=-h, equation_after=r.build_reaction_string()[:200])
+        else:
+            row.update(action="listed_only(multi-compartment)")
+        rows.append(row)
+    return rows
+
+
+def constraint_evidence(model, rid, forbidden_sign):
+    """Independent evidence for forbidding the direction `forbidden_sign` (+1 forward / -1 reverse in the
+    stored orientation) of reaction `rid`. Returns a dict; no decision and no ATP value is used."""
+    r = model.reactions.get_by_id(rid)
+    b = rid.rsplit("_", 1)[0]
+    db = load_modelseed_reactions()
+    ev = {"reaction": rid, "kbase_id": r.notes.get("kbase_id", rid), "forbidden": "forward" if forbidden_sign > 0 else "reverse",
+          "gpr": r.gene_reaction_rule, "n_genes": len(r.genes), "equation": r.build_reaction_string(True)[:200]}
+    row = db.get(b)
+    ev["in_modelseed_db"] = bool(row)
+    ev["db_reversibility"] = row["rev"] if row else ""
+    ev["db_obsolete"] = row["obsolete"] if row else ""
+    ev["db_supports_constraint"] = None
+    if row and row["rev"] in (">", "<"):
+        o = _orientation_vs_db(r, row["stoich"])
+        if o:
+            allowed = row["rev"] if o == 1 else _flip(row["rev"])
+            ev["db_allowed_direction_in_model_orientation"] = allowed
+            ev["db_supports_constraint"] = (allowed == ">" and forbidden_sign < 0) or (allowed == "<" and forbidden_sign > 0)
+            ev["db_contradicts_constraint"] = not ev["db_supports_constraint"]
+    ev["ferredoxin_dependent"] = any(base_id(m) in ("cpd11620", "cpd11621") for m in r.metabolites)
+    ev["formula_less_species"] = ";".join(sorted(m.id for m in r.metabolites if not _formula_ok(m.formula)))
+    ev["custom_namespace_species"] = ";".join(sorted(m.id for m in r.metabolites if not base_id(m).startswith("cpd")))
+    try:
+        mb = r.check_mass_balance() if all(_formula_ok(m.formula) for m in r.metabolites) else None
+    except Exception:
+        mb = None
+    ev["mass_balance_model_formulas"] = json.dumps(mb) if mb is not None else "unknown_formula"
+    ev["H_balance_DB_formulas"] = h_balance_db(r)
+    return ev
+
+
+def atp_from_nothing_by_compartment(model, compartments=None, tol=1e-6, top=12):
+    """ATP hydrolysis maximised with NO carbon in every compartment that has ATP, ADP, Pi, H2O and H+
+    species, aerobic and anaerobic, H+ exchange open (CFCMM convention) and closed. Any value > tol is
+    ATP from nothing. Returns rows (with the parsimonious route for offenders)."""
+    if compartments is None:
+        compartments = sorted({m.compartment for m in model.metabolites
+                               if all(f"{c}_{m.compartment}" in model.metabolites for c in (ATP, ADP, PI, H2O, HPLUS))})
+    rows = []
+    for cmp_ in compartments:
+        for aerobic in (True, False):
+            for hx in (True, False):
+                r = atp_yield(model, None, aerobic, pfba=True, compartment=cmp_, h_exchange=hx, top=top)
+                v = r.get("yield_")
+                row = {"compartment": cmp_, "aerobic": aerobic, "H+_exchange_open": hx, "max_ATP_no_carbon": v,
+                       "status": r.get("status"),
+                       "pass": (v is not None and v == v and v <= tol)}
+                if not row["pass"]:
+                    row["route"] = " | ".join(f"{e['reaction']}:{e['flux']}" for e in r.get("energy_fluxes", []))
+                rows.append(row)
+    return rows
+
+
+REDOX_DRAIN_PAIRS = [  # (reduced, oxidised, H+ released with the oxidised form)
+    ("cpd00004", "cpd00003", True), ("cpd00005", "cpd00006", True), ("cpd15291", "cpd15290", False),
+    ("cpd15561", "cpd15560", False), ("cpd11665", "cpd11669", False), ("cpd00982", "cpd00015", False),
+]
+REDOX_EXPORTS = {"cpd11640": "H2", "cpd00047": "formate"}
+
+
+def redox_creation_report(model, tol=1e-6):
+    """Electron creation from nothing. With NO carbon (ATP-test base medium), aerobic and anaerobic, CO2 uptake
+    open (CFCMM convention) and closed: maximise (1) a test drain of each reduced carrier present
+    (NAD(P)H, ubiquinol-6/-8, generic QH2, FADH2 in every compartment: X_red -> X_ox (+H+)), (2) secretion of
+    H2 and formate. Every value must be 0: reducing equivalents need an electron donor and the medium has no
+    organic donor. Returns rows (pFBA route for offenders)."""
+    rows = []
+    tests = []
+    for red, ox, h in REDOX_DRAIN_PAIRS:
+        for m in model.metabolites:
+            if base_id(m) == red and f"{ox}_{m.compartment}" in model.metabolites:
+                tests.append(("drain", m.id, f"{ox}_{m.compartment}", h))
+    for cpd, nm in REDOX_EXPORTS.items():
+        if _exchange_for(model, cpd) is not None:
+            tests.append(("export", cpd, nm, None))
+    for kind, a, b, h in sorted(tests, key=lambda x: (x[0], x[1])):
+        for aerobic in (True, False):
+            for co2 in (True, False):
+                with model:
+                    relax_maintenance(model)
+                    for r in model.reactions:
+                        if r.id.startswith("bio") or "biomass" in (r.name or "").lower():
+                            r.bounds = (0, 0)
+                    media = atp_test_media(None, aerobic)
+                    if not co2:
+                        media["cpd00011"] = (0, 1000)
+                    apply_media(model, media)
+                    if kind == "drain":
+                        t = Reaction("TEST_reductant_drain")
+                        st = {model.metabolites.get_by_id(a): -1, model.metabolites.get_by_id(b): 1}
+                        hid = f"{HPLUS}_{a.rsplit('_', 1)[-1]}"
+                        if h and hid in model.metabolites:
+                            st[model.metabolites.get_by_id(hid)] = 1
+                        t.add_metabolites(st)
+                        t.bounds = (0, 1000)
+                        model.add_reactions([t])
+                        obj = t
+                        label = f"drain {a} -> {b}"
+                    else:
+                        obj = _exchange_for(model, a)
+                        label = f"export {b} ({a})"
+                    model.objective = model.problem.Objective(obj.flux_expression, direction="max")
+                    v = model.slim_optimize(error_value=float("nan"))
+                    route = ""
+                    if v == v and v > tol:
+                        obj.bounds = (min(v, 1.0), min(v, 1.0)) if kind == "drain" else obj.bounds
+                        if kind == "export":
+                            obj.lower_bound = min(v, 1.0)
+                        model.objective = model.problem.Objective(0)
+                        try:
+                            f = cobra.flux_analysis.pfba(model, fraction_of_optimum=1.0).fluxes
+                            route = " ".join(f"{k}:{round(float(x), 3)}" for k, x in f.items()
+                                             if abs(x) > 1e-7 and k != "TEST_reductant_drain")[:1500]
+                        except Exception as e:  # pragma: no cover
+                            route = f"pfba failed: {e}"
+                rows.append({"test": label, "aerobic": aerobic, "CO2_uptake_open": co2,
+                             "max_flux_no_carbon": None if v != v else round(float(v), 6),
+                             "pass": (v != v) or v <= tol, "route": route})
+    return rows
+
+
+def electron_count(formula, charge):
+    """Electrons released on complete oxidation to CO2, H2O, NH3, phosphate and sulfate:
+    e = 4C + H - 2O - 3N + 5P + 6S - charge (protonation-invariant). None if the formula is unusable."""
+    if not _formula_ok(formula):
+        return None
+    el = {}
+    for sym, n in re.findall(r"([A-Z][a-z]?)(\d*\.?\d*)", formula):
+        el[sym] = el.get(sym, 0.0) + (float(n) if n else 1.0)
+    return (4 * el.get("C", 0) + el.get("H", 0) - 2 * el.get("O", 0) - 3 * el.get("N", 0)
+            + 5 * el.get("P", 0) + 6 * el.get("S", 0) - (charge or 0)), el
+
+
+_DB_CHARGE = {}
+
+
+def db_formula_charge(cpd):
+    """(formula, charge) from the local ModelSEED DB (None, None if absent)."""
+    if not _DB_CHARGE:
+        csv.field_size_limit(10 ** 9)
+        for f in sorted([f for f in glob.glob(os.path.join(MSDB_DIR, "compound_*.tsv")) if re.search(r"compound_\d+\.tsv$", f)]):
+            with open(f) as fh:
+                rd = csv.reader(fh, delimiter="\t")
+                hdr = next(rd)
+                i, j = hdr.index("formula"), hdr.index("charge")
+                for row in rd:
+                    if len(row) > j:
+                        try:
+                            q = int(float(row[j]))
+                        except ValueError:
+                            q = None
+                        _DB_CHARGE[row[0]] = (row[i], q)
+    return _DB_CHARGE.get(cpd, (None, None))
+
+
+def nadh_po(model, compartment="m0", kos=()):
+    """Max ATP (c0 hydrolysis) per NADH supplied in `compartment` with no carbon, aerobic: a test source
+    NAD+ + H+ -> NADH fixed at 1. This is the network's own best P/O for that NADH; used (halved: per
+    electron) as the coefficient of the electron-based ATP ceiling."""
+    with model:
+        atp_rxn, sign, _ = _setup_atp_problem(model, None, True, 1.0, kos)
+        t = Reaction("TEST_NADH_source")
+        t.add_metabolites({model.metabolites.get_by_id(f"{NAD}_{compartment}"): -1,
+                           model.metabolites.get_by_id(f"{HPLUS}_{compartment}"): -1,
+                           model.metabolites.get_by_id(f"{NADH}_{compartment}"): 1})
+        t.bounds = (1, 1)
+        model.add_reactions([t])
+        v = model.slim_optimize(error_value=float("nan"))
+    return v
+
+
+def carbon_exchanges(model, carbon_count=None, skip=("cpd00011", "cpd00242", "cpd01476")):
+    """[(exchange reaction, cpd base id, C atoms, metabolite)] for single-metabolite e0 exchanges whose species
+    has a usable formula with carbon (inorganic carbon CO2/H2CO3/HCO3- skipped). carbon_count(met) may
+    override the formula count (e.g. polymer units); return None there to skip."""
+    out = []
+    for r in sorted(model.boundary, key=lambda x: x.id):
+        if len(r.metabolites) != 1:
+            continue
+        met = next(iter(r.metabolites))
+        if met.compartment != "e0" or base_id(met) in skip:
+            continue
+        if carbon_count is not None:
+            c = carbon_count(met)
+        else:
+            c = met.elements.get("C", 0) if _formula_ok(met.formula) else None
+        if not c:
+            continue
+        out.append((r, base_id(met), float(c), met))
+    return out
+
+
+def substrate_ceiling(met, nC, po_e, pseudo=None):
+    """Electron-based upper bound on ATP per molecule: po_e * e + 0.5 * nC + nP
+    (all electrons at the best P/O of the network + at most one substrate-level ATP per 2 C (PGK/PK/SCS
+    class) + one per phosphate group carried in). DB formula/charge for cpd ids, else the model formula with
+    charge 0 (pseudo-compounds). Polymers counted per monomer unit (nC from the caller's carbon counter differs
+    from the formula's C): electrons and P are scaled by nC / formula C. Returns (ceiling, electrons) or
+    (None, None) when no usable formula gives a positive electron count (R-group / oligomer formulas)."""
+    b = base_id(met)
+    f, q = (pseudo or {}).get(met.id, (None, None))
+    cands = []
+    if f is not None:
+        cands.append((f, q))
+    if b.startswith("cpd"):
+        cands.append(db_formula_charge(b))
+    cands.append((met.formula, 0))
+    for f, q in cands:
+        ec = electron_count(f, q)
+        if ec is None:
+            continue
+        e, el = ec
+        fc = el.get("C", 0)
+        if fc <= 0:
+            continue
+        scale = nC / fc if abs(fc - nC) > 1e-9 else 1.0
+        e, n_p = e * scale, el.get("P", 0) * scale
+        if e <= 0:
+            continue
+        return po_e * e + 0.5 * nC + n_p, e
+    return None, None
+
+
+def carbon_balance_cc(model, fluxes, carbon_count=None, tol=1e-6):
+    """carbon_balance() with an optional carbon counter (e.g. polymer units); returns (C in - C out, unknown)."""
+    if carbon_count is None:
+        return carbon_balance(model, fluxes, tol)
+    c_in, c_out, unknown = 0.0, 0.0, []
+    for r in model.boundary:
+        v = fluxes[r.id]
+        if abs(v) < tol or len(r.metabolites) != 1:
+            continue
+        met = next(iter(r.metabolites))
+        n = carbon_count(met)
+        if n is None:
+            unknown.append(met.id)
+            continue
+        flow = -v * r.metabolites[met]            # > 0 = secretion for 'met ->' exchanges (coef -1)
+        if flow < 0:
+            c_in += -flow * n
+        else:
+            c_out += flow * n
+    return round(c_in - c_out, 4) + 0.0, ";".join(unknown)
+
+
+def atp_per_carbon_scan(model, po_e, aerobic_list=(True, False), carbon_count=None, flag_atp_per_c=5.5,
+                        tol=1e-6, kos=(), pseudo=None, only=None):
+    """Per-exchange ATP-per-carbon scan (review recommendation): every carbon exchange, uptake fixed at 1 (relaxed
+    to 0..1 if infeasible), CFCMM ATP-test medium, max ATP hydrolysis in c0. One LP set-up, bounds toggled per
+    exchange (fast). Flags: ATP/C > flag_atp_per_c; carbon balance (C in - C out over boundaries, at the optimum
+    vertex) < -tol; ATP above the electron-based ceiling (substrate_ceiling). violation = C_balance < -tol, or
+    ATP/C > flag_atp_per_c AND ATP > ceiling (a substrate more reduced than glucose, e.g. a fatty acid, may
+    exceed 5.5 ATP/C legitimately; then the ceiling decides), or ATP > ceiling. Returns rows."""
+    exs = [x for x in carbon_exchanges(model, carbon_count) if only is None or x[1] in only]
+    rows = []
+    for aerobic in aerobic_list:
+        with model:
+            atp_rxn, sign, _ = _setup_atp_problem(model, None, aerobic, 1.0, kos)
+            for ex, cpd, nC, met in exs:
+                if cpd in ATP_TEST_BASE or cpd == O2:
+                    continue
+                old = ex.bounds
+                coef = ex.metabolites[met]          # EX_: met -> (coef -1): uptake = negative flux
+                up_lb = (-1.0, -1.0) if coef < 0 else (1.0, 1.0)
+                ex.bounds = up_lb
+                sol = model.optimize()
+                status = sol.status
+                used = 1.0
+                if status != "optimal":
+                    ex.bounds = (-1.0, 0.0) if coef < 0 else (0.0, 1.0)
+                    sol = model.optimize()
+                    status = "not_catabolized" if sol.status == "optimal" else sol.status
+                    used = abs(float(sol.fluxes[ex.id])) if sol.status == "optimal" else 0.0
+                ex.bounds = old
+                if sol.status != "optimal":
+                    rows.append({"exchange": ex.id, "cpd": cpd, "name": met.name, "aerobic": aerobic, "status": status})
+                    continue
+                atp = sign * float(sol.fluxes[atp_rxn.id])
+                cb, unk = carbon_balance_cc(model, sol.fluxes, carbon_count)
+                y = atp / used if used > 1e-9 else 0.0
+                ceil_, e = substrate_ceiling(met, nC, po_e, pseudo)
+                per_c = y / nC
+                v_c = cb < -tol
+                v_ceiling = ceil_ is not None and y > ceil_ + tol
+                v_flag = per_c > flag_atp_per_c + tol
+                rows.append({"exchange": ex.id, "cpd": cpd, "name": met.name, "aerobic": aerobic, "status": status,
+                             "C_atoms": nC, "electrons": e, "ATP_per_molecule": round(y, 6),
+                             "ATP_per_C": round(per_c, 6), "electron_ceiling": None if ceil_ is None else round(ceil_, 4),
+                             "C_balance": cb, "unknown_formula_secreted": unk,
+                             "flag_ATP_per_C_gt_%g" % flag_atp_per_c: v_flag, "flag_C_balance_negative": v_c,
+                             "flag_above_electron_ceiling": v_ceiling,
+                             "violation": bool(v_c or v_ceiling or (v_flag and (ceil_ is None or y > ceil_ + tol)))})
+    return rows
+
+
+def joint_screens(model, po_e, carbon_count=None, uptake=1.0, kos=(), pseudo=None, aerobic=True):
+    """Two cheap LPs over ALL carbon exchanges at once (each uptake 0..`uptake`), used inside the gapfill
+    bisection where a per-exchange scan is too slow:
+      atp_excess   = max  ATP - sum_i ceiling_i * uptake_i      (> 0: some substrate OR co-fed combination
+                                                                beats its electron ceiling, e.g. the round-1
+                                                                acetate 'synergy')
+      carbon_excess = max  sum_i C_i * (secretion_i - uptake_i)  (> 0: carbon created; C_i from carbon_count;
+                                                                CO2/HCO3- are included in the sum)
+    Returns {'atp_excess': x, 'carbon_excess': y}."""
+    exs = [x for x in carbon_exchanges(model, carbon_count) if x[1] not in ATP_TEST_BASE and x[1] != O2]
+    out = {}
+    with model:
+        atp_rxn, sign, _ = _setup_atp_problem(model, None, aerobic, 1.0, kos)
+        coefs = {(atp_rxn.forward_variable if sign > 0 else atp_rxn.reverse_variable): 1.0}
+        for ex, cpd, nC, met in exs:
+            c = ex.metabolites[met]
+            ex.bounds = (-uptake, max(ex.upper_bound, 0)) if c < 0 else (min(ex.lower_bound, 0), uptake)
+            ceil_, _ = substrate_ceiling(met, nC, po_e, pseudo)
+            if ceil_ is None:
+                ex.bounds = (0, ex.upper_bound) if c < 0 else (ex.lower_bound, 0)
+                continue
+            upv = ex.reverse_variable if c < 0 else ex.forward_variable
+            coefs[upv] = coefs.get(upv, 0.0) - ceil_
+        model.objective = model.problem.Objective(0, direction="max")
+        model.objective.set_linear_coefficients(coefs)
+        v = model.slim_optimize(error_value=float("nan"))
+        out["atp_excess"] = None if v != v else round(float(v), 6)
+        coefs = {}
+        # inorganic carbon (CO2 / H2CO3 / HCO3-; CO2 uptake is open in the CFCMM test medium) counts too
+        inorg = [x for x in carbon_exchanges(model, carbon_count, skip=()) if x[1] in ("cpd00011", "cpd00242", "cpd01476")]
+        for ex, cpd, nC, met in exs + inorg:
+            c = ex.metabolites[met]
+            sec, upv = (ex.forward_variable, ex.reverse_variable) if c < 0 else (ex.reverse_variable, ex.forward_variable)
+            coefs[sec] = coefs.get(sec, 0.0) + nC
+            coefs[upv] = coefs.get(upv, 0.0) - nC
+        model.objective = model.problem.Objective(0, direction="max")
+        model.objective.set_linear_coefficients(coefs)
+        v = model.slim_optimize(error_value=float("nan"))
+        out["carbon_excess"] = None if v != v else round(float(v), 6)
+    return out
+
+
+def audit_ppi_energy(model, compartments=None, max_iter=50, protect=(), tol=1e-6):
+    """Round 2: no ATP may be made from pyrophosphate. With NO carbon (aerobic), a free test source of PPi in
+    `compartment` must not support ATP hydrolysis in c0: PPi hydrolysis energy is only recoverable through a
+    PPi-dependent kinase (PPi-PFK, PPDK), and none has gene evidence in P. chrysosporium. Offending routes
+    (e.g. ATP sulfurylase reverse + ADP sulfurylase forward = ADP + PPi -> ATP + Pi; PPi-PFK + FBPase) are
+    broken with the audit_energy_cycles fix priority (ModelSEED DB direction first). Mutates model; log rows."""
+    if compartments is None:
+        compartments = sorted({m.compartment for m in model.metabolites if base_id(m) == PPI})
+    log = []
+    it = 0
+    for cmp_ in compartments:
+        pid = f"{PPI}_{cmp_}"
+        if pid not in model.metabolites:
+            continue
+        while it < max_iter:
+            with model:
+                atp_rxn, sign, _ = _setup_atp_problem(model, None, True, 1.0, ())
+                t = Reaction("TEST_PPi_source")
+                t.add_metabolites({model.metabolites.get_by_id(pid): 1})
+                t.bounds = (0, 1)
+                model.add_reactions([t])
+                vmax = model.slim_optimize(error_value=float("nan"))
+                fl = None
+                if vmax == vmax and vmax > tol:
+                    atp_rxn.bounds = (vmax, vmax) if sign > 0 else (-vmax, -vmax)
+                    model.objective = model.problem.Objective(0)
+                    fl = cobra.flux_analysis.pfba(model, fraction_of_optimum=1.0).fluxes.drop("TEST_PPi_source")
+            if vmax != vmax or vmax <= tol:
+                log.append({"iter": it, "condition": f"ppi_energy:{pid}", "atp_before": 0.0 if vmax == vmax else "infeasible",
+                            "action": "clean"})
+                break
+            pick = _choose_fix(model, fl, set(protect))
+            if pick is None:
+                log.append({"iter": it, "condition": f"ppi_energy:{pid}", "atp_before": vmax, "action": "no_candidate"})
+                break
+            r, sgn, cat = pick
+            before = r.bounds
+            if sgn > 0:
+                r.upper_bound = 0
+            else:
+                r.lower_bound = 0
+            route = [f"{k}:{round(float(v), 3)}" for k, v in fl.items() if abs(v) > 1e-7
+                     and not model.reactions.get_by_id(k).boundary]
+            log.append({"iter": it, "condition": f"ppi_energy:{pid}", "atp_before": round(float(vmax), 4),
+                        "reaction": r.id, "kbase_id": r.notes.get("kbase_id", r.id),
+                        "action": "forbid_forward" if sgn > 0 else "forbid_reverse", "category": cat,
+                        "bounds_before": str(before), "bounds_after": str(r.bounds),
+                        "equation": r.build_reaction_string()[:200], "route_size": len(route),
+                        "route": " ".join(route)[:1500]})
+            it += 1
+    return log

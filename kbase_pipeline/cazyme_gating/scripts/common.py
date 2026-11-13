@@ -30,6 +30,7 @@ PROTEINS = {
 CAZY_HITS = REPO / "CAZY_H100_hits.csv"
 HMMER_TAB_DIR = REPO / "HMMER_output_TAB"
 TPM_CAZ = REPO / "P_chrysosporium/Pchry_transcriptomics_data/TPM_filtered_DESeq_cazyme_anno_08272025.csv"
+DESEQ_FULL = REPO / "P_chrysosporium/Pchry_transcriptomics_data/Pc_DESeq_jgi_08272025.csv"  # 11,811 genes (s06 column only)
 
 # kb_hmmer HMMER_dbCAN_Search defaults (KBase catalog release 1.9.1, git 6c338791):
 # e_value 1e-15, bitscore 100, model_cov_perc 35. The filter is applied per DOMAIN row

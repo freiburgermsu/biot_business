@@ -8,16 +8,18 @@ CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn35347_m0	5.9994	H+_translocat
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn00285_m0	-1.9998	NTP_kinase/ligase	Succinate:CoA ligase (ADP-forming)_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
-CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn09417_m0	1.9998	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn05469_m0	1.9998	H+_translocating	Pyruvate transport via proton symport_m0	rxn05469_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
+CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn09417_m0	1.9998	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn09524_m0	1.9998	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
-CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn00062_c0	2.0	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
-CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	CI(full CFCMM)	no_carbon_aerobic	PIt2r_c0	1000.0	H+_translocating	Inorganic phosphate transporter_c0	PIt2r_c0	cpd00009_e0 + cpd00067_e0 <=> cpd00009_c0 + cpd00067_c0
+CFCMM_251530/2/2	CI(full CFCMM)	no_carbon_aerobic	rxn05488_c0	-1000.0	H+_translocating	acetate reversible transport via proton symport_c0	rxn05488_c0	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn00062_c0	21.9978	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn09780_c0	19.9978	H+_translocating;nucleotide_carrier	ADP/ATP transporter, mitochondrial_c0	rxn09780_c0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 <=> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn08173_m0	17.9981	H+-ATPase/ATP_synthase;H+_translocating	F(1)-ATPase	rxn08173_m0	cpd00008_m0 + cpd00009_m0 + 4 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3 cpd00067_m0
@@ -25,18 +27,20 @@ CFCMM_251530/2/2	noCI	glucose_aerobic	frxn35348_m0	11.9987	H+_translocating;Q:cy
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn09523_m0	7.999	NAD(P)H:Q_oxidoreductase	Mitochondrial matrix NADH dehydrogenase	rxn09523_m0	cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn35347_m0	5.9994	H+_translocating;terminal_oxidase	cytochrome c oxidase Complex IV	rxn35347_m0	cpd00007_m0 + 8 cpd00067_m0 + 4 cpd00110_m0 --> 2 cpd00001_m0 + 4 cpd00067_c0 + 4 cpd00109_m0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
-CFCMM_251530/2/2	noCI	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn09524_m0	2.0	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
+CFCMM_251530/2/2	noCI	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn00285_m0	-1.9997	NTP_kinase/ligase	Succinate:CoA ligase (ADP-forming)_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
-CFCMM_251530/2/2	noCI	glucose_aerobic	rxn09417_m0	1.9997	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn05469_m0	1.9997	H+_translocating	Pyruvate transport via proton symport_m0	rxn05469_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
-CFCMM_251530/2/2	noCI	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	noCI	glucose_aerobic	rxn09417_m0	1.9997	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI	glucose_aerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn00062_c0	2.0	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
-CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	noCI	no_carbon_aerobic	PIt2r_c0	1000.0	H+_translocating	Inorganic phosphate transporter_c0	PIt2r_c0	cpd00009_e0 + cpd00067_e0 <=> cpd00009_c0 + cpd00067_c0
+CFCMM_251530/2/2	noCI	no_carbon_aerobic	rxn05488_c0	-1000.0	H+_translocating	acetate reversible transport via proton symport_c0	rxn05488_c0	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn00062_c0	21.9978	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn09780_c0	19.9978	H+_translocating;nucleotide_carrier	ADP/ATP transporter, mitochondrial_c0	rxn09780_c0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 <=> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn08173_m0	17.9981	H+-ATPase/ATP_synthase;H+_translocating	F(1)-ATPase	rxn08173_m0	cpd00008_m0 + cpd00009_m0 + 4 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3 cpd00067_m0
@@ -44,18 +48,18 @@ CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	frxn35348_m0	11.9987	H+_translocating
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn09523_m0	7.999	NAD(P)H:Q_oxidoreductase	Mitochondrial matrix NADH dehydrogenase	rxn09523_m0	cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn35347_m0	5.9994	H+_translocating;terminal_oxidase	cytochrome c oxidase Complex IV	rxn35347_m0	cpd00007_m0 + 8 cpd00067_m0 + 4 cpd00110_m0 --> 2 cpd00001_m0 + 4 cpd00067_c0 + 4 cpd00109_m0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
-CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn09524_m0	2.0	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
+CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn00285_m0	-1.9997	NTP_kinase/ligase	Succinate:CoA ligase (ADP-forming)_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
-CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn09417_m0	1.9997	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn05469_m0	1.9997	H+_translocating	Pyruvate transport via proton symport_m0	rxn05469_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
-CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn09417_m0	1.9997	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn00062_c0	2.0	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
-CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn00062_c0	11.9988	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn09780_c0	9.9988	H+_translocating;nucleotide_carrier	ADP/ATP transporter, mitochondrial_c0	rxn09780_c0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 <=> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	frxn13726_m0	7.999	H+_translocating;NAD(P)H:Q_oxidoreductase	NADH dehydrogenase-Complex-I (ubiquinone-6)	frxn13726_m0	cpd00004_m0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0
@@ -64,31 +68,34 @@ CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	frxn16346_m0	5.9992	terminal_oxidase
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn00285_m0	-1.9998	NTP_kinase/ligase	Succinate:CoA ligase (ADP-forming)_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
-CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn09417_m0	1.9998	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn05469_m0	1.9998	H+_translocating	Pyruvate transport via proton symport_m0	rxn05469_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
+CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn09417_m0	1.9998	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn09524_m0	1.9996	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
-CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	PIt2r_c0	-0.0001	H+_translocating	Inorganic phosphate transporter_c0	PIt2r_c0	cpd00009_e0 + cpd00067_e0 <=> cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn00062_c0	2.0	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
-CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	AOX_CIIIko	no_carbon_aerobic	PIt2r_c0	1000.0	H+_translocating	Inorganic phosphate transporter_c0	PIt2r_c0	cpd00009_e0 + cpd00067_e0 <=> cpd00009_c0 + cpd00067_c0
+CFCMM_251530/2/2	AOX_CIIIko	no_carbon_aerobic	rxn05488_c0	-1000.0	H+_translocating	acetate reversible transport via proton symport_c0	rxn05488_c0	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09523_m0	7.9984	NAD(P)H:Q_oxidoreductase	Mitochondrial matrix NADH dehydrogenase	rxn09523_m0	cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0
-CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	frxn16346_m0	5.9988	terminal_oxidase	Alternative oxidase (ubiquinol-6: 2 protons)	frxn16346_m0	cpd00007_m0 + 2 cpd15291_m0 --> 2 cpd00001_m0 + 2 cpd15290_m0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	frxn16346_m0	5.9987	terminal_oxidase	Alternative oxidase (ubiquinol-6: 2 protons)	frxn16346_m0	cpd00007_m0 + 2 cpd15291_m0 --> 2 cpd00001_m0 + 2 cpd15290_m0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn00062_c0	3.9996	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn00285_m0	-1.9996	NTP_kinase/ligase	Succinate:CoA ligase (ADP-forming)_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
-CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09417_m0	1.9996	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn05469_m0	1.9996	H+_translocating	Pyruvate transport via proton symport_m0	rxn05469_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09417_m0	1.9996	other_Q_reductase	Succinic dehydrogenase_m0	rxn09417_m0	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09780_c0	1.9996	H+_translocating;nucleotide_carrier	ADP/ATP transporter, mitochondrial_c0	rxn09780_c0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 <=> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
-CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09524_m0	1.9996	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
-CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn09524_m0	1.9994	NAD(P)H:Q_oxidoreductase	NADH dehydrogenase, cytosolic/mitochondrial	rxn09524_m0	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	PIt2r_c0	-0.0002	H+_translocating	Inorganic phosphate transporter_c0	PIt2r_c0	cpd00009_e0 + cpd00067_e0 <=> cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn00062_c0	2.0	NTP_kinase/ligase;phospho-hydrolase		rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn35242_c0	-2.0	NTP_kinase/ligase	ATP:pyruvate 2-O-phosphotransferase_c0	rxn35242_c0	cpd00002_c0 + cpd00020_c0 <-- cpd00008_c0 + cpd00061_c0 + cpd00067_c0
-CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase		rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase		rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0

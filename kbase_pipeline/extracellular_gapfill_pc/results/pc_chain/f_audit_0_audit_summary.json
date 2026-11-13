@@ -1,0 +1,36 @@
+{
+ "atp_from_nothing_fail": [],
+ "atp_from_nothing_compartments": [
+  "c0",
+  "e0",
+  "g0",
+  "m0",
+  "n0",
+  "r0",
+  "v0",
+  "x0",
+  "z0"
+ ],
+ "redox_creation_fail": [],
+ "n_redox_tests": 96,
+ "scan_rows": 972,
+ "scan_violations": [],
+ "scan_flag_gt5.5_within_ceiling": [],
+ "scan_negative_C_balance": [],
+ "joint_screens": {
+  "aerobic": {
+   "atp_excess": 0.0,
+   "carbon_excess": 0.0
+  },
+  "anaerobic": {
+   "atp_excess": 0.0,
+   "carbon_excess": -0.0
+  }
+ },
+ "growth_simulation_medium": 0.000142654868047707,
+ "C_residual_simulation_medium": 0.0,
+ "growth_gapfill_medium": 0.7114157060406746,
+ "C_residual_gapfill_medium": 0.1282,
+ "growth_without_carbon": 0.0,
+ "po_e_used": 1.5
+}

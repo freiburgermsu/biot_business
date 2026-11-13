@@ -14,7 +14,7 @@ PEPCK_ATP	domain_annotation_supplement (KBase 255060/29/1)			False	absent	PF0129
 MDH	domain_annotation_supplement (KBase 255060/29/1)	gene_8579;gene_9746;gene_11949	gene_8579 or gene_9746 or gene_11949	True	medium (domain/family hit only)	PRK05086;cd01337	malate dehydrogenase (PRK05086 / cd01337)
 DLDH	domain_annotation_supplement (KBase 255060/29/1)	gene_6051;gene_6893;gene_6987;gene_7143	gene_6051 or gene_6893 or gene_6987 or gene_7143	True	medium (domain/family hit only)	PRK08410	D-lactate dehydrogenase (PRK08410; D-2-hydroxyacid DH family)
 FUM	domain_annotation_supplement (KBase 255060/29/1)	gene_1426	gene_1426	True	medium (domain/family hit only)	PRK00485;COG1027;cd01362	class II fumarase (FumC)
-PPDK	domain_annotation_supplement (KBase 255060/29/1)	gene_8444;gene_8804;gene_12803;gene_14758;gene_15484	gene_8444 or gene_8804 or gene_12803 or gene_14758 or gene_15484	True	medium (domain/family hit only)	PRK09279;COG0574;PF01326	pyruvate,phosphate dikinase
+PPDK	domain_annotation_supplement (KBase 255060/29/1)	gene_8444;gene_8804;gene_12803;gene_14758;gene_15484	gene_8444 or gene_8804 or gene_12803 or gene_14758 or gene_15484	True	medium (domain/family hit only)	PRK09279;COG0574;PF01326	PEP synthase / PPDK family (PF01326/COG0574); best CDD hit PRK06241 = PEP synthase, so PPDK itself is NOT supported
 absence_check:pyruvate_kinase	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	cd00288;PRK05826;PRK06247;TIGR01064;COG0469;PF00224;PF02887	
 absence_check:PDH_E1beta	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	PRK09212;COG0022	
 absence_check:PDH/OGDH_E2	domain_annotation (KBase 255060/29/1)			False	no hit (absence supported, not proven)	COG0508;PF00198	

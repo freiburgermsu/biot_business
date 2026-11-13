@@ -15,3 +15,13 @@ no medium compound without e0 species	True
 transporters added only with gene evidence and source match	True	9
 class-pool fix idempotent	True	(78, 0)
 JSON round-trip keeps CA formula and DS note	True	
+mechanism reactions element+charge balanced (DB)	True	[]
+CBH/EG/BGL/CE GPRs equal cazyme_gating gpr_recommended	True	{'CBH_e0': 8, 'EG_e0': 5, 'BGL_e0': 3, 'CADEAC_SACA_e0': 6}
+no AA9 gene in any hydrolysis GPR	True	
+LPMO_CDH_e0 consumes O2 and needs AA9 AND CDH	True	(gene_117 or gene_555 or gene_2922 or gene_2924 or gene_2927 or gene_4127 or gen
+gene_7072 (GANAB) and gene_10423 (beta-xylosidase) excluded	True	
+CE deacetylation keeps the DS parameter	True	
+electron_count(glucose) = 24	True	
+electron_count(acetate-) = 8	True	
+direction_report flags the all-'=' fixture	True	ALL_REVERSIBLE
+rebalance_h_compartment adds the missing matrix H+	True	x_m0 --> cpd00067_m0 + y_m0

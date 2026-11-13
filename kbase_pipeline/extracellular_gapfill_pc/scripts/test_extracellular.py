@@ -89,5 +89,49 @@ with tempfile.TemporaryDirectory() as d:
           mm.metabolites.ca_unit_GFCA_e0.formula == m.metabolites.ca_unit_GFCA_e0.formula
           and mm.reactions.CADEAC_GFCA_e0.notes.get("DS") == 1.8)
 
+# ---------------- round 2 (pc_chain) ----------------
+from common import GATING_DIR
+mg = os.path.join(GATING_DIR, "reaction_mechanism_gprs_Phchr4_2.tsv")
+mgn = os.path.join(GATING_DIR, "reaction_mechanism_genes_Phchr4_2.tsv")
+m5, _ = load_base_model()
+rep5 = xc.add_mechanism_reactions(m5, mg, mgn, xc.DEFAULT_DS)
+byr = {r["reaction"]: r for r in rep5}
+check("mechanism reactions element+charge balanced (DB)",
+      all(r["element_imbalance_dbformulas"] == "balanced" and r["charge_imbalance_dbcharges"] == 0 for r in rep5),
+      [r["reaction"] for r in rep5 if r["element_imbalance_dbformulas"] != "balanced" or r["charge_imbalance_dbcharges"] != 0])
+gt5 = pd.read_csv(mg, sep="\t", comment="#", dtype=str).set_index("mechanism")
+exp = {"CBH_e0": "CBH", "EG_e0": "EG", "BGL_e0": "BGL", "CADEAC_SACA_e0": "CE_acetyl_esterase"}
+check("CBH/EG/BGL/CE GPRs equal cazyme_gating gpr_recommended",
+      all({g.id for g in m5.reactions.get_by_id(k).genes}
+          == set(x.strip() for x in gt5.loc[v, "gpr_recommended"].split(" or ")) for k, v in exp.items()),
+      {k: len(m5.reactions.get_by_id(k).genes) for k in exp})
+aa9 = set(x.strip() for x in gt5.loc["LPMO", "gpr_recommended"].split(" or "))
+check("no AA9 gene in any hydrolysis GPR", not any(aa9 & {g.id for g in m5.reactions.get_by_id(k).genes}
+                                                   for k in ("CBH_e0", "EG_e0", "BGL_e0")))
+lp = m5.reactions.get_by_id("LPMO_CDH_e0")
+check("LPMO_CDH_e0 consumes O2 and needs AA9 AND CDH", lp.metabolites.get(m5.metabolites.get_by_id("cpd00007_e0"), 0) < 0
+      and " and " in lp.gene_reaction_rule and "gene_7349" in lp.gene_reaction_rule, lp.gene_reaction_rule[:80])
+check("gene_7072 (GANAB) and gene_10423 (beta-xylosidase) excluded",
+      "gene_7072" not in m5.reactions.DEXEXO_DP4_e0.gene_reaction_rule and "gene_10423" not in m5.reactions.BGL_e0.gene_reaction_rule)
+check("CE deacetylation keeps the DS parameter", m5.reactions.CADEAC_GFCA_e0.notes.get("DS") == 1.8
+      and "PLACEHOLDER" in m5.metabolites.ca_unit_GFCA_e0.notes.get("DS_status", ""))
+# library functions (biot_model_tools round 2)
+check("electron_count(glucose) = 24", bt.electron_count("C6H12O6", 0)[0] == 24)
+check("electron_count(acetate-) = 8", bt.electron_count("C2H3O2", -1)[0] == 8)
+dr = bt.direction_report("255060/31/1")
+check("direction_report flags the all-'=' fixture", dr["flag"] == "ALL_REVERSIBLE" and dr["n_reactions"] == 2144, dr["flag"])
+toy = cobra.Model("toy")
+a_ = cobra.Metabolite("cpd00001_m0", formula="H2O", compartment="m0")
+b_ = cobra.Metabolite("x_m0", formula="C2H4O2", compartment="m0")
+c_ = cobra.Metabolite("y_m0", formula="C2H3O2", compartment="m0")
+h_ = cobra.Metabolite("cpd00067_m0", formula="H", compartment="m0")
+toy.add_metabolites([h_, a_])
+rx = cobra.Reaction("t1_m0")
+rx.add_metabolites({b_: -1, c_: 1})
+toy.add_reactions([rx])
+hr = bt.rebalance_h_compartment(toy, "m0")
+check("rebalance_h_compartment adds the missing matrix H+", len(hr) == 1 and rx.metabolites.get(h_, 0) == 1
+      and not rx.check_mass_balance().get("H"), rx.build_reaction_string())
+
 write_tsv(rows, os.path.join(RESULTS, "selftest.tsv"))
 print(f"{sum(r['pass'] for r in rows)}/{len(rows)} passed")

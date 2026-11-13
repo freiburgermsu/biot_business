@@ -34,7 +34,9 @@ PIPE = os.path.dirname(ROOT)                      # .../pipeline
 sys.path.insert(0, os.path.join(PIPE, "atp_harness"))
 import biot_model_tools as bt  # noqa: E402
 
-MSDB_DIR = os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
+# BIOT_MSDB_DIR (set by ../run_all.sh) points at a pinned snapshot of the ModelSEED DB TSVs; the live checkout below
+# is shared with other projects and its branch can change during a run
+MSDB_DIR = os.environ.get("BIOT_MSDB_DIR") or os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
 ENERGY_MARKERS = os.path.join(PIPE, "cazyme_gating", "energy_markers_Caecom1.tsv")
 DOMAIN_ANNOTATION = os.path.join(PIPE, "cazyme_gating", "cache", "domain_Caecom1.json")
 
@@ -131,7 +133,11 @@ DOMAIN_RULES = {
     "MDH": (["PRK05086", "cd01337"], "malate dehydrogenase (PRK05086 / cd01337)"),
     "DLDH": (["PRK08410"], "D-lactate dehydrogenase (PRK08410; D-2-hydroxyacid DH family)"),
     "FUM": (["PRK00485", "COG1027", "cd01362"], "class II fumarase (FumC)"),
-    "PPDK": (["PRK09279", "COG0574", "PF01326"], "pyruvate,phosphate dikinase"),
+    # [cc_chain round 2] PF01326 / COG0574 are shared by PPDK and PEP synthase. The 5 hits' best CDD model
+    # is PRK06241 'phosphoenolpyruvate synthase' (~0.96 coverage); the PPDK-specific PRK09279 hits only
+    # gene_14758, weakly (50.9 bits, 9 % coverage). So these are PPS-like; PPDK is NOT gene-supported
+    # (the draft's mapping of gene_15484 to PPS rxn00147 is consistent). --ppdk stays an untested option.
+    "PPDK": (["PRK09279", "COG0574", "PF01326"], "PEP synthase / PPDK family (PF01326/COG0574); best CDD hit PRK06241 = PEP synthase, so PPDK itself is NOT supported"),
 }
 # negative-evidence checks reported with the gene-evidence table (same DomainAnnotation)
 ABSENCE_CHECKS = {

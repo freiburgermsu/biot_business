@@ -1,0 +1,18 @@
+test,ok,expected,got
+a and b,True,1.0,1.0
+a or b,True,5.0,5.0
+(a and b) or (c and d),True,3.0,3.0
+(a or b) and c,True,3.0,3.0
+a and x,True,1.0,1.0
+x or y,True,null,null
+(a and b) or x,True,1.0,1.0
+a and x [missing=zero],True,0.0,0.0
+toy_score_matrix_rows,True,"[""r1"", ""r2"", ""r3""]","[""r1"", ""r2"", ""r3""]"
+shared_cap_ratio_equals_expression_ratio,True,"""<1e-12""",5.551115123125783e-17
+condition_norm_reproduces_apply_eflux_bounds,True,true,true
+p_stat_clips_at_vmax,True,true,"{""r1"": 10.0, ""r2"": 2.0, ""r3"": 6.0}"
+eflux_objective_equals_shared_cap,True,"[0.3, 0.7]","[0.3, 0.7]"
+direction_agreement_r3_up,True,"""r3 DE up, flux up, at cap""","{""n_de_reactions"": 2, ""n_de_flux_changed"": 2, ""n_de_direction_agree"": 2, ""at_cap_reactions"": [""r2"", ""r3""]}"
+fva_classes,True,"{""r1"": ""required"", ""r2"": ""variable"", ""r3"": ""required""}","{""r1"": ""required"", ""r2"": ""variable"", ""r3"": ""required""}"
+gimme_avoids_low_route,True,"""IS=0, v_r2=0""","[0.0, 0.0]"
+gimme_required_when_forced,True,"[42.05182807774346, [""r2""]]","[42.05182807774346, [""r2""]]"

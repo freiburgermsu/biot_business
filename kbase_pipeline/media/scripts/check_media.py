@@ -13,11 +13,17 @@ Checks (outputs in ../out/checks/):
                                and ModelSEED linked compounds present in e0.
   4. biomass_coverage.tsv    - bio1 inorganic precursors vs each medium; vitamin_ceiling.tsv - growth
                                ceiling implied by the scaled vitamin caps IF the model cannot make the vitamin.
+                               vitamin_ceiling.tsv also gives the ceiling under the *_gapfill media.
+                               aa_ceiling.tsv - the same ceiling for the k-capped amino acids (kept capped in the
+                               gapfill media), compared with the fba_tools gapfill minimum_target_flux of 0.1.
   5. atp_media_vs_cfcmm.tsv  - our ATP-test media vs public 251530/93/2 and 251530/94/7.
+  6. gapfill_vs_simulation.tsv - every row of each *_gapfill medium vs its simulation medium; asserts that only
+                               maxFlux of the CSV 'vitamin'-subcategory compounds differs.
   checks_summary.json        - headline numbers.
 Inputs: ../out/*.tsv|json (build_media.py), ../kbase_cache/*.json (fetch_kbase_fixtures.py).
-Usage: ~/Documents/py_venv/bin/python check_media.py
+Usage: ~/Documents/py_venv/bin/python check_media.py [--outdir DIR]   (DIR = build_media.py --outdir; default ../out)
 """
+import argparse
 import glob
 import json
 import logging
@@ -36,8 +42,13 @@ MODELS = {"Phch4_2_255060_31_1": "fbamodel_Phch4_2_255060_31_1.json",
           "Caesom1_255060_34_1": "fbamodel_Caesom1_255060_34_1.json"}
 CFCMM_MEDIA = {"GlucoseMMAerobic_251530_93_2": "media_GlucoseMMAerobic_251530_93_2.json",
                "Glucose-anaerobic_251530_94_7": "media_Glucose-anaerobic_251530_94_7.json"}
-MEDIA = ["MaltExtract_aerobic", "MaltExtract_anaerobic", "ATP_glc_aerobic", "ATP_glc_anaerobic",
+MEDIA = ["MaltExtract_aerobic", "MaltExtract_anaerobic", "MaltExtract_aerobic_gapfill",
+         "MaltExtract_anaerobic_gapfill", "ATP_glc_aerobic", "ATP_glc_anaerobic",
          "ATP_nocarbon", "ATP_acetate_aerobic", "ATP_acetate_anaerobic"]
+MALT_MEDIA = [m for m in MEDIA if m.startswith("Malt")]
+GAPFILL_PAIRS = {"MaltExtract_aerobic_gapfill": "MaltExtract_aerobic",
+                 "MaltExtract_anaerobic_gapfill": "MaltExtract_anaerobic"}
+KBASE_GAPFILL_MIN_TARGET = 0.1  # fba_tools b083384 functions.pm line 925: minimum_target_flux default
 
 # CSV ion notation -> neutral element formula used for comparison
 ION_FORMULA = {"K+": "K", "Na+": "Na", "Mg2+": "Mg", "Ca2+": "Ca", "NH4+": "NH4", "Cl-": "Cl",
@@ -144,7 +155,8 @@ def check_modelseed(ms, meta):
     malt_entries = {e["cpd"]: e for e in meta["media"]["MaltExtract_aerobic"]["entries"]}
     # recover CSV formulas from the profile
     import pandas as pd
-    prof = pd.read_csv(meta["profile_csv"], comment="#")
+    # build_media.py stores profile_csv relative to the media/ directory (an absolute path is kept as is by join)
+    prof = pd.read_csv(os.path.join(HERE, "..", meta["profile_csv"]), comment="#")
     csv_formula = {}
     for _, r in prof.iterrows():
         ids = str(r["modelseed_id"]).split(";")
@@ -362,9 +374,12 @@ VITAMIN_COFACTORS = {  # media vitamin -> bio1 compounds that carry one vitamin 
 }
 
 
-def check_biomass(models, ms):
+def check_biomass(models, ms, meta):
     meta_media = {m: json.load(open(os.path.join(OUT, m + ".json"))) for m in MEDIA}
-    rows, vit_rows, summary = [], [], {}
+    meta_roles = {}  # cpd -> CSV subcategory, from the build metadata (rows of the simulation medium)
+    for e in meta["media"]["MaltExtract_aerobic"]["entries"]:
+        meta_roles[e["cpd"]] = e.get("subcategory")
+    rows, vit_rows, aa_rows, summary = [], [], [], {}
     for tag, (model, raw) in models.items():
         bio = raw["data"]["biomasses"][0]
         coef = {}
@@ -381,9 +396,7 @@ def check_biomass(models, ms):
             if not inorganic:
                 continue
             row = dict(model=tag, bio1_cpd=cid, name=ms[base]["name"], coef=v)
-            for m in MEDIA:
-                if not m.startswith("Malt"):
-                    continue
+            for m in MALT_MEDIA:
                 present = base in meta_media[m] and meta_media[m][base]["max"] > 0
                 row[m] = present
                 if not present:
@@ -408,14 +421,38 @@ def check_biomass(models, ms):
         for vit, cofs in VITAMIN_COFACTORS.items():
             need = -sum(coef.get(c + "_c0", 0) for c in cofs if coef.get(c + "_c0", 0) < 0)
             cap = meta_media["MaltExtract_aerobic"][vit]["max"]
+            cap_gf = meta_media["MaltExtract_aerobic_gapfill"][vit]["max"]
+            assert cap_gf == meta_media["MaltExtract_anaerobic_gapfill"][vit]["max"]
             vit_rows.append(dict(model=tag, vitamin=vit, name=ms[vit]["name"],
                                  bio1_cofactors=";".join(c for c in cofs if c + "_c0" in coef),
                                  mmol_per_gDW=round(need, 6), uptake_cap=cap,
-                                 mu_ceiling_if_auxotroph_per_h=(round(cap / need, 6) if need > 0 else "n/a")))
+                                 mu_ceiling_if_auxotroph_per_h=(round(cap / need, 6) if need > 0 else "n/a"),
+                                 uptake_cap_gapfill=cap_gf,
+                                 mu_ceiling_gapfill_per_h=(round(cap_gf / need, 4) if need > 0 else "n/a"),
+                                 gapfill_ceiling_over_kbase_min_target=(
+                                     round(cap_gf / need / KBASE_GAPFILL_MIN_TARGET, 1) if need > 0 else "n/a")))
+        # amino acids stay k-capped in the gapfill media: ceiling if the model can only import them
+        for cpd, v in sorted(meta_media["MaltExtract_aerobic"].items()):
+            c = coef.get(cpd + "_c0", 0)
+            role = meta_roles.get(cpd)
+            if role != "amino_acid" or c >= 0:
+                continue
+            gf = meta_media["MaltExtract_aerobic_gapfill"][cpd]["max"]
+            aa_rows.append(dict(model=tag, cpd=cpd, name=ms[cpd]["name"], bio1_mmol_per_gDW=round(-c, 6),
+                                uptake_cap_simulation=v["max"], uptake_cap_gapfill=gf,
+                                mu_ceiling_if_auxotroph_per_h=round(v["max"] / -c, 4),
+                                ceiling_over_kbase_min_target=round(v["max"] / -c / KBASE_GAPFILL_MIN_TARGET, 2)))
     write_tsv(os.path.join(CHK, "biomass_coverage.tsv"),
-              ["model", "bio1_cpd", "name", "coef", "MaltExtract_aerobic", "MaltExtract_anaerobic",
-               "e0_in_model", "importable_in_model"], rows)
+              ["model", "bio1_cpd", "name", "coef"] + MALT_MEDIA + ["e0_in_model", "importable_in_model"], rows)
     write_tsv(os.path.join(CHK, "vitamin_ceiling.tsv"), list(vit_rows[0].keys()), vit_rows)
+    write_tsv(os.path.join(CHK, "aa_ceiling.tsv"), list(aa_rows[0].keys()), aa_rows)
+    for tag in models:
+        vr = [r for r in vit_rows if r["model"] == tag and r["mmol_per_gDW"] > 0]
+        ar = [r for r in aa_rows if r["model"] == tag]
+        summary[tag]["vitamin_ceiling_min_simulation"] = min((r["mu_ceiling_if_auxotroph_per_h"], r["name"]) for r in vr)
+        summary[tag]["vitamin_ceiling_min_gapfill"] = min((r["mu_ceiling_gapfill_per_h"], r["name"]) for r in vr)
+        summary[tag]["aa_ceiling_min_simulation_and_gapfill"] = min((r["mu_ceiling_if_auxotroph_per_h"], r["name"]) for r in ar)
+        summary[tag]["kbase_gapfill_minimum_target_flux"] = KBASE_GAPFILL_MIN_TARGET
     return summary, vit_rows
 
 
@@ -451,6 +488,42 @@ def check_vs_cfcmm(ms, models):
     return summary
 
 
+# ---------------------------------------------------------------------------------------------
+# 6. gapfill media vs simulation media
+def check_gapfill_vs_simulation(meta):
+    """Every row of each *_gapfill medium against its simulation medium (TSV-level, i.e. what KBase imports).
+    Fails (AssertionError) unless the compound list, order, concentration and minFlux are identical and maxFlux
+    differs exactly for the CSV 'vitamin'-subcategory compounds. Also reports the carbon those compounds can
+    supply at each cap (a side effect of opening them; README 'Gapfill media')."""
+    rows, summary = [], {}
+    for gf, sim in GAPFILL_PAIRS.items():
+        p_gf = emulate_tsv_file_to_media(os.path.join(OUT, gf + ".tsv"))
+        p_sim = emulate_tsv_file_to_media(os.path.join(OUT, sim + ".tsv"))
+        assert [r["cpd"] for r in p_gf] == [r["cpd"] for r in p_sim], f"{gf}: compound list/order differs"
+        sub = {e["cpd"]: e.get("subcategory", "") for e in meta["media"][sim]["entries"]}
+        name_of = {e["cpd"]: e["name"] for e in meta["media"][sim]["entries"]}
+        diff = []
+        for a, b in zip(p_gf, p_sim):
+            assert a["conc"] == b["conc"] and a["minFlux"] == b["minFlux"], f"{gf}: {a['cpd']} conc/minFlux differ"
+            changed = a["maxFlux"] != b["maxFlux"]
+            if changed:
+                diff.append(a["cpd"])
+            rows.append(dict(gapfill_medium=gf, simulation_medium=sim, cpd=a["cpd"],
+                             name=name_of[a["cpd"]],
+                             csv_subcategory=sub[a["cpd"]], minFlux=a["minFlux"], conc=a["conc"],
+                             maxFlux_simulation=b["maxFlux"], maxFlux_gapfill=a["maxFlux"], maxFlux_changed=changed))
+        expected = sorted(c for c, sc in sub.items() if sc == "vitamin")
+        assert sorted(diff) == expected, f"{gf}: changed {sorted(diff)} != CSV vitamin rows {expected}"
+        opened = meta["media"][gf]["opened"]
+        summary[gf] = {"simulation_counterpart": sim, "n_rows": len(p_gf), "n_rows_changed": len(diff),
+                       "changed": sorted(diff), "only_maxFlux_of_csv_vitamin_rows_changed": True,
+                       "gapfill_maxFlux": sorted({r["maxFlux"] for r in p_gf if r["cpd"] in diff}),
+                       "max_carbon_from_opened_Cmmol_per_gDW_h": opened["max_carbon_from_opened_Cmmol_per_gDW_h"],
+                       "max_carbon_from_opened_glc_eq_per_gDW_h": opened["max_carbon_from_opened_glc_eq_per_gDW_h"]}
+    write_tsv(os.path.join(CHK, "gapfill_vs_simulation.tsv"), list(rows[0].keys()), rows)
+    return summary
+
+
 def check_kbase_biochem(seen):
     """IDs vs KBase default Biochemistry (cached by fetch_kbase_biochem_ids.py). func_import_media gives
     compound_ref .../cpd00000 to IDs that searchForCompound cannot resolve, so a miss here is silent in KBase."""
@@ -464,6 +537,12 @@ def check_kbase_biochem(seen):
 
 
 def main():
+    global OUT, CHK
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--outdir", default=OUT, help="directory written by build_media.py --outdir (default ../out)")
+    args = ap.parse_args()
+    OUT = args.outdir
+    CHK = os.path.join(OUT, "checks")
     logging.disable(logging.WARNING)
     os.makedirs(CHK, exist_ok=True)
     ms = msdb.load_compounds()
@@ -473,9 +552,11 @@ def main():
     summary["modelseed"], seen = check_modelseed(ms, meta)
     summary["kbase_biochemistry"] = check_kbase_biochem(seen)
     summary["exchanges"], models = check_exchanges(ms, seen)
-    summary["biomass"], vit_rows = check_biomass(models, ms)
+    summary["biomass"], vit_rows = check_biomass(models, ms, meta)
     summary["vitamin_ceiling"] = [(r["model"], r["name"], r["mu_ceiling_if_auxotroph_per_h"]) for r in vit_rows]
+    summary["vitamin_ceiling_gapfill"] = [(r["model"], r["name"], r["mu_ceiling_gapfill_per_h"]) for r in vit_rows]
     summary["atp_vs_cfcmm"] = check_vs_cfcmm(ms, models)
+    summary["gapfill_vs_simulation"] = check_gapfill_vs_simulation(meta)
     with open(os.path.join(CHK, "checks_summary.json"), "w") as fh:
         json.dump(summary, fh, indent=1, default=str)
     print(json.dumps(summary, indent=1, default=str))

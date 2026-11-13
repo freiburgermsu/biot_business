@@ -1,0 +1,5 @@
+model	substrate	DS(PLACEHOLDER)	condition	ATP(ca_unit)	ATP(glucan_unit + DS acetate co-fed)	PRIMARY: ATP(ca)-ATP(co-fed)	deacetylation_generates_no_ATP	ATP(glucan_unit alone)	ATP(acetate alone)	secondary: ATP(ca)-ATP(glucan)-DS*ATP(acetate alone)	note
+f_after_extracellular	SACA	2.45	aerobic	49.6	49.6	0.0	True	30.0	8.0	0.0	
+f_after_extracellular	SACA	2.45	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+f_after_extracellular	GFCA	1.8	aerobic	44.4	44.4	0.0	True	30.0	8.0	-0.0	
+f_after_extracellular	GFCA	1.8	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	

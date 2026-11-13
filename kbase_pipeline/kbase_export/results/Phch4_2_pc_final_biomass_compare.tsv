@@ -1,0 +1,4 @@
+biomass	bounds	curated_max	roundtrip_max	identical
+bio1	curated model's stored EX_/SK_/DM_ bounds	0.0	0.0	True
+bio1	../media/out/MaltExtract_aerobic.json	0.0001426548697872345	0.00014265486978723397	True
+bio1	../media/out/MaltExtract_aerobic_gapfill.json	0.7114157060406746	0.7114157060406746	True

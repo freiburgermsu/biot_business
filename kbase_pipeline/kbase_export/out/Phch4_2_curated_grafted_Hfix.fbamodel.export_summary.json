@@ -1,0 +1,55 @@
+{
+ "biomasses": [
+  "bio1"
+ ],
+ "change_counts": {
+  "bounds_note": 2,
+  "direction_changed": 675,
+  "reaction_added": 8,
+  "stoichiometry_changed": 11
+ },
+ "drain_list": {
+  "cpd02701_c0": [
+   0.0,
+   1000.0
+  ],
+  "cpd03091_c0": [
+   0.0,
+   1000.0
+  ],
+  "cpd11416_c0": [
+   0.0,
+   1000.0
+  ]
+ },
+ "edit_metabolic_model_limitations": [
+  "drain_list (SK_/DM_ bounds) cannot be set by edit_metabolic_model",
+  "reaction rxn08173_m0: fba_tools creates modelcompound(s) cpd00067_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08173_m0: not in the template but 'rxn08173' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00001_c0, cpd00002_c0, cpd00008_c0, cpd00009_c0, cpd00067_c0, cpd00067_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09121_c0: not in the template but 'rxn09121' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00009_e0, cpd00009_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09523_m0: fba_tools creates modelcompound(s) cpd15291_c0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn09523_m0: not in the template but 'rxn09523' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_c0, cpd15291_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09524_m0: not in the template but 'rxn09524' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_m0, cpd15291_m0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09780_c0: not in the template but 'rxn09780' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00002_c0, cpd00002_m0, cpd00008_c0, cpd00008_m0, cpd00067_c0, cpd00067_m0); stoichiometry rows zero the ones absent from the curated reaction"
+ ],
+ "edit_metabolic_model_rows": {
+  "biomass_compounds_to_change": 0,
+  "biomasses_to_add": 0,
+  "compounds_to_add": 0,
+  "compounds_to_change": 0,
+  "edit_compound_stoichiometry": 67,
+  "reactions_to_add": 8,
+  "reactions_to_change": 675,
+  "reactions_to_remove": 28
+ },
+ "exported_compounds": 9209,
+ "exported_reactions": 2124,
+ "quarantine_mode": "remove",
+ "removed_absent": 0,
+ "removed_reactions": 28,
+ "removed_zero_bounds": 28,
+ "source_compounds": 9209,
+ "source_reactions": 2144,
+ "source_ref": "255060/31/1",
+ "warnings": []
+}

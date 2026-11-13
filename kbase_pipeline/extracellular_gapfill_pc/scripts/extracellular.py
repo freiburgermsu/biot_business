@@ -2,8 +2,13 @@
 
 Entry point
 -----------
-add_extracellular_reactions(model, gating_table, ds_by_substrate, aa9_mode="or",
-                            include_extensions=True) -> list[dict]  (one report row per reaction)
+add_extracellular_reactions(model, gating_table, ds_by_substrate, aa9_mode="oxidative",
+                            include_extensions=True) -> list[dict]  (ROUND-1 builder, per-group gating table;
+                            default aa9_mode changed from "or" to "oxidative" in round 2: AA9 is never an
+                            OR-member of a hydrolysis GPR)
+add_mechanism_reactions(model, mech_gprs_tsv, mech_genes_tsv, ds_by_substrate)
+                            -> list[dict]  (ROUND 2, pc_chain: one reaction per MECHANISM with the
+                            cazyme_gating gpr_recommended strings; see that function)
 
 What is added (all in e0, all irreversible in the hydrolytic direction)
   (a) dextrins   DEXEXO_DP{2..6}_e0   DPn + (n-1) H2O -> n glucose            GPR: secreted GH15/GH31
@@ -138,7 +143,7 @@ def _add_exchange(model, met, created_rxns):
     return r
 
 
-def add_extracellular_reactions(model, gating_table, ds_by_substrate=None, aa9_mode="or",
+def add_extracellular_reactions(model, gating_table, ds_by_substrate=None, aa9_mode="oxidative",
                                 include_extensions=True, organism="Phchr4_2"):
     """Add the e0 CAZyme reactions to `model` (in place). Returns a list of report rows
     (reaction, equation, GPR, gene count, evidence tier, mass/charge balance, notes)."""
@@ -329,7 +334,7 @@ def close_carbon_creating_polymer_reactions(model, cpds=POLYMER_CPDS, comp="e0")
                 dc += coef * n
             if unknown or abs(dc) < 1e-9 or r.bounds == (0, 0):
                 continue
-            log.append({"reaction": r.id, "bounds_before": str(r.bounds), "bounds_after": "(0, 0)",
+            log.append({"reaction": r.id, "bounds_before": str(tuple(float(b) for b in r.bounds)), "bounds_after": "(0, 0)",
                         "carbon_created_per_unit_flux": dc, "gpr": r.gene_reaction_rule,
                         "equation": r.build_reaction_string(use_metabolite_names=True)[:200],
                         "reason": "draft polymer reaction is carbon-unbalanced (model formulas); closed by review"})
@@ -347,3 +352,174 @@ def gating_summary(gating_table):
                      "n_genes": len(g), "tier": tier, "genes": gpr_or(g),
                      "genes_by_family": "; ".join(f"{f}:{len(x)}" for f, x in pf.items())})
     return rows
+
+
+
+# =========================================================================================
+# Round 2 (pc_chain): mechanism-split extracellular reactions
+# =========================================================================================
+MECH_GPRS_TSV = "reaction_mechanism_gprs_{org}.tsv"
+MECH_GENES_TSV = "reaction_mechanism_genes_{org}.tsv"
+
+
+def _mech_tables(mech_gprs, mech_genes):
+    g = mech_gprs if isinstance(mech_gprs, pd.DataFrame) else pd.read_csv(mech_gprs, sep="\t", comment="#", dtype=str)
+    n = mech_genes if isinstance(mech_genes, pd.DataFrame) else pd.read_csv(mech_genes, sep="\t", comment="#", dtype=str)
+    return g.set_index("mechanism"), n
+
+
+def _recommended(n, mech, families=None):
+    x = n[(n["mechanism"] == mech) & (n["in_gpr_recommended"].map(_truthy))]
+    if families is not None:
+        x = x[x["family"].isin(families)]
+    per = {f: sorted(set(x[x.family == f].gene_id), key=_gene_sort_key) for f in sorted(set(x.family))}
+    return sorted(set(x.gene_id), key=_gene_sort_key), per
+
+
+def add_mechanism_reactions(model, mech_gprs, mech_genes, ds_by_substrate=None, include_extensions=True,
+                            organism="Phchr4_2"):
+    """One extracellular (e0) reaction per catalytic MECHANISM, GPR = cazyme_gating gpr_recommended (secreted,
+    rule-included, exclude flags applied). All irreversible; element/charge balance reported (ModelSEED DB).
+
+      CBH_e0          2 glucan_unit + H2O -> cellobiose          CBH (GH6, GH7; GH48 extension)
+      EG_e0           2 glucan_unit + H2O -> cellobiose          EG  (GH5_5, GH12, GH45; GH9 extension)
+                      (endo-cleavage lumped to its main soluble product; CBH and EG are separate reactions so
+                       expression caps each mechanism by its own genes; same stoichiometry = parallel isozymes)
+      BGL_e0          cellobiose + H2O -> 2 glucose                BGL (GH1, GH3)
+      LPMO_CDH_e0     2 glucan_unit + O2 + cellobiose -> 2 cellobiono-1,5-lactone + H2O
+                      GPR (LPMO AA9) and (CDH AA3_1). LPMO is a copper monooxygenase: one glycosidic bond is
+                      cleaved with O2 + 2 e- (+2 H+), giving a C1-oxidised end (aldonolactone). The 2 e- come from
+                      cellobiose dehydrogenase, the native extracellular LPMO partner in P. chrysosporium, which
+                      oxidises cellobiose to the same lactone; coupling both in one reaction keeps the electron pair
+                      balanced without an invented extracellular electron-carrier species (ascorbate is not a fungal
+                      secreted reductant). The lactone is exported (no uptake/catabolism modelled), so in FBA this
+                      route only costs carbon and O2: its real benefit (chain-end creation / accessibility) is
+                      kinetic and belongs in dFBA.
+      DEXEXO_DP{2..6}_e0  DPn + (n-1) H2O -> n glucose           dextrin genes of GH15/GH31
+      DEXENDO_DP{4,5,6}_e0                                       dextrin genes of GH13
+      CADEAC_<sub>_e0  ca_unit + DS H2O -> glucan_unit + DS acetate + DS H+    CE_acetyl_esterase (DS = PARAMETER;
+                      defaults are PLACEHOLDERS)
+    Mechanisms with applicable == 'N' or no recommended gene are skipped (reported)."""
+    ds_by_substrate = dict(DEFAULT_DS if ds_by_substrate is None else ds_by_substrate)
+    g, n = _mech_tables(mech_gprs, mech_genes)
+    created_mets, created_rxns, report = [], [], []
+    pseudo = {}
+
+    def M(cpd):
+        return _get_met(model, cpd, "e0", created_mets)
+
+    if GLUCAN not in model.metabolites:
+        gm = Metabolite(GLUCAN, formula="C6H10O5", charge=0, compartment="e0",
+                        name="cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq)")
+        gm.notes["pseudo_compound"] = "1 beta-1,4-linked anhydroglucose unit of cellulose; polymer end groups ignored"
+        model.add_metabolites([gm])
+        created_mets.append(GLUCAN)
+    glucan = model.metabolites.get_by_id(GLUCAN)
+    pseudo[GLUCAN] = ("C6H10O5", 0)
+
+    def add(rid, name, stoich, gpr, mech, families, notes, per_fam=None):
+        if rid in model.reactions:
+            model.remove_reactions([rid])
+        r = Reaction(rid, name=name, lower_bound=0.0, upper_bound=1000.0)
+        r.add_metabolites(stoich)
+        model.add_reactions([r])
+        r.gene_reaction_rule = gpr
+        r.notes.update({"added_by": "extracellular.add_mechanism_reactions", "mechanism": mech,
+                        "gpr_source": "cazyme_gating reaction_mechanism_gprs gpr_recommended",
+                        "families": ";".join(families), "note": notes})
+        created_rxns.append(rid)
+        el_db, ch_db, unk_db = balance(r, "db", pseudo)
+        el_m, _, _ = balance(r, "model", pseudo)
+        report.append({"reaction": rid, "mechanism": mech, "name": name,
+                       "equation": r.build_reaction_string(), "equation_names": r.build_reaction_string(True),
+                       "gpr": gpr, "n_genes": len(r.genes), "families": ";".join(families),
+                       "genes_by_family": "; ".join(f"{f}:{','.join(x)}" for f, x in (per_fam or {}).items() if x),
+                       "element_imbalance_dbformulas": str(el_db) if el_db else "balanced",
+                       "charge_imbalance_dbcharges": ch_db, "unknown_formula": ";".join(unk_db),
+                       "element_imbalance_modelformulas": str(el_m) if el_m else "balanced", "notes": notes})
+        return r
+
+    def mech_ok(mech):
+        return mech in g.index and str(g.loc[mech, "applicable"]).upper() == "Y"
+
+    skipped = []
+    # cellulose: CBH and EG
+    for mech, rid, label in (("CBH", "CBH_e0", "cellobiohydrolase (exo, processive) cellulose -> cellobiose"),
+                             ("EG", "EG_e0", "endo-beta-1,4-glucanase cellulose -> soluble cellodextrins (as cellobiose)")):
+        genes, per = _recommended(n, mech)
+        if not mech_ok(mech) or not genes:
+            skipped.append(mech)
+            continue
+        add(rid, label, {glucan: -2, M(H2O): -1, M(CELLOBIOSE): 1}, gpr_or(genes), mech, sorted(per),
+            "family-level CBH/EG call (GH6/GH7 also contain EGs; flagged FAMILY_LEVEL_CBH upstream); chain-end supply "
+            "for CBH not modelled (needs EG/LPMO kinetically)", per)
+    genes, per = _recommended(n, "BGL")
+    if mech_ok("BGL") and genes:
+        add("BGL_e0", "extracellular beta-glucosidase: cellobiose hydrolysis",
+            {M(CELLOBIOSE): -1, M(H2O): -1, M(GLC): 2}, gpr_or(genes), "BGL", sorted(per),
+            "gene_10423 (GH3, JGI 'beta-xylosidase') excluded upstream", per)
+    else:
+        skipped.append("BGL")
+    g_l, per_l = _recommended(n, "LPMO")
+    g_c, per_c = _recommended(n, "LPMO_electron_donor_CDH")
+    if mech_ok("LPMO") and g_l:
+        gpr = f"({gpr_or(g_l)}) and ({gpr_or(g_c)})" if g_c else gpr_or(g_l)
+        lac = M(LACTONE)
+        add("LPMO_CDH_e0", "LPMO (AA9) oxidative cleavage, electrons from CDH (AA3_1) oxidising cellobiose",
+            {glucan: -2, M(O2): -1, M(CELLOBIOSE): -1, lac: 2, M(H2O): 1}, gpr, "LPMO+CDH", sorted(per_l) + sorted(per_c),
+            "C1-oxidised product = cellobiono-1,5-lactone (cpd00801), exported; LPMO's accessibility benefit is kinetic",
+            {**per_l, **per_c})
+        _add_exchange(model, lac, created_rxns)
+    else:
+        skipped.append("LPMO")
+    # dextrins
+    g_exo, per_exo = _recommended(n, "dextrin", ["GH15", "GH31"])
+    g_endo, per_endo = _recommended(n, "dextrin", ["GH13"])
+    for k in (2, 3, 4, 5, 6):
+        if k in (2, 3) and not include_extensions:
+            continue
+        if g_exo:
+            add(f"DEXEXO_DP{k}_e0", f"exo-hydrolysis of DP{k} malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+                {M(MALTO[k]): -1, M(H2O): -(k - 1), M(GLC): k}, gpr_or(g_exo), "dextrin(exo)", sorted(per_exo),
+                ("EXTENSION (DP2/DP3); " if k in (2, 3) else "") + "GH31 gene_7072 (CDD GANAB, ER glucosidase II) excluded upstream",
+                per_exo)
+    endo = {4: {MALTO[4]: -1, H2O: -1, MALTO[2]: 2}, 5: {MALTO[5]: -1, H2O: -1, MALTO[2]: 1, MALTO[3]: 1},
+            6: {MALTO[6]: -1, H2O: -2, MALTO[2]: 3}}
+    for k, st in endo.items():
+        if g_endo:
+            add(f"DEXENDO_DP{k}_e0", f"endo-hydrolysis of DP{k} malto-oligosaccharide (alpha-amylase)",
+                {M(c): v for c, v in st.items()}, gpr_or(g_endo), "dextrin(endo)", sorted(per_endo),
+                "secreted hydrolytic GH13 only (GH13_22 Ags1 excluded upstream)", per_endo)
+    # cellulose acetate deacetylation (DS parameter)
+    g_ce, per_ce = _recommended(n, "CE_acetyl_esterase")
+    for sub, ds in ds_by_substrate.items():
+        if not (ds >= 0 and math.isfinite(ds)):
+            raise ValueError(f"bad DS for {sub}: {ds}")
+        mid = f"ca_unit_{sub}_e0"
+        f = ca_formula(ds)
+        if mid in model.metabolites:
+            cm = model.metabolites.get_by_id(mid)
+            cm.formula = f
+        else:
+            cm = Metabolite(mid, formula=f, charge=0, compartment="e0",
+                            name=f"cellulose acetate anhydroglucose unit, DS={ds:g} ({sub}; {DS_PLACEHOLDER_NOTE})")
+            model.add_metabolites([cm])
+            created_mets.append(mid)
+        cm.notes.update({"DS": ds, "DS_status": DS_PLACEHOLDER_NOTE, "formula_exact": f})
+        pseudo[mid] = (f, 0)
+        if g_ce:
+            r = add(f"CADEAC_{sub}_e0", f"cellulose acetate deacetylation ({sub}, DS={ds:g} PLACEHOLDER)",
+                    {cm: -1, M(H2O): -ds, glucan: 1, M(ACE): ds, M(HPLUS): ds}, gpr_or(g_ce), "CE_acetyl_esterase",
+                    sorted(per_ce), f"DS={ds:g} is a {DS_PLACEHOLDER_NOTE}; CE1/CE16 activity on cellulose acetate is an "
+                    "inference (CA_INFERENCE upstream); CE4 (low confidence) and CE5 (no gene) not in the GPR", per_ce)
+            r.notes["DS"] = ds
+        _add_exchange(model, cm, created_rxns)
+    _add_exchange(model, glucan, created_rxns)
+    for cpd in (MALTO[5], MALTO[6]):
+        _add_exchange(model, model.metabolites.get_by_id(f"{cpd}_e0"), created_rxns)
+    closed = close_carbon_creating_polymer_reactions(model)
+    model.notes["extracellular"] = {"ds_by_substrate": ds_by_substrate, "ds_status": DS_PLACEHOLDER_NOTE,
+                                    "builder": "add_mechanism_reactions", "skipped_mechanisms": skipped,
+                                    "created_metabolites": created_mets, "created_reactions": created_rxns,
+                                    "organism": organism, "closed_draft_reactions": closed}
+    return report

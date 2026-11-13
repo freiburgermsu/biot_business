@@ -2,9 +2,15 @@
 """Build KBase-importable TSV + local-cobra JSON media definitions.
 
 Media produced (in --outdir, default ../out):
-  MaltExtract_aerobic, MaltExtract_anaerobic          (from media_concentration_profile.csv)
+  MaltExtract_aerobic, MaltExtract_anaerobic          SIMULATION media (from media_concentration_profile.csv;
+                                                      organics capped at k x conc)
+  MaltExtract_aerobic_gapfill,                        GAPFILL media: identical to the simulation media except
+  MaltExtract_anaerobic_gapfill                       maxFlux of the 9 CSV 'vitamin'-subcategory rows (B vitamins,
+                                                      myo-inositol, choline) = --gapfill-open-max (default 1)
   ATP_glc_aerobic, ATP_glc_anaerobic, ATP_nocarbon,
   ATP_acetate_aerobic, ATP_acetate_anaerobic           (FSP237 / CFCMM ATP-yield test recipe)
+
+Which medium each pipeline step uses is recorded per medium in media_build_meta.json ("use") and in README.md.
 
 For each medium:
   <name>.tsv              KBase import (kb_uploadmethods import_tsv_excel_as_media_from_staging ->
@@ -21,7 +27,7 @@ For each medium:
 
 Usage:
   ~/Documents/py_venv/bin/python build_media.py [--glc-cap 10] [--carbon-basis carbohydrate|all_organic]
-         [--strict-profile] [--outdir DIR]
+         [--strict-profile] [--gapfill-open-max 1] [--profile CSV] [--outdir DIR]
 """
 import argparse
 import json
@@ -35,7 +41,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import msdb  # noqa: E402
 
-PROFILE_CSV = "/home/freiburger/Documents/biot_business/P_chrysosporium/Additonal_info/media_concentration_profile.csv"
+MEDIA_DIR = os.path.normpath(os.path.join(HERE, ".."))
+# repo-relative (kbase_pipeline/media/scripts -> biot_business/P_chrysosporium/...), no absolute path
+PROFILE_CSV = os.path.normpath(os.path.join(HERE, "..", "..", "..", "P_chrysosporium", "Additonal_info",
+                                            "media_concentration_profile.csv"))
 BIOCHEM_REF = "489/6/5"  # biochemistry ref used in compound_ref of the public 251530 media objects
 OPEN = 100.0             # KBase default media bound (fba_tools tsv_file_to_media defaults -100/100)
 PH = 5.5                 # typical pH of the unbuffered malt-extract broth (CSV header: ~5.4-5.6)
@@ -57,6 +66,22 @@ ATP_ALWAYS_OPEN = [
 ]
 
 ORGANIC_CATS = {"carbohydrate", "amino_acid", "vitamin"}
+
+# GAPFILL media: the CSV subcategory whose k x conc caps lie far below bio1 cofactor demand (README "Gapfill media").
+# 'vitamin' in the CSV = the 7 B vitamins + myo-inositol + choline, i.e. all trace (< 5 uM) organics of the profile.
+GAPFILL_OPEN_SUBCATEGORY = "vitamin"
+GAPFILL_OPEN_MAX = 1.0   # mmol/gDW/h; justification in README ("Gapfill media: why maxFlux = 1")
+FBA_TOOLS_GAPFILL_MIN_TARGET = 0.1  # fba_tools functions.pm line 925 (b083384): minimum_target_flux default
+
+# which pipeline steps may use which medium (also written to media_build_meta.json)
+USE = {
+    "simulation": ("FBA / pFBA / FVA growth and flux predictions, expression-constrained FBA, dFBA, validation "
+                   "(synthesis steps 7-10). NOT for gapfilling."),
+    "gapfill": ("Gapfilling only: KBase fba_tools gapfill_metabolic_model (media_id) and local MSGapfill "
+                "(synthesis step 6); yes/no feasibility probes before gapfill. NEVER for reported growth rates, "
+                "yields or fluxes."),
+    "atp_test": "ATP-yield QC only (synthesis steps 8, 10).",
+}
 
 
 # ----------------------------------------------------------------------------------------------
@@ -175,22 +200,32 @@ def rnd(x, sig=6):
     return float(f"{x:.{sig}g}")
 
 
-def build_malt(rows, ms, aerobic, k, strict_profile):
+def build_malt(rows, ms, aerobic, k, strict_profile, gapfill_open_max=None):
+    """Malt-extract medium. gapfill_open_max=None -> SIMULATION medium; a number -> GAPFILL medium, identical
+    except that maxFlux of every GAPFILL_OPEN_SUBCATEGORY row is set to that number (minFlux and concentration
+    unchanged)."""
     entries = []
     for row in rows:
         role = media_role(row)
+        note = row.get("note", "")
         if role in ("water", "inorganic", "co2"):
             mn, mx = -OPEN, OPEN
         elif role == "o2":
             mn, mx = (-OPEN, OPEN) if aerobic else (0.0, 0.0)
         else:  # organic nutrient: uptake cap proportional to concentration, excretion allowed
             mn, mx = -OPEN, rnd(k * row["conc_mM"])
+            if gapfill_open_max is not None and row["subcategory"] == GAPFILL_OPEN_SUBCATEGORY:
+                role = "organic_gapfill_open"
+                sim_cap = mx
+                mx = float(gapfill_open_max)
+                note = (note + "; " if note else "") + (
+                    f"GAPFILL medium: maxFlux opened to {gapfill_open_max:g} (simulation cap k x conc = {sim_cap:g})")
         conc = row["conc_mM"]
-        note = row.get("note", "")
         if role == "o2" and not aerobic:
             conc, note = 0.0, "anaerobic: dissolved O2 set to 0 (CSV value 0.25 mM is air-equilibrated)"
         entries.append(dict(cpd=row["cpd"], name=ms[row["cpd"]]["name"], formula=ms[row["cpd"]]["formula"],
                             conc_mM=rnd(conc), minFlux=mn, maxFlux=mx, role=role,
+                            subcategory=row.get("subcategory", ""),
                             source=row.get("csv_component", ""), note=note))
     entries.append(dict(cpd="cpd00067", name="H+", formula="H", conc_mM=rnd(10 ** (-PH) * 1000),
                         minFlux=-OPEN, maxFlux=OPEN, role="proton",
@@ -284,8 +319,13 @@ def main():
                     help="which compounds' glucose-eq (C/6) define the cap (default: carbohydrates only)")
     ap.add_argument("--strict-profile", action="store_true",
                     help="do not add Co2+ (not in the CSV; needed by Fungi-template bio1)")
+    ap.add_argument("--gapfill-open-max", type=float, default=GAPFILL_OPEN_MAX,
+                    help=("maxFlux (uptake, mmol/gDW/h) of the CSV 'vitamin'-subcategory compounds in the "
+                          "*_gapfill media (default 1; see README for why)"))
     ap.add_argument("--outdir", default=os.path.join(HERE, "..", "out"))
     args = ap.parse_args()
+    if not args.gapfill_open_max > 0:
+        ap.error("--gapfill-open-max must be > 0")
     os.makedirs(args.outdir, exist_ok=True)
 
     ms = msdb.load_compounds()
@@ -305,8 +345,10 @@ def main():
     caps = {s: k * v for s, v in by_sub.items()}
 
     meta = {
-        "generated_by": os.path.abspath(__file__),
-        "profile_csv": args.profile,
+        "generated_by": "media/scripts/build_media.py",
+        # stored relative to the media/ directory (check_media.py resolves it from there)
+        "profile_csv": os.path.relpath(os.path.abspath(args.profile), MEDIA_DIR),
+        "media_use": USE,
         "modelseed_db": f"{msdb.MSDB_DIR} @ {msdb.msdb_git_rev()}",
         "flux_convention": ("min/max/minFlux/maxFlux follow KBase Media: maxFlux = max UPTAKE (positive), "
                             "minFlux = -(max excretion). Cobra exchange EX_<cpd>_e0 bounds: lb = -maxFlux, "
@@ -331,15 +373,63 @@ def main():
         "media": {},
     }
 
-    # ---- malt extract ---------------------------------------------------------------------------
+    # ---- malt extract: SIMULATION media ---------------------------------------------------------
+    sim_entries = {}
     for aerobic in (True, False):
         name = "MaltExtract_aerobic" if aerobic else "MaltExtract_anaerobic"
         entries = build_malt(rows, ms, aerobic, k, args.strict_profile)
+        sim_entries[name] = entries
         write_medium(args.outdir, name, entries, ms)
         meta["media"][name] = {
             "n_compounds": len(entries),
+            "use": "simulation",
+            "gapfill_counterpart": name + "_gapfill",
             "description": ("Malt extract 5 g/L + peptone 1.25 g/L broth decomposed to monomers (CSV). "
-                            + ("O2 open +-100." if aerobic else "O2 closed (min 0, max 0); CO2 open +-100.")),
+                            + ("O2 open +-100." if aerobic else "O2 closed (min 0, max 0); CO2 open +-100.")
+                            + " SIMULATION medium: organics capped at k x conc."),
+            "entries": entries,
+        }
+
+    # ---- malt extract: GAPFILL media (identical except the trace organics' maxFlux) -------------
+    for aerobic in (True, False):
+        sim_name = "MaltExtract_aerobic" if aerobic else "MaltExtract_anaerobic"
+        name = sim_name + "_gapfill"
+        entries = build_malt(rows, ms, aerobic, k, args.strict_profile, gapfill_open_max=args.gapfill_open_max)
+        # invariant: same compounds, order, minFlux and concentration; maxFlux differs only for the opened rows
+        sim = sim_entries[sim_name]
+        assert [e["cpd"] for e in entries] == [e["cpd"] for e in sim]
+        opened = []
+        for g, e in zip(entries, sim):
+            assert g["minFlux"] == e["minFlux"] and g["conc_mM"] == e["conc_mM"], g["cpd"]
+            if g["role"] == "organic_gapfill_open":
+                opened.append(g["cpd"])
+            else:
+                assert g["maxFlux"] == e["maxFlux"], g["cpd"]
+        write_medium(args.outdir, name, entries, ms)
+        sim_cap = {e["cpd"]: e["maxFlux"] for e in sim}
+        n_c = {c: msdb.carbon_count(ms[c]["formula"]) for c in opened}
+        meta["media"][name] = {
+            "n_compounds": len(entries),
+            "use": "gapfill",
+            "simulation_counterpart": sim_name,
+            "description": (f"GAPFILL medium: identical to {sim_name} except maxFlux of the "
+                            f"{len(opened)} CSV '{GAPFILL_OPEN_SUBCATEGORY}'-subcategory compounds (B vitamins, "
+                            f"myo-inositol, choline) = {args.gapfill_open_max:g} instead of k x conc. "
+                            "Use ONLY for gapfilling (README 'Which medium each step uses')."),
+            "opened": {
+                "subcategory": GAPFILL_OPEN_SUBCATEGORY,
+                "maxFlux": args.gapfill_open_max,
+                "compounds": {c: {"name": ms[c]["name"], "simulation_maxFlux": sim_cap[c],
+                                  "gapfill_maxFlux": args.gapfill_open_max, "C_atoms": n_c[c]}
+                              for c in opened},
+                "max_carbon_from_opened_Cmmol_per_gDW_h": {
+                    "simulation": sum(sim_cap[c] * n_c[c] for c in opened),
+                    "gapfill": sum(args.gapfill_open_max * n_c[c] for c in opened)},
+                "max_carbon_from_opened_glc_eq_per_gDW_h": {
+                    "simulation": sum(sim_cap[c] * n_c[c] for c in opened) / 6.0,
+                    "gapfill": sum(args.gapfill_open_max * n_c[c] for c in opened) / 6.0},
+                "fba_tools_gapfill_minimum_target_flux_default": FBA_TOOLS_GAPFILL_MIN_TARGET,
+            },
             "entries": entries,
         }
 
@@ -358,6 +448,7 @@ def main():
         write_medium(args.outdir, name, entries, ms)
         meta["media"][name] = {
             "n_compounds": len(entries),
+            "use": "atp_test",
             "description": (f"FSP237/CFCMM ATP-yield test: ALWAYS_OPEN set +-{OPEN:g}; carbon={carbon} "
                             f"(uptake 1, no excretion); O2 {'uptake 0..100' if aerobic else 'closed'}. "
                             "All other exchanges: uptake 0 (excretion allowed by KBase default)."),
@@ -375,7 +466,12 @@ def main():
     print("dextrin split (mM):", {c: round(v, 5) for c, v in dextrin_doc["species_conc_mM"].items()},
           "r=%.4f" % dextrin_doc["r"], "glc-eq conserved=%.4f" % dextrin_doc["glc_eq_mM_conserved"])
     for n, m in meta["media"].items():
-        print(f"{n}: {m['n_compounds']} compounds")
+        print(f"{n}: {m['n_compounds']} compounds (use: {m['use']})")
+        if m["use"] == "gapfill":
+            o = m["opened"]
+            print(f"  opened to maxFlux {o['maxFlux']:g}: {sorted(o['compounds'])}; max carbon from them "
+                  f"{o['max_carbon_from_opened_Cmmol_per_gDW_h']['simulation']:.4g} (simulation) -> "
+                  f"{o['max_carbon_from_opened_Cmmol_per_gDW_h']['gapfill']:.4g} (gapfill) C-mmol/gDW/h")
 
 
 if __name__ == "__main__":

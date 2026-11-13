@@ -1,0 +1,23 @@
+test	pass	detail
+bounds_to_kbase == cobrakbase reader, never one-sided sentinel	True	10 cases
+bounds (0,0) -> None	True	
+direction symbols	True	
+gpr_dnf order-insensitive	True	
+gpr_dnf absorption	True	
+gpr_dnf distributes	True	
+proteins_from_dnf -> cobrakbase GPR equivalent	True	((gene_1 and gene_2) or gene_3 or (gene_4 and gene_5) or (gene_4 and gene_6))
+reaction id map bijective	True	2144
+id map agrees with notes['kbase_id'] of every curated reaction	True	[]
+compound map covers M- prefix	True	
+deterministic export	True	6ffca7b2446232d9b5e5be22f7d353a1
+typespec check catches missing field + wrong type	True	"[""modelcompounds/0/charge: 'x' is not of type 'number'"", ""modelreactions/0: 'direction' is a required property""]"
+typespec check catches dangling compound ref	True	
+typespec check passes the real export	True	0
+round-trip compare catches stoichiometry/direction/GPR corruption	True	{'stoichiometry_mismatch': 1, 'bounds_mismatch': 1, 'gpr_logic_mismatch': 1}
+--quarantine zero_bounds: (0,0) kept and round-trips	True	28 zero-bound reactions; roundtrip PASS=True
+edit_metabolic_model params applied to the source == full export (direction/stoich/GPR): Phch4_2_curated_grafted_Hfix.json	True	2124 reactions; 8 added (0 template-backed, 5 biochemistry-preloaded), 675 changed, 67 stoich rows, 0 compounds added
+edit route negative control: biochemistry pre-load without zero rows is detected: Phch4_2_curated_grafted_Hfix.json	True	3/5 biochemistry-preloaded adds wrong without the zero rows: ['rxn08173_m0', 'rxn09121_c0', 'rxn09523_m0']
+edit_metabolic_model params applied to the source == full export (direction/stoich/GPR): Phch4_2_pc_final.json	True	2169 reactions; 65 added (40 template-backed, 8 biochemistry-preloaded), 750 changed, 144 stoich rows, 9 compounds added
+edit route negative control: biochemistry pre-load without zero rows is detected: Phch4_2_pc_final.json	True	6/8 biochemistry-preloaded adds wrong without the zero rows: ['rxn01726_m0', 'rxn08173_m0', 'rxn08473_c0', 'rxn09121_c0', 'rxn09390_c0', 'rxn09523_m0']
+edit_metabolic_model params applied to the source == full export (direction/stoich/GPR): Caecom1_hydrogenosome.json	True	1774 reactions; 26 added (9 template-backed, 14 biochemistry-preloaded), 547 changed, 105 stoich rows, 5 compounds added
+edit route negative control: biochemistry pre-load without zero rows is detected: Caecom1_hydrogenosome.json	True	14/14 biochemistry-preloaded adds wrong without the zero rows: ['rxn00157_m0', 'rxn00159_m0', 'rxn00284_m0', 'rxn05488_m0', 'rxn05559_m0', 'rxn05654_m0', 'rxn05759_m0', 'rxn05938_m0']

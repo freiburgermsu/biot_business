@@ -10,6 +10,9 @@ Stages (results/ and models/ are rewritten on every run):
   4B ATP-safe MSGapfill on a defined minimal glucose medium (+thiamine) for prototrophy (EXTENSION)
   5  FBA / enzyme-capacity / E-Flux scenarios on both gapfilled models
 
+ROUND-1 LEGACY FLOW (superseded by ../../pc_pipeline.py). Its default base (Hfix) is produced only by
+../../atp_harness/run_atp_tests.py --greedy (FITTED). Round 2 changed the --aa9-mode default to 'oxidative'.
+
 Usage:  ~/Documents/py_venv/bin/python run_pipeline.py [--base Hfix|noHfix] [--aa9-mode or|oxidative]
         [--ds SACA=2.45,GFCA=1.8] [--min-growth 0.1] [--skip-stage-b] [--no-acetate-transport]
 """
@@ -148,7 +151,7 @@ def classify_gapfilled(rows):
                 "rxn05514": "Ca2+/H+ antiporter run as Ca2+ uptake (no fungal uptake evidence)",
                 "rxn00399": "nitric-oxide synthase (Arg + NADPH + O2): animal-type, not expected in fungi",
                 "rxn03990": "NO dioxygenase; only needed to dispose of NO from rxn00399",
-                "rxn13477": "octaprenyl-diphosphate synthase (UQ8 side chain; fungi make UQ9/UQ10)"}
+                "rxn13477": "hexaprenyl-diphosphate synthase (EC 2.5.1.83, FPP + 3 IPP -> C30; COQ1-type, Q6 side chain; no GPR although PF00348 genes exist)"}
     for r in rows:
         r["fungal_evidence"] = suspects.get(r["seed_id"], "not_checked")
         r["gpr"] = "none (template gapfill, no gene assigned)"
@@ -226,7 +229,7 @@ def scenario_block(model, label, md, expr, ds):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="Hfix", choices=["Hfix", "noHfix"])
-    ap.add_argument("--aa9-mode", default="or", choices=["or", "oxidative"])
+    ap.add_argument("--aa9-mode", default="oxidative", choices=["or", "oxidative"])   # round 2: was "or"
     ap.add_argument("--ds", default=None, help="SACA=2.45,GFCA=1.8 (PLACEHOLDERS by default)")
     ap.add_argument("--min-growth", type=float, default=0.1)
     ap.add_argument("--skip-stage-b", action="store_true")

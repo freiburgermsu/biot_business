@@ -9,7 +9,9 @@ import os
 import re
 import subprocess
 
-MSDB_DIR = os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
+# BIOT_MSDB_DIR (set by ../run_all.sh) points at a pinned snapshot of the ModelSEED DB TSVs; the live checkout below
+# is shared with other projects and its branch can change during a run
+MSDB_DIR = os.environ.get("BIOT_MSDB_DIR") or os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
 
 _FORMULA_RE = re.compile(r"([A-Z][a-z]?)(\d*)")
 
@@ -33,6 +35,9 @@ def load_compounds(msdb_dir=MSDB_DIR):
 
 
 def msdb_git_rev(msdb_dir=MSDB_DIR):
+    rev_file = os.path.join(msdb_dir, "REVISION")   # pinned snapshot made by ../../run_all.sh (no .git there)
+    if os.path.exists(rev_file):
+        return open(rev_file).read().strip()
     try:
         return subprocess.check_output(
             ["git", "-C", msdb_dir, "log", "-1", "--format=%h %cd"], text=True

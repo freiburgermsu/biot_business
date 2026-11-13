@@ -1,0 +1,12 @@
+stage	n_reactions	n_open_reactions	ATP_glucose_anaerobic	ATP_glucose_O2_offered	ATP_no_carbon_anaerobic	ATP_no_carbon_aerobic	ATP_acetate_anaerobic	max_ATP_from_nothing_any_compartment	ATP_artifact_compartments	max_GTP_from_nothing_any_compartment	GTP_artifact_compartments	max_PPi_from_nothing_any_compartment	PPi_artifact_compartments	max_reduced_product_no_carbon_10ATP	note	growth_bio1_nosterol_MaltExtract_anaerobic	growth_bio1_nosterol_MaltExtract_anaerobic_gapfill	C_created_bio1_nosterol_max_growth_gapfill_medium	growth_bio1_ergosterol_MaltExtract_anaerobic	growth_bio1_ergosterol_MaltExtract_anaerobic_gapfill	C_created_bio1_ergosterol_max_growth_gapfill_medium
+R0_atp_harness_Caesom1_curated(pinned)	2471	2471	0.0	0.0	0.0	0.0	0.0	1000.0	m0	1000.0	m0	750.0	m0	0.0	input of build_cc_model.py; c0-only audits in atp_harness						
+R0+A_base_with_stage_A_blocks_only	2471	2465	0.0	0.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	evidence blocks alone, without the round-1 S3 pFBA-tie audit pick						
+R1g_round1_gapfilled_bio1_nosterol	2567	2528	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	round-1 final model (cache/round1_models)	0.055076	0.055475	0.34925	0.0	0.0	0.0
+R1g_round1_gapfilled_bio1_ergosterol	2566	2527	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	round-1 final model (cache/round1_models)	0.0	0.0	0.0	0.055837	0.056247	0.35411
+S4_build_cc_model_output	2500	2468	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	Caecom1_hydrogenosome.json from this run's build_cc_model.py (round-1 module)	0.0	0.0	0.0	0.0	0.0	0.0
+A_audit_fixes	2500	2462	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	custom NAD(+) namespace blocked; rxn09753_m0 H-rebalanced	0.0	0.0	0.0	0.0	0.0	0.0
+B_directions	2500	2461	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	ATP-PEPCK blocked (no gene), GTP-PEPCK reversible, acetoin decarboxylase forward only	0.0	0.0	0.0	0.0	0.0	0.0
+C_gapfilled_bio1_nosterol	2557	2518	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	57 reactions added	0.000143	0.051601	0.00201	0.000143	0.051601	0.00201
+C_gapfilled_bio1_ergosterol	2557	2518	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	57 reactions added	0.000143	0.051601	0.00201	0.000143	0.051601	0.00201
+E_bio1_nosterol_with_CAZyme_layer	2567	2527	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	ATP/electron audits after adding the extracellular layer	0.000143	0.415183	0.01617	0.000143	0.415183	0.01617
+E_bio1_ergosterol_with_CAZyme_layer	2567	2527	4.0	4.0	0.0	0.0	0.0	0.0		0.0		0.0		0.0	ATP/electron audits after adding the extracellular layer	0.000143	0.415183	0.01617	0.000143	0.415183	0.01617

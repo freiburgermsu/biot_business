@@ -4,13 +4,20 @@ usage:
   ~/Documents/py_venv/bin/python run_atp_tests.py                 # everything (default fixtures)
   ~/Documents/py_venv/bin/python run_atp_tests.py --only validate # CFCMM validation only
   ~/Documents/py_venv/bin/python run_atp_tests.py --phchr REF --caecom REF   # other (e.g. Track A) models
+  ~/Documents/py_venv/bin/python run_atp_tests.py --greedy        # ALSO run the round-1 greedy fit (diagnostic)
+  ~/Documents/py_venv/bin/python run_atp_tests.py --skip-caecom --results-dir DIR   # leave Caesom1 outputs alone
 
 Stages
   A  validation: CFCMM 251530/2/2 (+ the local S11-derived MSTemplate) -> 30/22/12/4/2/0/8.25/0
   B  fixtures as stored in KBase (raw)  -> matrix + top energy fluxes
   C  direction restoration + cycle / redox-sink / shuttle audits ("curated, pre-graft")
   D  P. chrysosporium only: CFCMM ETC graft + quarantine + audits -> 4 ETC variants
-  E  P. chrysosporium only: suspect-restricted greedy over-yield fix -> final matrix
+  E  P. chrysosporium only (round 2 default, UN-FITTED): global matrix H+ bookkeeping
+     (biot_model_tools.rebalance_h_compartment) + the audits again + the PPi-energy audit; no benchmark target
+     -> results/<label>_curated_grafted_unfitted.json
+  E' only with --greedy (OPT-IN DIAGNOSTIC, round-1 behaviour): suspect-restricted greedy over-yield fix that
+     uses the CFCMM values as targets -> *_Hfix.json etc. Everything it produces is FITTED, not validated.
+     The P. chrysosporium chain (../pc_pipeline.py) never uses it.
 Outputs: results/*.tsv, results/summary.md, results/*.json (cobra models)
 """
 import os
@@ -32,7 +39,7 @@ import biot_model_tools as bt  # noqa: E402
 
 warnings.simplefilter("ignore")
 
-RES = os.path.join(HERE, "results")
+RES = os.path.join(HERE, "results")   # overridden by --results-dir
 S11_TEMPLATE = os.path.join(os.path.dirname(HERE), "research_out", "CFCMM_from_S11.mstemplate.json")
 GLC_AER = ("glucose_aerobic", bt.GLUCOSE, True)
 GLC_AN = ("glucose_anaerobic", bt.GLUCOSE, False)
@@ -87,7 +94,7 @@ def add_testonly(m, cf, ids):
 # --------------------------------------------------------------------------------------
 def stage_validate():
     log("A: CFCMM validation")
-    cf = bt.load_kbase_model("251530/2/2")
+    cf = bt.load_kbase_model("251530/2/2", sort=True)   # canonical order: pFBA ties (reported routes) reproducible
     aox = aox_reaction()
     variants = {"CI(full CFCMM)": {"kos": []}, "noCI": {"kos": ["frxn13726_m0"]},
                 "noCI_noTH": {"kos": ["frxn13726_m0", "rxn00083_m0"]},
@@ -96,7 +103,7 @@ def stage_validate():
     rows, det = bt.run_atp_matrix(cf, label="CFCMM_251530/2/2", variants=variants)
     if os.path.exists(S11_TEMPLATE):
         try:
-            s11 = bt.model_from_mstemplate(S11_TEMPLATE)
+            s11 = bt.sort_model(bt.model_from_mstemplate(S11_TEMPLATE))
             r2, _ = bt.run_atp_matrix(s11, label="CFCMM_from_S11.mstemplate", variants=variants)
             rows += r2
         except Exception as e:  # pragma: no cover
@@ -115,9 +122,25 @@ def stage_validate():
     return rows, cf, aox
 
 
-def stage_fixture(ref, label, cf, template, do_graft, aox):
+def stage_unfitted(m, label, protect, var, out):
+    """Round-2 default stage E: benchmark-free mechanistic fixes only (see module docstring)."""
+    hrows = bt.rebalance_h_compartment(m, "m0")
+    a = bt.audit_energy_cycles(m, protect=protect) + bt.audit_redox_sinks(m, protect=protect) \
+        + bt.audit_redox_shuttles(m, protect=protect) + bt.audit_ppi_energy(m, protect=protect)
+    bt.write_tsv(hrows, os.path.join(RES, f"E_{label}_unfitted_m0_H_rebalance.tsv"))
+    bt.write_tsv(a, os.path.join(RES, f"E_{label}_unfitted_audit_log.tsv"))
+    rows, det = bt.run_atp_matrix(m, label=f"{label}_unfitted", variants=var)
+    bt.write_tsv(rows, os.path.join(RES, f"E_{label}_unfitted_matrix.tsv"))
+    out["unfitted_matrix"] = rows
+    out["unfitted_changes"] = {"H_rebalanced": sum(1 for x in hrows if x.get("action") == "rebalanced"),
+                               "audit_fixes": sum(1 for x in a if x.get("reaction"))}
+    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted_unfitted.json"), sort=True)
+    return out
+
+
+def stage_fixture(ref, label, cf, template, do_graft, aox, greedy=False):
     out = {}
-    m = bt.load_kbase_model(ref)
+    m = bt.load_kbase_model(ref, sort=True)   # round 2: sorted ids + deterministic solver settings
     out["n_reactions"] = len(m.reactions)
     out["kbase_direction_counts"] = pd.Series([r.notes.get("kbase_direction", "") for r in m.reactions
                                                if "kbase_direction" in r.notes]).value_counts().to_dict()
@@ -153,7 +176,7 @@ def stage_fixture(ref, label, cf, template, do_graft, aox):
     audit_all = list(a)
     if not do_graft:
         bt.write_tsv(audit_all, os.path.join(RES, f"C_{label}_audit_log.tsv"))
-        cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated.json"))
+        cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated.json"), sort=True)
         return out
 
     log(f"D: {label} CFCMM ETC graft")
@@ -178,19 +201,23 @@ def stage_fixture(ref, label, cf, template, do_graft, aox):
     bt.write_tsv([{"reaction": k, "min": v[0], "max": v[1]} for k, v in fva.items()],
                  os.path.join(RES, f"D_{label}_grafted_reaction_fva_glucose_aerobic.tsv"))
     out["post_graft_matrix"] = post_rows
+    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted.json"), sort=True)
+    if not greedy:
+        log(f"E: {label} un-fitted mechanistic fixes (no benchmark target; --greedy for the round-1 fit)")
+        return stage_unfitted(m, label, protect, var, out)
 
-    log(f"E: {label} suspect-restricted greedy over-yield fix")
+    log(f"E': {label} suspect-restricted greedy over-yield fix (OPT-IN DIAGNOSTIC; FITTED to CFCMM values)")
     targets = [(GLC_AN, 2.0, "CI"), (GLC_AER, 30.0, "CI"), (GLC_AER, 22.0, "noCI"),
                (GLC_AER, 12.0, "AOX_CIIIko"), (GLC_AER, 4.0, "noCI_AOX_CIIIko")]
-    greedy = []
+    greedy_log = []
     for cond, tg, vname in targets:
         v = var[vname]
         gl = bt.greedy_overyield_fix(m, cond, tg, protect=protect, kos=v.get("kos", []), extra=v.get("add"))
         for x in gl:
             x["variant"] = vname
             x["target"] = tg
-        greedy += gl
-    bt.write_tsv(greedy, os.path.join(RES, f"E_{label}_greedy_overyield_log.tsv"))
+        greedy_log += gl
+    bt.write_tsv(greedy_log, os.path.join(RES, f"E_{label}_greedy_overyield_log.tsv"))
     fin_rows, fin_det = bt.run_atp_matrix(m, label=f"{label}_final", variants=var)
     bt.write_tsv(post_rows + fin_rows, os.path.join(RES, f"D_E_{label}_grafted_matrix.tsv"))
     bt.write_tsv(energy_rows(post_det, f"{label}_grafted") + energy_rows(fin_det, f"{label}_final"),
@@ -213,7 +240,7 @@ def stage_fixture(ref, label, cf, template, do_graft, aox):
     # diagnostic only: matrix-proton bookkeeping errors (H-unbalanced m0 reactions) on the route
     himb = bt.matrix_h_imbalances(m)
     bt.write_tsv(himb, os.path.join(RES, f"E_{label}_matrix_H_imbalances_glucose_aerobic.tsv"))
-    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted.json"))
+    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted.json"), sort=True)
     # the KBase objects use one internally consistent (older) protonation convention; judge H balance
     # with the model's OWN formulas (DB formulas differ for NAD(H), FADH2, G3P, DHAP, ... and would
     # flag every NAD-dependent reaction)
@@ -250,7 +277,7 @@ def stage_fixture(ref, label, cf, template, do_graft, aox):
                                                     ("acetate_anaerobic", bt.ACETATE, False)])
         m.remove_reactions([m.reactions.get_by_id(x) for x in t_ids])
         hrows, _ = bt.run_atp_matrix(m, label=f"{label}_Hfix", variants=var)
-        cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted_Hfix.json"))
+        cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted_Hfix.json"), sort=True)
     hlog = [{"step": "H_rebalance", **x} for x in ch] + [{"step": "acetate_greedy", **x} for x in gl_ac]
     bt.write_tsv(hlog, os.path.join(RES, f"E_{label}_Hfix_changes.tsv"))
     bt.write_tsv(hrows + hrows_ac, os.path.join(RES, f"E_{label}_Hfix_matrix.tsv"))
@@ -277,7 +304,7 @@ def stage_fixture(ref, label, cf, template, do_graft, aox):
             ac_rows += rows_ac
     bt.write_tsv(ac_rows, os.path.join(RES, f"E_{label}_acetate_with_testonly_transport.tsv"))
     out["acetate_testonly"] = [r for r in ac_rows if r["testonly_set"] == "+CFCMM acetate module +PPase"]
-    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted.json"))
+    cobra.io.save_json_model(m, os.path.join(RES, f"{label}_curated_grafted_greedy_FITTED.json"), sort=True)
     return out
 
 
@@ -294,7 +321,7 @@ def pick(rows, cond, variant=None):
     return None, None, None
 
 
-def write_summary(val, fx):
+def write_summary(val, fx, keep_sections=()):
     L = ["# ATP-yield harness results", "",
          "All values: mmol ATP hydrolysed (c0) per mmol carbon source taken up, CFCMM ATP-test medium "
          "(H2O, Pi, CO2, H+, NH3, sulfate, Fe2+, Na+, K+ open both ways; carbon fixed at 1; O2 only aerobic). "
@@ -315,11 +342,16 @@ def write_summary(val, fx):
                                                      "acetate_aerobic", "acetate_anaerobic")]
             L.append(f"| {name} | " + " | ".join(vals) + " |")
         if "post_graft_matrix" in o:
-            L += ["", "ETC variants after the CFCMM graft (D) and after the greedy fix (E):", "",
+            L += ["", "ETC variants after the CFCMM graft (D), after the un-fitted mechanistic stage E (default: global m0 "
+                  "H+ bookkeeping + audits + PPi-energy audit, no benchmark target) and, only with --greedy, after the "
+                  "FITTED greedy stage E' (targets = CFCMM values):", "",
                   "| stage | variant | glc aer (target) | glc anaer | no C aer | acetate aer* | acetate anaer* |",
                   "|---|---|---|---|---|---|---|"]
             tg = {"CI": 30, "noCI": 22, "AOX_CIIIko": 12, "noCI_AOX_CIIIko": 4}
-            for key, name in (("post_graft_matrix", "D graft+audits"), ("final_matrix", "E final")):
+            for key, name in (("post_graft_matrix", "D graft+audits"), ("unfitted_matrix", "E un-fitted (default)"),
+                              ("final_matrix", "E' greedy FITTED (--greedy)")):
+                if key not in o:
+                    continue
                 for v in tg:
                     rows = o[key]
                     ga = pick(rows, "glucose_aerobic", v)[0]
@@ -348,6 +380,8 @@ def write_summary(val, fx):
                              f"{fmt(pick(ra, 'acetate_aerobic', v)[0])} ({tga[v]}) | {fmt(pick(ra, 'acetate_anaerobic', v)[0])} |")
             L += ["", f"Graft counts: {o.get('graft_counts')}"]
         L += ["", f"Direction rules applied: {o.get('direction_rules')}"]
+    for sec in keep_sections:
+        L += ["", sec]
     with open(os.path.join(RES, "summary.md"), "w") as fh:
         fh.write("\n".join(L) + "\n")
 
@@ -357,8 +391,15 @@ def main():
     ap.add_argument("--only", choices=["validate", "fixtures", "all"], default="all")
     ap.add_argument("--phchr", default="255060/31/1", help="P. chrysosporium FBAModel ref (graft applied)")
     ap.add_argument("--caecom", default="255060/34/1", help="C. churrovis FBAModel ref (no graft)")
-    ap.add_argument("--skip-caecom", action="store_true")
+    ap.add_argument("--skip-caecom", action="store_true",
+                    help="do not rebuild Caesom1 (hydrogenosome_cc reads results/Caesom1_curated.json)")
+    ap.add_argument("--greedy", action="store_true",
+                    help="OPT-IN DIAGNOSTIC: also run the round-1 greedy over-yield fit (targets = CFCMM values)")
+    ap.add_argument("--results-dir", default=None, help="write results here instead of ./results")
     a = ap.parse_args()
+    global RES
+    if a.results_dir:
+        RES = os.path.abspath(a.results_dir)
     os.makedirs(RES, exist_ok=True)
     val, cf, aox = stage_validate()
     if a.only == "validate":
@@ -366,12 +407,22 @@ def main():
         return
     template = bt.load_template_directions()
     fx = {}
-    fx["Phch4_2"] = stage_fixture(a.phchr, "Phch4_2", cf, template, True, aox)
+    fx["Phch4_2"] = stage_fixture(a.phchr, "Phch4_2", cf, template, True, aox, greedy=a.greedy)
+    keep = []
     if not a.skip_caecom:
         fx["Caesom1"] = stage_fixture(a.caecom, "Caesom1", cf, template, False, aox)
-    write_summary(val, fx)
+    else:
+        old = os.path.join(RES, "summary.md")
+        if os.path.exists(old):
+            with open(old) as fh:
+                txt = fh.read()
+            if "## Caesom1" in txt:
+                keep.append("## Caesom1 (copied from the previous summary.md; not re-run: --skip-caecom)\n"
+                            + txt.split("## Caesom1", 1)[1].split("\n", 1)[1])
+    write_summary(val, fx, keep)
     with open(os.path.join(RES, "run_info.json"), "w") as fh:
-        json.dump({"phchr": a.phchr, "caecom": a.caecom, "cobra": cobra.__version__,
+        json.dump({"phchr": a.phchr, "caecom": a.caecom, "cobra": cobra.__version__, "greedy": a.greedy,
+                   "skip_caecom": a.skip_caecom,
                    "solver": str(cobra.Configuration().solver.__name__),
                    "finished": time.strftime("%Y-%m-%d %H:%M:%S")}, fh, indent=1)
     log("done; see results/summary.md")

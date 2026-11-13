@@ -1,26 +1,26 @@
 model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	unknown_formula_secreted	kos	exchanges
-S0_base_curated	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	-0.0			EX_cpd00067_e0:1.2;EX_cpd00105_e0:1.2;EX_cpd00027_e0:-1.0
-S0_base_curated	base	glucose_aerobic(O2 offered)	cpd00027	True	0.0	optimal	ok	-0.0			EX_cpd00067_e0:1.2;EX_cpd00105_e0:1.2;EX_cpd00027_e0:-1.0
+S0_base_curated	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	0.0			EX_cpd00105_e0:1.2;EX_cpd00067_e0:1.2;EX_cpd00027_e0:-1.0
+S0_base_curated	base	glucose_aerobic(O2 offered)	cpd00027	True	0.0	optimal	ok	0.0			EX_cpd00105_e0:1.2;EX_cpd00067_e0:1.2;EX_cpd00027_e0:-1.0
 S0_base_curated	base	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0			
 S0_base_curated	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
 S0_base_curated	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			
-S1_respiration_blocked	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-1.0;EX_cpd00276_e0:1.0
-S1_respiration_blocked	base	glucose_aerobic(O2 offered)	cpd00027	True	0.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-1.0;EX_cpd00276_e0:1.0
+S1_respiration_blocked	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	0.0			EX_cpd00276_e0:1.0;EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-1.0
+S1_respiration_blocked	base	glucose_aerobic(O2 offered)	cpd00027	True	0.0	optimal	ok	0.0			EX_cpd00276_e0:1.0;EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-1.0
 S1_respiration_blocked	base	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0			
 S1_respiration_blocked	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
 S1_respiration_blocked	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			
-S2_module_added	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	-0.0			EX_cpd00067_e0:999.0;EX_cpd00105_e0:1.2;EX_cpd00027_e0:-1.0;EX_cpd00001_e0:-1000.0
-S2_module_added	base	glucose_aerobic(O2 offered)	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	-0.0			EX_cpd00067_e0:999.0;EX_cpd00105_e0:1.2;EX_cpd00027_e0:-1.0;EX_cpd00001_e0:-1000.0
-S2_module_added	base	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00067_e0:1000.0;EX_cpd00001_e0:-1000.0
-S2_module_added	base	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00067_e0:1000.0;EX_cpd00001_e0:-1000.0
-S2_module_added	base	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00067_e0:1000.0;EX_cpd00001_e0:-1000.0
-S3_final	base	glucose_anaerobic	cpd00027	False	4.0	optimal	ok	0.0			EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
-S3_final	base	glucose_aerobic(O2 offered)	cpd00027	True	4.0	optimal	ok	0.0			EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
+S2_module_added	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:-996.0;EX_cpd00011_e0:-2.0;EX_cpd00106_e0:2.0;EX_cpd00067_e0:1000.0;EX_cpd00027_e0:-1.0
+S2_module_added	base	glucose_aerobic(O2 offered)	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:-996.0;EX_cpd00011_e0:-2.0;EX_cpd00106_e0:2.0;EX_cpd00067_e0:1000.0;EX_cpd00027_e0:-1.0
+S2_module_added	base	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:-1000.0;EX_cpd00067_e0:1000.0
+S2_module_added	base	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:-1000.0;EX_cpd00067_e0:1000.0
+S2_module_added	base	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:-1000.0;EX_cpd00067_e0:1000.0
+S3_final	base	glucose_anaerobic	cpd00027	False	4.0	optimal	ok	0.0			EX_cpd00001_e0:-1.9992;EX_cpd00047_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00067_e0:2.0004;EX_cpd00036_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd11640_e0:3.9984
+S3_final	base	glucose_aerobic(O2 offered)	cpd00027	True	4.0	optimal	ok	0.0			EX_cpd00001_e0:-1.9992;EX_cpd00047_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00067_e0:2.0004;EX_cpd00036_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd11640_e0:3.9984
 S3_final	base	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0			
 S3_final	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
 S3_final	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			
-S4_with_biomass_variants	base	glucose_anaerobic	cpd00027	False	4.0	optimal	ok	0.0			EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
-S4_with_biomass_variants	base	glucose_aerobic(O2 offered)	cpd00027	True	4.0	optimal	ok	0.0			EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
+S4_with_biomass_variants	base	glucose_anaerobic	cpd00027	False	4.0	optimal	ok	0.0			EX_cpd00001_e0:-1.9992;EX_cpd00047_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00067_e0:2.0004;EX_cpd00036_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd11640_e0:3.9984
+S4_with_biomass_variants	base	glucose_aerobic(O2 offered)	cpd00027	True	4.0	optimal	ok	0.0			EX_cpd00001_e0:-1.9992;EX_cpd00047_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00067_e0:2.0004;EX_cpd00036_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd11640_e0:3.9984
 S4_with_biomass_variants	base	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0			
 S4_with_biomass_variants	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
 S4_with_biomass_variants	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			

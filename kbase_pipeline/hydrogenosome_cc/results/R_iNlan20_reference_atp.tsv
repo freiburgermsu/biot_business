@@ -1,9 +1,9 @@
 model	condition	kos	forward_only	ATP_per_carbon	status	exchanges
-iNlan20_as_stored(NGAM_c0 reversible +-2.27)	glucose_anaerobic			7.27	optimal	EX_cpd00047_e0:1.9985;EX_cpd00027_e0:-1.0;EX_cpd00363_e0:0.9993;EX_cpd00001_e0:-0.9993;EX_cpd00067_e0:2.9993;EX_cpd00029_e0:0.9993;EX_cpd00221_e0:0.0015
+iNlan20_as_stored(NGAM_c0 reversible +-2.27)	glucose_anaerobic			7.27	optimal	EX_cpd00001_e0:-0.9993;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9993;EX_cpd00047_e0:1.9985;EX_cpd00067_e0:2.9993;EX_cpd00221_e0:0.0015;EX_cpd00363_e0:0.9993
 iNlan20_as_stored(NGAM_c0 reversible +-2.27)	no_carbon_anaerobic			2.27	optimal	
-NGAM_closed	glucose_anaerobic	NGAM_c0		5.0	optimal	EX_cpd00047_e0:1.999;EX_cpd00027_e0:-1.0;EX_cpd00363_e0:0.9995;EX_cpd00001_e0:-0.9995;EX_cpd00067_e0:2.9995;EX_cpd00029_e0:0.9995;EX_cpd00221_e0:0.001
+NGAM_closed	glucose_anaerobic	NGAM_c0		5.0	optimal	EX_cpd00001_e0:-0.9995;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9995;EX_cpd00047_e0:1.999;EX_cpd00067_e0:2.9995;EX_cpd00221_e0:0.001;EX_cpd00363_e0:0.9995
 NGAM_closed	no_carbon_anaerobic	NGAM_c0		0.0	optimal	
-NGAM_closed+PPS_rxn00147_c0_forward_only	glucose_anaerobic	NGAM_c0	rxn00147_c0	3.0	optimal	EX_cpd11640_e0:0.4996;EX_cpd00047_e0:0.9997;EX_cpd00027_e0:-1.0;EX_cpd00363_e0:0.5001;EX_cpd00001_e0:-0.4996;EX_cpd00036_e0:0.5001;EX_cpd00067_e0:2.9997;EX_cpd00029_e0:0.9997
+NGAM_closed+PPS_rxn00147_c0_forward_only	glucose_anaerobic	NGAM_c0	rxn00147_c0	3.0	optimal	EX_cpd00001_e0:-0.4995;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9997;EX_cpd00036_e0:0.5002;EX_cpd00047_e0:0.9997;EX_cpd00067_e0:2.9997;EX_cpd00363_e0:0.5002;EX_cpd11640_e0:0.4995
 NGAM_closed+PPS_rxn00147_c0_forward_only	no_carbon_anaerobic	NGAM_c0	rxn00147_c0	0.0	optimal	
-NGAM_closed+PPS_fwd+no_F1Fo+no_CMPL1h	glucose_anaerobic	NGAM_c0;rxn08173_m0;CMPL1h_m0	rxn00147_c0	3.0	optimal	EX_cpd11640_e0:0.4995;EX_cpd00047_e0:0.9997;EX_cpd00027_e0:-1.0;EX_cpd00363_e0:0.5002;EX_cpd00001_e0:-0.4995;EX_cpd00036_e0:0.5002;EX_cpd00067_e0:2.9997;EX_cpd00029_e0:0.9997
+NGAM_closed+PPS_fwd+no_F1Fo+no_CMPL1h	glucose_anaerobic	NGAM_c0;rxn08173_m0;CMPL1h_m0	rxn00147_c0	3.0	optimal	EX_cpd00001_e0:-0.4995;EX_cpd00027_e0:-1.0;EX_cpd00029_e0:0.9997;EX_cpd00036_e0:0.5002;EX_cpd00047_e0:0.9997;EX_cpd00067_e0:2.9997;EX_cpd00363_e0:0.5002;EX_cpd11640_e0:0.4995
 NGAM_closed+PPS_fwd+no_F1Fo+no_CMPL1h	no_carbon_anaerobic	NGAM_c0;rxn08173_m0;CMPL1h_m0	rxn00147_c0	0.0	optimal	

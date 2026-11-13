@@ -1,4 +1,8 @@
-"""Local ModelSEEDpy gapfill of the C. churrovis hydrogenosome model (READ-ONLY w.r.t. KBase).
+"""SUPERSEDED (round 2): use cc_chain.py stage (c) / cc_gapfill.py. This round-1 script gapfills on the
+SIMULATION medium, can re-open curated reactions (MSGapfill "reversed") and has no ATP-safe loop; kept
+only to reproduce the round-1 G_* files. run_all.sh no longer calls it.
+
+Local ModelSEEDpy gapfill of the C. churrovis hydrogenosome model (READ-ONLY w.r.t. KBase).
 
 usage:
   ~/Documents/py_venv/bin/python gapfill_cc.py                      # both biomass variants

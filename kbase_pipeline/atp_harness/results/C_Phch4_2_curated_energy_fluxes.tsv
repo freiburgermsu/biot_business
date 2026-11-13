@@ -1,37 +1,37 @@
 model	variant	condition	reaction	flux	tags	name	kbase_id	equation
 Phch4_2_curated	base	glucose_aerobic	rxn00062_c0	3.9996	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
 Phch4_2_curated	base	glucose_aerobic	r__DASH__0246_m0	2.4995	H+-ATPase/ATP_synthase;H+_translocating	CustomReaction_m0	r-0246_m0	cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0
-Phch4_2_curated	base	glucose_aerobic	rxn35242_c0	2.0	NTP_kinase/ligase	CustomReaction_c0	rxn35242_c0	cpd00008_c0 + cpd00061_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00020_c0
 Phch4_2_curated	base	glucose_aerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
+Phch4_2_curated	base	glucose_aerobic	rxn35242_c0	2.0	NTP_kinase/ligase	CustomReaction_c0	rxn35242_c0	cpd00008_c0 + cpd00061_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00020_c0
 Phch4_2_curated	base	glucose_aerobic	nadh__DASH__q__DASH__cyto_m0	1.7997	H+_translocating;NAD(P)H:Q_oxidoreductase	CustomReaction_m0	R-nadh-q-cyto_m0	cpd00004_c0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd11665_m0
 Phch4_2_curated	base	glucose_aerobic	RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0	1.4997	H+_translocating;nucleotide_carrier	CustomReaction_m0	R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
-Phch4_2_curated	base	glucose_aerobic	rxn00250_m0	1.4997	NTP_kinase/ligase	CustomReaction_m0	rxn00250_m0	cpd00002_m0 + cpd00020_m0 + cpd00242_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00032_m0 + cpd00067_m0
 Phch4_2_curated	base	glucose_aerobic	r__DASH__1482_m0	1.4997	H+_translocating	CustomReaction_m0	r-1482_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
 Phch4_2_curated	base	glucose_aerobic	r__DASH__1503_e0	-1.4997	H+_translocating	CustomReaction_e0	r-1503_e0	cpd00036_e0 + cpd00067_e0 <=> cpd00036_c0 + cpd00067_c0
+Phch4_2_curated	base	glucose_aerobic	rxn00250_m0	1.4997	NTP_kinase/ligase	CustomReaction_m0	rxn00250_m0	cpd00002_m0 + cpd00020_m0 + cpd00242_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00032_m0 + cpd00067_m0
 Phch4_2_curated	base	glucose_aerobic	rxn00545_c0	1.0	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 Phch4_2_curated	base	glucose_aerobic	rxn12995_c0	1.0	NTP_kinase/ligase	Hexokinase-1_c0	rxn12995_c0	cpd00002_c0 + cpd00190_c0 <=> cpd00008_c0 + cpd00079_c0
 Phch4_2_curated	base	glucose_aerobic	rxn06109_m0	-0.9998	other_Q_reductase	CustomReaction_m0	rxn06109_m0	cpd00036_m0 + cpd11669_m0 <=> cpd00106_m0 + cpd11665_m0
 Phch4_2_curated	base	glucose_aerobic	r0116_m0	0.7999	terminal_oxidase	CustomReaction_m0	R-r0116_m0	0.5 cpd00007_m0 + cpd11665_m0 --> cpd00001_m0 + cpd11669_m0
-Phch4_2_curated	base	glucose_aerobic	rxn31087_m0	0.4999	NTP_kinase/ligase	CustomReaction_m0	rxn31087_m0	cpd00008_m0 + cpd00009_m0 + cpd00078_m0 <=> cpd00002_m0 + cpd00010_m0 + cpd00036_m0
-Phch4_2_curated	base	glucose_aerobic	r__DASH__2008_c0	-0.4999	NTP_kinase/ligase	CustomReaction_c0	r-2008_c0	cpd00002_c0 + cpd00010_c0 + s-0507_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00022_c0 + s-1156_c0
 Phch4_2_curated	base	glucose_aerobic	r__DASH__1444_m0	-0.4999	H+_translocating	CustomReaction_m0	r-1444_m0	cpd00067_c0 + s-1156_c0 <=> cpd00067_m0 + s-1158_m0
+Phch4_2_curated	base	glucose_aerobic	r__DASH__2008_c0	-0.4999	NTP_kinase/ligase	CustomReaction_c0	r-2008_c0	cpd00002_c0 + cpd00010_c0 + s-0507_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00022_c0 + s-1156_c0
+Phch4_2_curated	base	glucose_aerobic	rxn31087_m0	0.4999	NTP_kinase/ligase	CustomReaction_m0	rxn31087_m0	cpd00008_m0 + cpd00009_m0 + cpd00078_m0 <=> cpd00002_m0 + cpd00010_m0 + cpd00036_m0
 Phch4_2_curated	base	glucose_aerobic	r__DASH__1380_e0	-0.0004	H+_translocating	CustomReaction_e0	r-1380_e0	cpd00067_e0 + cpd00159_e0 <=> cpd00067_c0 + cpd00159_c0
 Phch4_2_curated	base	glucose_anaerobic	rxn00062_c0	3.4997	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
-Phch4_2_curated	base	glucose_anaerobic	r__DASH__0246_m0	2.499	H+-ATPase/ATP_synthase;H+_translocating	CustomReaction_m0	r-0246_m0	cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0
-Phch4_2_curated	base	glucose_anaerobic	rxn35242_c0	2.0	NTP_kinase/ligase	CustomReaction_c0	rxn35242_c0	cpd00008_c0 + cpd00061_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00020_c0
+Phch4_2_curated	base	glucose_anaerobic	ATPS3m_m0	2.499	H+-ATPase/ATP_synthase;H+_translocating	CustomReaction_m0	R-ATPS3m_m0	cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0
 Phch4_2_curated	base	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
-Phch4_2_curated	base	glucose_anaerobic	rxn00250_m0	1.9972	NTP_kinase/ligase	CustomReaction_m0	rxn00250_m0	cpd00002_m0 + cpd00020_m0 + cpd00242_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00032_m0 + cpd00067_m0
+Phch4_2_curated	base	glucose_anaerobic	rxn35242_c0	2.0	NTP_kinase/ligase	CustomReaction_c0	rxn35242_c0	cpd00008_c0 + cpd00061_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00020_c0
 Phch4_2_curated	base	glucose_anaerobic	r__DASH__1482_m0	1.9972	H+_translocating	CustomReaction_m0	r-1482_m0	cpd00020_c0 + cpd00067_c0 <=> cpd00020_m0 + cpd00067_m0
-Phch4_2_curated	base	glucose_anaerobic	r__DASH__1531_m0	-1.9941	H+_translocating;nucleotide_carrier	CustomReaction_m0	r-1531_m0	cpd00062_c0 + 2 cpd00067_c0 + cpd00091_m0 <=> cpd00062_m0 + 2 cpd00067_m0 + cpd00091_c0
-Phch4_2_curated	base	glucose_anaerobic	r__DASH__1530_m0	1.9941	nucleotide_carrier	CustomReaction_m0	r-1530_m0	cpd00062_c0 <=> cpd00062_m0
+Phch4_2_curated	base	glucose_anaerobic	rxn00250_m0	1.9972	NTP_kinase/ligase	CustomReaction_m0	rxn00250_m0	cpd00002_m0 + cpd00020_m0 + cpd00242_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00032_m0 + cpd00067_m0
+Phch4_2_curated	base	glucose_anaerobic	r__DASH__1198_m0	1.9941	nucleotide_carrier	CustomReaction_m0	r-1198_m0	cpd00052_c0 <=> cpd00052_m0
+Phch4_2_curated	base	glucose_anaerobic	r__DASH__1199_m0	-1.9941	H+_translocating;nucleotide_carrier	CustomReaction_m0	r-1199_m0	cpd00046_m0 + cpd00052_c0 + 2 cpd00067_c0 <=> cpd00046_c0 + cpd00052_m0 + 2 cpd00067_m0
 Phch4_2_curated	base	glucose_anaerobic	RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0	1.0007	H+_translocating;nucleotide_carrier	CustomReaction_m0	R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00008_m0 + cpd00067_m0
 Phch4_2_curated	base	glucose_anaerobic	r__DASH__1503_e0	-1.0007	H+_translocating	CustomReaction_e0	r-1503_e0	cpd00036_e0 + cpd00067_e0 <=> cpd00036_c0 + cpd00067_c0
-Phch4_2_curated	base	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
-Phch4_2_curated	base	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase	ATP:D-glucose 6-phosphotransferase_c0	rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
 Phch4_2_curated	base	glucose_anaerobic	RTRANS45RXN2T451845ALPHA45GLUCO_hf70fc60e_e0	1.0	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00027_e0 + cpd00067_e0 --> cpd00027_c0 + cpd00067_c0
-Phch4_2_curated	base	glucose_anaerobic	r__DASH__2008_c0	-0.7491	NTP_kinase/ligase	CustomReaction_c0	r-2008_c0	cpd00002_c0 + cpd00010_c0 + s-0507_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00022_c0 + s-1156_c0
+Phch4_2_curated	base	glucose_anaerobic	rxn00216_c0	1.0	NTP_kinase/ligase	ATP:D-glucose 6-phosphotransferase_c0	rxn00216_c0	cpd00002_c0 + cpd00027_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00079_c0
+Phch4_2_curated	base	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
 Phch4_2_curated	base	glucose_anaerobic	r__DASH__1444_m0	-0.7491	H+_translocating	CustomReaction_m0	r-1444_m0	cpd00067_c0 + s-1156_c0 <=> cpd00067_m0 + s-1158_m0
+Phch4_2_curated	base	glucose_anaerobic	r__DASH__2008_c0	-0.7491	NTP_kinase/ligase	CustomReaction_c0	r-2008_c0	cpd00002_c0 + cpd00010_c0 + s-0507_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00022_c0 + s-1156_c0
 Phch4_2_curated	base	glucose_anaerobic	nadh__DASH__q__DASH__cyto_m0	0.5017	H+_translocating;NAD(P)H:Q_oxidoreductase	CustomReaction_m0	R-nadh-q-cyto_m0	cpd00004_c0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd11665_m0
 Phch4_2_curated	base	glucose_anaerobic	rxn06109_m0	-0.5017	other_Q_reductase	CustomReaction_m0	rxn06109_m0	cpd00036_m0 + cpd11669_m0 <=> cpd00106_m0 + cpd11665_m0
-Phch4_2_curated	base	glucose_anaerobic	rxn31087_m0	0.499	NTP_kinase/ligase	CustomReaction_m0	rxn31087_m0	cpd00008_m0 + cpd00009_m0 + cpd00078_m0 <=> cpd00002_m0 + cpd00010_m0 + cpd00036_m0
+Phch4_2_curated	base	glucose_anaerobic	rxn00285_m0	-0.499	NTP_kinase/ligase	CustomReaction_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
 Phch4_2_curated	base	glucose_anaerobic	rxn11274_c0	0.2502	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn11274_c0	cpd00001_c0 + cpd00002_c0 + cpd00011_c0 + cpd00020_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00032_c0 + 2 cpd00067_c0

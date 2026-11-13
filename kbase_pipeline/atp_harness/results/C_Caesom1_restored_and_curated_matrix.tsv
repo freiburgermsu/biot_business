@@ -1,11 +1,11 @@
 model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	unknown_formula_secreted	kos	exchanges
-Caesom1_directions_restored	base	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00276_e0:1.0;EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-250.75
-Caesom1_directions_restored	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00276_e0:1.0;EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-250.75
+Caesom1_directions_restored	base	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00007_e0:-0.5;EX_cpd00013_e0:-250.0;EX_cpd00027_e0:-1.0;EX_cpd00067_e0:-1.0;EX_cpd00222_e0:1.0
+Caesom1_directions_restored	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00013_e0:-250.25;EX_cpd00027_e0:-1.0;EX_cpd00067_e0:-1.0;EX_cpd00222_e0:1.0
 Caesom1_directions_restored	base	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00013_e0:-250.0
 Caesom1_directions_restored	base	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00013_e0:-250.0
 Caesom1_directions_restored	base	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00013_e0:-250.0
-Caesom1_curated_pregraft	base	glucose_aerobic	cpd00027	True	0.0	optimal	ok	0.0			EX_cpd00007_e0:-0.5;EX_cpd00067_e0:1.0;EX_cpd00222_e0:1.0;EX_cpd00027_e0:-1.0
-Caesom1_curated_pregraft	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	-0.0			EX_cpd00105_e0:1.2;EX_cpd00027_e0:-1.0
+Caesom1_curated_pregraft	base	glucose_aerobic	cpd00027	True	0.0	optimal	ok	0.0			EX_cpd00007_e0:-0.5;EX_cpd00027_e0:-1.0;EX_cpd00067_e0:-1.0;EX_cpd00222_e0:1.0
+Caesom1_curated_pregraft	base	glucose_anaerobic	cpd00027	False	0.0	optimal	ok	0.0			EX_cpd00013_e0:-1.0;EX_cpd00027_e0:-1.0;EX_cpd00276_e0:1.0
 Caesom1_curated_pregraft	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
 Caesom1_curated_pregraft	base	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0			
 Caesom1_curated_pregraft	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			

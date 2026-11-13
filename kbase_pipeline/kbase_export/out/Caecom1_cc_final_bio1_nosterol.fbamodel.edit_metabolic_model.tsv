@@ -1,0 +1,922 @@
+section	reaction_id	add_reaction_id	reaction_compartment_id	add_reaction_name	add_reaction_direction	add_reaction_gpr	change_reaction_id	change_reaction_direction	change_reaction_gpr	stoich_reaction_id	stoich_compound_id	stoich_coefficient	add_compound_id	add_compartment_id	add_compound_name	add_compound_charge	add_compound_formula	compound_id	compound_name	compound_charge	compound_formula	biomass_name	biomass_id	biomass_compound_id	biomass_coefficient
+compounds_to_add													cpd00030	e0	Mn2+ [e0]	2	Mn								
+compounds_to_add													cpd00034	e0	Zn2+ [e0]	2	Zn								
+compounds_to_add													cpd00149	e0	Co2+ [e0]	2	Co								
+compounds_to_add													cpd02095	c0	L-2,4-Diaminobutyrate [c0]	1	C4H11N2O2								
+compounds_to_add													cpd11620	m0	Reducedferredoxin_m0	1	Fe2R4S6								
+compounds_to_add													cpd11621	m0	Oxidizedferredoxin_m0	1	Fe2R4S6								
+compounds_to_add													cpd11640	c0	H2_c0	0	H2								
+compounds_to_add													cpd11640	e0	H2_e0	0	H2								
+compounds_to_add													cpd11640	m0	H2_m0	0	H2								
+compounds_to_add													cpd16034	c0	sirohydrochlorin 2 [c0]	-8	C42H38N4O16								
+compounds_to_change																		cpd11735_c0	Amylose	1	C6H10O5				
+compounds_to_change																		cpd11735_z0	Amylose	1	C6H10O5				
+biomasses_to_add																						fungal biomass auto biomass - sterol pool as ergosterol uptake (anaerobic variant ii)			
+biomasses_to_add																						fungal biomass auto biomass - sterols removed (anaerobic variant i)			
+biomass_compounds_to_change																							bio2	cpd00001_c0	63.5613878454298
+biomass_compounds_to_change																							bio2	cpd00002_c0	-60.029641491222
+biomass_compounds_to_change																							bio2	cpd00003_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00006_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00008_c0	60.0
+biomass_compounds_to_change																							bio2	cpd00009_c0	59.9951031464889
+biomass_compounds_to_change																							bio2	cpd00010_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00012_c0	0.135486447440162
+biomass_compounds_to_change																							bio2	cpd00015_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00016_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00017_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00023_c0	-0.264993755075485
+biomass_compounds_to_change																							bio2	cpd00028_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00030_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00033_c0	-0.321625484990811
+biomass_compounds_to_change																							bio2	cpd00034_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00035_c0	-0.353325006767314
+biomass_compounds_to_change																							bio2	cpd00038_c0	-0.0296414912220477
+biomass_compounds_to_change																							bio2	cpd00039_c0	-0.236855977318814
+biomass_compounds_to_change																							bio2	cpd00041_c0	-0.169539015343993
+biomass_compounds_to_change																							bio2	cpd00042_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00048_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00051_c0	-0.134277749547658
+biomass_compounds_to_change																							bio2	cpd00052_c0	-0.0290054077194286
+biomass_compounds_to_change																							bio2	cpd00053_c0	-0.264993755075485
+biomass_compounds_to_change																							bio2	cpd00054_c0	-0.250746778996158
+biomass_compounds_to_change																							bio2	cpd00056_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00058_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00060_c0	-0.0495082418756619
+biomass_compounds_to_change																							bio2	cpd00062_c0	-0.0389283103602858
+biomass_compounds_to_change																							bio2	cpd00063_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00065_c0	-0.027781603354688
+biomass_compounds_to_change																							bio2	cpd00066_c0	-0.113263459830651
+biomass_compounds_to_change																							bio2	cpd00067_c0	-60.0
+biomass_compounds_to_change																							bio2	cpd00069_c0	-0.095454739731492
+biomass_compounds_to_change																							bio2	cpd00084_c0	-0.0423847538359983
+biomass_compounds_to_change																							bio2	cpd00087_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00099_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00107_c0	-0.247541209378309
+biomass_compounds_to_change																							bio2	cpd00115_c0	-0.00255750751455551
+biomass_compounds_to_change																							bio2	cpd00118_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00119_c0	-0.0740842756125012
+biomass_compounds_to_change																							bio2	cpd00129_c0	-0.127154261507995
+biomass_compounds_to_change																							bio2	cpd00132_c0	-0.169539015343993
+biomass_compounds_to_change																							bio2	cpd00149_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00155_c0	-0.347863247863248
+biomass_compounds_to_change																							bio2	cpd00156_c0	-0.25430852301599
+biomass_compounds_to_change																							bio2	cpd00161_c0	-0.194471223482816
+biomass_compounds_to_change																							bio2	cpd00201_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00205_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00220_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00241_c0	-0.00157736594362068
+biomass_compounds_to_change																							bio2	cpd00254_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00264_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00322_c0	-0.169539015343993
+biomass_compounds_to_change																							bio2	cpd00345_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00356_c0	-0.00157736594362068
+biomass_compounds_to_change																							bio2	cpd00357_c0	-0.00255750751455551
+biomass_compounds_to_change																							bio2	cpd00557_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd00794_c0	-0.347863247863248
+biomass_compounds_to_change																							bio2	cpd01170_c0	-0.0724275724275725
+biomass_compounds_to_change																							bio2	cpd10515_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd10516_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd11416_c0	1.0
+biomass_compounds_to_change																							bio2	cpd11493_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd12370_c0	0.00489685351114816
+biomass_compounds_to_change																							bio2	cpd17041_c0	-1.0
+biomass_compounds_to_change																							bio2	cpd17042_c0	-1.0
+biomass_compounds_to_change																							bio2	cpd17043_c0	-1.0
+biomass_compounds_to_change																							bio3	cpd00001_c0	63.5613878454298
+biomass_compounds_to_change																							bio3	cpd00002_c0	-60.029641491222
+biomass_compounds_to_change																							bio3	cpd00003_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00006_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00008_c0	60.0
+biomass_compounds_to_change																							bio3	cpd00009_c0	59.9951031464889
+biomass_compounds_to_change																							bio3	cpd00010_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00012_c0	0.135486447440162
+biomass_compounds_to_change																							bio3	cpd00015_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00016_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00017_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00023_c0	-0.264993755075485
+biomass_compounds_to_change																							bio3	cpd00028_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00030_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00033_c0	-0.321625484990811
+biomass_compounds_to_change																							bio3	cpd00034_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00035_c0	-0.353325006767314
+biomass_compounds_to_change																							bio3	cpd00038_c0	-0.0296414912220477
+biomass_compounds_to_change																							bio3	cpd00039_c0	-0.236855977318814
+biomass_compounds_to_change																							bio3	cpd00041_c0	-0.169539015343993
+biomass_compounds_to_change																							bio3	cpd00042_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00048_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00051_c0	-0.134277749547658
+biomass_compounds_to_change																							bio3	cpd00052_c0	-0.0290054077194286
+biomass_compounds_to_change																							bio3	cpd00053_c0	-0.264993755075485
+biomass_compounds_to_change																							bio3	cpd00054_c0	-0.250746778996158
+biomass_compounds_to_change																							bio3	cpd00056_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00058_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00060_c0	-0.0495082418756619
+biomass_compounds_to_change																							bio3	cpd00062_c0	-0.0389283103602858
+biomass_compounds_to_change																							bio3	cpd00063_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00065_c0	-0.027781603354688
+biomass_compounds_to_change																							bio3	cpd00066_c0	-0.113263459830651
+biomass_compounds_to_change																							bio3	cpd00067_c0	-60.0
+biomass_compounds_to_change																							bio3	cpd00069_c0	-0.095454739731492
+biomass_compounds_to_change																							bio3	cpd00084_c0	-0.0423847538359983
+biomass_compounds_to_change																							bio3	cpd00087_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00099_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00107_c0	-0.247541209378309
+biomass_compounds_to_change																							bio3	cpd00115_c0	-0.00255750751455551
+biomass_compounds_to_change																							bio3	cpd00118_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00119_c0	-0.0740842756125012
+biomass_compounds_to_change																							bio3	cpd00129_c0	-0.127154261507995
+biomass_compounds_to_change																							bio3	cpd00132_c0	-0.169539015343993
+biomass_compounds_to_change																							bio3	cpd00149_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00155_c0	-0.347863247863248
+biomass_compounds_to_change																							bio3	cpd00156_c0	-0.25430852301599
+biomass_compounds_to_change																							bio3	cpd00161_c0	-0.194471223482816
+biomass_compounds_to_change																							bio3	cpd00201_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00205_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00220_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00241_c0	-0.00157736594362068
+biomass_compounds_to_change																							bio3	cpd00254_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00264_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00322_c0	-0.169539015343993
+biomass_compounds_to_change																							bio3	cpd00345_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00356_c0	-0.00157736594362068
+biomass_compounds_to_change																							bio3	cpd00357_c0	-0.00255750751455551
+biomass_compounds_to_change																							bio3	cpd00557_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd00794_c0	-0.347863247863248
+biomass_compounds_to_change																							bio3	cpd10515_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd10516_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd11416_c0	1.0
+biomass_compounds_to_change																							bio3	cpd11493_c0	-0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd12370_c0	0.00489685351114816
+biomass_compounds_to_change																							bio3	cpd17041_c0	-1.0
+biomass_compounds_to_change																							bio3	cpd17042_c0	-1.0
+biomass_compounds_to_change																							bio3	cpd17043_c0	-1.0
+reactions_to_add		rxn00029	c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and cyclizing; porphobilinogen-forming)	>																				
+reactions_to_add		rxn00060	c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-2-yl)methyltransferase (hydrolysing)	>																				
+reactions_to_add		rxn00100	c0	ATP:dephospho-CoA 3'-phosphotransferase	>																				
+reactions_to_add		rxn00157	c0	pyruvate formate-lyase (PFL), cytosolic copy	<	(gene_10494 and gene_2307) or (gene_10494 and gene_3538) or (gene_10494 and gene_5038) or (gene_10495 and gene_2307) or (gene_10495 and gene_3538) or (gene_10495 and gene_5038) or (gene_10498 and gene_2307) or (gene_10498 and gene_3538) or (gene_10498 and gene_5038) or (gene_10500 and gene_2307) or (gene_10500 and gene_3538) or (gene_10500 and gene_5038) or (gene_10501 and gene_2307) or (gene_10501 and gene_3538) or (gene_10501 and gene_5038) or (gene_10681 and gene_2307) or (gene_10681 and gene_3538) or (gene_10681 and gene_5038) or (gene_11804 and gene_2307) or (gene_11804 and gene_3538) or (gene_11804 and gene_5038) or (gene_11805 and gene_2307) or (gene_11805 and gene_3538) or (gene_11805 and gene_5038) or (gene_20066 and gene_2307) or (gene_20066 and gene_3538) or (gene_20066 and gene_5038) or (gene_20067 and gene_2307) or (gene_20067 and gene_3538) or (gene_20067 and gene_5038) or (gene_20068 and gene_2307) or (gene_20068 and gene_3538) or (gene_20068 and gene_5038) or (gene_20069 and gene_2307) or (gene_20069 and gene_3538) or (gene_20069 and gene_5038) or (gene_20518 and gene_2307) or (gene_20518 and gene_3538) or (gene_20518 and gene_5038) or (gene_20637 and gene_2307) or (gene_20637 and gene_3538) or (gene_20637 and gene_5038) or (gene_2307 and gene_24325) or (gene_2307 and gene_24326) or (gene_2307 and gene_2851) or (gene_2307 and gene_2852) or (gene_2307 and gene_2853) or (gene_2307 and gene_2854) or (gene_2307 and gene_2855) or (gene_2307 and gene_3984) or (gene_2307 and gene_3985) or (gene_2307 and gene_3986) or (gene_2307 and gene_3987) or (gene_2307 and gene_50) or (gene_2307 and gene_6123) or (gene_2307 and gene_85) or (gene_2307 and gene_8587) or (gene_2307 and gene_9086) or (gene_2307 and gene_935) or (gene_2307 and gene_9433) or (gene_24325 and gene_3538) or (gene_24325 and gene_5038) or (gene_24326 and gene_3538) or (gene_24326 and gene_5038) or (gene_2851 and gene_3538) or (gene_2851 and gene_5038) or (gene_2852 and gene_3538) or (gene_2852 and gene_5038) or (gene_2853 and gene_3538) or (gene_2853 and gene_5038) or (gene_2854 and gene_3538) or (gene_2854 and gene_5038) or (gene_2855 and gene_3538) or (gene_2855 and gene_5038) or (gene_3538 and gene_3984) or (gene_3538 and gene_3985) or (gene_3538 and gene_3986) or (gene_3538 and gene_3987) or (gene_3538 and gene_50) or (gene_3538 and gene_6123) or (gene_3538 and gene_85) or (gene_3538 and gene_8587) or (gene_3538 and gene_9086) or (gene_3538 and gene_935) or (gene_3538 and gene_9433) or (gene_3984 and gene_5038) or (gene_3985 and gene_5038) or (gene_3986 and gene_5038) or (gene_3987 and gene_5038) or (gene_50 and gene_5038) or (gene_5038 and gene_6123) or (gene_5038 and gene_85) or (gene_5038 and gene_8587) or (gene_5038 and gene_9086) or (gene_5038 and gene_935) or (gene_5038 and gene_9433)																			
+reactions_to_add		rxn00157	m0	pyruvate formate-lyase (PFL), hydrogenosomal	<	(gene_10494 and gene_2307) or (gene_10494 and gene_3538) or (gene_10494 and gene_5038) or (gene_10495 and gene_2307) or (gene_10495 and gene_3538) or (gene_10495 and gene_5038) or (gene_10498 and gene_2307) or (gene_10498 and gene_3538) or (gene_10498 and gene_5038) or (gene_10500 and gene_2307) or (gene_10500 and gene_3538) or (gene_10500 and gene_5038) or (gene_10501 and gene_2307) or (gene_10501 and gene_3538) or (gene_10501 and gene_5038) or (gene_10681 and gene_2307) or (gene_10681 and gene_3538) or (gene_10681 and gene_5038) or (gene_11804 and gene_2307) or (gene_11804 and gene_3538) or (gene_11804 and gene_5038) or (gene_11805 and gene_2307) or (gene_11805 and gene_3538) or (gene_11805 and gene_5038) or (gene_20066 and gene_2307) or (gene_20066 and gene_3538) or (gene_20066 and gene_5038) or (gene_20067 and gene_2307) or (gene_20067 and gene_3538) or (gene_20067 and gene_5038) or (gene_20068 and gene_2307) or (gene_20068 and gene_3538) or (gene_20068 and gene_5038) or (gene_20069 and gene_2307) or (gene_20069 and gene_3538) or (gene_20069 and gene_5038) or (gene_20518 and gene_2307) or (gene_20518 and gene_3538) or (gene_20518 and gene_5038) or (gene_20637 and gene_2307) or (gene_20637 and gene_3538) or (gene_20637 and gene_5038) or (gene_2307 and gene_24325) or (gene_2307 and gene_24326) or (gene_2307 and gene_2851) or (gene_2307 and gene_2852) or (gene_2307 and gene_2853) or (gene_2307 and gene_2854) or (gene_2307 and gene_2855) or (gene_2307 and gene_3984) or (gene_2307 and gene_3985) or (gene_2307 and gene_3986) or (gene_2307 and gene_3987) or (gene_2307 and gene_50) or (gene_2307 and gene_6123) or (gene_2307 and gene_85) or (gene_2307 and gene_8587) or (gene_2307 and gene_9086) or (gene_2307 and gene_935) or (gene_2307 and gene_9433) or (gene_24325 and gene_3538) or (gene_24325 and gene_5038) or (gene_24326 and gene_3538) or (gene_24326 and gene_5038) or (gene_2851 and gene_3538) or (gene_2851 and gene_5038) or (gene_2852 and gene_3538) or (gene_2852 and gene_5038) or (gene_2853 and gene_3538) or (gene_2853 and gene_5038) or (gene_2854 and gene_3538) or (gene_2854 and gene_5038) or (gene_2855 and gene_3538) or (gene_2855 and gene_5038) or (gene_3538 and gene_3984) or (gene_3538 and gene_3985) or (gene_3538 and gene_3986) or (gene_3538 and gene_3987) or (gene_3538 and gene_50) or (gene_3538 and gene_6123) or (gene_3538 and gene_85) or (gene_3538 and gene_8587) or (gene_3538 and gene_9086) or (gene_3538 and gene_935) or (gene_3538 and gene_9433) or (gene_3984 and gene_5038) or (gene_3985 and gene_5038) or (gene_3986 and gene_5038) or (gene_3987 and gene_5038) or (gene_50 and gene_5038) or (gene_5038 and gene_6123) or (gene_5038 and gene_85) or (gene_5038 and gene_8587) or (gene_5038 and gene_9086) or (gene_5038 and gene_935) or (gene_5038 and gene_9433)																			
+reactions_to_add		rxn00159	m0	malic enzyme, NAD	>	gene_12257 or gene_5291 or gene_6307																			
+reactions_to_add		rxn00171	c0	acetaldehyde dehydrogenase (acylating), ADHE N-terminal domain	=	gene_1740 or gene_27389																			
+reactions_to_add		rxn00224	c0	protoheme ferro-lyase (protoporphyrin-forming)	>																				
+reactions_to_add		rxn00248	c0	malate dehydrogenase, cytosolic	=	gene_11949 or gene_8579 or gene_9746																			
+reactions_to_add		rxn00284	m0	fumarate reductase PLACEHOLDER (NADH + fumarate -> NAD + succinate)	<	gene_10964 or (gene_2680 and gene_6751) or gene_7807																			
+reactions_to_add		rxn00305	c0	PEP carboxykinase, GTP (gene-supported; iNlan20 R_PEPCK_re)	=	gene_11494 or gene_1599 or gene_561 or gene_6820																			
+reactions_to_add		rxn00306	c0	Succinate:CoA ligase (GDP-forming)	>																				
+reactions_to_add		rxn00339	c0	L-Aspartate:ammonia ligase (ADP-forming)	>																				
+reactions_to_add		rxn00467	c0	L-Ornithine:2-oxo-acid aminotransferase	<																				
+reactions_to_add		rxn00500	c0	D-lactate dehydrogenase (NAD)	=	gene_6051 or gene_6893 or gene_6987 or gene_7143																			
+reactions_to_add		rxn00527	c0	L-tyrosine:2-oxoglutarate aminotransferase	<																				
+reactions_to_add		rxn00599	c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	>																				
+reactions_to_add		rxn00606	c0	alpha,alpha-Trehalose-6-phosphate phosphoglucohydrolase	<																				
+reactions_to_add		rxn00693	c0	5-Methyltetrahydrofolate:L-homocysteine S-methyltransferase	>																				
+reactions_to_add		rxn00856	c0	putrescine:2-oxoglutarate aminotransferase	>																				
+reactions_to_add		rxn00898	c0	2,3-Dihydroxy-3-methylbutanoate hydro-lyase	>																				
+reactions_to_add		rxn00910	c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	<																				
+reactions_to_add		rxn01265	c0	Nicotinate D-ribonucleotide:diphosphate phosphoribosyltransferase	<																				
+reactions_to_add		rxn01361	c0	(S)-dihydroorotate:NAD+ oxidoreductase	>																				
+reactions_to_add		rxn01575	c0	L-Isoleucine:2-oxoglutarate aminotransferase	<																				
+reactions_to_add		rxn01602	c0	dihydrofolate:NADP+ oxidoreductase	<																				
+reactions_to_add		rxn02155	c0	ATP:nicotinamide-nucleotide adenylyltransferase	>																				
+reactions_to_add		rxn02185	c0	2-Acetolactate pyruvate-lyase (carboxylating)	<																				
+reactions_to_add		rxn02186	c0	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)	>																				
+reactions_to_add		rxn02264	c0	Hydroxymethylbilane hydro-lyase(cyclizing)	>																				
+reactions_to_add		rxn02287	c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	>																				
+reactions_to_add		rxn02288	c0	Uroporphyrinogen-III carboxy-lyase	>																				
+reactions_to_add		rxn02341	c0	N-[(R)-4'-Phosphopantothenoyl]-L-cysteine carboxy-lyase	>																				
+reactions_to_add		rxn04786	c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	>																				
+reactions_to_add		rxn05145	c0	phosphate-transporting ATPase	>																				
+reactions_to_add		rxn05150	c0	zinc transport via ABC system	>																				
+reactions_to_add		rxn05164	c0	ATP phosphohydrolase (polar-amino-acid-importing)	>																				
+reactions_to_add		rxn05219	c0	nonpolar-amino-acid-transporting ATPase	>																				
+reactions_to_add		rxn05237	c0	ATP phosphohydrolase (polar-amino-acid-importing)	>																				
+reactions_to_add		rxn05243	c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	>																				
+reactions_to_add		rxn05292	c0	TRANS-RXNBWI-115528.ce	>																				
+reactions_to_add		rxn05319	c0	H2O diffusion e0<->c0 (template 'spontaneous'; the draft has none, and fermentation needs 2 H2O per glucose)	=																				
+reactions_to_add		rxn05488	c0	acetate/H+ symport e0<->c0	=																				
+reactions_to_add		rxn05488	m0	acetate/H+ symport c0<->m0	=																				
+reactions_to_add		rxn05514	c0	calcium transport in/out via proton antiporter	<																				
+reactions_to_add		rxn05555	c0	iron (II) transport via ABC system	>																				
+reactions_to_add		rxn05559	c0	formate/H+ symport e0<->c0	=																				
+reactions_to_add		rxn05559	m0	formate/H+ symport c0<->m0	=																				
+reactions_to_add		rxn05616	c0	TRANS-RXN-141.ce	<																				
+reactions_to_add		rxn05618	c0	manganese transport in via proton symport	>																				
+reactions_to_add		rxn05638	c0	TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO	>																				
+reactions_to_add		rxn05654	m0	succinate/H+ symport c0<->m0	=																				
+reactions_to_add		rxn05669	c0	TRANS-RXNBWI-115637.ce.maizeexp.VAL_VAL	>																				
+reactions_to_add		rxn05759	m0	[FeFe]-hydrogenase, ferredoxin -> H2	>	gene_12921																			
+reactions_to_add		rxn05938	m0	pyruvate:ferredoxin oxidoreductase (PFOR)	<	gene_10504																			
+reactions_to_add		rxn06023	c0	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase	>																				
+reactions_to_add		rxn07465	c0	L-2,4-diaminobutanoate carboxy-lyase	>																				
+reactions_to_add		rxn08350	c0	D-lactate/H+ symport e0<->c0	=																				
+reactions_to_add		rxn08691	c0	H2 diffusion c0<->e0	=																				
+reactions_to_add		rxn08691	m0	H2 diffusion c0<->m0	=																				
+reactions_to_add		rxn08730	m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per H2; no proton pump or ATP synthase remains in m0)	=																				
+reactions_to_add		rxn09121	c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	=																				
+reactions_to_add		rxn09180	c0	protoporphyrinogen oxidase (anaerobic)	>																				
+reactions_to_add		rxn09399	c0	1,4-alpha-glucan branching enzyme	>																				
+reactions_to_add		rxn09646	c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn09684; ATP cost of AUS1/PDR11 not represented)	=																				
+reactions_to_add		rxn09674	c0	TRANS-RXN-58.cp	>																				
+reactions_to_add		rxn10003	c0	phosphopantothenate-cysteine ligase	>																				
+reactions_to_add		rxn10473	c0	chloride (Cl-1) transport via diffusion (extracellular to periplasm)	<																				
+reactions_to_add		rxn10474	c0	cobalt (Co+2) transport via diffusion (extracellular to periplasm)	<																				
+reactions_to_add		rxn10481	c0	Copper transport via ABC system	>																				
+reactions_to_add		rxn10621	c0	sirohydrochlorin dehydrogenase (NAD)	>																				
+reactions_to_add		rxn10623	c0	sirohydrochlorin ferrochetalase	>																				
+reactions_to_add		rxn10868	c0	ammonium transport out via K+ antiport	<																				
+reactions_to_add		rxn13782	c0	Protein biosynthesis	>																				
+reactions_to_add		rxn13783	c0	DNA replication	>																				
+reactions_to_add		rxn13784	c0	RNA transcription	>																				
+reactions_to_add		rxn16350	m0	electron-bifurcating hydrogenase NADH + 2 Fd(red) -> 2 H2	<	(gene_12921 and gene_15205 and gene_7306)																			
+reactions_to_add		rxn25164	m0	acetate:succinate CoA-transferase (ASCT)	=	gene_6719																			
+reactions_to_add		rxn29240	c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; no proton pump in the hydrogenosome)	=																				
+reactions_to_change							R-2-45-OCTAPRENYL-45-6-45-METHOXYPHENOL-45-HYDROX-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-2-45-OCTAPRENYL-45-METHOXY-45-BENZOQ-45-METH-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-3-46-2-46-1-46-91-45-RXN-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-13394-47-WATER-47--47-L-45-ALPHA-45-ALANINE-47-ASN-46-37-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-210-47-WATER-47--47-ARG-47-TYR-46-23-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-3-46-4-46-13-46-5-45-RXN-45-GLYCYLGLYCINE-47-WATER-47--47-GLY-47-GLY-46-29-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-4-46-3-46-1-46-4-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-ATPSYN-45-RXN-45-L2R-91-CCO-45-VAC-45-LUM-93_c0	<																	
+reactions_to_change							R-ATPSYN-45-RXN-45-R2L-91-CCO-45-EXTRACELLULAR-93_c0	>																	
+reactions_to_change							R-CYSTATHIONASE-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-DCMP-45-DEAMINASE-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-DCTP-45-DEAM-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-DHHB-45-METHYLTRANSFER-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-FATTY-45-ACYL-45-COA-45-SYNTHASE-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-GCVMULTI-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-GUANINE-45-DEAMINASE-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-NMNAMIDOHYDRO-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-PI45BPP-SC_c0	>																	
+reactions_to_change							R-R128-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-R13-45-RXN-45-L2R_c0	>																	
+reactions_to_change							R-RIBONUCLEOSIDE-45-DIP-45-REDUCTII-45-RXN-45-R2L_c0	>																	
+reactions_to_change							R-RXN-45-11811-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-RXN-45-11811-45-L2R-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-RXN-45-11811-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-2043-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-RXN-45-7566-45-R2L_c0	>																	
+reactions_to_change							R-RXN-45-8888-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-9243-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-9277-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-9278-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-9644-45-L2R_c0	>																	
+reactions_to_change							R-RXN-45-9673-45-L2R_c0	>																	
+reactions_to_change							R-RXN0-45-722-45-L2R_c0	>																	
+reactions_to_change							R-RXN0-45-747-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-100-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-116-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-121-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-122-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-123-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-125-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-126-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-127-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-138-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-160-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-190-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-191-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-192-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-233-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-234-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-235-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-236-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-237-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-238-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-239-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-240-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-241-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-242-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-243-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-244-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-245-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-246-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-247-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-249-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-250-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-251-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-252-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-253-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-254-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-255-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-256-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-257-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-264-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-265-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-266-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-342-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-343-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-344-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-345-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-346-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-347-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-348-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-349-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-350-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-351-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-352-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-353-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-354-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-355-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-356-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-357-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-358-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-359-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-360-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-361-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-362-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-363-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-364-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-365-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-366-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-367-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-368-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-369-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-370-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-371-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-372-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-373-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-374-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-375-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-376-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-377-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-378-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-379-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-380-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-381-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-382-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-383-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-384-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-385-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-386-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-387-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-388-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-389-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-390-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-391-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-392-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-393-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-394-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-395-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-396-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-397-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-398-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-399-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-400-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-401-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-402-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-403-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-404-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-405-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-406-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-407-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-408-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-409-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-41-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-410-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-411-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-412-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-413-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-414-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-415-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-416-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-417-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-418-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-419-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-420-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-421-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-422-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-423-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-424-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-425-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-426-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-427-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-428-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-429-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-430-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-431-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-432-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-433-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-434-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-435-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-436-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-437-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-438-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-439-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-440-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-441-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-501-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-506-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-509-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-511-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-515-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-519-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-541-45-L2R_e0	>																	
+reactions_to_change							R-RXN2T-45-55-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-67-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-RXN2T-45-68-45-R2L-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-RXN2T-45-69-45-L2R-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-RXN2T-45-69-45-L2R-91-CCO-45-NUC-45-LUM-93_n0	>																	
+reactions_to_change							R-RXN2T-45-69-45-R2L-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-RXN2T-45-70-45-R2L-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-RXN2T-45-70-45-R2L_c0	>																	
+reactions_to_change							R-RXN2T-45-74-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-75-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-RXN2T-45-77-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-79-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-80-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-81-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-82-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-83-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-84-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-85-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-86-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-87-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-88-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-89-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-90-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-91-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-92-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-93-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-94-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-95-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-96-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-97-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-98-45-L2R_c0	>																	
+reactions_to_change							R-RXN2T-45-99-45-L2R_c0	>																	
+reactions_to_change							R-TRANS-45-RXN-45-198-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN-45-199-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-ALPHA-45-D-45-GALACTOSE-47-PROTON-47--47-ALPHA-45-D-45-GALACTOSE-47-PROTON-46-51-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-BETA-45-D-45-FRUCTOSE-47-PROTON-47--47-BETA-45-D-45-FRUCTOSE-47-PROTON-46-47-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-BETA-45-L-45-ARABINOSE-47-PROTON-47--47-BETA-45-L-45-ARABINOSE-47-PROTON-46-49-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-10330-47-PROTON-47--47-CPD-45-10330-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-10723-47-PROTON-47--47-CPD-45-10723-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-10725-47-PROTON-47--47-CPD-45-10725-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-10726-47-PROTON-47--47-CPD-45-10726-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-12601-47-PROTON-47--47-CPD-45-12601-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD-45-9569-47-PROTON-47--47-CPD-45-9569-47-PROTON-46-33-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD0-45-1108-47-PROTON-47--47-CPD0-45-1108-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-CPD0-45-1110-47-PROTON-47--47-CPD0-45-1110-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-D-45-XYLULOSE-47-PROTON-47--47-D-45-XYLULOSE-47-PROTON-46-37-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-DIHYDROXYACETONE-47-PROTON-47--47-DIHYDROXYACETONE-47-PROTON-46-49-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-GALACTOSE-47-PROTON-47--47-GALACTOSE-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-GLYCERALD-47-PROTON-47--47-GLYCERALD-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-L-45-XYLULOSE-47-PROTON-47--47-L-45-XYLULOSE-47-PROTON-46-37-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-18-45-N-45-ACETYL-45-D-45-GLUCOSAMINE-45-1-45-P-47-PROTON-47--47-N-45-ACETYL-45-D-45-GLUCOSAMINE-45-1-45-P-47-PROTON-46-69-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-231-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-231-45-L2R-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-232-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-232-45-L2R-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-243-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-243-45-L2R-91-CCO-45-MIT-93_m0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-244-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-245-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-246-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-247-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-248-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-250-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-251-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-252-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-253-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-254-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-256-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-257-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-258-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-260-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-309-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-346-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-347-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-347-45-L2R-91-CCO-45-VAC-45-MEM-93_v0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-92-45-MANNITOL-47--47-MANNITOL-46-19-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-TRANS-45-RXN2T-45-92-45-SORBITOL-47--47-SORBITOL-46-19-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	>																	
+reactions_to_change							R-ZH0627_v0	<																	
+reactions_to_change							R-r0195_c0	>																	
+reactions_to_change							R-r0198_e0	>																	
+reactions_to_change							R-r0241_e0	>																	
+reactions_to_change							R-r0317_c0	>																	
+reactions_to_change							R-r0439_c0	>																	
+reactions_to_change							R-r0440_c0	>																	
+reactions_to_change							R-r0450_c0	>																	
+reactions_to_change							R-r0453_c0	>																	
+reactions_to_change							R-r0627_m0	>																	
+reactions_to_change							R-r0628_m0	>																	
+reactions_to_change							R-r0629_m0	>																	
+reactions_to_change							R-r0630_m0	>																	
+reactions_to_change							R-r0740_c0	>																	
+reactions_to_change							R-r0741_c0	>																	
+reactions_to_change							R-r0742_c0	>																	
+reactions_to_change							R-r0746_c0	>																	
+reactions_to_change							R-r0747_c0	>																	
+reactions_to_change							R-r0753_c0	>																	
+reactions_to_change							R-r0763_c0	>																	
+reactions_to_change							R-r0854_c0	>																	
+reactions_to_change							R-r0857_c0	>																	
+reactions_to_change							R-r0861_c0	>																	
+reactions_to_change							R-r0863_c0	>																	
+reactions_to_change							R-r0864_c0	>																	
+reactions_to_change							R-r0866_c0	>																	
+reactions_to_change							R-r0867_c0	>																	
+reactions_to_change							R-r0868_c0	>																	
+reactions_to_change							R-r1057_c0	<																	
+reactions_to_change							R-r1087_c0	>																	
+reactions_to_change							R-r316_c0	>																	
+reactions_to_change							R-r393_c0	>																	
+reactions_to_change							R-r710_c0	>																	
+reactions_to_change							R-r910_c0	<																	
+reactions_to_change							r-0014_c0	>																	
+reactions_to_change							r-0069_c0	>																	
+reactions_to_change							r-0079_c0	>																	
+reactions_to_change							r-0103_c0	<																	
+reactions_to_change							r-0104_c0	<																	
+reactions_to_change							r-0107_c0	>																	
+reactions_to_change							r-0337_c0	>																	
+reactions_to_change							r-0338_c0	<																	
+reactions_to_change							r-0339_c0	>																	
+reactions_to_change							r-0343_c0	>																	
+reactions_to_change							r-0562_c0	>																	
+reactions_to_change							r-0650_c0	>																	
+reactions_to_change							r-0651_c0	>																	
+reactions_to_change							r-0676_c0	>																	
+reactions_to_change							r-0732_c0	>																	
+reactions_to_change							r-0788_c0	>																	
+reactions_to_change							r-0826_c0	>																	
+reactions_to_change							r-1-bb_g0	>																	
+reactions_to_change							r-1014_c0	>																	
+reactions_to_change							r-1016_c0	>																	
+reactions_to_change							r-1044_c0	>																	
+reactions_to_change							r-1053_c0	>																	
+reactions_to_change							r-2-bb_v0	>																	
+reactions_to_change							rxn00001_c0	>																	
+reactions_to_change							rxn00001_m0	>																	
+reactions_to_change							rxn00020_c0	>																	
+reactions_to_change							rxn00022_c0	>																	
+reactions_to_change							rxn00061_c0	>																	
+reactions_to_change							rxn00062_c0	>																	
+reactions_to_change							rxn00076_c0	>																	
+reactions_to_change							rxn00077_c0	>																	
+reactions_to_change							rxn00077_m0	>																	
+reactions_to_change							rxn00092_c0	>																	
+reactions_to_change							rxn00116_c0	>																	
+reactions_to_change							rxn00120_c0	>																	
+reactions_to_change							rxn00121_c0	>																	
+reactions_to_change							rxn00122_c0	>																	
+reactions_to_change							rxn00126_c0	>																	
+reactions_to_change							rxn00127_c0	>																	
+reactions_to_change							rxn00132_c0	>																	
+reactions_to_change							rxn00134_c0	>																	
+reactions_to_change							rxn00138_c0	>																	
+reactions_to_change							rxn00138_n0	>																	
+reactions_to_change							rxn00139_c0	>																	
+reactions_to_change							rxn00141_c0	>																	
+reactions_to_change							rxn00147_c0	>																	
+reactions_to_change							rxn00147_m0	>																	
+reactions_to_change							rxn00161_m0	>	gene_12257 or gene_5291 or gene_6307																
+reactions_to_change							rxn00170_c0	>																	
+reactions_to_change							rxn00170_m0	>																	
+reactions_to_change							rxn00178_c0	<																	
+reactions_to_change							rxn00179_c0	>																	
+reactions_to_change							rxn00184_c0	<																	
+reactions_to_change							rxn00189_c0	>																	
+reactions_to_change							rxn00192_m0	>																	
+reactions_to_change							rxn00194_c0	>																	
+reactions_to_change							rxn00199_c0	>																	
+reactions_to_change							rxn00205_c0	>																	
+reactions_to_change							rxn00220_c0	>																	
+reactions_to_change							rxn00221_c0	>																	
+reactions_to_change							rxn00236_c0	>																	
+reactions_to_change							rxn00241_c0	>																	
+reactions_to_change							rxn00285_m0		(gene_3139 and gene_5864) or (gene_5864 and gene_6874)																
+reactions_to_change							rxn00299_c0	>																	
+reactions_to_change							rxn00301_c0	>																	
+reactions_to_change							rxn00333_c0	>																	
+reactions_to_change							rxn00342_c0	>																	
+reactions_to_change							rxn00346_c0	>																	
+reactions_to_change							rxn00351_c0	>																	
+reactions_to_change							rxn00359_c0	>																	
+reactions_to_change							rxn00363_c0	>																	
+reactions_to_change							rxn00366_c0	>																	
+reactions_to_change							rxn00391_e0	>																	
+reactions_to_change							rxn00408_c0	>																	
+reactions_to_change							rxn00412_c0	>																	
+reactions_to_change							rxn00414_c0	>																	
+reactions_to_change							rxn00420_c0	>																	
+reactions_to_change							rxn00423_c0	>																	
+reactions_to_change							rxn00463_c0	>																	
+reactions_to_change							rxn00470_c0	>																	
+reactions_to_change							rxn00474_c0	<																	
+reactions_to_change							rxn00513_c0	>																	
+reactions_to_change							rxn00545_c0	>																	
+reactions_to_change							rxn00575_e0	>																	
+reactions_to_change							rxn00615_c0	>																	
+reactions_to_change							rxn00641_c0	>																	
+reactions_to_change							rxn00646_c0	>																	
+reactions_to_change							rxn00689_c0	>																	
+reactions_to_change							rxn00706_c0	>																	
+reactions_to_change							rxn00708_c0	>																	
+reactions_to_change							rxn00710_c0	>																	
+reactions_to_change							rxn00727_c0	>																	
+reactions_to_change							rxn00728_c0	>																	
+reactions_to_change							rxn00729_c0	>																	
+reactions_to_change							rxn00743_c0	>																	
+reactions_to_change							rxn00775_c0	>																	
+reactions_to_change							rxn00789_c0	<																	
+reactions_to_change							rxn00790_c0	>																	
+reactions_to_change							rxn00791_c0	>																	
+reactions_to_change							rxn00792_c0	<																	
+reactions_to_change							rxn00829_c0	>																	
+reactions_to_change							rxn00831_c0	>																	
+reactions_to_change							rxn00838_c0	>																	
+reactions_to_change							rxn00851_c0	>																	
+reactions_to_change							rxn00863_c0	>																	
+reactions_to_change							rxn00873_c0	>																	
+reactions_to_change							rxn00881_c0	<																	
+reactions_to_change							rxn00891_c0	>																	
+reactions_to_change							rxn00913_c0	>																	
+reactions_to_change							rxn00917_c0	>																	
+reactions_to_change							rxn00932_c0	>																	
+reactions_to_change							rxn00947_c0	>																	
+reactions_to_change							rxn00953_c0	<																	
+reactions_to_change							rxn00959_m0	>																	
+reactions_to_change							rxn00979_c0	>																	
+reactions_to_change							rxn01018_c0	>																	
+reactions_to_change							rxn01019_c0	>																	
+reactions_to_change							rxn01069_c0	>																	
+reactions_to_change							rxn01101_c0	>																	
+reactions_to_change							rxn01107_c0	>																	
+reactions_to_change							rxn01137_c0	>																	
+reactions_to_change							rxn01145_c0	>																	
+reactions_to_change							rxn01218_c0	>																	
+reactions_to_change							rxn01225_c0	>																	
+reactions_to_change							rxn01255_c0	>																	
+reactions_to_change							rxn01256_c0	>																	
+reactions_to_change							rxn01268_c0	>																	
+reactions_to_change							rxn01269_c0	>																	
+reactions_to_change							rxn01274_c0	>																	
+reactions_to_change							rxn01274_m0	>																	
+reactions_to_change							rxn01303_c0	>																	
+reactions_to_change							rxn01332_c0	>																	
+reactions_to_change							rxn01351_c0	>																	
+reactions_to_change							rxn01360_c0	>																	
+reactions_to_change							rxn01362_c0	>																	
+reactions_to_change							rxn01406_c0	>																	
+reactions_to_change							rxn01420_c0	>																	
+reactions_to_change							rxn01434_c0	>																	
+reactions_to_change							rxn01437_c0	>																	
+reactions_to_change							rxn01445_c0	>																	
+reactions_to_change							rxn01450_c0	>																	
+reactions_to_change							rxn01483_c0	>																	
+reactions_to_change							rxn01486_c0	>																	
+reactions_to_change							rxn01507_c0	>																	
+reactions_to_change							rxn01511_c0	>																	
+reactions_to_change							rxn01514_c0	>																	
+reactions_to_change							rxn01519_c0	>																	
+reactions_to_change							rxn01520_c0	>																	
+reactions_to_change							rxn01521_c0	>																	
+reactions_to_change							rxn01603_c0	>																	
+reactions_to_change							rxn01670_c0	>																	
+reactions_to_change							rxn01677_c0	>																	
+reactions_to_change							rxn01791_c0	>																	
+reactions_to_change							rxn01800_c0	>																	
+reactions_to_change							rxn01844_c0	>																	
+reactions_to_change							rxn01858_c0	>																	
+reactions_to_change							rxn01930_c0	>																	
+reactions_to_change							rxn01961_c0	>																	
+reactions_to_change							rxn01964_c0	>																	
+reactions_to_change							rxn01987_c0	<																	
+reactions_to_change							rxn02004_c0	>																	
+reactions_to_change							rxn02200_m0	<																	
+reactions_to_change							rxn02212_c0	>																	
+reactions_to_change							rxn02213_c0	>																	
+reactions_to_change							rxn02224_c0	<																	
+reactions_to_change							rxn02226_c0	>																	
+reactions_to_change							rxn02400_c0	>																	
+reactions_to_change							rxn02402_c0	>																	
+reactions_to_change							rxn02473_c0	>																	
+reactions_to_change							rxn02507_c0	>																	
+reactions_to_change							rxn02834_c0	>																	
+reactions_to_change							rxn02938_c0	>																	
+reactions_to_change							rxn03084_c0	>																	
+reactions_to_change							rxn03147_c0	>																	
+reactions_to_change							rxn03446_c0	>																	
+reactions_to_change							rxn03841_c0	>																	
+reactions_to_change							rxn03891_c0	>																	
+reactions_to_change							rxn03892_c0	>																	
+reactions_to_change							rxn04147_c0	>																	
+reactions_to_change							rxn04376_c0	>																	
+reactions_to_change							rxn04377_c0	>																	
+reactions_to_change							rxn05028_c0	>																	
+reactions_to_change							rxn05144_c0	>																	
+reactions_to_change							rxn05239_c0	>																	
+reactions_to_change							rxn05289_c0	>																	
+reactions_to_change							rxn05351_c0	>																	
+reactions_to_change							rxn05352_c0	<																	
+reactions_to_change							rxn05353_c0	<																	
+reactions_to_change							rxn05354_c0	<																	
+reactions_to_change							rxn05355_c0	<																	
+reactions_to_change							rxn05356_c0	<																	
+reactions_to_change							rxn05357_c0	<																	
+reactions_to_change							rxn05736_c0	>																	
+reactions_to_change							rxn06033_c0	>																	
+reactions_to_change							rxn06151_e0	>																	
+reactions_to_change							rxn06251_c0	>																	
+reactions_to_change							rxn06367_m0	>																	
+reactions_to_change							rxn06367_r0	>																	
+reactions_to_change							rxn06392_r0	>																	
+reactions_to_change							rxn06434_c0	>																	
+reactions_to_change							rxn06438_c0	>																	
+reactions_to_change							rxn06440_c0	>																	
+reactions_to_change							rxn06443_c0	>																	
+reactions_to_change							rxn06446_c0	>																	
+reactions_to_change							rxn06447_c0	>																	
+reactions_to_change							rxn06449_c0	>																	
+reactions_to_change							rxn06556_c0	>																	
+reactions_to_change							rxn06936_c0	>																	
+reactions_to_change							rxn06937_c0	>																	
+reactions_to_change							rxn08433_c0	>																	
+reactions_to_change							rxn08434_c0	>																	
+reactions_to_change							rxn08448_c0	>																	
+reactions_to_change							rxn08449_c0	>																	
+reactions_to_change							rxn08454_c0	>																	
+reactions_to_change							rxn08456_c0	>																	
+reactions_to_change							rxn08599_c0	>																	
+reactions_to_change							rxn08775_e0	>																	
+reactions_to_change							rxn09296_c0	>																	
+reactions_to_change							rxn09516_c0	>																	
+reactions_to_change							rxn10583_c0	>																	
+reactions_to_change							rxn10584_c0	>																	
+reactions_to_change							rxn10791_c0	>																	
+reactions_to_change							rxn11631_c0	>																	
+reactions_to_change							rxn11699_c0	>																	
+reactions_to_change							rxn11700_c0	>																	
+reactions_to_change							rxn12008_c0	<																	
+reactions_to_change							rxn12633_e0	>																	
+reactions_to_change							rxn12635_e0	>																	
+reactions_to_change							rxn12637_e0	>																	
+reactions_to_change							rxn12639_e0	>																	
+reactions_to_change							rxn12641_e0	>																	
+reactions_to_change							rxn12642_e0	>																	
+reactions_to_change							rxn12643_e0	>																	
+reactions_to_change							rxn12646_e0	>																	
+reactions_to_change							rxn12891_c0	>																	
+reactions_to_change							rxn12947_m0	>																	
+reactions_to_change							rxn12947_r0	>																	
+reactions_to_change							rxn13011_m0	>																	
+reactions_to_change							rxn13011_r0	>																	
+reactions_to_change							rxn13311_m0	>																	
+reactions_to_change							rxn13394_c0	>																	
+reactions_to_change							rxn13414_c0	>																	
+reactions_to_change							rxn18039_e0	>																	
+reactions_to_change							rxn18041_e0	>																	
+reactions_to_change							rxn18042_e0	>																	
+reactions_to_change							rxn18044_e0	>																	
+reactions_to_change							rxn18045_e0	>																	
+reactions_to_change							rxn25762_c0	>																	
+reactions_to_change							rxn26746_c0	>																	
+reactions_to_change							rxn32436_c0	>																	
+reactions_to_change							rxn37323_c0	>																	
+reactions_to_change							rxn38902_c0	>																	
+edit_compound_stoichiometry										rxn00157_m0	cpd00010_c0	0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00010_m0	1.0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00020_c0	0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00020_m0	1.0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00022_c0	0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00022_m0	-1.0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00047_c0	0													
+edit_compound_stoichiometry										rxn00157_m0	cpd00047_m0	-1.0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00003_c0	0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00003_m0	-1.0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00004_c0	0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00004_m0	1.0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00011_c0	0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00011_m0	1.0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00020_c0	0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00020_m0	1.0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00130_c0	0													
+edit_compound_stoichiometry										rxn00159_m0	cpd00130_m0	-1.0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00003_c0	0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00003_m0	-1.0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00004_c0	0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00004_m0	1.0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00036_c0	0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00036_m0	-1.0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00067_c0	0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00067_m0	1.0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00106_c0	0													
+edit_compound_stoichiometry										rxn00284_m0	cpd00106_m0	1.0													
+edit_compound_stoichiometry										rxn00305_c0	cpd00067_c0	-1.0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00029_c0	-1.0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00029_e0	0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00029_m0	1.0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00067_c0	-1.0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00067_e0	0													
+edit_compound_stoichiometry										rxn05488_m0	cpd00067_m0	1.0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00047_c0	-1.0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00047_e0	0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00047_m0	1.0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00067_c0	-1.0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00067_e0	0													
+edit_compound_stoichiometry										rxn05559_m0	cpd00067_m0	1.0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00036_c0	-1.0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00036_e0	0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00036_m0	1.0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00067_c0	-1.0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00067_e0	0													
+edit_compound_stoichiometry										rxn05654_m0	cpd00067_m0	1.0													
+edit_compound_stoichiometry										rxn05759_m0	cpd00067_c0	0													
+edit_compound_stoichiometry										rxn05759_m0	cpd00067_m0	-2.0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11620_c0	0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11620_m0	-2.0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11621_c0	0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11621_m0	2.0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11640_c0	0													
+edit_compound_stoichiometry										rxn05759_m0	cpd11640_m0	1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00010_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00010_m0	1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00011_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00011_m0	-1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00020_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00020_m0	1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00022_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00022_m0	-1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00067_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd00067_m0	-1.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd11620_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd11620_m0	-2.0													
+edit_compound_stoichiometry										rxn05938_m0	cpd11621_c0	0													
+edit_compound_stoichiometry										rxn05938_m0	cpd11621_m0	2.0													
+edit_compound_stoichiometry										rxn08350_c0	cpd00067_e0	-1.0													
+edit_compound_stoichiometry										rxn08350_c0	cpd00067_p0	0													
+edit_compound_stoichiometry										rxn08350_c0	cpd00221_e0	-1.0													
+edit_compound_stoichiometry										rxn08350_c0	cpd00221_p0	0													
+edit_compound_stoichiometry										rxn08691_c0	cpd11640_c0	-1.0													
+edit_compound_stoichiometry										rxn08691_c0	cpd11640_e0	1.0													
+edit_compound_stoichiometry										rxn08691_c0	cpd11640_p0	0													
+edit_compound_stoichiometry										rxn08691_m0	cpd11640_c0	1.0													
+edit_compound_stoichiometry										rxn08691_m0	cpd11640_e0	0													
+edit_compound_stoichiometry										rxn08691_m0	cpd11640_m0	-1.0													
+edit_compound_stoichiometry										rxn08691_m0	cpd11640_p0	0													
+edit_compound_stoichiometry										rxn08730_m0	cpd00067_c0	1.0													
+edit_compound_stoichiometry										rxn08730_m0	cpd00067_e0	0													
+edit_compound_stoichiometry										rxn08730_m0	cpd00067_m0	-1.0													
+edit_compound_stoichiometry										rxn08730_m0	cpd00067_p0	0													
+edit_compound_stoichiometry										rxn09121_c0	cpd00009_c0	-1.0													
+edit_compound_stoichiometry										rxn09121_c0	cpd00009_e0	0													
+edit_compound_stoichiometry										rxn09121_c0	cpd00009_m0	1.0													
+edit_compound_stoichiometry										rxn09121_c0	cpd00009_p0	0													
+edit_compound_stoichiometry										rxn09399_c0	cpd00001_c0	-1.0													
+edit_compound_stoichiometry										rxn09399_c0	cpd11735_c0	-4.0													
+edit_compound_stoichiometry										rxn09646_c0	cpd01170_e0	-1.0													
+edit_compound_stoichiometry										rxn09646_c0	cpd01170_r0	0													
+edit_compound_stoichiometry										rxn16350_m0	cpd00003_m0	-1.0													
+edit_compound_stoichiometry										rxn16350_m0	cpd00004_m0	1.0													
+edit_compound_stoichiometry										rxn16350_m0	cpd00067_m0	3.0													
+edit_compound_stoichiometry										rxn16350_m0	cpd11620_m0	2.0													
+edit_compound_stoichiometry										rxn16350_m0	cpd11621_m0	-2.0													
+edit_compound_stoichiometry										rxn16350_m0	cpd11640_m0	-2.0													
+edit_compound_stoichiometry										rxn25164_m0	cpd00022_m0	-1.0													
+edit_compound_stoichiometry										rxn25164_m0	cpd00029_m0	1.0													
+edit_compound_stoichiometry										rxn25164_m0	cpd00036_m0	-1.0													
+edit_compound_stoichiometry										rxn25164_m0	cpd00078_m0	1.0													
+edit_compound_stoichiometry										rxn29240_c0	cpd00002_c0	1.0													
+edit_compound_stoichiometry										rxn29240_c0	cpd00002_m0	-1.0													
+edit_compound_stoichiometry										rxn29240_c0	cpd00008_c0	-1.0													
+edit_compound_stoichiometry										rxn29240_c0	cpd00008_m0	1.0													
+edit_compound_stoichiometry										rxn09753_m0	cpd00067_m0	0													
+reactions_to_remove	R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0																								
+reactions_to_remove	R-D-DASH-LACDcm_c0																								
+reactions_to_remove	R-DYS1_m0																								
+reactions_to_remove	R-FNADH_c0																								
+reactions_to_remove	R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0																								
+reactions_to_remove	R-NCP1_m0																								
+reactions_to_remove	R-POS5-1_c0																								
+reactions_to_remove	R-POS5-2_m0																								
+reactions_to_remove	R-RXN2T-45-503-45-L2R_c0																								
+reactions_to_remove	R-RXN2T-45-505-45-L2R_c0																								
+reactions_to_remove	R-RXN2T-45-78-45-L2R_c0																								
+reactions_to_remove	R-U101_c0																								
+reactions_to_remove	R-U105_m0																								
+reactions_to_remove	R-U55_c0																								
+reactions_to_remove	R-U68_m0																								
+reactions_to_remove	R-nadh-q-cyto_m0																								
+reactions_to_remove	R-nadh-q-mito_m0																								
+reactions_to_remove	R-r0117_m0																								
+reactions_to_remove	R-r0119_m0																								
+reactions_to_remove	R-r0120_m0																								
+reactions_to_remove	R-r0122_m0																								
+reactions_to_remove	R-r0128_m0																								
+reactions_to_remove	R-r0576_c0																								
+reactions_to_remove	R-r1010_c0																								
+reactions_to_remove	r-0246_m0																								
+reactions_to_remove	r-0477_c0																								
+reactions_to_remove	r-1002_m0																								
+reactions_to_remove	rxn00146_m0																								
+reactions_to_remove	rxn00154_m0																								
+reactions_to_remove	rxn06109_m0																								
+reactions_to_remove	rxn13083_m0																								
+reactions_to_remove	rxn31087_m0																								
+reactions_to_remove	rxn33889_m0																								
+reactions_to_remove	rxn34265_c0																								
+reactions_to_remove	rxn36851_c0																								
+reactions_to_remove	rxn38877_c0																								
+reactions_to_remove	rxn38903_c0																								
+reactions_to_remove	rxn38995_m0																								

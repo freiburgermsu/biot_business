@@ -1,5 +1,5 @@
 condition	variant_kos	yield_before	action	n_candidates	variant	target	NOTE
-glucose_aerobic		30.5	no_single_change_lowers_yield_within_target	6	CI	30.0	diagnostic only - not applied
-glucose_aerobic	frxn13726_m0	22.5	no_single_change_lowers_yield_within_target	4	noCI	22.0	diagnostic only - not applied
-glucose_aerobic	frxn35348_m0	12.5	no_single_change_lowers_yield_within_target	9	AOX_CIIIko	12.0	diagnostic only - not applied
+glucose_aerobic		30.5	no_single_change_lowers_yield_within_target	8	CI	30.0	diagnostic only - not applied
+glucose_aerobic	frxn13726_m0	22.5	no_single_change_lowers_yield_within_target	5	noCI	22.0	diagnostic only - not applied
+glucose_aerobic	frxn35348_m0	12.5	no_single_change_lowers_yield_within_target	8	AOX_CIIIko	12.0	diagnostic only - not applied
 glucose_aerobic	frxn13726_m0;frxn35348_m0	4.5	no_single_change_lowers_yield_within_target	8	noCI_AOX_CIIIko	4.0	diagnostic only - not applied

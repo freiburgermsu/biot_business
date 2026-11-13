@@ -1,6 +1,6 @@
 model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	unknown_formula_secreted	kos	exchanges
-Phch4_2_raw	base	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00011_e0:-0.5;EX_cpd00794_e0:0.5;EX_cpd00242_e0:0.5;EX_cpd00067_e0:0.5;EX_cpd00027_e0:-1.0
-Phch4_2_raw	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00011_e0:-0.5;EX_cpd00794_e0:0.5;EX_cpd00242_e0:0.5;EX_cpd00067_e0:0.5;EX_cpd00027_e0:-1.0
+Phch4_2_raw	base	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00027_e0:-1.0;EX_cpd00082_e0:1.0
+Phch4_2_raw	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00027_e0:-1.0;EX_cpd00082_e0:1.0
 Phch4_2_raw	base	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
 Phch4_2_raw	base	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
 Phch4_2_raw	base	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
