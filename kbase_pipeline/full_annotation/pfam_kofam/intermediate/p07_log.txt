@@ -1,0 +1,160 @@
+organism  proteins  reported_hits  assignments  genes_with_KO  distinct_KOs  untranslated_genes_with_KO  untranslated_genes
+Phchr4_2     12256         358585         4207           4071          3305                          28                 305
+ Caecom1     15009         476552         4154           3997          2826                          82                 836
+               group     ko  n_assigned_Phchr4_2                           genes_Phchr4_2  n_assigned_Caecom1                                      genes_Caecom1 untranslated_in_kbase_Caecom1 best_subthreshold_Caecom1
+                PFOR K00169                    0                                                            0                                                                                    gene_10504:216.6/292.53
+                PFOR K00170                    0                                                            0                                                                                    gene_10504:175.7/324.03
+                PFOR K00171                    0                                                            0                                                                                     gene_10504:43.9/103.80
+                PFOR K00172                    0                                                            0                                                                                    gene_10504:118.3/149.40
+                PFOR K03737                    0                                                            1                                         gene_10504                                                        
+                 PFL K00656                    0                                                           33 gene_50;gene_85;gene_935;gene_2851;gene_2852;ge...                    gene_24327   gene_10493:207.7/285.67
+              PFL-AE K04069                    0                                                            2                                gene_3538;gene_5038                                   gene_2307:69.9/108.77
+                ADHE K04072                    0                                                            2                               gene_1740;gene_27389                                 gene_27729:569.9/644.30
+    FeFe_hydrogenase K00532                    0                                                            0                                                                                    gene_12921:588.8/919.57
+    FeFe_hydrogenase K00533                    0                                                            0                                                                                    gene_12921:404.5/540.17
+    FeFe_hydrogenase K18330                    0                                                            0                                                                                     gene_7306:150.0/235.93
+    FeFe_hydrogenase K18331                    0                                                            0                                                                                    gene_15205:450.0/994.73
+    FeFe_hydrogenase K18332                    0                                                            0                                                                                    gene_12921:764.8/807.37
+                 SCS K01899                    1                                gene_5775                   2                                gene_3139;gene_6874                                  gene_5864:121.1/569.10
+                 SCS K01900                    1                                gene_5909                   1                                          gene_5864                                                        
+   acetate_ASCT_ACH1 K18118                    0                                                            0                                                                                     gene_6719:622.2/695.47
+   acetate_ASCT_ACH1 K01067                    0                                                            0                                                                                     gene_6719:205.5/704.03
+    acetate_AckA_Pta K00925                    1                                gene_9158                   0                                                                                                           
+    acetate_AckA_Pta K00625                    0                                                            0                                                                                                           
+    acetate_AckA_Pta K13788                    0                                                            0                                                                                                           
+     acetate_ACS_ADP K01895                    3           gene_9958;gene_9961;gene_12334                   0                                                                                     gene_3541:224.9/779.07
+     acetate_ACS_ADP K01905                    0                                                            0                                                                                      gene_6874:76.3/568.67
+     acetate_ACS_ADP K22224                    0                                                            0                                                                                      gene_9749:30.8/303.93
+        malic_enzyme K00027                    2                      gene_6450;gene_8894                   2                                gene_5291;gene_6307                                 gene_12257:337.9/498.17
+        malic_enzyme K00028                    0                                                            0                                                                                     gene_5291:584.8/715.03
+        malic_enzyme K00029                    2                      gene_6450;gene_8894                   3                     gene_5291;gene_6307;gene_12257                                                        
+           malate_DH K00024                    0                                                            0                                                                                    gene_11949:217.5/358.83
+           malate_DH K00025                    0                                                            0                                                                                     gene_11949:46.3/542.60
+           malate_DH K00026                    2                      gene_144;gene_11766                   2                               gene_8579;gene_11949                                  gene_9746:274.3/494.00
+           PEPCK_GTP K01596                    0                                                            4            gene_561;gene_1599;gene_6820;gene_11494                                   gene_2585:18.2/320.43
+           PEPCK_ATP K01610                    1                                gene_4427                   0                                                                                                           
+                PPDK K01006                    0                                                            0                                                                                     gene_12803:77.0/375.17
+                 PPS K01007                    0                                                            0                                                                                    gene_15484:217.8/393.70
+     pyruvate_kinase K00873                    1                                gene_5763                   0                                                                                                           
+                PEPC K01595                    0                                                            0                                                                                                           
+pyruvate_carboxylase K01958                    1                                gene_3662                   0                                                                                     gene_7044:368.0/796.40
+                 PDH K00161                    1                                gene_2172                   0                                                                                     gene_11763:25.0/423.00
+                 PDH K00162                    1                                 gene_398                   0                                                                                                           
+                 PDH K00627                    1                                gene_5719                   0                                                                                                           
+                 PDH K00382                    1                               gene_11601                   0                                                                                      gene_839:200.8/475.60
+                 LDH K00016                    0                                                            0                                                                                      gene_8579:76.6/327.13
+                 AOX K17893                    1                                gene_8346                   0                                                                                                           
+                NDH2 K03885                    4 gene_1556;gene_7573;gene_8453;gene_10405                   0                                                                                     gene_10750:40.4/205.93
+                NDH2 K17872                    0                                                            0                                                                                     gene_10750:23.9/340.07
+    complexI_nuclear K03934                    1                               gene_11300                   0                                                                                   gene_12921:155.9/1063.80
+    complexI_nuclear K03935                    1                                gene_6268                   0                                                                                                           
+    complexI_nuclear K03936                    1                                gene_5920                   0                                                                                                           
+    complexI_nuclear K03937                    1                                gene_8096                   0                                                                                                           
+    complexI_nuclear K03938                    1                                gene_8901                   0                                                                                                           
+    complexI_nuclear K03939                    1                                gene_5556                   0                                                                                                           
+    complexI_nuclear K03940                    1                                gene_4747                   0                                                                                                           
+    complexI_nuclear K03941                    1                                 gene_511                   0                                                                                     gene_12921:16.0/370.63
+    complexI_nuclear K03942                    1                                gene_8762                   0                                                                                    gene_15205:843.6/898.17
+    complexI_nuclear K03943                    1                                gene_2403                   1                                          gene_7306                                                        
+    complexI_nuclear K03944                    0                                                            0                                                                                       gene_4754:26.1/46.17
+    complexI_nuclear K03945                    1                                 gene_922                   0                                                                                                           
+    complexI_nuclear K03946                    1                                gene_7599                   0                                                                                                           
+    complexI_nuclear K03947                    0                                                            0                                                                                                           
+    complexI_nuclear K03948                    1                                 gene_806                   0                                                                                                           
+    complexI_nuclear K03949                    1                                gene_5509                   0                                                                                                           
+    complexI_nuclear K03950                    1                               gene_11791                   0                                                                                                           
+    complexI_nuclear K03951                    0                                                            0                                                                                                           
+    complexI_nuclear K03952                    1                                 gene_645                   0                                                                                        gene_823:19.7/48.57
+    complexI_nuclear K03953                    1                                gene_7693                   0                                                                                      gene_8321:34.7/196.20
+    complexI_nuclear K03954                    0                                                            0                                                                                      gene_7045:16.0/158.87
+    complexI_nuclear K03955                    1                                gene_5683                   0                                                                                                           
+    complexI_nuclear K03956                    1                                gene_5618                   0                                                                                        gene_454:45.3/71.53
+    complexI_nuclear K03957                    0                                                            0                                                                                      gene_20186:16.8/36.47
+    complexI_nuclear K03958                    0                                                            0                                                                                                           
+    complexI_nuclear K03959                    1                                gene_5197                   0                                                                                                           
+    complexI_nuclear K03960                    0                                                            0                                                                                                           
+    complexI_nuclear K03961                    0                                                            0                                                                                                           
+    complexI_nuclear K03962                    0                                                            0                                                                                                           
+    complexI_nuclear K03963                    1                                 gene_147                   0                                                                                                           
+    complexI_nuclear K03964                    1                                gene_9673                   0                                                                                                           
+    complexI_nuclear K03965                    1                                 gene_495                   0                                                                                                           
+    complexI_nuclear K03966                    1                                gene_9484                   0                                                                                                           
+    complexI_nuclear K11352                    1                                gene_1065                   0                                                                                                           
+    complexI_nuclear K11353                    1                                 gene_513                   0                                                                                                           
+       complexII_SDH K00234                    1                                gene_2507                   0                                                                                    gene_6751:792.2/1141.87
+       complexII_SDH K00235                    1                                gene_7347                   0                                                                                     gene_2680:348.7/503.50
+       complexII_SDH K00236                    1                                gene_9373                   0                                                                                      gene_1242:50.3/137.53
+       complexII_SDH K00237                    1                                gene_3819                   0                                                                                       gene_3204:89.7/94.93
+  fumarate_reductase K18561                    0                                                            0                                                                                     gene_7807:484.6/572.97
+  fumarate_reductase K00244                    0                                                            0                                                                                     gene_6751:440.1/695.47
+          complexIII K00411                    1                                gene_5436                   0                                                                                      gene_13015:43.0/79.00
+          complexIII K00413                    1                                gene_3622                   0                                                                                                           
+          complexIII K00412                    0                                                            0                                                                                                           
+           complexIV K02256                    0                                                            0                                                                                      gene_7325:15.0/918.20
+           complexIV K02261                    0                                                            0                                                                                                           
+           complexIV K02262                    0                                                            0                                                                                                           
+           complexIV K02263                    1                                gene_1537                   0                                                                                                           
+           complexIV K02264                    1                               gene_12199                   0                                                                                                           
+           complexIV K02265                    1                                gene_9635                   0                                                                                                           
+           complexIV K02266                    1                                gene_5767                   0                                                                                                           
+           complexIV K02267                    1                                gene_9359                   0                                                                                                           
+  complexIV_assembly K02258                    1                                gene_9621                   0                                                                                                           
+  complexIV_assembly K02259                    1                                 gene_784                   0                                                                                       gene_1644:16.4/66.87
+  complexIV_assembly K02260                    1                                gene_2581                   0                                                                                                           
+   F1F0_ATP_synthase K02132                    1                                gene_3713                   0                                                                                     gene_1083:868.8/976.77
+   F1F0_ATP_synthase K02133                    1                                gene_1505                   0                                                                                    gene_414:1028.5/1075.23
+   F1F0_ATP_synthase K02136                    1                                gene_9868                   0                                                                                     gene_2208:264.1/315.97
+   F1F0_ATP_synthase K02137                    1                                gene_4834                   0                                                                                                           
+   F1F0_ATP_synthase K02126                    0                                                            0                                                                                                           
+   F1F0_ATP_synthase K02128                    0                                                            0                                                                                                           
+organism                                  marker                  kos  n_marker_positive  n_ko_assigned  both                                      marker_only   ko_only
+Phchr4_2                      PFL_glycyl_radical               K00656                  0              0     0                                                           
+Phchr4_2                   PFL_activating_enzyme               K04069                  0              0     0                                                           
+Phchr4_2                       ADHE_bifunctional               K04072                  0              0     0                                                           
+Phchr4_2 PFOR_pyruvate_ferredoxin_oxidoreductase        K03737;K00169                  0              0     0                                                           
+Phchr4_2                FeFe_hydrogenase_or_NAR1 K00532;K00533;K18332                  0              0     0                                                           
+Phchr4_2                               SCS_alpha               K01899                  1              1     1                                                           
+Phchr4_2                                SCS_beta               K01900                  1              1     1                                                           
+Phchr4_2                            malic_enzyme K00027;K00028;K00029                  3              2     2                                  gene_6526(1.00)          
+Phchr4_2                        ASCT_Ach1_family        K18118;K01067                  0              0     0                                                           
+Phchr4_2                          acetate_kinase               K00925                  1              1     1                                                           
+Phchr4_2                   phosphotransacetylase        K00625;K13788                  0              0     0                                                           
+Phchr4_2                 AOX_alternative_oxidase               K17893                  1              1     1                                                           
+Phchr4_2                         CI_49kDa_NDUFS2               K03935                  1              1     1                                                           
+Phchr4_2                         CI_30kDa_NDUFS3               K03936                  1              1     1                                                           
+Phchr4_2                         CI_51kDa_NDUFV1               K03942                  1              1     1                                                           
+Phchr4_2                         CI_24kDa_NDUFV2               K03943                  1              1     1                                                           
+Phchr4_2                         CI_75kDa_NDUFS1               K03934                  1              1     1                                                           
+Phchr4_2                          CI_PSST_NDUFS7               K03940                  1              1     1                                                           
+Phchr4_2                          CI_TYKY_NDUFS8               K03941                  1              1     1                                                           
+Phchr4_2                    NDH2_type_II_NADH_DH        K03885;K17872                  4              4     4                                                           
+Phchr4_2           ATP_synt_ab_alpha_beta_family        K02132;K02133                  2              2     2                                                           
+Phchr4_2                           F1_gamma_ATP3               K02136                  1              1     1                                                           
+Phchr4_2                            F1_OSCP_ATP5               K02137                  1              1     1                                                           
+Phchr4_2                    SDH_FRD_flavoprotein K00234;K18561;K00244                  3              1     1                  gene_4573(0.85);gene_7791(0.17)          
+Phchr4_2                             SDH_FRD_FeS               K00235                  1              1     1                                                           
+ Caecom1                      PFL_glycyl_radical               K00656                 34             33    33                                 gene_22595(0.53)          
+ Caecom1                   PFL_activating_enzyme               K04069                  3              2     2                                  gene_2307(0.64)          
+ Caecom1                       ADHE_bifunctional               K04072                  2              2     2                                                           
+ Caecom1 PFOR_pyruvate_ferredoxin_oxidoreductase        K03737;K00169                  1              1     1                                                           
+ Caecom1                FeFe_hydrogenase_or_NAR1 K00532;K00533;K18332                  1              0     0                                 gene_12921(0.95)          
+ Caecom1                               SCS_alpha               K01899                  2              2     2                                                           
+ Caecom1                                SCS_beta               K01900                  1              1     1                                                           
+ Caecom1                            malic_enzyme K00027;K00028;K00029                  3              3     3                                                           
+ Caecom1                        ASCT_Ach1_family        K18118;K01067                  1              0     0                                  gene_6719(0.89)          
+ Caecom1                          acetate_kinase               K00925                  0              0     0                                                           
+ Caecom1                   phosphotransacetylase        K00625;K13788                  0              0     0                                                           
+ Caecom1                 AOX_alternative_oxidase               K17893                  0              0     0                                                           
+ Caecom1                         CI_49kDa_NDUFS2               K03935                  0              0     0                                                           
+ Caecom1                         CI_30kDa_NDUFS3               K03936                  0              0     0                                                           
+ Caecom1                         CI_51kDa_NDUFV1               K03942                  0              0     0                                                           
+ Caecom1                         CI_24kDa_NDUFV2               K03943                  0              1     0                                                  gene_7306
+ Caecom1                         CI_75kDa_NDUFS1               K03934                  0              0     0                                                           
+ Caecom1                          CI_PSST_NDUFS7               K03940                  0              0     0                                                           
+ Caecom1                          CI_TYKY_NDUFS8               K03941                  0              0     0                                                           
+ Caecom1                    NDH2_type_II_NADH_DH        K03885;K17872                  0              0     0                                                           
+ Caecom1           ATP_synt_ab_alpha_beta_family        K02132;K02133                  2              0     0                   gene_414(0.96);gene_1083(0.89)          
+ Caecom1                           F1_gamma_ATP3               K02136                  1              0     0                                  gene_2208(0.84)          
+ Caecom1                            F1_OSCP_ATP5               K02137                  0              0     0                                                           
+ Caecom1                    SDH_FRD_flavoprotein K00234;K18561;K00244                  3              0     0 gene_6751(0.69);gene_7807(0.85);gene_10964(0.72)          
+ Caecom1                             SDH_FRD_FeS               K00235                  1              0     0                                  gene_2680(0.69)          

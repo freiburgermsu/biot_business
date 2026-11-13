@@ -1,0 +1,38 @@
+{
+ "Phchr4_2": {
+  "old": {
+   "ref": "255060/12/1",
+   "n_features": 12256,
+   "n_with_translation": 11951,
+   "n_jgi_genes_without_translation": 305,
+   "n_identical_to_jgi": 11935,
+   "n_trailing_stop": 0
+  },
+  "new": {
+   "ref": "276551/7/1",
+   "n_features": 12256,
+   "n_with_translation": 11939,
+   "n_jgi_genes_without_translation": 317,
+   "n_identical_to_jgi": 11935,
+   "n_trailing_stop": 0
+  }
+ },
+ "Caecom1": {
+  "old": {
+   "ref": "255060/3/1",
+   "n_features": 15009,
+   "n_with_translation": 14173,
+   "n_jgi_genes_without_translation": 836,
+   "n_identical_to_jgi": 14126,
+   "n_trailing_stop": 0
+  },
+  "new": {
+   "ref": "276551/10/1",
+   "n_features": 15009,
+   "n_with_translation": 14132,
+   "n_jgi_genes_without_translation": 877,
+   "n_identical_to_jgi": 14126,
+   "n_trailing_stop": 0
+  }
+ }
+}

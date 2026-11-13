@@ -1,0 +1,36 @@
+{
+ "Phchr4_2": {
+  "old": {
+   "ref": "255060/12/1",
+   "n_features": 12256,
+   "n_translated": 11951,
+   "n_untranslated": 305
+  },
+  "new": {
+   "ref": "276551/7/1",
+   "n_features": 12256,
+   "n_translated": 11939,
+   "n_untranslated": 317
+  },
+  "untranslated_both": 305,
+  "untranslated_old_only": 0,
+  "untranslated_new_only": 12
+ },
+ "Caecom1": {
+  "old": {
+   "ref": "255060/3/1",
+   "n_features": 15009,
+   "n_translated": 14173,
+   "n_untranslated": 836
+  },
+  "new": {
+   "ref": "276551/10/1",
+   "n_features": 15009,
+   "n_translated": 14132,
+   "n_untranslated": 877
+  },
+  "untranslated_both": 836,
+  "untranslated_old_only": 0,
+  "untranslated_new_only": 41
+ }
+}

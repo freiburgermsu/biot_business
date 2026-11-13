@@ -1,0 +1,127 @@
+{
+ "Phchr4_2": {
+  "n_candidate_genes": 157,
+  "n_missing_sequence": 0,
+  "n_residues": 86124,
+  "rows_by_group_tier": {
+   "acetyl_esterase_CA_deacetylation": {
+    "jgi": 6,
+    "pfam_only": 0,
+    "relaxed": 2,
+    "strict": 7
+   },
+   "beta_glucosidase": {
+    "jgi": 1,
+    "pfam_only": 1,
+    "relaxed": 0,
+    "strict": 12
+   },
+   "cellulose_auxiliary_oxidative": {
+    "jgi": 0,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 38
+   },
+   "cellulose_endo_exo": {
+    "jgi": 1,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 46
+   },
+   "dextrin_hydrolysis": {
+    "jgi": 0,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 17
+   },
+   "hemicellulose_esterase": {
+    "jgi": 6,
+    "pfam_only": 0,
+    "relaxed": 3,
+    "strict": 9
+   },
+   "hemicellulose_mannan": {
+    "jgi": 0,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 24
+   },
+   "hemicellulose_xylan_backbone": {
+    "jgi": 0,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 9
+   },
+   "hemicellulose_xylan_debranching": {
+    "jgi": 0,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 7
+   },
+   "hemicellulose_xyloglucan": {
+    "jgi": 2,
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 0
+   }
+  },
+  "n_genes_with_dockerin_PF02013_union": 0,
+  "n_genes_with_dockerin_PF02013_kbase_only": 0,
+  "n_candidate_genes_with_dockerin": 0
+ },
+ "Caecom1": {
+  "n_candidate_genes": 322,
+  "n_missing_sequence": 0,
+  "n_residues": 170037,
+  "rows_by_group_tier": {
+   "acetyl_esterase_CA_deacetylation": {
+    "pfam_only": 3,
+    "relaxed": 59,
+    "strict": 52
+   },
+   "beta_glucosidase": {
+    "pfam_only": 1,
+    "relaxed": 0,
+    "strict": 16
+   },
+   "cellulose_endo_exo": {
+    "pfam_only": 3,
+    "relaxed": 0,
+    "strict": 70
+   },
+   "dextrin_hydrolysis": {
+    "pfam_only": 0,
+    "relaxed": 0,
+    "strict": 12
+   },
+   "hemicellulose_esterase": {
+    "pfam_only": 3,
+    "relaxed": 63,
+    "strict": 70
+   },
+   "hemicellulose_mannan": {
+    "pfam_only": 3,
+    "relaxed": 1,
+    "strict": 28
+   },
+   "hemicellulose_xylan_backbone": {
+    "pfam_only": 2,
+    "relaxed": 3,
+    "strict": 43
+   },
+   "hemicellulose_xylan_debranching": {
+    "pfam_only": 0,
+    "relaxed": 2,
+    "strict": 28
+   },
+   "hemicellulose_xyloglucan": {
+    "pfam_only": 0,
+    "relaxed": 2,
+    "strict": 0
+   }
+  },
+  "n_genes_with_dockerin_PF02013_union": 399,
+  "n_genes_with_dockerin_PF02013_kbase_only": 134,
+  "n_candidate_genes_with_dockerin": 109
+ }
+}

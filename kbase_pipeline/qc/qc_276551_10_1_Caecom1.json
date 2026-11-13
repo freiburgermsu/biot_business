@@ -1,0 +1,59 @@
+{
+ "ref": "276551/10/1",
+ "name": "Caecom1",
+ "scientific_name": "Caecomyces churrovis",
+ "genetic_code": 1,
+ "domain": "Eukaryota",
+ "taxonomy": "cellular organisms; Eukaryota; Opisthokonta; Fungi; Fungi incertae sedis; Chytridiomycota; Chytridiomycota incertae sedis; Neocallimastigomycetes; Neocallimastigales; Neocallimastigaceae; Caecomyces",
+ "source": "JGI",
+ "release": "JGI MycoCosm Caecom1 GeneCatalog 2017-12-13",
+ "genome_type": "draft isolate",
+ "n_features": 15009,
+ "n_cdss": 15009,
+ "n_mrnas": 15009,
+ "n_noncoding": 0,
+ "genome_warnings": [
+  "The scientific name provided by NCBI ('Caecomyces churrovis') does not match the one given by the user ('unknown_taxon')",
+  "For Eukaryotes, CDS array should not be the same length as the Features array due to RNA splicing.",
+  "Genome molecule_type SingleLetterAlphabet is not expected for domain Eukaryota."
+ ],
+ "gff_genes": 15009,
+ "feature_ids_gene_N": 15009,
+ "gff_genes_missing_in_kbase": [],
+ "n_gff_genes_missing_in_kbase": 0,
+ "kbase_features_not_in_gff": 0,
+ "translation_vs_jgi": {
+  "identical": 14126,
+  "differ_first_residue_only": 6,
+  "no_kbase_translation": 877
+ },
+ "translation_mismatch_examples": [],
+ "top_cds_warnings": [
+  [
+   "First codon 'AAA' is not a start codon",
+   36
+  ],
+  [
+   "Final codon 'AAT' is not a stop codon",
+   25
+  ],
+  [
+   "First codon 'AAT' is not a start codon",
+   23
+  ],
+  [
+   "Final codon 'GAA' is not a stop codon",
+   21
+  ],
+  [
+   "First codon 'ATA' is not a start codon",
+   21
+  ]
+ ],
+ "vs_old_genome": {
+  "old_ref": "255060/3/1",
+  "identical": 14132,
+  "old_genetic_code": 11,
+  "old_domain": "Unknown"
+ }
+}

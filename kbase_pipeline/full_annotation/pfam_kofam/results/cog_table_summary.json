@@ -1,0 +1,16 @@
+{
+ "Phchr4_2": {
+  "n_hsp": 15916,
+  "n_genes": 4865,
+  "n_cogs": 1945,
+  "n_unmapped_subjects": 0,
+  "n_non_COG_hsp": 0
+ },
+ "Caecom1": {
+  "n_hsp": 24518,
+  "n_genes": 6307,
+  "n_cogs": 1781,
+  "n_unmapped_subjects": 0,
+  "n_non_COG_hsp": 0
+ }
+}

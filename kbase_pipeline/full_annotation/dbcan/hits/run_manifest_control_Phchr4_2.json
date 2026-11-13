@@ -1,0 +1,20 @@
+{
+ "label": "control_Phchr4_2",
+ "tag": "[Phchr4_2]",
+ "fasta": "/scratch/afreiburger/biot_poplar/annotation/dbcan/targets/kbase_translations_255060_12_1.faa",
+ "fasta_sha256": "f1e74bcc86b6e03c6a38cdac0669db71408d4e166c3fb630ff64fe7e64abaf71",
+ "n_target_seqs": 11951,
+ "Z_used": 11951,
+ "hmm_file": "/scratch/afreiburger/biot_poplar/annotation/dbcan/downloads_untrusted/dbCAN_V10/dbCAN-HMMdb-V10.txt",
+ "hmm_file_sha256": "f12492a7b9dc1baf30858640eb6f18730132a86840526a9c6af1f6ebcfbc8500",
+ "n_hmms": 692,
+ "domE": 1e-15,
+ "E": 10.0,
+ "cpus": 24,
+ "pyhmmer": "0.12.1",
+ "hmmer_bundled": null,
+ "python": "3.12.3",
+ "n_domain_rows": 1106,
+ "n_targets_with_rows": 417,
+ "seconds": 6.9
+}

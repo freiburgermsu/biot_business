@@ -1,0 +1,43 @@
+# Gene x parent-family calls that differ between the full-proteome dbCAN V10 run (this folder) and the KBase-derived
+# cazyme_gating/gene_families_<org>.tsv, per tier (strict = kb_hmmer filter; relaxed = coverage only).
+organism	tier	gene_id	family	change	reason	best_hmm	best_dom_score	best_hmm_cov	jgi_product_name
+Caecom1	strict	gene_1589	GT8	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GT8	157.9	0.875	Nucleotide-diphospho-sugar transferase
+Caecom1	strict	gene_2994	GH11	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH11	187.6	0.938	xylanase
+Caecom1	strict	gene_3767	GH16	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH16_3	227.4	0.996	beta glucanase/beta glucan synthetase
+Caecom1	strict	gene_3808	GH5	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH5_4	317.1	0.996	Glycoside hydrolase superfamily
+Caecom1	strict	gene_5515	GH6	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH6	282.0	0.939	exocellobiohydrolase CbhB
+Caecom1	strict	gene_6257	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	164.2	0.528	Glycoside hydrolase
+Caecom1	strict	gene_6670	GH5	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH5_4	304.2	0.996	cellulase CelD
+Caecom1	strict	gene_8270	CE18	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE18	214.7	0.992	hypothetical protein
+Caecom1	strict	gene_8276	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	316.9	0.97	endo-1%2C4-beta-xylanase
+Caecom1	strict	gene_11257	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	304.2	0.983	Glycoside hydrolase
+Caecom1	strict	gene_11371	GH11	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH11	196.9	0.955	xylanase
+Caecom1	strict	gene_11723	CE18	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE18	190.2	0.992	hypothetical protein
+Caecom1	strict	gene_12338	CE2	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE2	156.3	0.904	hypothetical protein
+Caecom1	strict	gene_13236	GH73	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH73	113.5	0.922	Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase-domain containing protein
+Caecom1	strict	gene_14734	CE1	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE1	129.4	0.982	Alpha/Beta hydrolase fold
+Caecom1	strict	gene_18295	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	209.6	0.987	Glycoside hydrolase superfamily
+Caecom1	strict	gene_19200	CE1	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE1	116.9	0.943	Alpha/Beta hydrolase fold
+Caecom1	relaxed	gene_1589	GT8	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GT8	157.9	0.875	Nucleotide-diphospho-sugar transferase
+Caecom1	relaxed	gene_2994	GH11	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH11	187.6	0.938	xylanase
+Caecom1	relaxed	gene_3767	GH16	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH16_3	227.4	0.996	beta glucanase/beta glucan synthetase
+Caecom1	relaxed	gene_3808	GH5	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH5_4	317.1	0.996	Glycoside hydrolase superfamily
+Caecom1	relaxed	gene_5515	GH6	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH6	282.0	0.939	exocellobiohydrolase CbhB
+Caecom1	relaxed	gene_6257	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	164.2	0.528	Glycoside hydrolase
+Caecom1	relaxed	gene_6670	GH5	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH5_4	304.2	0.996	cellulase CelD
+Caecom1	relaxed	gene_7969	CE1	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE1	52.6	0.573	hypothetical protein
+Caecom1	relaxed	gene_8021	CBM29	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CBM29	52.9	0.917	CotH protein-domain containing protein
+Caecom1	relaxed	gene_8022	CBM29	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CBM29	60.5	0.903	expressed protein
+Caecom1	relaxed	gene_8270	CE18	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE18	214.7	0.992	hypothetical protein
+Caecom1	relaxed	gene_8276	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	316.9	0.97	endo-1%2C4-beta-xylanase
+Caecom1	relaxed	gene_11257	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	304.2	0.983	Glycoside hydrolase
+Caecom1	relaxed	gene_11371	GH11	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH11	196.9	0.955	xylanase
+Caecom1	relaxed	gene_11723	CBM87	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CBM87	87.1	0.959	hypothetical protein
+Caecom1	relaxed	gene_11723	CE18	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE18	190.2	0.992	hypothetical protein
+Caecom1	relaxed	gene_12338	CE2	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE2	156.3	0.904	hypothetical protein
+Caecom1	relaxed	gene_13236	GH73	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH73	113.5	0.922	Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase-domain containing protein
+Caecom1	relaxed	gene_13823	GH73	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH73	79.9	0.727	Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase-like domain-containing protein
+Caecom1	relaxed	gene_14734	CE1	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE1	129.4	0.982	Alpha/Beta hydrolase fold
+Caecom1	relaxed	gene_17857	CBM87	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CBM87	67.3	0.931	expressed protein
+Caecom1	relaxed	gene_18295	GH10	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	GH10	209.6	0.987	Glycoside hydrolase superfamily
+Caecom1	relaxed	gene_19200	CE1	gained	no_kbase_translation (gene absent from the KBase protein set kb_hmmer searched)	CE1	116.9	0.943	Alpha/Beta hydrolase fold

@@ -1,0 +1,4 @@
+# Phchr4_2: SUPPLEMENTARY central-carbon Pfam markers (Pfam 35.0 GA, full proteome); not part of the s05 rule set. PF00391 alone is shared by PPDK, PPS and PTS enzyme I: use assigned_kos to split.
+organism	marker	gene_id	pfam35_domains_present	pfam35_all	kbase_best_pfam	seen_by_kbase_DomainAnnotation	assigned_kos	kbase_untranslated_old	protein_length	jgi_product_name
+Phchr4_2	PEPCK_ATP_type	gene_4427	PF01293	PF01293	PF01293	1	K01610(phosphoenolpyruvate carboxykinase (ATP) )	0	564	ATP-utilizing phosphoenolpyruvate carboxykinase
+Phchr4_2	pyruvate_kinase	gene_5763	PF00224;PF02887	PF00224;PF02887	PF00224	1	K00873(pyruvate kinase [EC:2.7.1.40])	0	529	Pyruvate kinase%2C barrel domain-domain containing protein

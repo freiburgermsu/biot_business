@@ -1,0 +1,52 @@
+# s05-rule positive genes (energy_markers_<org>.full_union.tsv) vs KOfam-assigned genes for matching KOs. marker_only shows the best score/threshold ratio of that gene for the listed KOs (0 = no reported hit).
+organism	marker	kos	n_marker_positive	n_ko_assigned	both	marker_only	ko_only
+Phchr4_2	PFL_glycyl_radical	K00656	0	0	0		
+Phchr4_2	PFL_activating_enzyme	K04069	0	0	0		
+Phchr4_2	ADHE_bifunctional	K04072	0	0	0		
+Phchr4_2	PFOR_pyruvate_ferredoxin_oxidoreductase	K03737;K00169	0	0	0		
+Phchr4_2	FeFe_hydrogenase_or_NAR1	K00532;K00533;K18332	0	0	0		
+Phchr4_2	SCS_alpha	K01899	1	1	1		
+Phchr4_2	SCS_beta	K01900	1	1	1		
+Phchr4_2	malic_enzyme	K00027;K00028;K00029	3	2	2	gene_6526(1.00)	
+Phchr4_2	ASCT_Ach1_family	K18118;K01067	0	0	0		
+Phchr4_2	acetate_kinase	K00925	1	1	1		
+Phchr4_2	phosphotransacetylase	K00625;K13788	0	0	0		
+Phchr4_2	AOX_alternative_oxidase	K17893	1	1	1		
+Phchr4_2	CI_49kDa_NDUFS2	K03935	1	1	1		
+Phchr4_2	CI_30kDa_NDUFS3	K03936	1	1	1		
+Phchr4_2	CI_51kDa_NDUFV1	K03942	1	1	1		
+Phchr4_2	CI_24kDa_NDUFV2	K03943	1	1	1		
+Phchr4_2	CI_75kDa_NDUFS1	K03934	1	1	1		
+Phchr4_2	CI_PSST_NDUFS7	K03940	1	1	1		
+Phchr4_2	CI_TYKY_NDUFS8	K03941	1	1	1		
+Phchr4_2	NDH2_type_II_NADH_DH	K03885;K17872	4	4	4		
+Phchr4_2	ATP_synt_ab_alpha_beta_family	K02132;K02133	2	2	2		
+Phchr4_2	F1_gamma_ATP3	K02136	1	1	1		
+Phchr4_2	F1_OSCP_ATP5	K02137	1	1	1		
+Phchr4_2	SDH_FRD_flavoprotein	K00234;K18561;K00244	3	1	1	gene_4573(0.85);gene_7791(0.17)	
+Phchr4_2	SDH_FRD_FeS	K00235	1	1	1		
+Caecom1	PFL_glycyl_radical	K00656	34	33	33	gene_22595(0.53)	
+Caecom1	PFL_activating_enzyme	K04069	3	2	2	gene_2307(0.64)	
+Caecom1	ADHE_bifunctional	K04072	2	2	2		
+Caecom1	PFOR_pyruvate_ferredoxin_oxidoreductase	K03737;K00169	1	1	1		
+Caecom1	FeFe_hydrogenase_or_NAR1	K00532;K00533;K18332	1	0	0	gene_12921(0.95)	
+Caecom1	SCS_alpha	K01899	2	2	2		
+Caecom1	SCS_beta	K01900	1	1	1		
+Caecom1	malic_enzyme	K00027;K00028;K00029	3	3	3		
+Caecom1	ASCT_Ach1_family	K18118;K01067	1	0	0	gene_6719(0.89)	
+Caecom1	acetate_kinase	K00925	0	0	0		
+Caecom1	phosphotransacetylase	K00625;K13788	0	0	0		
+Caecom1	AOX_alternative_oxidase	K17893	0	0	0		
+Caecom1	CI_49kDa_NDUFS2	K03935	0	0	0		
+Caecom1	CI_30kDa_NDUFS3	K03936	0	0	0		
+Caecom1	CI_51kDa_NDUFV1	K03942	0	0	0		
+Caecom1	CI_24kDa_NDUFV2	K03943	0	1	0		gene_7306
+Caecom1	CI_75kDa_NDUFS1	K03934	0	0	0		
+Caecom1	CI_PSST_NDUFS7	K03940	0	0	0		
+Caecom1	CI_TYKY_NDUFS8	K03941	0	0	0		
+Caecom1	NDH2_type_II_NADH_DH	K03885;K17872	0	0	0		
+Caecom1	ATP_synt_ab_alpha_beta_family	K02132;K02133	2	0	0	gene_414(0.96);gene_1083(0.89)	
+Caecom1	F1_gamma_ATP3	K02136	1	0	0	gene_2208(0.84)	
+Caecom1	F1_OSCP_ATP5	K02137	0	0	0		
+Caecom1	SDH_FRD_flavoprotein	K00234;K18561;K00244	3	0	0	gene_6751(0.69);gene_7807(0.85);gene_10964(0.72)	
+Caecom1	SDH_FRD_FeS	K00235	1	0	0	gene_2680(0.69)	

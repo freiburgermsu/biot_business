@@ -1,0 +1,4 @@
+# Pfam 35.0 full GA scan vs KBase DomainAnnotation (old genome objects).
+organism	genes	genes_translated_in_annotated_kbase_genome	genes_untranslated_in_annotated_kbase_genome	pfam35_full_domain_rows	pfam35_full_genes_with_pfam	pfam35_full_distinct_pfam	translated_genes_with_pfam35_hit	untranslated_genes_with_pfam35_hit	untranslated_gene_pfam_pairs	kbase_translated_genes_with_a_pfam	kbase_genes_with_more_than_one_pfam	kbase_pfam_found_in_pfam35_GA_set	kbase_pfam_equals_top_scoring_pfam35_hit	kbase_pfam_not_in_GA_set	of_which_same_accession_other_version	pct_kbase_pfam_recovered	translated_genes_pfam35_hit_but_no_kbase_pfam	kbase_pfam_on_untranslated_genes
+Phchr4_2	12256	11951	305	14799	7831	3858	7706	125	192	7663	0	7663	7653	0	0	100.0	43	0
+Caecom1	15009	14173	836	26867	9517	3501	9119	398	682	9114	0	9114	9108	0	0	100.0	5	0

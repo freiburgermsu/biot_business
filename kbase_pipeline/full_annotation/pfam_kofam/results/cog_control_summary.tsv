@@ -1,0 +1,4 @@
+# rpsblast COG (DomainAnnotation 1.0.10.1 Cog db) vs KBase DomainAnnotation COG hits.
+organism	kbase_gene_cog_pairs	rpsblast_gene_cog_pairs_translated_genes	shared_pairs	kbase_only_pairs	rpsblast_only_pairs	kbase_hsp_rows	rpsblast_hsp_rows_translated	identical_hsp_rows(start,stop,bits)	untranslated_genes_with_cog	untranslated_gene_cog_pairs	kbase_cog_on_untranslated_genes
+Phchr4_2	12497	12497	12497	0	0	15758	15758	15753	64	143	0
+Caecom1	15684	15684	15684	0	0	23176	23177	23160	241	957	0

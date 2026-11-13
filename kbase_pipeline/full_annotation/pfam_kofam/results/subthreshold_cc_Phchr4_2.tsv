@@ -1,0 +1,4 @@
+pfam	name	GA_seq	gene_id	seq_score	seq_evalue	best_dom_score	passes_GA
+PF01293.23	PEPCK_ATP	26.5	gene_4427	728.4	2.17e-219	728.2	1
+PF00224.24	PK	20.799999237060547	gene_5763	546.9	1.09e-164	546.5	1
+PF02887.19	PK_C	28.0	gene_5763	133.6	2.43e-39	132.1	1

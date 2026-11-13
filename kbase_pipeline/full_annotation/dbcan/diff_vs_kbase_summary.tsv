@@ -1,0 +1,24 @@
+# Per organism x tier x family: gained / lost genes vs the KBase-derived tables.
+organism	tier	change	family	genes
+Caecom1	relaxed	gained	CBM29	2: gene_8021 gene_8022
+Caecom1	relaxed	gained	CBM87	2: gene_11723 gene_17857
+Caecom1	relaxed	gained	CE1	3: gene_7969 gene_14734 gene_19200
+Caecom1	relaxed	gained	CE18	2: gene_8270 gene_11723
+Caecom1	relaxed	gained	CE2	1: gene_12338
+Caecom1	relaxed	gained	GH10	4: gene_6257 gene_8276 gene_11257 gene_18295
+Caecom1	relaxed	gained	GH11	2: gene_2994 gene_11371
+Caecom1	relaxed	gained	GH16	1: gene_3767
+Caecom1	relaxed	gained	GH5	2: gene_3808 gene_6670
+Caecom1	relaxed	gained	GH6	1: gene_5515
+Caecom1	relaxed	gained	GH73	2: gene_13236 gene_13823
+Caecom1	relaxed	gained	GT8	1: gene_1589
+Caecom1	strict	gained	CE1	2: gene_14734 gene_19200
+Caecom1	strict	gained	CE18	2: gene_8270 gene_11723
+Caecom1	strict	gained	CE2	1: gene_12338
+Caecom1	strict	gained	GH10	4: gene_6257 gene_8276 gene_11257 gene_18295
+Caecom1	strict	gained	GH11	2: gene_2994 gene_11371
+Caecom1	strict	gained	GH16	1: gene_3767
+Caecom1	strict	gained	GH5	2: gene_3808 gene_6670
+Caecom1	strict	gained	GH6	1: gene_5515
+Caecom1	strict	gained	GH73	1: gene_13236
+Caecom1	strict	gained	GT8	1: gene_1589

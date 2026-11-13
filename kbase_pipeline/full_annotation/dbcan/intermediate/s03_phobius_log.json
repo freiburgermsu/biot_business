@@ -1,0 +1,26 @@
+{
+ "api": "https://phobius.sbc.su.se/api/predict",
+ "run_utc": "2026-11-13T05:40:04+00:00",
+ "orgs": {
+  "Phchr4_2": {
+   "n_seqs": 157,
+   "n_ok": 157,
+   "n_SP": 84,
+   "n_secreted": 76,
+   "n_SP_with_TM_outside": 8,
+   "n_KDEL_HDEL": 0,
+   "n_reused_from_cache": 157,
+   "new_batches": []
+  },
+  "Caecom1": {
+   "n_seqs": 322,
+   "n_ok": 322,
+   "n_SP": 215,
+   "n_secreted": 194,
+   "n_SP_with_TM_outside": 21,
+   "n_KDEL_HDEL": 0,
+   "n_reused_from_cache": 322,
+   "new_batches": []
+  }
+ }
+}

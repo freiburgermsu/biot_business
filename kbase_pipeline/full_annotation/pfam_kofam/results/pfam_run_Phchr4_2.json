@@ -1,0 +1,15 @@
+{
+ "org": "Phchr4_2",
+ "pyhmmer": "0.12.1",
+ "hmm_file": "/kb/data/domainannotation/1.0.10.1/db/Pfam-A.hmm",
+ "n_models": 19632,
+ "faa": "/scratch/afreiburger/biot_poplar/inputs/targets/Phchr4_2.gene_N.faa",
+ "faa_sha256": "26378b4f85d6b2c3e8c6de2f303e1bd10be1083e67c848872ef3dfa18c5dc0cd",
+ "n_proteins": 12256,
+ "n_proteins_with_internal_stop": 1,
+ "n_domain_rows": 14799,
+ "n_genes_with_domain": 7831,
+ "n_distinct_pfam": 3858,
+ "cpus": 32,
+ "seconds": 112.8
+}

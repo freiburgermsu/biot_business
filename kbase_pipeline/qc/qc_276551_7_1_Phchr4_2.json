@@ -1,0 +1,59 @@
+{
+ "ref": "276551/7/1",
+ "name": "Phchr4_2",
+ "scientific_name": "Phanerochaete chrysosporium",
+ "genetic_code": 1,
+ "domain": "Eukaryota",
+ "taxonomy": "cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetes incertae sedis; Polyporales; Phanerochaetaceae; Phanerochaete",
+ "source": "JGI",
+ "release": "JGI MycoCosm Phchr4_2 GeneCatalog 2021-04-19",
+ "genome_type": "draft isolate",
+ "n_features": 12256,
+ "n_cdss": 12256,
+ "n_mrnas": 12256,
+ "n_noncoding": 0,
+ "genome_warnings": [
+  "The scientific name provided by NCBI ('Phanerochaete chrysosporium') does not match the one given by the user ('unknown_taxon')",
+  "For Eukaryotes, CDS array should not be the same length as the Features array due to RNA splicing.",
+  "Genome molecule_type SingleLetterAlphabet is not expected for domain Eukaryota."
+ ],
+ "gff_genes": 12256,
+ "feature_ids_gene_N": 12256,
+ "gff_genes_missing_in_kbase": [],
+ "n_gff_genes_missing_in_kbase": 0,
+ "kbase_features_not_in_gff": 0,
+ "translation_vs_jgi": {
+  "identical": 11935,
+  "no_kbase_translation": 317,
+  "differ_first_residue_only": 4
+ },
+ "translation_mismatch_examples": [],
+ "top_cds_warnings": [
+  [
+   "Final codon 'TGG' is not a stop codon",
+   10
+  ],
+  [
+   "First codon 'ATT' is not a start codon",
+   9
+  ],
+  [
+   "First codon 'CTC' is not a start codon",
+   8
+  ],
+  [
+   "First codon 'CCC' is not a start codon",
+   7
+  ],
+  [
+   "First codon 'GGA' is not a start codon",
+   6
+  ]
+ ],
+ "vs_old_genome": {
+  "old_ref": "255060/12/1",
+  "identical": 11939,
+  "old_genetic_code": 11,
+  "old_domain": "Unknown"
+ }
+}

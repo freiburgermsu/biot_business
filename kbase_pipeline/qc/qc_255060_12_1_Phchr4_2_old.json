@@ -1,0 +1,52 @@
+{
+ "ref": "255060/12/1",
+ "name": "Phchr4_2",
+ "scientific_name": "unknown_taxon",
+ "genetic_code": 11,
+ "domain": "Unknown",
+ "taxonomy": "Unconfirmed Organism",
+ "source": "Other",
+ "release": null,
+ "genome_type": "draft isolate",
+ "n_features": 12256,
+ "n_cdss": 12256,
+ "n_mrnas": 12256,
+ "n_noncoding": 0,
+ "genome_warnings": [
+  "Genome molecule_type SingleLetterAlphabet is not expected for domain Unknown.",
+  "Unable to determine organism taxonomy"
+ ],
+ "gff_genes": 12256,
+ "feature_ids_gene_N": 12256,
+ "gff_genes_missing_in_kbase": [],
+ "n_gff_genes_missing_in_kbase": 0,
+ "kbase_features_not_in_gff": 0,
+ "translation_vs_jgi": {
+  "identical": 11935,
+  "no_kbase_translation": 305,
+  "differ_first_residue_only": 16
+ },
+ "translation_mismatch_examples": [],
+ "top_cds_warnings": [
+  [
+   "Final codon 'TGG' is not a stop codon",
+   10
+  ],
+  [
+   "First codon 'CTC' is not a start codon",
+   8
+  ],
+  [
+   "First codon 'CCC' is not a start codon",
+   7
+  ],
+  [
+   "First codon 'GGA' is not a start codon",
+   6
+  ],
+  [
+   "First codon 'TGG' is not a start codon",
+   6
+  ]
+ ]
+}

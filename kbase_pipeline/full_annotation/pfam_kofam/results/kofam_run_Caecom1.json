@@ -1,0 +1,22 @@
+{
+ "org": "Caecom1",
+ "pyhmmer": "0.12.1",
+ "profiles": "/kb/data/kb_kofam/2025-11-03/profiles/2025-11-03",
+ "ko_list": "/kb/data/kb_kofam/2025-11-03/profiles/2025-11-03.txt",
+ "ko_list_sha256": "ac42f8ec6fb84684f2901d15138e7dafdab5ae1dc9097048938466f8c8dbf45e",
+ "n_profiles_searched": 27360,
+ "n_ko_list": 27883,
+ "n_ko_list_no_threshold": 1841,
+ "profiles_missing_from_ko_list": [],
+ "faa": "/scratch/afreiburger/biot_poplar/inputs/targets/Caecom1.gene_N.faa",
+ "faa_sha256": "821e704031af51095a55339fdf55af99316bfc9b28651084d18369b724148f6c",
+ "n_proteins": 15009,
+ "evalue_report": 0.01,
+ "n_hits_reported": 476552,
+ "n_assignments": 4154,
+ "n_assignments_fullE_rule": 4154,
+ "n_genes_assigned": 3997,
+ "n_kos_assigned": 2826,
+ "cpus": 64,
+ "seconds": 1249.0
+}

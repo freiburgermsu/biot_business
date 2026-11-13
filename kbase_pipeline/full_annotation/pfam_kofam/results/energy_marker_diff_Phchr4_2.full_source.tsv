@@ -1,0 +1,2 @@
+# Phchr4_2: rows that differ between cazyme_gating/energy_markers_Phchr4_2.tsv and energy_markers_Phchr4_2.full_source.tsv
+organism	marker	gene_id	category_orig	classification_orig	is_positive_orig	category_full	classification_full	is_positive_full	evidence_source	cog_source	jgi_product_name	protein_length	change	positive_flip	kbase_untranslated_old	kbase_untranslated_new

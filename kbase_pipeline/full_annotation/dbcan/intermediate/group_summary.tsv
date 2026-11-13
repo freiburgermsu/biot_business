@@ -1,0 +1,21 @@
+# Per organism x reaction group gene counts at each gating level.
+organism	group	n_genes_family_match	n_genes_rule_included	n_rule_included_strict_or_jgi	n_SP	n_gate_pass	n_gate_pass_incl_cell_surface	n_gate_pass_any_evidence	n_gate_pass_with_dockerin	gate_pass_by_family
+Phchr4_2	acetyl_esterase_CA_deacetylation	15	15	13	9	6	9	6	0	CE1:2;CE16:4
+Phchr4_2	beta_glucosidase	14	14	13	4	4	4	4	0	GH3:4
+Phchr4_2	cellulose_auxiliary_oxidative	38	1	1	4	1	1	1	0	AA3:1
+Phchr4_2	cellulose_endo_exo	47	32	32	35	27	28	27	0	AA9:14;GH12:2;GH45:1;GH5:2;GH6:1;GH7:7
+Phchr4_2	dextrin_hydrolysis	17	15	15	10	7	9	7	0	GH13:1;GH15:1;GH31:5
+Phchr4_2	hemicellulose_esterase	18	18	15	12	8	11	9	0	CE1:2;CE15:2;CE16:4
+Phchr4_2	hemicellulose_mannan	24	8	8	13	7	7	7	0	GH2:1;GH27:3;GH5:3
+Phchr4_2	hemicellulose_xylan_backbone	9	7	7	8	7	7	7	0	GH10:6;GH11:1
+Phchr4_2	hemicellulose_xylan_debranching	7	7	7	5	5	5	5	0	GH115:1;GH43:4
+Phchr4_2	hemicellulose_xyloglucan	2	2	2	2	2	2	2	0	GH74:2
+Caecom1	acetyl_esterase_CA_deacetylation	114	114	52	67	26	30	54	5	CE1:15;CE16:6;CE4:5
+Caecom1	beta_glucosidase	17	17	16	13	13	13	13	1	GH1:6;GH3:7
+Caecom1	cellulose_endo_exo	73	68	68	52	46	46	46	39	GH45:10;GH48:6;GH5:13;GH6:9;GH9:8
+Caecom1	dextrin_hydrolysis	12	8	8	3	2	3	2	0	GH13:1;GH31:1
+Caecom1	hemicellulose_esterase	136	136	70	84	41	45	71	12	CE1:15;CE12:3;CE15:3;CE16:6;CE2:3;CE4:5;CE6:6
+Caecom1	hemicellulose_mannan	32	11	10	26	8	8	9	5	GH2:3;GH26:3;GH5:2
+Caecom1	hemicellulose_xylan_backbone	48	44	39	38	30	34	32	9	GH10:8;GH11:22
+Caecom1	hemicellulose_xylan_debranching	30	30	28	22	20	20	22	12	GH115:2;GH43:17;GH67:1
+Caecom1	hemicellulose_xyloglucan	2	2	0	0	0	0	0	0	

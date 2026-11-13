@@ -1,0 +1,41 @@
+                                                      0        1
+organism                                       Phchr4_2  Caecom1
+genes                                             12256    15009
+genes_translated_in_annotated_kbase_genome        11951    14173
+genes_untranslated_in_annotated_kbase_genome        305      836
+pfam35_full_domain_rows                           14799    26867
+pfam35_full_genes_with_pfam                        7831     9517
+pfam35_full_distinct_pfam                          3858     3501
+translated_genes_with_pfam35_hit                   7706     9119
+untranslated_genes_with_pfam35_hit                  125      398
+untranslated_gene_pfam_pairs                        192      682
+kbase_translated_genes_with_a_pfam                 7663     9114
+kbase_genes_with_more_than_one_pfam                   0        0
+kbase_pfam_found_in_pfam35_GA_set                  7663     9114
+kbase_pfam_equals_top_scoring_pfam35_hit           7653     9108
+kbase_pfam_not_in_GA_set                              0        0
+of_which_same_accession_other_version                 0        0
+pct_kbase_pfam_recovered                          100.0    100.0
+translated_genes_pfam35_hit_but_no_kbase_pfam        43        5
+kbase_pfam_on_untranslated_genes                      0        0
+                                                 0        1
+organism                                  Phchr4_2  Caecom1
+kbase_gene_cog_pairs                         12497    15684
+rpsblast_gene_cog_pairs_translated_genes     12497    15684
+shared_pairs                                 12497    15684
+kbase_only_pairs                                 0        0
+rpsblast_only_pairs                              0        0
+kbase_hsp_rows                               15758    23176
+rpsblast_hsp_rows_translated                 15758    23177
+identical_hsp_rows(start,stop,bits)          15753    23160
+untranslated_genes_with_cog                     64      241
+untranslated_gene_cog_pairs                    143      957
+kbase_cog_on_untranslated_genes                  0        0
+=== marker diff: full_union
+organism                   marker  n_orig  n_full  n_pos_orig  n_pos_full gained lost          reclassified       became_positive lost_positive changed_genes_untranslated_in_kbase
+ Caecom1 FeFe_hydrogenase_or_NAR1       2       2           1           1                        gene_12921                                                                        
+ Caecom1       PFL_glycyl_radical      39      39          32          34             gene_22595;gene_24327 gene_22595;gene_24327                             gene_22595;gene_24327
+=== marker diff: full_source
+organism                   marker  n_orig  n_full  n_pos_orig  n_pos_full gained lost          reclassified       became_positive lost_positive changed_genes_untranslated_in_kbase
+ Caecom1 FeFe_hydrogenase_or_NAR1       2       2           1           1                        gene_12921                                                                        
+ Caecom1       PFL_glycyl_radical      39      39          32          34             gene_22595;gene_24327 gene_22595;gene_24327                             gene_22595;gene_24327

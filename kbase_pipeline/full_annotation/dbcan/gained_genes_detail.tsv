@@ -1,0 +1,24 @@
+# Genes that gained a CAZy family call in the full-proteome run (all are genes with no protein translation in the old KBase genome).
+organism	gene_id	protein_id	protein_length	jgi_product_name	gained_strict	gained_relaxed	subfamilies_strict	strict_regions	old_kbase_translation	new_kbase_translation_276551	was_candidate_before	evidence_tier_before	phobius_secreted	phobius_SP	phobius_source	groups_gate_pass	groups_candidate	mechanisms_secreted	mechanisms_recommended	modules
+Caecom1	gene_1589	398298	232	Nucleotide-diphospho-sugar transferase	GT8	GT8		GT8[-]@1-232:157.9/cov0.88	N	N	N				not a candidate					
+Caecom1	gene_2994	400700	243	xylanase	GH11	GH11		GH11[-]@44-234:187.6/cov0.94	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_3767	400493	272	beta glucanase/beta glucan synthetase	GH16	GH16	GH16_3	GH16[GH16_3]@5-270:227.4/cov1.00(2nd GH16_4 -37.7)	N	N	N				not a candidate					
+Caecom1	gene_3808	396033	373	Glycoside hydrolase superfamily	GH5	GH5	GH5_4	GH5[GH5_4]@56-329:317.1/cov1.00(2nd GH5_25 -157.0)	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	cellulose_endo_exo	cellulose_endo_exo;hemicellulose_mannan	EG	EG	
+Caecom1	gene_5515	402088	379	exocellobiohydrolase CbhB	GH6	GH6		GH6[-]@65-347:282.0/cov0.94	N	N	Y	pfam_only	N	N	reused (cazyme_gating)		cellulose_endo_exo			
+Caecom1	gene_6257	453897	189	Glycoside hydrolase	GH10	GH10		GH10[-]@22-189:164.2/cov0.53	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_6670	419287	1154	cellulase CelD	GH5	GH5	GH5_4	GH5[GH5_4]@59-332:304.2/cov1.00(2nd GH5_25 -155.4);GH5[GH5_4]@452-725:304.2/cov1.00(2nd GH5_25 -155.4);GH5[GH5_4]@849-1122:304.2/cov1.00(2nd GH5_25 -155.4)	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	cellulose_endo_exo	cellulose_endo_exo;hemicellulose_mannan	EG	EG	
+Caecom1	gene_7969	494156	165	hypothetical protein		CE1			N	N	N		N	N	new prediction		acetyl_esterase_CA_deacetylation;hemicellulose_esterase			
+Caecom1	gene_8021	420775	639	CotH protein-domain containing protein		CBM29			N	N	N				not a candidate					
+Caecom1	gene_8022	404427	218	expressed protein		CBM29			N	N	N				not a candidate					
+Caecom1	gene_8270	421130	454	hypothetical protein	CE18	CE18		CE18[-]@36-399:214.7/cov0.99	N	N	N				not a candidate					
+Caecom1	gene_8276	404800	334	endo-1%2C4-beta-xylanase	GH10	GH10		GH10[-]@21-333:316.9/cov0.97	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_11257	422855	362	Glycoside hydrolase	GH10	GH10		GH10[-]@20-329:304.2/cov0.98	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_11371	405935	244	xylanase	GH11	GH11		GH11[-]@46-235:196.9/cov0.95	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_11723	463778	683	hypothetical protein	CE18	CBM87;CE18		CE18[-]@270-630:190.2/cov0.99	N	N	N				not a candidate					
+Caecom1	gene_12338	595647	877	hypothetical protein	CE2	CE2		CE2[-]@87-293:156.3/cov0.90;CE2[-]@678-865:111.4/cov0.70	N	N	N		N	N	new prediction		hemicellulose_esterase			
+Caecom1	gene_13236	462651	325	Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase-domain containing protein	GH73	GH73		GH73[-]@175-318:113.5/cov0.92	N	N	N				not a candidate					
+Caecom1	gene_13823	463168	110	Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase-like domain-containing protein		GH73			N	N	N				not a candidate					
+Caecom1	gene_14734	628892	1944	Alpha/Beta hydrolase fold	CE1	CE1		CE1[-]@33-273:129.4/cov0.98;CE1[-]@337-577:126.2/cov0.98;CE1[-]@649-889:127.1/cov0.98;CE1[-]@961-1201:127.7/cov0.98;CE1[-]@1273-1513:129.2/cov0.98;CE1[-]@1585-1825:127.7/cov0.98	N	N	N		N	N	new prediction		acetyl_esterase_CA_deacetylation;hemicellulose_esterase			
+Caecom1	gene_17857	472361	264	expressed protein		CBM87			N	N	N				not a candidate					
+Caecom1	gene_18295	629528	393	Glycoside hydrolase superfamily	GH10	GH10		GH10[-]@57-338:209.6/cov0.99	N	N	Y	pfam_only	Y	Y	reused (cazyme_gating)	hemicellulose_xylan_backbone	hemicellulose_xylan_backbone			
+Caecom1	gene_19200	476562	386	Alpha/Beta hydrolase fold	CE1	CE1		CE1[-]@144-382:116.9/cov0.94	N	N	N		N	N	new prediction		acetyl_esterase_CA_deacetylation;hemicellulose_esterase			

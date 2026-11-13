@@ -1,0 +1,117 @@
+{
+ "Phchr4_2": {
+  "gene_families": {
+   "rows_kbase": 406,
+   "rows_full": 406,
+   "added": 0,
+   "removed": 0,
+   "family_sets_changed": 0,
+   "other_column_changes_only (coords/scores, E-value Z-scaling)": [
+    "gene_10025"
+   ]
+  },
+  "secretion": {
+   "rows_kbase": 157,
+   "rows_full": 157,
+   "reused_identical": 157,
+   "reused_total": 157,
+   "new_predictions": [],
+   "new_secreted": []
+  },
+  "reaction_group_genes": {
+   "rows_kbase": 191,
+   "rows_full": 191,
+   "groups": {
+    "acetyl_esterase_CA_deacetylation": "6 -> 6",
+    "beta_glucosidase": "4 -> 4",
+    "cellulose_auxiliary_oxidative": "1 -> 1",
+    "cellulose_endo_exo": "27 -> 27",
+    "dextrin_hydrolysis": "7 -> 7",
+    "hemicellulose_esterase": "8 -> 8",
+    "hemicellulose_mannan": "7 -> 7",
+    "hemicellulose_xylan_backbone": "7 -> 7",
+    "hemicellulose_xylan_debranching": "5 -> 5",
+    "hemicellulose_xyloglucan": "2 -> 2"
+   },
+   "unique_gate_pass_genes": "68 -> 68"
+  },
+  "reaction_mechanism_gprs": {},
+  "reaction_mechanism_genes": {
+   "rows_kbase": 131,
+   "rows_full": 131,
+   "rows_added": 0,
+   "rows_removed": 0,
+   "rows_gaining_NO_KBASE_DOMAINANNOTATION_flag": 1
+  },
+  "cazy_genes_without_translation_in_new_genome_276551": {
+   "relaxed_strict_or_jgi": "gene_10025",
+   "gate_pass": ""
+  }
+ },
+ "Caecom1": {
+  "gene_families": {
+   "rows_kbase": 529,
+   "rows_full": 551,
+   "added": 22,
+   "removed": 0,
+   "family_sets_changed": 0,
+   "other_column_changes_only (coords/scores, E-value Z-scaling)": [
+    "gene_12276",
+    "gene_23718"
+   ]
+  },
+  "secretion": {
+   "rows_kbase": 318,
+   "rows_full": 322,
+   "reused_identical": 318,
+   "reused_total": 318,
+   "new_predictions": [
+    "gene_7969",
+    "gene_12338",
+    "gene_14734",
+    "gene_19200"
+   ],
+   "new_secreted": []
+  },
+  "reaction_group_genes": {
+   "rows_kbase": 457,
+   "rows_full": 464,
+   "groups": {
+    "acetyl_esterase_CA_deacetylation": "26 -> 26",
+    "beta_glucosidase": "13 -> 13",
+    "cellulose_endo_exo": "44 -> 46",
+    "dextrin_hydrolysis": "2 -> 2",
+    "hemicellulose_esterase": "41 -> 41",
+    "hemicellulose_mannan": "8 -> 8",
+    "hemicellulose_xylan_backbone": "24 -> 30",
+    "hemicellulose_xylan_debranching": "20 -> 20",
+    "hemicellulose_xyloglucan": "0 -> 0"
+   },
+   "unique_gate_pass_genes": "151 -> 159"
+  },
+  "reaction_mechanism_gprs": {
+   "CBH:family_only": "23 -> 24 (+gene_5515)",
+   "CBH:family_only_core_only": "16 -> 17 (+gene_5515)",
+   "EG:secreted": "29 -> 31 (+gene_3808 gene_6670)",
+   "EG:secreted_core_only": "21 -> 23 (+gene_3808 gene_6670)",
+   "EG:secreted_incl_cell_surface": "29 -> 31 (+gene_3808 gene_6670)",
+   "EG:secreted_dbcan_strict": "29 -> 31 (+gene_3808 gene_6670)",
+   "EG:family_only": "42 -> 44 (+gene_3808 gene_6670)",
+   "EG:family_only_core_only": "33 -> 35 (+gene_3808 gene_6670)",
+   "EG:recommended": "29 -> 31 (+gene_3808 gene_6670)",
+   "CE_acetyl_esterase:family_only": "50 -> 52 (+gene_14734 gene_19200)",
+   "CE_acetyl_esterase:family_only_core_only": "41 -> 43 (+gene_14734 gene_19200)"
+  },
+  "reaction_mechanism_genes": {
+   "rows_kbase": 213,
+   "rows_full": 216,
+   "rows_added": 3,
+   "rows_removed": 0,
+   "rows_gaining_NO_KBASE_DOMAINANNOTATION_flag": 8
+  },
+  "cazy_genes_without_translation_in_new_genome_276551": {
+   "relaxed_strict_or_jgi": "gene_1589 gene_2994 gene_3767 gene_3808 gene_5515 gene_6257 gene_6670 gene_7969 gene_8021 gene_8022 gene_8270 gene_8276 gene_11257 gene_11371 gene_11723 gene_12338 gene_13236 gene_13823 gene_14734 gene_17857 gene_18295 gene_19200 gene_23718",
+   "gate_pass": "gene_2994 gene_3808 gene_6257 gene_6670 gene_8276 gene_11257 gene_11371 gene_18295"
+  }
+ }
+}

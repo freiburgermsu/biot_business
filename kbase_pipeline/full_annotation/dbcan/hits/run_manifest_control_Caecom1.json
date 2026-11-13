@@ -1,0 +1,20 @@
+{
+ "label": "control_Caecom1",
+ "tag": "[Caecom1]",
+ "fasta": "/scratch/afreiburger/biot_poplar/annotation/dbcan/targets/kbase_translations_255060_3_1.faa",
+ "fasta_sha256": "2d0f40af7b27d0d0570d2e392a0b31899407444b58f451e03e31a2582b6a5f96",
+ "n_target_seqs": 14173,
+ "Z_used": 14173,
+ "hmm_file": "/scratch/afreiburger/biot_poplar/annotation/dbcan/downloads_untrusted/dbCAN_V10/dbCAN-HMMdb-V10.txt",
+ "hmm_file_sha256": "f12492a7b9dc1baf30858640eb6f18730132a86840526a9c6af1f6ebcfbc8500",
+ "n_hmms": 692,
+ "domE": 1e-15,
+ "E": 10.0,
+ "cpus": 24,
+ "pyhmmer": "0.12.1",
+ "hmmer_bundled": null,
+ "python": "3.12.3",
+ "n_domain_rows": 1294,
+ "n_targets_with_rows": 538,
+ "seconds": 28.7
+}

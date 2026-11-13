@@ -1,0 +1,4 @@
+# KOfam 2025-11-03 assignment counts (full JGI proteomes).
+organism	proteins	reported_hits	assignments	genes_with_KO	distinct_KOs	untranslated_genes_with_KO	untranslated_genes
+Phchr4_2	12256	358585	4207	4071	3305	28	305
+Caecom1	15009	476552	4154	3997	2826	82	836

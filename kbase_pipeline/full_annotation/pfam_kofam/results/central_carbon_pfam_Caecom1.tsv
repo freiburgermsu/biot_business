@@ -1,0 +1,11 @@
+# Caecom1: SUPPLEMENTARY central-carbon Pfam markers (Pfam 35.0 GA, full proteome); not part of the s05 rule set. PF00391 alone is shared by PPDK, PPS and PTS enzyme I: use assigned_kos to split.
+organism	marker	gene_id	pfam35_domains_present	pfam35_all	kbase_best_pfam	seen_by_kbase_DomainAnnotation	assigned_kos	kbase_untranslated_old	protein_length	jgi_product_name
+Caecom1	PEPCK_GTP_type	gene_561	PF00821;PF17297	PF00821;PF17297	PF00821	1	K01596(phosphoenolpyruvate carboxykinase (GTP) )	0	611	Phosphoenolpyruvate carboxykinase [GTP]
+Caecom1	PEPCK_GTP_type	gene_1599	PF00821;PF17297	PF00821;PF17297	PF00821	1	K01596(phosphoenolpyruvate carboxykinase (GTP) )	0	635	Phosphoenolpyruvate carboxykinase [GTP]
+Caecom1	PEPCK_GTP_type	gene_6820	PF00821;PF17297	PF00821;PF17297	PF00821	1	K01596(phosphoenolpyruvate carboxykinase (GTP) )	0	608	Phosphoenolpyruvate carboxykinase [GTP]
+Caecom1	PEPCK_GTP_type	gene_11494	PF00821;PF17297	PF00821;PF17297	PF00821	1	K01596(phosphoenolpyruvate carboxykinase (GTP) )	0	635	Phosphoenolpyruvate carboxykinase [GTP]
+Caecom1	PPDK_or_PPS_or_PTS_EI	gene_8444	PF00391;PF01326	PF00391;PF01326	PF01326	1		0	905	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein
+Caecom1	PPDK_or_PPS_or_PTS_EI	gene_8804	PF00391;PF01326	PF00391;PF01326	PF01326	1		0	764	hypothetical protein
+Caecom1	PPDK_or_PPS_or_PTS_EI	gene_12803	PF00391;PF01326	PF00391;PF01326	PF01326	1		0	902	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein
+Caecom1	PPDK_or_PPS_or_PTS_EI	gene_14758	PF00391;PF01326	PF00391;PF01326	PF01326	1		0	685	hypothetical protein
+Caecom1	PPDK_or_PPS_or_PTS_EI	gene_15484	PF00391;PF01326	PF00391;PF01326	PF01326	1		0	905	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein

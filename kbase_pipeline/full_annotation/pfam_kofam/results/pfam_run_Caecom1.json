@@ -1,0 +1,15 @@
+{
+ "org": "Caecom1",
+ "pyhmmer": "0.12.1",
+ "hmm_file": "/kb/data/domainannotation/1.0.10.1/db/Pfam-A.hmm",
+ "n_models": 19632,
+ "faa": "/scratch/afreiburger/biot_poplar/inputs/targets/Caecom1.gene_N.faa",
+ "faa_sha256": "821e704031af51095a55339fdf55af99316bfc9b28651084d18369b724148f6c",
+ "n_proteins": 15009,
+ "n_proteins_with_internal_stop": 1,
+ "n_domain_rows": 26867,
+ "n_genes_with_domain": 9517,
+ "n_distinct_pfam": 3501,
+ "cpus": 32,
+ "seconds": 138.5
+}

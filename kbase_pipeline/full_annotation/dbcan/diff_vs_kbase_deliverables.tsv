@@ -1,0 +1,48 @@
+# Changes in the regenerated deliverables (this folder, dbCAN V10 on the full JGI proteomes) vs kbase_pipeline/cazyme_gating
+# (KBase kb_hmmer hits on the old KBase translations). Rows that differ only by E-value Z-scaling are not listed here.
+organism	table	key	change	kbase_derived	full_proteome
+Caecom1	gene_families	gene_1589	row_added		strict=GT8; relaxed=GT8
+Caecom1	gene_families	gene_2994	row_added		strict=GH11; relaxed=GH11
+Caecom1	gene_families	gene_3767	row_added		strict=GH16; relaxed=GH16
+Caecom1	gene_families	gene_3808	row_added		strict=GH5; relaxed=GH5
+Caecom1	gene_families	gene_5515	row_added		strict=GH6; relaxed=GH6
+Caecom1	gene_families	gene_6257	row_added		strict=GH10; relaxed=GH10
+Caecom1	gene_families	gene_6670	row_added		strict=GH5; relaxed=GH5
+Caecom1	gene_families	gene_7969	row_added		strict=; relaxed=CE1
+Caecom1	gene_families	gene_8021	row_added		strict=; relaxed=CBM29
+Caecom1	gene_families	gene_8022	row_added		strict=; relaxed=CBM29
+Caecom1	gene_families	gene_8270	row_added		strict=CE18; relaxed=CE18
+Caecom1	gene_families	gene_8276	row_added		strict=GH10; relaxed=GH10
+Caecom1	gene_families	gene_11257	row_added		strict=GH10; relaxed=GH10
+Caecom1	gene_families	gene_11371	row_added		strict=GH11; relaxed=GH11
+Caecom1	gene_families	gene_11723	row_added		strict=CE18; relaxed=CBM87;CE18
+Caecom1	gene_families	gene_12338	row_added		strict=CE2; relaxed=CE2
+Caecom1	gene_families	gene_13236	row_added		strict=GH73; relaxed=GH73
+Caecom1	gene_families	gene_13823	row_added		strict=; relaxed=GH73
+Caecom1	gene_families	gene_14734	row_added		strict=CE1; relaxed=CE1
+Caecom1	gene_families	gene_17857	row_added		strict=; relaxed=CBM87
+Caecom1	gene_families	gene_18295	row_added		strict=GH10; relaxed=GH10
+Caecom1	gene_families	gene_19200	row_added		strict=CE1; relaxed=CE1
+Caecom1	secretion	gene_7969	row_added (new Phobius prediction)		SP=N TM_outside_SP=0 secreted=N
+Caecom1	secretion	gene_12338	row_added (new Phobius prediction)		SP=N TM_outside_SP=0 secreted=N
+Caecom1	secretion	gene_14734	row_added (new Phobius prediction)		SP=N TM_outside_SP=0 secreted=N
+Caecom1	secretion	gene_19200	row_added (new Phobius prediction)		SP=N TM_outside_SP=0 secreted=N
+Caecom1	reaction_group_genes	cellulose_endo_exo:gate_pass	44 -> 46		added: gene_3808 gene_6670
+Caecom1	reaction_group_genes	hemicellulose_xylan_backbone:gate_pass	24 -> 30		added: gene_2994 gene_6257 gene_8276 gene_11257 gene_11371 gene_18295
+Caecom1	reaction_group_genes	cellulose_endo_exo:gate_pass_incl_cell_surface	44 -> 46		added: gene_3808 gene_6670
+Caecom1	reaction_group_genes	hemicellulose_xylan_backbone:gate_pass_incl_cell_surface	28 -> 34		added: gene_2994 gene_6257 gene_8276 gene_11257 gene_11371 gene_18295
+Caecom1	reaction_group_genes	cellulose_endo_exo:gate_pass_any_evidence	44 -> 46		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	CBH:gpr_family_only	23 -> 24		added: gene_5515
+Caecom1	reaction_mechanism_gprs	CBH:gpr_family_only_core_only	16 -> 17		added: gene_5515
+Caecom1	reaction_mechanism_gprs	EG:gpr_secreted	29 -> 31		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_secreted_core_only	21 -> 23		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_secreted_incl_cell_surface	29 -> 31		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_secreted_dbcan_strict	29 -> 31		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_family_only	42 -> 44		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_family_only_core_only	33 -> 35		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	EG:gpr_recommended	29 -> 31		added: gene_3808 gene_6670
+Caecom1	reaction_mechanism_gprs	CE_acetyl_esterase:gpr_family_only	50 -> 52		added: gene_14734 gene_19200
+Caecom1	reaction_mechanism_gprs	CE_acetyl_esterase:gpr_family_only_core_only	41 -> 43		added: gene_14734 gene_19200
+Caecom1	reaction_mechanism_genes	CE_acetyl_esterase:CE1:gene_14734	row_added		tier=strict secreted=N recommended=False
+Caecom1	reaction_mechanism_genes	CE_acetyl_esterase:CE1:gene_19200	row_added		tier=strict secreted=N recommended=False
+Caecom1	reaction_mechanism_genes	CE_acetyl_esterase:CE1:gene_7969	row_added		tier=relaxed secreted=N recommended=False

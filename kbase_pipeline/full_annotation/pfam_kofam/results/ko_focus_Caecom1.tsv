@@ -1,0 +1,261 @@
+# Caecom1: every reported hit (full E<=0.01, or best-domain E<=0.01 for domain-type KOs) to a focus KO; assigned=1 passes the KOfam adaptive threshold.
+group	gene_id	ko	definition	assigned	used_score	threshold	score_type	score_over_threshold	full_score	best_dom_score	evalue	in_eukaryote_hal	kbase_untranslated_old	jgi_product_name	gene_best_assigned_ko	mito_encoded_in_fungi
+ADHE	gene_1740	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	1	1212.7	644.30	full	1.882	1212.7	1212.3	0.0	1	0	aldehyde/alcohol dehydrogenase	K04072	0
+ADHE	gene_27389	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	1	1212.7	644.30	full	1.882	1212.7	1212.3	0.0	1	0	aldehyde/alcohol dehydrogenase	K04072	0
+ADHE	gene_27729	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	569.9	644.30	full	0.885	569.9	569.3	5.75e-171	1	0	Aldehyde/histidinol dehydrogenase		0
+ADHE	gene_1779	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	328.1	644.30	full	0.509	328.1	328.0	6.75e-98	1	0	expressed protein		0
+ADHE	gene_22874	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	109.7	644.30	full	0.17	109.7	109.1	7.010000000000001e-32	1	0	alcohol dehydrogenase )		0
+ADHE	gene_8398	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	104.1	644.30	full	0.162	104.1	103.6	3.59e-30	1	0	alcohol dehydrogenase )		0
+ADHE	gene_6571	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	99.1	644.30	full	0.154	99.1	98.7	1.1000000000000002e-28	1	0	alcohol dehydrogenase )		0
+ADHE	gene_6565	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	97.1	644.30	full	0.151	97.1	96.5	4.53e-28	1	0	Fe-dependent oxidoreductase		0
+ADHE	gene_8397	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	96.0	644.30	full	0.149	96.0	95.5	9.84e-28	1	0	alcohol dehydrogenase )		0
+ADHE	gene_8396	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	89.9	644.30	full	0.14	89.9	89.2	6.98e-26	1	0	alcohol dehydrogenase )	K19955	0
+ADHE	gene_8400	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	89.7	644.30	full	0.139	89.7	89.2	7.75e-26	1	0	alcohol dehydrogenase )		0
+ADHE	gene_6574	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	87.3	644.30	full	0.135	87.3	86.7	4.18e-25	1	0	alcohol dehydrogenase )		0
+ADHE	gene_19885	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	44.7	644.30	full	0.069	44.7	32.5	3.09e-12	1	0	glutamate-5-semialdehyde dehydrogenase	K00147	0
+ADHE	gene_7627	K04072	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	0	16.5	644.30	full	0.026	16.5	13.1	0.00106	1	0	NADH-dependent butanol dehydrogenase A		0
+F1F0_ATP_synthase	gene_1083	K02132	F-type H+-transporting ATPase subunit alpha	0	868.8	976.77	full	0.889	868.8	868.6	2.01e-261	1	0	P-loop containing nucleoside triphosphate hydrolase protein	K02111	0
+F1F0_ATP_synthase	gene_7205	K02132	F-type H+-transporting ATPase subunit alpha	0	117.1	976.77	full	0.12	117.1	116.8	6.7e-34	1	0	P-loop containing nucleoside triphosphate hydrolase protein	K02147	0
+F1F0_ATP_synthase	gene_414	K02132	F-type H+-transporting ATPase subunit alpha	0	70.8	976.77	full	0.072	70.8	68.7	7.32e-20	1	0	ATP synthase subunit beta	K02112	0
+F1F0_ATP_synthase	gene_9931	K02132	F-type H+-transporting ATPase subunit alpha	0	58.1	976.77	full	0.059	58.1	51.1	5.05e-16	1	0	ATP synthase alpha/beta family%2C nucleotide-binding domain-domain containing protein	K02145	0
+F1F0_ATP_synthase	gene_414	K02133	F-type H+-transporting ATPase subunit beta [EC:7.1.2.2]	0	1028.5	1075.23	full	0.957	1028.5	1028.3	3.13e-309	1	0	ATP synthase subunit beta	K02112	0
+F1F0_ATP_synthase	gene_9931	K02133	F-type H+-transporting ATPase subunit beta [EC:7.1.2.2]	0	104.0	1075.23	full	0.097	104.0	81.9	7.4e-30	1	0	ATP synthase alpha/beta family%2C nucleotide-binding domain-domain containing protein	K02145	0
+F1F0_ATP_synthase	gene_7205	K02133	F-type H+-transporting ATPase subunit beta [EC:7.1.2.2]	0	83.2	1075.23	full	0.077	83.2	81.9	1.4399999999999997e-23	1	0	P-loop containing nucleoside triphosphate hydrolase protein	K02147	0
+F1F0_ATP_synthase	gene_1083	K02133	F-type H+-transporting ATPase subunit beta [EC:7.1.2.2]	0	62.2	1075.23	full	0.058	62.2	59.4	3.2e-17	1	0	P-loop containing nucleoside triphosphate hydrolase protein	K02111	0
+F1F0_ATP_synthase	gene_2208	K02136	F-type H+-transporting ATPase subunit gamma	0	264.1	315.97	full	0.836	264.1	259.0	2e-78	1	0	ATPase%2C F1 complex%2C gamma subunit domain-containing protein		0
+FeFe_hydrogenase	gene_12921	K00532	ferredoxin hydrogenase [EC:1.12.7.2]	0	588.8	919.57	full	0.64	588.8	588.2	9.04e-177	0	0	hydrogenase		0
+FeFe_hydrogenase	gene_7959	K00532	ferredoxin hydrogenase [EC:1.12.7.2]	0	191.9	919.57	full	0.209	191.9	190.1	1.41e-56	0	0	Iron hydrogenase	K26404	0
+FeFe_hydrogenase	gene_2680	K00532	ferredoxin hydrogenase [EC:1.12.7.2]	0	18.9	919.57	full	0.021	18.9	18.3	0.000354	0	0	succinate dehydrogenase iron-sulfur subunit	K00240	0
+FeFe_hydrogenase	gene_12921	K00533	ferredoxin hydrogenase large subunit [EC:1.12.7.2]	0	404.5	540.17	domain	0.749	408.1	404.5	2.87e-122	0	0	hydrogenase		0
+FeFe_hydrogenase	gene_7959	K00533	ferredoxin hydrogenase large subunit [EC:1.12.7.2]	0	190.9	540.17	domain	0.353	191.5	190.9	1.71e-56	0	0	Iron hydrogenase	K26404	0
+FeFe_hydrogenase	gene_10504	K00533	ferredoxin hydrogenase large subunit [EC:1.12.7.2]	0	9.3	540.17	domain	0.017	17.3	9.3	0.00134	0	0	expressed protein	K00535	0
+FeFe_hydrogenase	gene_7306	K18330	NADP-reducing hydrogenase subunit HndA [EC:1.12.1.3]	0	150.0	235.93	domain	0.636	150.3	150.0	6.03e-44	0	0	putative NADH-ubiquinone oxidoreductase 24 kDa subunit mitochondrial precursor	K00334	0
+FeFe_hydrogenase	gene_11362	K18330	NADP-reducing hydrogenase subunit HndA [EC:1.12.1.3]	0	15.6	235.93	domain	0.066	20.4	15.6	0.000325	0	0	HSF-type DNA-binding-domain containing protein	K15859	0
+FeFe_hydrogenase	gene_5035	K18330	NADP-reducing hydrogenase subunit HndA [EC:1.12.1.3]	0	15.3	235.93	domain	0.065	16.6	15.3	0.00443	0	1	signal transduction histidine kinase		0
+FeFe_hydrogenase	gene_15205	K18331	NADP-reducing hydrogenase subunit HndC [EC:1.12.1.3]	0	450.0	994.73	domain	0.452	450.3	450.0	7.95e-135	0	0	NADH dehydrogenase flavo protein 1		0
+FeFe_hydrogenase	gene_7306	K18331	NADP-reducing hydrogenase subunit HndC [EC:1.12.1.3]	0	25.8	994.73	domain	0.026	26.0	25.8	2.32e-06	0	0	putative NADH-ubiquinone oxidoreductase 24 kDa subunit mitochondrial precursor	K00334	0
+FeFe_hydrogenase	gene_12921	K18332	NADP-reducing hydrogenase subunit HndD [EC:1.12.1.3]	0	764.8	807.37	full	0.947	764.8	764.5	5.2799999999999995e-230	0	0	hydrogenase		0
+FeFe_hydrogenase	gene_7959	K18332	NADP-reducing hydrogenase subunit HndD [EC:1.12.1.3]	0	231.0	807.37	full	0.286	231.0	230.1	2.0499999999999997e-68	0	0	Iron hydrogenase	K26404	0
+FeFe_hydrogenase	gene_10504	K18332	NADP-reducing hydrogenase subunit HndD [EC:1.12.1.3]	0	26.2	807.37	full	0.032	26.2	24.6	1.93e-06	0	0	expressed protein	K00535	0
+LDH	gene_8579	K00016	L-lactate dehydrogenase [EC:1.1.1.27]	0	76.6	327.13	full	0.234	76.6	76.4	1.6400000000000002e-21	1	0	putative malate dehydrogenase	K00026	0
+LDH	gene_11949	K00016	L-lactate dehydrogenase [EC:1.1.1.27]	0	65.3	327.13	full	0.2	65.3	65.0	4.39e-18	1	0	malate dehydrogenase	K00026	0
+NDH2	gene_10750	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	40.4	205.93	domain	0.196	51.9	40.4	3.75e-14	1	0	NADH oxidase		0
+NDH2	gene_8156	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	29.0	205.93	domain	0.141	31.2	29.0	6.99e-08	1	0	expressed protein	K25460	0
+NDH2	gene_178	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	26.7	205.93	domain	0.13	38.2	26.7	5.28e-10	1	0	hypothetical protein	K00264	0
+NDH2	gene_839	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	22.3	205.93	domain	0.108	28.4	22.3	4.91e-07	1	0	mercuric reductase		0
+NDH2	gene_6751	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	17.0	205.93	domain	0.083	17.8	17.0	0.000823	1	0	succinate dehydrogenase		0
+NDH2	gene_5051	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	15.4	205.93	domain	0.075	30.9	15.4	8.41e-08	1	0	thioredoxin reductase	K00384	0
+NDH2	gene_5607	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	14.8	205.93	domain	0.072	15.2	14.8	0.0048	1	0	Nicotinamide mononucleotide transporter-domain containing protein	K03811	0
+NDH2	gene_7807	K03885	NADH:quinone reductase (non-electrogenic) [EC:1.6.5.9]	0	12.9	205.93	domain	0.063	14.2	12.9	0.00987	1	0	FAD binding domain-domain containing protein		0
+NDH2	gene_10750	K17872	demethylphylloquinone reductase [EC:1.6.5.12]	0	23.9	340.07	full	0.07	23.9	14.0	1.16e-05	1	0	NADH oxidase		0
+NDH2	gene_5051	K17872	demethylphylloquinone reductase [EC:1.6.5.12]	0	20.0	340.07	full	0.059	20.0	18.5	0.000169	1	0	thioredoxin reductase	K00384	0
+PDH	gene_11763	K00161	pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1]	0	25.0	423.00	full	0.059	25.0	24.5	6.02e-06	1	0	transketolase	K00615	0
+PDH	gene_11764	K00161	pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1]	0	16.6	423.00	full	0.039	16.6	16.1	0.00216	1	0	transketolase	K00615	0
+PDH	gene_839	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	200.8	475.60	full	0.422	200.8	172.4	2.84e-59	1	0	mercuric reductase		0
+PDH	gene_10750	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	83.4	475.60	full	0.175	83.4	47.0	1.0099999999999999e-23	1	0	NADH oxidase		0
+PDH	gene_5051	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	81.5	475.60	full	0.171	81.5	59.9	3.8099999999999996e-23	1	0	thioredoxin reductase	K00384	0
+PDH	gene_178	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	47.3	475.60	full	0.099	47.3	20.6	8.78e-13	1	0	hypothetical protein	K00264	0
+PDH	gene_6751	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	24.3	475.60	full	0.051	24.3	23.6	7.93e-06	1	0	succinate dehydrogenase		0
+PDH	gene_9175	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	21.8	475.60	full	0.046	21.8	11.6	4.53e-05	1	0	l-aspartate oxidase	K00278	0
+PDH	gene_7807	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	19.2	475.60	full	0.04	19.2	17.9	0.000283	1	0	FAD binding domain-domain containing protein		0
+PDH	gene_1942	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	18.8	475.60	full	0.04	18.8	17.1	0.000355	1	0	expressed protein		0
+PDH	gene_9556	K00382	dihydrolipoyl dehydrogenase [EC:1.8.1.4]	0	15.5	475.60	full	0.033	15.5	15.0	0.00365	1	0	UDP-galactopyranose mutase-domain containing protein	K01854	0
+PEPCK_GTP	gene_6820	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	1	998.7	320.43	full	3.117	998.7	998.6	1.3599999999999999e-300	1	0	Phosphoenolpyruvate carboxykinase [GTP]	K01596	0
+PEPCK_GTP	gene_11494	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	1	989.8	320.43	full	3.089	989.8	989.7	6.85e-298	1	0	Phosphoenolpyruvate carboxykinase [GTP]	K01596	0
+PEPCK_GTP	gene_1599	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	1	988.7	320.43	full	3.086	988.7	988.5	1.5099999999999999e-297	1	0	Phosphoenolpyruvate carboxykinase [GTP]	K01596	0
+PEPCK_GTP	gene_561	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	1	982.2	320.43	full	3.065	982.2	982.0	1.38e-295	1	0	Phosphoenolpyruvate carboxykinase [GTP]	K01596	0
+PEPCK_GTP	gene_2585	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	0	18.2	320.43	full	0.057	18.2	18.2	0.000489	1	0	glyceraldehyde-3-phosphate dehydrogenase 3	K00134	0
+PEPCK_GTP	gene_5814	K01596	phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]	0	17.5	320.43	full	0.055	17.5	17.3	0.000798	1	0	glyceraldehyde-3-phosphate dehydrogenase%2C type I	K00134	0
+PFL	gene_2851	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1205.0	285.67	full	4.218	1205.0	1204.7	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_2853	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1205.0	285.67	full	4.218	1205.0	1204.7	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_2854	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1205.0	285.67	full	4.218	1205.0	1204.7	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_2855	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1205.0	285.67	full	4.218	1205.0	1204.7	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_2852	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.9	285.67	full	4.218	1204.9	1204.6	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_935	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.5	285.67	full	4.216	1204.5	1204.2	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_3984	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.4	285.67	full	4.216	1204.4	1204.1	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_3985	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.4	285.67	full	4.216	1204.4	1204.1	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_3986	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.4	285.67	full	4.216	1204.4	1204.1	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_3987	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.4	285.67	full	4.216	1204.4	1204.1	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_8587	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1204.4	285.67	full	4.216	1204.4	1204.1	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_11804	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1203.9	285.67	full	4.214	1203.9	1203.6	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_11805	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1203.9	285.67	full	4.214	1203.9	1203.6	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_85	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1202.4	285.67	full	4.209	1202.4	1202.1	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_6123	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1201.3	285.67	full	4.205	1201.3	1201.0	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_50	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1200.7	285.67	full	4.203	1200.7	1200.5	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_9086	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1186.0	285.67	full	4.152	1186.0	1185.9	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_20069	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1183.5	285.67	full	4.143	1183.5	1183.4	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_20068	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1183.1	285.67	full	4.141	1183.1	1182.9	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10494	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1183.0	285.67	full	4.141	1183.0	1182.8	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10500	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1181.9	285.67	full	4.137	1181.9	1181.8	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10495	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1181.6	285.67	full	4.136	1181.6	1181.4	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10681	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1179.7	285.67	full	4.13	1179.7	1179.6	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10498	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1179.5	285.67	full	4.129	1179.5	1179.4	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_10501	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1176.9	285.67	full	4.12	1176.9	1176.7	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_9433	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1112.0	285.67	full	3.893	1112.0	919.9	0.0	0	0	formate C-acetyltransferase	K00656	0
+PFL	gene_24325	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1108.2	285.67	full	3.879	1108.2	1105.9	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_20637	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	1105.4	285.67	full	3.869	1105.4	1105.0	0.0	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_20067	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	992.5	285.67	full	3.474	992.5	902.3	9.82e-299	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_24326	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	969.8	285.67	full	3.395	969.8	554.5	7.4099999999999995e-292	0	0	pyruvate formate lyase	K00656	0
+PFL	gene_20066	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	923.7	285.67	full	3.233	923.7	780.5	6.43e-278	0	0	formate acetyltransferase PflB	K00656	0
+PFL	gene_24327	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	915.0	285.67	full	3.203	915.0	914.6	2.8e-275	0	1	hypothetical protein	K00656	0
+PFL	gene_20518	K00656	formate C-acetyltransferase [EC:2.3.1.54]	1	444.5	285.67	full	1.556	444.5	373.6	5.3400000000000004e-133	0	0	formate acetyltransferase	K00656	0
+PFL	gene_10493	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	207.7	285.67	full	0.727	207.7	207.6	2.27e-61	0	1	formate C-acetyltransferase		0
+PFL	gene_22595	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	151.0	285.67	full	0.529	151.0	150.9	3.14e-44	0	1	putative formate acetyltransferase		0
+PFL	gene_22596	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	131.9	285.67	full	0.462	131.9	131.4	1.99e-38	0	0	pyruvate formate-lyase		0
+PFL	gene_22594	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	131.8	285.67	full	0.461	131.8	131.7	2.04e-38	0	1	formate C-acetyltransferase		0
+PFL	gene_29039	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	94.4	285.67	full	0.33	94.4	57.4	4.2600000000000004e-27	0	0	formate acetyltransferase		0
+PFL	gene_10492	K00656	formate C-acetyltransferase [EC:2.3.1.54]	0	87.5	285.67	full	0.306	87.5	87.4	5.29e-25	0	1	Pyruvate formate lyase domain-containing protein		0
+PFL-AE	gene_5038	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	1	197.8	108.77	full	1.819	197.8	197.5	2.0400000000000002e-58	1	0	Radical SAM superfamily-domain containing protein	K04069	0
+PFL-AE	gene_3538	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	1	189.0	108.77	full	1.738	189.0	188.7	9.77e-56	1	0	pyruvate formate lyase activating enzyme	K04069	0
+PFL-AE	gene_2307	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	0	69.9	108.77	full	0.643	69.9	69.4	1.45e-19	1	0	4Fe-4S single cluster domain-domain containing protein	K04068	0
+PFL-AE	gene_3941	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	0	51.1	108.77	full	0.47	51.1	50.7	7.5e-14	1	0	hypothetical protein	K06941	0
+PFL-AE	gene_2059	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	0	42.9	108.77	full	0.394	42.9	42.3	2.2e-11	1	0	hypothetical protein		0
+PFL-AE	gene_7721	K04069	pyruvate formate lyase activating enzyme [EC:1.97.1.4]	0	15.7	108.77	full	0.144	15.7	15.0	0.00394	1	0	hypothetical protein	K15045	0
+PFOR	gene_10504	K00169	pyruvate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.1]	0	216.6	292.53	domain	0.74	221.7	216.6	1.25e-65	0	0	expressed protein	K00535	0
+PFOR	gene_10504	K00170	pyruvate ferredoxin oxidoreductase beta subunit [EC:1.2.7.1]	0	175.7	324.03	full	0.542	175.7	147.2	1.14e-51	0	0	expressed protein	K00535	0
+PFOR	gene_10504	K00171	pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1]	0	43.9	103.80	domain	0.423	46.2	43.9	3.32e-12	0	0	expressed protein	K00535	0
+PFOR	gene_10504	K00172	pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]	0	118.3	149.40	domain	0.792	119.6	118.3	1.14e-34	0	0	expressed protein	K00535	0
+PFOR	gene_12921	K00172	pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]	0	23.8	149.40	domain	0.159	23.8	23.8	1.57e-05	0	0	hydrogenase		0
+PFOR	gene_2680	K00172	pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]	0	14.7	149.40	domain	0.098	15.4	14.7	0.00574	0	0	succinate dehydrogenase iron-sulfur subunit	K00240	0
+PFOR	gene_10504	K03737	pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.7.-]	1	1629.2	545.10	full	2.989	1629.2	1627.8	0.0	0	0	expressed protein	K00535	0
+PPDK	gene_12803	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0	77.0	375.17	full	0.205	77.0	29.9	7.100000000000001e-22	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPDK	gene_15484	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0	73.2	375.17	full	0.195	73.2	27.6	1.02e-20	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPDK	gene_8444	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0	72.7	375.17	full	0.194	72.7	26.8	1.39e-20	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPDK	gene_8804	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0	67.0	375.17	full	0.179	67.0	22.5	7.38e-19	1	0	hypothetical protein		0
+PPDK	gene_14758	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0	56.3	375.17	full	0.15	56.3	27.5	1.27e-15	1	0	hypothetical protein		0
+PPS	gene_15484	K01007	pyruvate, water dikinase [EC:2.7.9.2]	0	217.8	393.70	domain	0.553	313.6	217.8	3.3599999999999997e-93	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPS	gene_8444	K01007	pyruvate, water dikinase [EC:2.7.9.2]	0	215.7	393.70	domain	0.548	308.6	215.7	1.0599999999999999e-91	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPS	gene_12803	K01007	pyruvate, water dikinase [EC:2.7.9.2]	0	210.6	393.70	domain	0.535	304.7	210.6	1.6399999999999999e-90	1	0	Pyruvate phosphate dikinase%2C PEP/pyruvate binding domain-domain containing protein		0
+PPS	gene_8804	K01007	pyruvate, water dikinase [EC:2.7.9.2]	0	170.5	393.70	domain	0.433	235.4	170.5	1.35e-69	1	0	hypothetical protein		0
+PPS	gene_14758	K01007	pyruvate, water dikinase [EC:2.7.9.2]	0	132.9	393.70	domain	0.338	225.2	132.9	1.67e-66	1	0	hypothetical protein		0
+SCS	gene_3139	K01899	succinyl-CoA synthetase alpha subunit [EC:6.2.1.4 6.2.1.5]	1	606.5	569.10	full	1.066	606.5	606.3	4.64e-182	1	0	succinyl-CoA synthetase alpha subunit	K01902	0
+SCS	gene_6874	K01899	succinyl-CoA synthetase alpha subunit [EC:6.2.1.4 6.2.1.5]	1	602.7	569.10	full	1.059	602.7	602.6	6.72e-181	1	0	succinyl-CoA synthetase alpha subunit	K01902	0
+SCS	gene_5864	K01899	succinyl-CoA synthetase alpha subunit [EC:6.2.1.4 6.2.1.5]	0	121.1	569.10	full	0.213	121.1	121.1	5.38e-35	1	0	beta subunit of succinyl-CoA synthetase	K01900	0
+SCS	gene_5864	K01900	succinyl-CoA synthetase beta subunit [EC:6.2.1.4 6.2.1.5]	1	730.5	602.37	full	1.213	730.5	730.3	1.36e-219	1	0	beta subunit of succinyl-CoA synthetase	K01900	0
+acetate_ACS_ADP	gene_3541	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	224.9	779.07	domain	0.289	225.3	224.9	1.31e-66	1	0	putative 4-coumarate--CoA ligase		0
+acetate_ACS_ADP	gene_12838	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	218.9	779.07	domain	0.281	219.2	218.9	8.98e-65	1	0	putative 4-coumarate--CoA ligase		0
+acetate_ACS_ADP	gene_18461	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	217.3	779.07	domain	0.279	217.7	217.3	2.63e-64	1	0	hypothetical protein	K22133	0
+acetate_ACS_ADP	gene_7685	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	200.5	779.07	domain	0.257	201.0	200.5	2.8600000000000003e-59	1	0	long chain fatty acid CoA ligase	K18660	0
+acetate_ACS_ADP	gene_17390	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	200.5	779.07	domain	0.257	201.0	200.5	2.8600000000000003e-59	1	0	long chain fatty acid CoA ligase	K18660	0
+acetate_ACS_ADP	gene_14270	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	149.7	779.07	domain	0.192	150.2	149.7	6.61e-44	1	0	hypothetical protein	K00143	0
+acetate_ACS_ADP	gene_3574	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	60.9	779.07	domain	0.078	63.1	60.9	1.27e-17	1	1	expressed protein		0
+acetate_ACS_ADP	gene_1875	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	58.3	779.07	domain	0.075	114.7	58.3	3.33e-33	1	0	hypothetical protein	K01897	0
+acetate_ACS_ADP	gene_10296	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	51.3	779.07	domain	0.066	93.2	51.3	1.06e-26	1	0	long-chain-fatty-acid--CoA ligase 1-like		0
+acetate_ACS_ADP	gene_4983	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	49.5	779.07	domain	0.064	75.2	49.5	2.8100000000000003e-21	1	0	hypothetical protein		0
+acetate_ACS_ADP	gene_8685	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	48.8	779.07	domain	0.063	99.0	48.8	1.83e-28	1	0	hypothetical protein	K01897	0
+acetate_ACS_ADP	gene_1933	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	41.4	779.07	domain	0.053	82.8	41.4	1.4599999999999998e-23	1	0	expressed protein		0
+acetate_ACS_ADP	gene_8002	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	37.2	779.07	domain	0.048	57.6	37.2	5.85e-16	1	0	expressed protein	K01897	0
+acetate_ACS_ADP	gene_3785	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	30.8	779.07	domain	0.04	31.6	30.8	4.26e-08	1	0	expressed protein		0
+acetate_ACS_ADP	gene_8727	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	29.9	779.07	domain	0.038	30.1	29.9	1.25e-07	1	0	hypothetical protein		0
+acetate_ACS_ADP	gene_8726	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	24.9	779.07	domain	0.032	25.0	24.9	4.27e-06	1	0	AMP-binding enzyme-domain containing protein		0
+acetate_ACS_ADP	gene_8889	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	18.5	779.07	domain	0.024	18.5	18.5	0.00038	1	0	expressed protein		0
+acetate_ACS_ADP	gene_9170	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	18.0	779.07	domain	0.023	21.0	18.0	6.88e-05	1	0	expressed protein		0
+acetate_ACS_ADP	gene_7581	K01895	acetyl-CoA synthetase [EC:6.2.1.1]	0	15.7	779.07	domain	0.02	16.9	15.7	0.00118	1	0	expressed protein		0
+acetate_ACS_ADP	gene_6874	K01905	acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]	0	76.3	568.67	full	0.134	76.3	76.0	1.6700000000000002e-21	0	0	succinyl-CoA synthetase alpha subunit	K01902	0
+acetate_ACS_ADP	gene_3139	K01905	acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]	0	75.0	568.67	full	0.132	75.0	74.7	4.09e-21	0	0	succinyl-CoA synthetase alpha subunit	K01902	0
+acetate_ACS_ADP	gene_10712	K01905	acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]	0	37.3	568.67	full	0.066	37.3	36.5	1.16e-09	0	0	NAD-P-binding protein		0
+acetate_ACS_ADP	gene_5864	K01905	acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]	0	25.2	568.67	full	0.044	25.2	22.1	5.36e-06	0	0	beta subunit of succinyl-CoA synthetase	K01900	0
+acetate_ACS_ADP	gene_9749	K22224	acetate---CoA ligase (ADP-forming) subunit beta [EC:6.2.1.13]	0	30.8	303.93	full	0.101	30.8	18.2	1.43e-07	0	0	carbamoyl-phosphate synthase arginine-specific large chain	K01955	0
+acetate_ACS_ADP	gene_5864	K22224	acetate---CoA ligase (ADP-forming) subunit beta [EC:6.2.1.13]	0	26.3	303.93	full	0.087	26.3	19.5	3.46e-06	0	0	beta subunit of succinyl-CoA synthetase	K01900	0
+acetate_ACS_ADP	gene_4722	K22224	acetate---CoA ligase (ADP-forming) subunit beta [EC:6.2.1.13]	0	18.5	303.93	full	0.061	18.5	7.5	0.000874	0	0	hypothetical protein	K00609	0
+acetate_ASCT_ACH1	gene_6719	K01067	acetyl-CoA hydrolase [EC:3.1.2.1]	0	205.5	704.03	full	0.292	205.5	205.2	1.13e-60	1	0	acetyl-CoA hydrolase		0
+acetate_ASCT_ACH1	gene_5206	K01067	acetyl-CoA hydrolase [EC:3.1.2.1]	0	142.6	704.03	full	0.203	142.6	142.0	1.25e-41	1	0	HotDog domain-containing protein		0
+acetate_ASCT_ACH1	gene_6719	K18118	succinyl-CoA:acetate CoA-transferase [EC:2.8.3.18]	0	622.2	695.47	full	0.895	622.2	621.8	5.1e-187	0	0	acetyl-CoA hydrolase		0
+complexIII	gene_13015	K00411	ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]	0	43.0	79.00	domain	0.544	43.0	43.0	2.1e-11	1	0	expressed protein	K15688	0
+complexIII	gene_4105	K00411	ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]	0	28.7	79.00	domain	0.363	28.7	28.7	4.52e-07	1	0	expressed protein		0
+complexIII	gene_15037	K00411	ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]	0	14.9	79.00	domain	0.189	14.9	14.9	0.00648	1	0	hypothetical protein		0
+complexII_SDH	gene_6751	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	792.2	1141.87	full	0.694	792.2	791.9	4.48e-238	1	0	succinate dehydrogenase		0
+complexII_SDH	gene_9175	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	295.5	1141.87	full	0.259	295.5	295.2	6.1e-88	1	0	l-aspartate oxidase	K00278	0
+complexII_SDH	gene_7807	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	88.0	1141.87	full	0.077	88.0	48.0	3.4e-25	1	0	FAD binding domain-domain containing protein		0
+complexII_SDH	gene_10964	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	78.2	1141.87	full	0.068	78.2	37.9	3.04e-22	1	0	FAD binding domain-domain containing protein		0
+complexII_SDH	gene_14498	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	26.7	1141.87	full	0.023	26.7	26.6	1.14e-06	1	0	hypothetical protein		0
+complexII_SDH	gene_5132	K00234	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	0	13.9	1141.87	full	0.012	13.9	13.6	0.00808	1	0	hypothetical protein		0
+complexII_SDH	gene_2680	K00235	succinate dehydrogenase (ubiquinone) iron-sulfur subunit [EC:1.3.5.1]	0	348.7	503.50	full	0.693	348.7	348.4	5.4000000000000003e-104	1	0	succinate dehydrogenase iron-sulfur subunit	K00240	0
+complexII_SDH	gene_1242	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	50.3	137.53	domain	0.366	50.8	50.3	1.58e-13	1	0	hypothetical protein		0
+complexII_SDH	gene_19316	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	21.0	137.53	domain	0.153	21.9	21.0	0.000102	1	0	Major facilitator superfamily domain-containing protein		0
+complexII_SDH	gene_5607	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	18.4	137.53	domain	0.134	18.9	18.4	0.000848	1	0	Nicotinamide mononucleotide transporter-domain containing protein	K03811	0
+complexII_SDH	gene_20733	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	16.9	137.53	domain	0.123	16.9	16.9	0.00346	1	0	Metallo-dependent phosphatase-like protein		0
+complexII_SDH	gene_5856	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	16.4	137.53	domain	0.119	16.4	16.4	0.00464	1	0	hypothetical protein		0
+complexII_SDH	gene_10202	K00236	succinate dehydrogenase (ubiquinone) cytochrome b560 subunit	0	14.4	137.53	domain	0.105	16.1	14.4	0.00581	1	1	expressed protein		0
+complexII_SDH	gene_3204	K00237	succinate dehydrogenase (ubiquinone) membrane anchor subunit	0	89.7	94.93	full	0.945	89.7	89.5	1.76e-25	1	0	CybS-domain containing protein		0
+complexIV	gene_7325	K02256	cytochrome c oxidase subunit 1 [EC:7.1.1.9]	0	15.0	918.20	domain	0.016	0.5	15.0	122.0	1	0	expressed protein	K11649	1
+complexIV_assembly	gene_1644	K02259	heme a synthase [EC:1.17.99.9]	0	16.4	66.87	full	0.245	16.4	16.1	0.0022	1	0	hypothetical protein		0
+complexI_nuclear	gene_12921	K03934	NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]	0	155.9	1063.80	full	0.147	155.9	155.2	9.099999999999999e-46	1	0	hydrogenase		0
+complexI_nuclear	gene_12921	K03941	NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]	0	16.0	370.63	full	0.043	16.0	15.5	0.00492	1	0	hydrogenase		0
+complexI_nuclear	gene_15205	K03942	NADH dehydrogenase (ubiquinone) flavoprotein 1 [EC:7.1.1.2]	0	843.6	898.17	full	0.939	843.6	843.3	7.25e-254	1	0	NADH dehydrogenase flavo protein 1		0
+complexI_nuclear	gene_7306	K03943	NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]	1	346.7	328.73	full	1.055	346.7	346.6	9.29e-104	1	0	putative NADH-ubiquinone oxidoreductase 24 kDa subunit mitochondrial precursor	K00334	0
+complexI_nuclear	gene_4754	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	26.1	46.17	domain	0.565	26.1	26.1	3.83e-06	1	0	Conserved mid region of cactin-domain containing protein	K25058	0
+complexI_nuclear	gene_14201	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	25.8	46.17	domain	0.559	25.8	25.8	4.74e-06	1	0	hypothetical protein		0
+complexI_nuclear	gene_324	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	24.8	46.17	domain	0.537	25.2	24.8	7.12e-06	1	0	expressed protein		0
+complexI_nuclear	gene_1556	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	24.3	46.17	domain	0.526	24.3	24.3	1.34e-05	1	0	CWC22 spliceosome-associated protein	K13100	0
+complexI_nuclear	gene_14203	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	18.3	46.17	domain	0.396	18.8	18.3	0.000609	1	0	Peptidase family M13-domain containing protein		0
+complexI_nuclear	gene_9825	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	17.9	46.17	domain	0.388	17.9	17.9	0.00112	1	0	Ankyrin repeat-containing domain protein	K06867	0
+complexI_nuclear	gene_4896	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	16.6	46.17	domain	0.36	16.7	16.6	0.00257	1	0	hydroxyacid oxidase-like protein 1	K11517	0
+complexI_nuclear	gene_13684	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	16.3	46.17	domain	0.353	16.5	16.3	0.00298	1	0	CotH protein-domain containing protein		0
+complexI_nuclear	gene_3070	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.9	46.17	domain	0.344	16.4	15.9	0.00333	1	0	expressed protein		0
+complexI_nuclear	gene_7727	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.7	46.17	domain	0.34	16.2	15.7	0.0038	1	0	hypothetical protein		0
+complexI_nuclear	gene_6878	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.1	46.17	domain	0.327	15.5	15.1	0.00603	1	0	expressed protein	K21437	0
+complexI_nuclear	gene_12449	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.1	46.17	domain	0.327	15.1	15.1	0.00782	1	0	Protein phosphatase inhibitor-domain containing protein	K17553	0
+complexI_nuclear	gene_12820	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.1	46.17	domain	0.327	15.5	15.1	0.00615	1	0	WD40-repeat-containing domain protein		0
+complexI_nuclear	gene_14122	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.1	46.17	domain	0.327	15.3	15.1	0.00674	1	0	expressed protein		0
+complexI_nuclear	gene_25375	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	15.1	46.17	domain	0.327	15.1	15.1	0.00782	1	0	Protein phosphatase inhibitor-domain containing protein	K17553	0
+complexI_nuclear	gene_9535	K03944	NADH dehydrogenase (ubiquinone) flavoprotein 3	0	14.7	46.17	domain	0.318	14.8	14.7	0.00972	1	0	expressed protein	K00230	0
+complexI_nuclear	gene_823	K03952	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 8	0	19.7	48.57	full	0.406	19.7	16.7	0.000508	1	0	expressed protein		0
+complexI_nuclear	gene_8321	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	34.7	196.20	full	0.177	34.7	34.3	6.78e-09	1	0	Probable N6-adenine methyltransferase-domain containing protein	K22855	0
+complexI_nuclear	gene_11114	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	24.8	196.20	full	0.126	24.8	20.8	6.71e-06	1	0	NAD-dependent epimerase/dehydratase		0
+complexI_nuclear	gene_2050	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	23.2	196.20	full	0.118	23.2	21.6	2e-05	1	0	expressed protein	K17290	0
+complexI_nuclear	gene_517	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	20.2	196.20	full	0.103	20.2	19.4	0.000165	1	0	hypothetical protein	K19267	0
+complexI_nuclear	gene_10795	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	15.9	196.20	full	0.081	15.9	14.9	0.0034	1	0	hypothetical protein		0
+complexI_nuclear	gene_3541	K03953	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 9	0	15.0	196.20	full	0.076	15.0	7.5	0.00606	1	0	putative 4-coumarate--CoA ligase		0
+complexI_nuclear	gene_7045	K03954	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 10	0	16.0	158.87	full	0.101	16.0	12.7	0.00375	1	0	transcriptional regulator		0
+complexI_nuclear	gene_3675	K03954	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 10	0	14.8	158.87	full	0.093	14.8	13.9	0.00864	1	0	P-loop containing nucleoside triphosphate hydrolase protein		0
+complexI_nuclear	gene_8970	K03954	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 10	0	14.8	158.87	full	0.093	14.8	13.7	0.00836	1	0	dephospho-CoA kinase	K00859	0
+complexI_nuclear	gene_521	K03954	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 10	0	14.6	158.87	full	0.092	14.6	13.8	0.00997	1	0	hypothetical protein	K00945	0
+complexI_nuclear	gene_454	K03956	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 11	0	45.3	71.53	full	0.633	45.3	45.3	7.19e-12	1	0	Tim17/Tim22/Tim23/Pmp24 family-domain containing protein	K17795	0
+complexI_nuclear	gene_7849	K03956	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 11	0	40.5	71.53	full	0.566	40.5	40.1	2.11e-10	1	0	mitochondrial import inner membrane translocase subunit tim22	K17790	0
+complexI_nuclear	gene_7026	K03956	NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 11	0	24.7	71.53	full	0.345	24.7	24.4	1.47e-05	1	0	Tim17/Tim22/Tim23/Pmp24 family-domain containing protein	K17794	0
+complexI_nuclear	gene_20186	K03957	NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 1	0	16.8	36.47	full	0.461	16.8	13.9	0.00372	1	0	hypothetical protein		0
+fumarate_reductase	gene_6751	K00244	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	0	440.1	695.47	full	0.633	440.1	439.8	8.790000000000001e-132	0	0	succinate dehydrogenase		0
+fumarate_reductase	gene_9175	K00244	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	0	398.3	695.47	full	0.573	398.3	397.9	4.01e-119	0	0	l-aspartate oxidase	K00278	0
+fumarate_reductase	gene_7807	K00244	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	0	141.6	695.47	full	0.204	141.6	70.2	2.21e-41	0	0	FAD binding domain-domain containing protein		0
+fumarate_reductase	gene_10964	K00244	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	0	138.0	695.47	full	0.198	138.0	81.0	2.71e-40	0	0	FAD binding domain-domain containing protein		0
+fumarate_reductase	gene_14498	K00244	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	0	44.2	695.47	full	0.064	44.2	43.9	6.82e-12	0	0	hypothetical protein		0
+fumarate_reductase	gene_7807	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	484.6	572.97	full	0.846	484.6	484.2	2.53e-145	1	0	FAD binding domain-domain containing protein		0
+fumarate_reductase	gene_10964	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	412.8	572.97	full	0.72	412.8	408.6	1.56e-123	1	0	FAD binding domain-domain containing protein		0
+fumarate_reductase	gene_6751	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	105.5	572.97	full	0.184	105.5	56.7	2.38e-30	1	0	succinate dehydrogenase		0
+fumarate_reductase	gene_9175	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	91.2	572.97	full	0.159	91.2	53.2	5.1500000000000003e-26	1	0	l-aspartate oxidase	K00278	0
+fumarate_reductase	gene_14498	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	51.9	572.97	full	0.091	51.9	51.1	4.32e-14	1	0	hypothetical protein		0
+fumarate_reductase	gene_10750	K18561	FAD-dependent fumarate reductase [EC:1.3.8.-]	0	28.9	572.97	full	0.05	28.9	21.9	3.99e-07	1	0	NADH oxidase		0
+malate_DH	gene_11949	K00024	malate dehydrogenase [EC:1.1.1.37]	0	217.5	358.83	domain	0.606	217.6	217.5	2.25e-64	1	0	malate dehydrogenase	K00026	0
+malate_DH	gene_8579	K00024	malate dehydrogenase [EC:1.1.1.37]	0	204.6	358.83	domain	0.57	204.9	204.6	1.6e-60	1	0	putative malate dehydrogenase	K00026	0
+malate_DH	gene_9746	K00024	malate dehydrogenase [EC:1.1.1.37]	0	40.7	358.83	domain	0.113	74.0	40.7	8.430000000000001e-21	1	0	hypothetical protein		0
+malate_DH	gene_10508	K00024	malate dehydrogenase [EC:1.1.1.37]	0	15.6	358.83	domain	0.043	15.7	15.6	0.0041	1	0	hypothetical protein		0
+malate_DH	gene_3300	K00024	malate dehydrogenase [EC:1.1.1.37]	0	15.4	358.83	domain	0.043	27.5	15.4	1.07e-06	1	0	hypothetical protein	K00059	0
+malate_DH	gene_11949	K00025	malate dehydrogenase [EC:1.1.1.37]	0	46.3	542.60	full	0.085	46.3	46.0	2.1e-12	1	0	malate dehydrogenase	K00026	0
+malate_DH	gene_8579	K00025	malate dehydrogenase [EC:1.1.1.37]	0	38.9	542.60	full	0.072	38.9	38.7	3.76e-10	1	0	putative malate dehydrogenase	K00026	0
+malate_DH	gene_9746	K00025	malate dehydrogenase [EC:1.1.1.37]	0	15.2	542.60	full	0.028	15.2	14.4	0.0059	1	0	hypothetical protein		0
+malate_DH	gene_11949	K00026	malate dehydrogenase [EC:1.1.1.37]	1	558.2	494.00	full	1.13	558.2	558.1	1.32e-167	1	0	malate dehydrogenase	K00026	0
+malate_DH	gene_8579	K00026	malate dehydrogenase [EC:1.1.1.37]	1	535.3	494.00	full	1.084	535.3	535.2	1.19e-160	1	0	putative malate dehydrogenase	K00026	0
+malate_DH	gene_9746	K00026	malate dehydrogenase [EC:1.1.1.37]	0	274.3	494.00	full	0.555	274.3	134.0	1.73e-81	1	0	hypothetical protein		0
+malic_enzyme	gene_5291	K00027	malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]	1	534.2	498.17	domain	1.072	534.5	534.2	4.79e-160	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_6307	K00027	malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]	1	530.1	498.17	domain	1.064	530.2	530.1	9.16e-159	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_12257	K00027	malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]	0	337.9	498.17	domain	0.678	425.9	337.9	3.36e-127	1	0	malic enzyme precursor	K00029	0
+malic_enzyme	gene_1426	K00027	malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]	0	61.4	498.17	domain	0.123	61.6	61.4	4.94e-17	1	0	fumarate hydratase	K01679	0
+malic_enzyme	gene_5291	K00028	malate dehydrogenase (decarboxylating) [EC:1.1.1.39]	0	584.8	715.03	domain	0.818	585.1	584.8	1.31e-175	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_6307	K00028	malate dehydrogenase (decarboxylating) [EC:1.1.1.39]	0	583.9	715.03	domain	0.817	584.1	583.9	2.54e-175	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_12257	K00028	malate dehydrogenase (decarboxylating) [EC:1.1.1.39]	0	260.2	715.03	domain	0.364	495.2	260.2	2.16e-148	1	0	malic enzyme precursor	K00029	0
+malic_enzyme	gene_6307	K00029	malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40]	1	773.9	298.20	domain	2.595	774.0	773.9	1.75e-232	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_5291	K00029	malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40]	1	773.5	298.20	domain	2.594	773.7	773.5	2.29e-232	1	0	hypothetical protein	K00029	0
+malic_enzyme	gene_12257	K00029	malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40]	1	429.8	298.20	domain	1.441	567.1	429.8	6.2599999999999994e-170	1	0	malic enzyme precursor	K00029	0
+pyruvate_carboxylase	gene_7044	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	368.0	796.40	full	0.462	368.0	329.7	7.45e-110	1	1	Acetyl-CoA carboxylase%2C central region-domain containing protein	K11262	0
+pyruvate_carboxylase	gene_9749	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	70.5	796.40	full	0.089	70.5	49.6	4.2e-20	1	0	carbamoyl-phosphate synthase arginine-specific large chain	K01955	0
+pyruvate_carboxylase	gene_4722	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	66.0	796.40	full	0.083	66.0	34.8	9.37e-19	1	0	hypothetical protein	K00609	0
+pyruvate_carboxylase	gene_15723	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	23.8	796.40	full	0.03	23.8	23.4	5.3e-06	1	1	ATP-grasp domain-domain containing protein	K01589	0
+pyruvate_carboxylase	gene_9204	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	23.0	796.40	full	0.029	23.0	22.6	8.79e-06	1	0	hypothetical protein	K01588	0
+pyruvate_carboxylase	gene_6865	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	22.6	796.40	full	0.028	22.6	22.1	1.2e-05	1	0	hypothetical protein	K01655	0
+pyruvate_carboxylase	gene_12612	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	20.6	796.40	full	0.026	20.6	20.5	4.63e-05	1	0	para-nitrobenzyl esterase		0
+pyruvate_carboxylase	gene_2850	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	19.6	796.40	full	0.025	19.6	19.5	9.22e-05	1	0	Carboxylesterase family-domain containing protein		0
+pyruvate_carboxylase	gene_25205	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	19.2	796.40	full	0.024	19.2	15.0	0.000121	1	0	hypothetical protein	K01649	0
+pyruvate_carboxylase	gene_6625	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	17.1	796.40	full	0.021	17.1	17.0	0.00055	1	0	para-nitrobenzyl esterase		0
+pyruvate_carboxylase	gene_8050	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	13.5	796.40	full	0.017	13.5	11.7	0.00671	1	0	expressed protein	K01921	0
+pyruvate_carboxylase	gene_9298	K01958	pyruvate carboxylase [EC:6.4.1.1]	0	13.3	796.40	full	0.017	13.3	13.1	0.00768	1	0	para-nitrobenzyl esterase		0
