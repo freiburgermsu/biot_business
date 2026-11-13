@@ -1,0 +1,64 @@
+id	name	bounds	gpr	gpr_status	ms_reaction	h_rebalance	equation	flux_maxATP_glc_anaerobic_pFBA
+rxn05938_m0	pyruvate:ferredoxin oxidoreductase (PFOR)	(-1000, 0)	gene_10504	gene_evidence	rxn05938	none needed	cpd00011_m0 + cpd00022_m0 + cpd00067_m0 + 2.0 cpd11620_m0 <-- cpd00010_m0 + cpd00020_m0 + 2.0 cpd11621_m0	-1.9992
+rxn00157_m0	pyruvate formate-lyase (PFL), hydrogenosomal	(-1000, 0)	(gene_50 or gene_85 or gene_935 or gene_2851 or gene_2852 or gene_2853 or gene_2854 or gene_2855 or gene_3984 or gene_3985 or gene_3986 or gene_3987 or gene_6123 or gene_8587 or gene_9086 or gene_9433 or gene_10494 or gene_10495 or gene_10498 or gene_10500 or gene_10501 or gene_10681 or gene_11804 or gene_11805 or gene_20066 or gene_20067 or gene_20068 or gene_20069 or gene_20518 or gene_20637 or gene_24325 or gene_24326) and (gene_2307 or gene_3538 or gene_5038)	gene_evidence	rxn00157	none needed	cpd00022_m0 + cpd00047_m0 <-- cpd00010_m0 + cpd00020_m0	-0.0004
+rxn00157_c0	pyruvate formate-lyase (PFL), cytosolic copy	(-1000, 0)	(gene_50 or gene_85 or gene_935 or gene_2851 or gene_2852 or gene_2853 or gene_2854 or gene_2855 or gene_3984 or gene_3985 or gene_3986 or gene_3987 or gene_6123 or gene_8587 or gene_9086 or gene_9433 or gene_10494 or gene_10495 or gene_10498 or gene_10500 or gene_10501 or gene_10681 or gene_11804 or gene_11805 or gene_20066 or gene_20067 or gene_20068 or gene_20069 or gene_20518 or gene_20637 or gene_24325 or gene_24326) and (gene_2307 or gene_3538 or gene_5038)	gene_evidence	rxn00157	none needed	cpd00022_c0 + cpd00047_c0 <-- cpd00010_c0 + cpd00020_c0	0.0
+rxn05759_m0	[FeFe]-hydrogenase, ferredoxin -> H2	(0, 1000)	gene_12921	gene_evidence	rxn05759	none needed	2.0 cpd00067_m0 + 2.0 cpd11620_m0 --> 2.0 cpd11621_m0 + cpd11640_m0	0.0
+rxn16350_m0	electron-bifurcating hydrogenase NADH + 2 Fd(red) -> 2 H2	(-1000, 0)	gene_12921 and gene_15205 and gene_7306	gene_evidence	rxn16350	H+_m0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_m0 + 2.0 cpd11621_m0 + 2.0 cpd11640_m0 <-- cpd00004_m0 + 3.0 cpd00067_m0 + 2.0 cpd11620_m0	-1.9992
+rxn25164_m0	acetate:succinate CoA-transferase (ASCT)	(-1000, 1000)	gene_6719	gene_evidence	rxn25164	none needed	cpd00022_m0 + cpd00036_m0 <=> cpd00029_m0 + cpd00078_m0	1.9996
+rxn00285_m0	CustomReaction_m0	(-1000, 1000)	(gene_3139 or gene_6874) and gene_5864	gene_evidence	rxn00285		cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0	-1.9996
+rxn00159_m0	malic enzyme, NAD	(0, 1000)	gene_5291 or gene_6307 or gene_12257	gene_evidence	rxn00159	H+_m0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_m0 + cpd00130_m0 --> cpd00004_m0 + cpd00011_m0 + cpd00020_m0	1.9996
+rxn00161_m0	CustomReaction_m0	(0, 1000)	gene_5291 or gene_6307 or gene_12257	gene_evidence	rxn00161		cpd00006_m0 + cpd00130_m0 --> cpd00005_m0 + cpd00011_m0 + cpd00020_m0	0.0
+rxn00247_c0	PEP carboxykinase, ATP (as listed in synthesis.md)	(-1000, 1000)		no_gene_evidence	rxn00247	H+_c0 coefficient changed by -1 to balance H with the model's formulas	cpd00002_c0 + cpd00032_c0 + cpd00067_c0 <=> cpd00008_c0 + cpd00011_c0 + cpd00061_c0	-2.0
+rxn00305_c0	PEP carboxykinase, GTP (gene-supported; iNlan20 R_PEPCK_re)	(-1000, 1000)	gene_561 or gene_1599 or gene_6820 or gene_11494	gene_evidence	rxn00305	H+_c0 coefficient changed by -2 to balance H with the model's formulas	cpd00032_c0 + cpd00038_c0 + cpd00067_c0 <=> cpd00011_c0 + cpd00031_c0 + cpd00061_c0	0.0
+rxn00248_c0	malate dehydrogenase, cytosolic	(-1000, 1000)	gene_8579 or gene_9746 or gene_11949	gene_evidence	rxn00248	H+_c0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_c0 + cpd00130_c0 <=> cpd00004_c0 + cpd00032_c0 + cpd00067_c0	-2.0
+rxn00171_c0	acetaldehyde dehydrogenase (acylating), ADHE N-terminal domain	(-1000, 1000)	gene_1740 or gene_27389	gene_evidence	rxn00171	H+_c0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_c0 + cpd00010_c0 + cpd00071_c0 <=> cpd00004_c0 + cpd00022_c0 + cpd00067_c0	0.0
+rxn00543_c0	ethanol:NAD+ oxidoreductase_c0	(-1000, 1000)	gene_1740 or gene_27389	gene_evidence	rxn00543		cpd00003_c0 + cpd00363_c0 <=> cpd00004_c0 + cpd00067_c0 + cpd00071_c0	0.0
+rxn00500_c0	D-lactate dehydrogenase (NAD)	(-1000, 1000)	gene_6051 or gene_6893 or gene_6987 or gene_7143	gene_evidence	rxn00500	H+_c0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_c0 + cpd00221_c0 <=> cpd00004_c0 + cpd00020_c0 + cpd00067_c0	0.0
+rxn30674_m0	CustomReaction_m0	(-1000, 1000)	gene_1426	gene_evidence	rxn30674		cpd00001_m0 + cpd00106_m0 <=> cpd00130_m0	0.0
+rxn00284_m0	fumarate reductase PLACEHOLDER (NADH + fumarate -> NAD + succinate)	(-1000, 0)	gene_7807 or gene_10964 or (gene_6751 and gene_2680)	gene_evidence	rxn00284	H+_m0 coefficient changed by -1 to balance H with the model's formulas	cpd00003_m0 + cpd00036_m0 <-- cpd00004_m0 + cpd00067_m0 + cpd00106_m0	-0.0004
+rxn05488_m0	acetate/H+ symport c0<->m0	(-1000, 1000)		no_gene_evidence	rxn05488	none needed	cpd00029_c0 + cpd00067_c0 <=> cpd00029_m0 + cpd00067_m0	-1.9996
+rxn05654_m0	succinate/H+ symport c0<->m0	(-1000, 1000)		no_gene_evidence	rxn05654	none needed	cpd00036_c0 + cpd00067_c0 <=> cpd00036_m0 + cpd00067_m0	0.0
+rxn05559_m0	formate/H+ symport c0<->m0	(-1000, 1000)		no_gene_evidence	rxn05559	none needed	cpd00047_c0 + cpd00067_c0 <=> cpd00047_m0 + cpd00067_m0	-0.0004
+rxn08691_m0	H2 diffusion c0<->m0	(-1000, 1000)		no_gene_evidence	rxn08691	none needed	cpd11640_m0 <=> cpd11640_c0	3.9984
+rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; no proton pump in the hydrogenosome)	(-1000, 1000)		no_gene_evidence	rxn29240	none needed	cpd00002_m0 + cpd00008_c0 <=> cpd00002_c0 + cpd00008_m0	1.9996
+rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	(-1000, 1000)		no_gene_evidence	rxn09121	none needed	cpd00009_c0 <=> cpd00009_m0	1.9996
+rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per H2; no proton pump or ATP synthase remains in m0)	(-1000, 1000)		no_gene_evidence	rxn08730	none needed	cpd00067_m0 <=> cpd00067_c0	-5.9988
+rxn05319_c0	H2O diffusion e0<->c0 (template 'spontaneous'; the draft has none, and fermentation needs 2 H2O per glucose)	(-1000, 1000)		no_gene_evidence	rxn05319	none needed	cpd00001_e0 <=> cpd00001_c0	1.9992
+rxn05559_c0	formate/H+ symport e0<->c0	(-1000, 1000)		no_gene_evidence	rxn05559	none needed	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0	-0.0004
+rxn05488_c0	acetate/H+ symport e0<->c0	(-1000, 1000)		no_gene_evidence	rxn05488	none needed	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0	-1.9996
+rxn08350_c0	D-lactate/H+ symport e0<->c0	(-1000, 1000)		no_gene_evidence	rxn08350	none needed	cpd00067_e0 + cpd00221_e0 <=> cpd00067_c0 + cpd00221_c0	0.0
+rxn08691_c0	H2 diffusion c0<->e0	(-1000, 1000)		no_gene_evidence	rxn08691	none needed	cpd11640_c0 <=> cpd11640_e0	3.9984
+EX_cpd11640_e0	H2_e0 exchange	(0, 1000)					cpd11640_e0 --> 	3.9984
+nadh__DASH__q__DASH__cyto_m0	CustomReaction_m0	(0, 0)	gene_1346				cpd00004_c0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd11665_m0	0.0
+nadh__DASH__q__DASH__mito_m0	CustomReaction_m0	(0, 0)	gene_1346				cpd00004_m0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd11665_m0	0.0
+rxn00146_m0	CustomReaction_m0	(0, 0)	gene_5678				2 cpd00109_m0 + cpd00221_m0 --> cpd00020_m0 + 2 cpd00110_m0	0.0
+rxn06109_m0	CustomReaction_m0	(0, 0)	gene_3204				cpd00036_m0 + cpd11669_m0 --> cpd00106_m0 + cpd11665_m0	0.0
+rxn33889_m0	CustomReaction_m0	(0, 0)	gene_15205				cpd00004_m0 + cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + cpd11665_m0	0.0
+r1010_c0	CustomReaction_m0	(0, 0)	gene_4399				cpd00001_c0 + cpd00264_c0 + cpd11669_m0 --> cpd00434_c0 + cpd00726_c0 + cpd11665_m0	0.0
+D__DASH__DASH__DASH__LACDcm_c0	CustomReaction_m0	(0, 0)	gene_5678				2 cpd00109_m0 + cpd00221_c0 --> cpd00020_c0 + 2 cpd00067_c0 + 2 cpd00110_m0	0.0
+rxn36851_c0	CustomReaction_c0	(0, 0)					cpd00003_c0 + cpd11665_c0 --> cpd00004_c0 + cpd00067_c0 + cpd15290_c0	0.0
+RXN2T__DASH__45__DASH__505__DASH__45__DASH__L2R_c0	CustomReaction_c0	(0, 0)					cpd00982_c0 + cpd15290_c0 --> cpd00015_c0 + cpd00067_c0 + cpd11665_c0	0.0
+RXN2T__DASH__45__DASH__503__DASH__45__DASH__L2R_c0	CustomReaction_c0	(0, 0)					cpd00982_c0 + cpd01351_c0 --> cpd00015_c0 + cpd00067_c0 + cpd25914_c0	0.0
+rxn38877_c0	CustomReaction_c0	(0, 0)					cpd00190_c0 + cpd15290_c0 --> cpd00170_c0 + cpd11665_c0	0.0
+ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0	CustomReaction_m0	(0, 0)	gene_2208 or gene_414				cpd00008_m0 + cpd00009_m0 + 4 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3 cpd00067_m0	0.0
+RNADH45DEHYDROG45A45RXN45NADH4_h3d9f43a0_m0	CustomReaction_m0	(0, 0)	gene_7306				cpd00004_m0 + 5 cpd00067_m0 + cpd01351_c0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd25914_c0	0.0
+RXN2T__DASH__45__DASH__78__DASH__45__DASH__L2R_c0	CustomReaction_c0	(0, 0)					cpd00023_c0 + cpd00033_c0 + cpd00035_c0 + cpd00039_c0 + cpd00041_c0 + cpd00051_c0 + cpd00053_c0 + cpd00054_c0 + cpd00060_c0 + cpd00065_c0 + cpd00066_c0 + cpd00069_c0 + cpd00084_c0 + cpd00107_c0 + cpd00119_c0 + cpd00129_c0 + cpd00132_c0 + cpd00156_c0 + cpd00161_c0 + cpd00322_c0 --> cpd00109_c0	0.0
+NCP1_m0	CustomReaction_m0	(0, 0)	gene_7383				cpd00005_c0 + 2 cpd00109_m0 --> cpd00006_c0 + 2 cpd00110_m0	0.0
+DYS1_m0	CustomReaction_m0	(0, 0)	gene_4399				cpd00264_c0 + cpd01351_m0 --> cpd11665_m0 + m308_c0	0.0
+rxn13083_m0	CustomReaction_m0	(0, 0)	gene_2680				cpd00982_m0 + cpd01351_m0 --> cpd00015_m0 + cpd11665_m0	0.0
+r0119_m0	CustomReaction_m0	(0, 0)	gene_15205				4 H-POm_m0 + cpd00004_m0 + cpd11669_m0 --> 4 H-PO_c0 + cpd00003_m0 + cpd11665_m0	0.0
+r0122_m0	CustomReaction_m0	(0, 0)	gene_2984				3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0 --> 3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0	0.0
+r0128_m0	CustomReaction_m0	(0, 0)	gene_2208				3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0 --> 3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0	0.0
+r0117_m0	CustomReaction_m0	(0, 0)	gene_15205				4 H-POm_m0 + cpd00004_c0 + cpd11669_m0 --> 4 H-PO_c0 + cpd00003_c0 + cpd11665_m0	0.0
+r0120_m0	CustomReaction_m0	(0, 0)	gene_15205				cpd00004_c0 + cpd11669_m0 --> cpd00003_c0 + cpd11665_m0	0.0
+r__DASH__0246_m0	CustomReaction_m0	(0, 0)	gene_414				cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0	0.0
+r__DASH__1002_m0	CustomReaction_m0	(0, 0)	gene_6751				cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd11665_m0	0.0
+r__DASH__0477_c0	CustomReaction_m0	(0, 0)					cpd00067_c0 + cpd15290_m0 + s-0689_c0 --> cpd00011_c0 + cpd11665_m0	0.0
+rxn38995_m0	CustomReaction_m0	(0, 0)	gene_6751				cpd00036_m0 + cpd15290_m0 --> cpd00106_m0 + cpd11665_m0	0.0
+rxn00154_m0	CustomReaction_m0	(0, 0)	gene_839				cpd00003_m0 + cpd00010_m0 + cpd00020_m0 --> cpd00004_m0 + cpd00011_m0 + cpd00022_m0	0.0
+rxn34265_c0	CustomReaction_c0	(0, 0)					cpd00010_c0 + cpd00020_c0 + cpd00067_c0 + cpd11621_c0 --> cpd00011_c0 + cpd00022_c0 + cpd11620_c0	0.0
+rxn31087_m0	CustomReaction_m0	(0, 0)	gene_6874				cpd00008_m0 + cpd00009_m0 + cpd00078_m0 --> cpd00002_m0 + cpd00010_m0 + cpd00036_m0	0.0
+r0576_c0	CustomReaction_c0	(0, 0)	gene_7810				cpd00102_c0 + cpd00171_c0 --> cpd00009_c0 + cpd00016_c0	0.0
+rxn00147_m0	CustomReaction_m0	(0, 1000.0)	gene_15484				cpd00001_m0 + cpd00002_m0 + cpd00020_m0 --> cpd00009_m0 + cpd00018_m0 + cpd00061_m0 + 3 cpd00067_m0	0.0
+FNADH_c0	CustomReaction_c0	(0, 0)					m63_c0 --> cpd00004_c0	0.0
+rxn38903_c0	CustomReaction_c0	(0, 0)	gene_2069				cpd00001_c0 + cpd00002_c0 --> cpd00009_c0 + cpd00067_c0 + cpd00295_c0	0.0

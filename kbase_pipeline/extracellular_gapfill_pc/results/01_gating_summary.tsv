@@ -1,0 +1,9 @@
+family_set	group	families	n_genes	tier	genes	genes_by_family
+dextrin_exo	dextrin_hydrolysis	GH15;GH31	6	gate_pass(secreted)	gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7072 or gene_7884	GH15:1; GH31:5
+dextrin_endo	dextrin_hydrolysis	GH13	1	gate_pass(secreted)	gene_7375	GH13:1
+cellulase	cellulose_endo_exo	GH5;GH6;GH7;GH12;GH45	13	gate_pass(secreted)	gene_258 or gene_260 or gene_2103 or gene_3334 or gene_3732 or gene_4671 or gene_5841 or gene_7427 or gene_8718 or gene_9334 or gene_11048 or gene_11052 or gene_11053	GH5:2; GH6:1; GH7:7; GH12:2; GH45:1
+cellulase_ext	cellulose_endo_exo	GH9;GH48	1	no_secretion_evidence	gene_994	GH9:1; GH48:0
+lpmo	cellulose_endo_exo	AA9	14	gate_pass(secreted)	gene_117 or gene_555 or gene_2922 or gene_2924 or gene_2927 or gene_4127 or gene_4945 or gene_8090 or gene_8886 or gene_8937 or gene_8938 or gene_8939 or gene_11470 or gene_11505	AA9:14
+bglu	beta_glucosidase	GH1;GH3	4	gate_pass(secreted)	gene_20 or gene_1062 or gene_5980 or gene_10423	GH1:0; GH3:4
+esterase	acetyl_esterase_CA_deacetylation	CE1;CE4;CE5;CE16	6	gate_pass(secreted)	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903	CE1:2; CE4:0; CE5:0; CE16:4
+cdh	cellulose_auxiliary_oxidative	AA3	1	gate_pass(secreted)	gene_7349	AA3:1

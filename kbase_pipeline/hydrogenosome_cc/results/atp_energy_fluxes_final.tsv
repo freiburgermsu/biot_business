@@ -1,0 +1,25 @@
+model	condition	reaction	flux	tags	name	kbase_id	equation
+S3_final	glucose_anaerobic	rxn08730_m0	-5.9988	H+_translocating	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	rxn08730_m0	cpd00067_m0 <=> cpd00067_c0
+S3_final	glucose_anaerobic	rxn00062_c0	3.9996	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+S3_final	glucose_anaerobic	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
+S3_final	glucose_anaerobic	rxn00247_c0	-2.0	NTP_kinase/ligase	PEP carboxykinase, ATP (as listed in synthesis.md)	rxn00247_c0	cpd00002_c0 + cpd00032_c0 + cpd00067_c0 <=> cpd00008_c0 + cpd00011_c0 + cpd00061_c0
+S3_final	glucose_anaerobic	rxn00285_m0	-1.9996	NTP_kinase/ligase	CustomReaction_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
+S3_final	glucose_anaerobic	rxn05488_m0	-1.9996	H+_translocating	acetate/H+ symport c0<->m0	rxn05488_m0	cpd00029_c0 + cpd00067_c0 <=> cpd00029_m0 + cpd00067_m0
+S3_final	glucose_anaerobic	rxn29240_c0	1.9996	nucleotide_carrier	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	rxn29240_c0	cpd00002_m0 + cpd00008_c0 <=> cpd00002_c0 + cpd00008_m0
+S3_final	glucose_anaerobic	rxn05488_c0	-1.9996	H+_translocating	acetate/H+ symport e0<->c0	rxn05488_c0	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
+S3_final	glucose_anaerobic	rxn00545_c0	1.0	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+S3_final	glucose_anaerobic	r__DASH__1503_e0	-0.0004	H+_translocating	CustomReaction_e0	r-1503_e0	cpd00036_e0 + cpd00067_e0 <=> cpd00036_c0 + cpd00067_c0
+S3_final	glucose_anaerobic	rxn05559_m0	-0.0004	H+_translocating	formate/H+ symport c0<->m0	rxn05559_m0	cpd00047_c0 + cpd00067_c0 <=> cpd00047_m0 + cpd00067_m0
+S3_final	glucose_anaerobic	rxn05559_c0	-0.0004	H+_translocating	formate/H+ symport e0<->c0	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0
+S3_final	glucose_aerobic(O2 offered)	rxn08730_m0	-5.9988	H+_translocating	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	rxn08730_m0	cpd00067_m0 <=> cpd00067_c0
+S3_final	glucose_aerobic(O2 offered)	rxn00062_c0	3.9996	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+S3_final	glucose_aerobic(O2 offered)	rxn01100_c0	-2.0	NTP_kinase/ligase	ATP:3-phospho-D-glycerate 1-phosphotransferase_c0	rxn01100_c0	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
+S3_final	glucose_aerobic(O2 offered)	rxn00247_c0	-2.0	NTP_kinase/ligase	PEP carboxykinase, ATP (as listed in synthesis.md)	rxn00247_c0	cpd00002_c0 + cpd00032_c0 + cpd00067_c0 <=> cpd00008_c0 + cpd00011_c0 + cpd00061_c0
+S3_final	glucose_aerobic(O2 offered)	rxn00285_m0	-1.9996	NTP_kinase/ligase	CustomReaction_m0	rxn00285_m0	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
+S3_final	glucose_aerobic(O2 offered)	rxn05488_m0	-1.9996	H+_translocating	acetate/H+ symport c0<->m0	rxn05488_m0	cpd00029_c0 + cpd00067_c0 <=> cpd00029_m0 + cpd00067_m0
+S3_final	glucose_aerobic(O2 offered)	rxn29240_c0	1.9996	nucleotide_carrier	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	rxn29240_c0	cpd00002_m0 + cpd00008_c0 <=> cpd00002_c0 + cpd00008_m0
+S3_final	glucose_aerobic(O2 offered)	rxn05488_c0	-1.9996	H+_translocating	acetate/H+ symport e0<->c0	rxn05488_c0	cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
+S3_final	glucose_aerobic(O2 offered)	rxn00545_c0	1.0	NTP_kinase/ligase	ATP:D-fructose-6-phosphate 1-phosphotransferase_c0	rxn00545_c0	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+S3_final	glucose_aerobic(O2 offered)	r__DASH__1503_e0	-0.0004	H+_translocating	CustomReaction_e0	r-1503_e0	cpd00036_e0 + cpd00067_e0 <=> cpd00036_c0 + cpd00067_c0
+S3_final	glucose_aerobic(O2 offered)	rxn05559_m0	-0.0004	H+_translocating	formate/H+ symport c0<->m0	rxn05559_m0	cpd00047_c0 + cpd00067_c0 <=> cpd00047_m0 + cpd00067_m0
+S3_final	glucose_aerobic(O2 offered)	rxn05559_c0	-0.0004	H+_translocating	formate/H+ symport e0<->c0	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0

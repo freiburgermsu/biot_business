@@ -1,0 +1,46 @@
+model	condition	carbon	aerobic	ATP_per_molecule	glc_eq_per_molecule	ATP_per_glc_eq	status	C_in_minus_out
+03_after_extracellular+transport	glucose_aerobic	cpd00027	True	30.0	1	30.0	optimal	0.0
+03_after_extracellular+transport	glucose_anaerobic	cpd00027	False	2.0	1	2.0	optimal	0.0
+03_after_extracellular+transport	maltose_aerobic	cpd00179	True	60.0	2	30.0	optimal	-0.0
+03_after_extracellular+transport	maltotriose_aerobic	cpd01262	True	90.0	3	30.0	optimal	-0.0
+03_after_extracellular+transport	maltohexaose_aerobic	cpd01329	True	180.0	6	30.0	optimal	-0.0
+03_after_extracellular+transport	cellobiose_aerobic	cpd00158	True	60.0	2	30.0	optimal	0.0
+03_after_extracellular+transport	glucan_unit_aerobic	glucan_unit	True	30.0	1	30.0	optimal	0.0
+03_after_extracellular+transport	glucan_unit_anaerobic	glucan_unit	False	2.0	1	2.0	optimal	-0.0
+03_after_extracellular+transport	ca_unit_GFCA_aerobic	ca_unit_GFCA	True	30.0	1	30.0	optimal	-0.0
+03_after_extracellular+transport	ca_unit_GFCA_anaerobic	ca_unit_GFCA	False	2.0	1	2.0	optimal	-0.0
+03_after_extracellular+transport	ca_unit_SACA_aerobic	ca_unit_SACA	True	30.0	1	30.0	optimal	-0.0
+03_after_extracellular+transport	ca_unit_SACA_anaerobic	ca_unit_SACA	False	2.0	1	2.0	optimal	0.0
+03_after_extracellular+transport	acetate_aerobic	cpd00029	True	0.0	0		substrate_not_catabolized	0.0
+03_after_extracellular+transport	acetate_anaerobic	cpd00029	False	0.0	0		substrate_not_catabolized	0.0
+03_after_extracellular+transport	no_carbon_aerobic	none	True	0.0	0		optimal	0.0
+04A_after_gapfill_malt	glucose_aerobic	cpd00027	True	30.0	1	30.0	optimal	0.0
+04A_after_gapfill_malt	glucose_anaerobic	cpd00027	False	2.0	1	2.0	optimal	0.0
+04A_after_gapfill_malt	maltose_aerobic	cpd00179	True	60.0	2	30.0	optimal	0.0
+04A_after_gapfill_malt	maltotriose_aerobic	cpd01262	True	90.0	3	30.0	optimal	0.0
+04A_after_gapfill_malt	maltohexaose_aerobic	cpd01329	True	180.0	6	30.0	optimal	0.0
+04A_after_gapfill_malt	cellobiose_aerobic	cpd00158	True	60.0	2	30.0	optimal	0.0
+04A_after_gapfill_malt	glucan_unit_aerobic	glucan_unit	True	30.0	1	30.0	optimal	0.0
+04A_after_gapfill_malt	glucan_unit_anaerobic	glucan_unit	False	2.0	1	2.0	optimal	0.0
+04A_after_gapfill_malt	ca_unit_GFCA_aerobic	ca_unit_GFCA	True	47.2	1	47.2	optimal	0.0
+04A_after_gapfill_malt	ca_unit_GFCA_anaerobic	ca_unit_GFCA	False	2.0	1	2.0	optimal	0.0
+04A_after_gapfill_malt	ca_unit_SACA_aerobic	ca_unit_SACA	True	52.6	1	52.6	optimal	0.0
+04A_after_gapfill_malt	ca_unit_SACA_anaerobic	ca_unit_SACA	False	2.0	1	2.0	optimal	0.0
+04A_after_gapfill_malt	acetate_aerobic	cpd00029	True	8.0	0		optimal	0.0
+04A_after_gapfill_malt	acetate_anaerobic	cpd00029	False	0.0	0		substrate_not_catabolized	0.0
+04A_after_gapfill_malt	no_carbon_aerobic	none	True	0.0	0		optimal	0.0
+04B_after_gapfill_malt+minimal	glucose_aerobic	cpd00027	True	30.0	1	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	glucose_anaerobic	cpd00027	False	2.0	1	2.0	optimal	-0.0
+04B_after_gapfill_malt+minimal	maltose_aerobic	cpd00179	True	60.0	2	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	maltotriose_aerobic	cpd01262	True	90.0	3	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	maltohexaose_aerobic	cpd01329	True	180.0	6	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	cellobiose_aerobic	cpd00158	True	60.0	2	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	glucan_unit_aerobic	glucan_unit	True	30.0	1	30.0	optimal	0.0
+04B_after_gapfill_malt+minimal	glucan_unit_anaerobic	glucan_unit	False	2.0	1	2.0	optimal	0.0
+04B_after_gapfill_malt+minimal	ca_unit_GFCA_aerobic	ca_unit_GFCA	True	47.2	1	47.2	optimal	-0.0
+04B_after_gapfill_malt+minimal	ca_unit_GFCA_anaerobic	ca_unit_GFCA	False	2.0	1	2.0	optimal	0.0
+04B_after_gapfill_malt+minimal	ca_unit_SACA_aerobic	ca_unit_SACA	True	52.6	1	52.6	optimal	-0.0
+04B_after_gapfill_malt+minimal	ca_unit_SACA_anaerobic	ca_unit_SACA	False	2.0	1	2.0	optimal	0.0
+04B_after_gapfill_malt+minimal	acetate_aerobic	cpd00029	True	8.0	0		optimal	0.0
+04B_after_gapfill_malt+minimal	acetate_anaerobic	cpd00029	False	0.0	0		substrate_not_catabolized	0.0
+04B_after_gapfill_malt+minimal	no_carbon_aerobic	none	True	0.0	0		optimal	0.0

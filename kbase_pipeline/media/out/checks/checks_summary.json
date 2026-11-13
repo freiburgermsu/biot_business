@@ -1,0 +1,408 @@
+{
+ "modelseed_db": "/home/freiburger/Documents/ModelSEEDDatabase/Biochemistry @ 5389554a Fri Oct 30 16:45:50 2026 -0500",
+ "tsv": {
+  "tsv_rows_checked": 168,
+  "tsv_rows_failed": 0
+ },
+ "modelseed": {
+  "n_unique_media_compounds": 58,
+  "formula_check_counts": {
+   "exact": 45,
+   "protonation_only": 13
+  },
+  "flags": []
+ },
+ "kbase_biochemistry": {
+  "489/6/15": {
+   "n_compounds": 33992,
+   "media_ids_missing": []
+  },
+  "489/6/5": {
+   "n_compounds": 16285,
+   "media_ids_missing": []
+  }
+ },
+ "exchanges": {
+  "Phch4_2_255060_31_1": {
+   "n_media_compounds": 58,
+   "n_EX_rxns_in_model": 687,
+   "n_e0_custom_ids": 132,
+   "missing_EX": [
+    [
+     "cpd00030",
+     "Mn2+"
+    ],
+    [
+     "cpd00034",
+     "Zn2+"
+    ],
+    [
+     "cpd00149",
+     "Co2+"
+    ],
+    [
+     "cpd01329",
+     "Maltohexaose"
+    ],
+    [
+     "cpd11574",
+     "Molybdate"
+    ],
+    [
+     "cpd15495",
+     "Maltopentaose"
+    ]
+   ],
+   "EX_but_dead_end": [
+    [
+     "cpd00029",
+     "Acetate"
+    ],
+    [
+     "cpd00063",
+     "Ca2+"
+    ],
+    [
+     "cpd00254",
+     "Mg"
+    ],
+    [
+     "cpd10516",
+     "Fe+3"
+    ]
+   ],
+   "EX_connected_but_not_importable": [],
+   "EX_connected_but_no_graph_path_to_cell_interior": [
+    [
+     "cpd00305",
+     "Thiamin"
+    ]
+   ]
+  },
+  "Caesom1_255060_34_1": {
+   "n_media_compounds": 58,
+   "n_EX_rxns_in_model": 687,
+   "n_e0_custom_ids": 132,
+   "missing_EX": [
+    [
+     "cpd00030",
+     "Mn2+"
+    ],
+    [
+     "cpd00034",
+     "Zn2+"
+    ],
+    [
+     "cpd00149",
+     "Co2+"
+    ],
+    [
+     "cpd01329",
+     "Maltohexaose"
+    ],
+    [
+     "cpd11574",
+     "Molybdate"
+    ],
+    [
+     "cpd15495",
+     "Maltopentaose"
+    ]
+   ],
+   "EX_but_dead_end": [
+    [
+     "cpd00058",
+     "Cu2+"
+    ],
+    [
+     "cpd00063",
+     "Ca2+"
+    ],
+    [
+     "cpd00099",
+     "Cl-"
+    ],
+    [
+     "cpd00254",
+     "Mg"
+    ],
+    [
+     "cpd00305",
+     "Thiamin"
+    ],
+    [
+     "cpd10516",
+     "Fe+3"
+    ]
+   ],
+   "EX_connected_but_not_importable": [],
+   "EX_connected_but_no_graph_path_to_cell_interior": [
+    [
+     "cpd00029",
+     "Acetate"
+    ]
+   ]
+  }
+ },
+ "biomass": {
+  "Phch4_2_255060_31_1": {
+   "bio1_inorganic_precursors": 12,
+   "uncovered_in_malt_media": {},
+   "bio1_inorganic_precursors_without_e0_import_route_in_model": [
+    "cpd00030 Mn2+",
+    "cpd00034 Zn2+",
+    "cpd00063 Ca2+",
+    "cpd00149 Co2+",
+    "cpd00254 Mg",
+    "cpd10516 Fe+3"
+   ]
+  },
+  "Caesom1_255060_34_1": {
+   "bio1_inorganic_precursors": 12,
+   "uncovered_in_malt_media": {},
+   "bio1_inorganic_precursors_without_e0_import_route_in_model": [
+    "cpd00030 Mn2+",
+    "cpd00034 Zn2+",
+    "cpd00058 Cu2+",
+    "cpd00063 Ca2+",
+    "cpd00099 Cl-",
+    "cpd00149 Co2+",
+    "cpd00254 Mg",
+    "cpd10516 Fe+3"
+   ]
+  }
+ },
+ "vitamin_ceiling": [
+  [
+   "Phch4_2_255060_31_1",
+   "Thiamin",
+   0.00428
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Riboflavin",
+   0.000503
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Niacin",
+   0.076746
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "PAN",
+   0.00431
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Pyridoxol",
+   0.011191
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Folate",
+   0.000143
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "BIOT",
+   "n/a"
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "L-Inositol",
+   "n/a"
+  ],
+  [
+   "Phch4_2_255060_31_1",
+   "Choline",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Thiamin",
+   0.00428
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Riboflavin",
+   0.000503
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Niacin",
+   0.076746
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "PAN",
+   0.00431
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Pyridoxol",
+   0.011191
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Folate",
+   0.000143
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "BIOT",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "L-Inositol",
+   "n/a"
+  ],
+  [
+   "Caesom1_255060_34_1",
+   "Choline",
+   "n/a"
+  ]
+ ],
+ "atp_vs_cfcmm": {
+  "ATP_glc_aerobic_vs_GlucoseMMAerobic_251530_93_2": {
+   "only_in_reference": [
+    [
+     "cpd00030",
+     "Mn2+"
+    ],
+    [
+     "cpd00034",
+     "Zn2+"
+    ],
+    [
+     "cpd00058",
+     "Cu2+"
+    ],
+    [
+     "cpd00063",
+     "Ca2+"
+    ],
+    [
+     "cpd00099",
+     "Cl-"
+    ],
+    [
+     "cpd00149",
+     "Co2+"
+    ],
+    [
+     "cpd00244",
+     "Ni2+"
+    ],
+    [
+     "cpd00254",
+     "Mg"
+    ],
+    [
+     "cpd10516",
+     "Fe+3"
+    ],
+    [
+     "cpd11574",
+     "Molybdate"
+    ]
+   ],
+   "only_in_ours": [
+    [
+     "cpd00011",
+     "CO2"
+    ]
+   ],
+   "different_bounds": [
+    [
+     "cpd00007",
+     "O2",
+     "ours",
+     [
+      0.0,
+      100.0
+     ],
+     "ref",
+     [
+      -100,
+      100
+     ]
+    ],
+    [
+     "cpd00027",
+     "D-Glucose",
+     "ours",
+     [
+      0.0,
+      1.0
+     ],
+     "ref",
+     [
+      -0.1,
+      1
+     ]
+    ]
+   ]
+  },
+  "ATP_glc_anaerobic_vs_Glucose-anaerobic_251530_94_7": {
+   "only_in_reference": [
+    [
+     "cpd00010",
+     "CoA"
+    ],
+    [
+     "cpd00030",
+     "Mn2+"
+    ],
+    [
+     "cpd00032",
+     "Oxaloacetate"
+    ],
+    [
+     "cpd00034",
+     "Zn2+"
+    ],
+    [
+     "cpd00058",
+     "Cu2+"
+    ],
+    [
+     "cpd00063",
+     "Ca2+"
+    ],
+    [
+     "cpd00099",
+     "Cl-"
+    ],
+    [
+     "cpd00149",
+     "Co2+"
+    ],
+    [
+     "cpd00244",
+     "Ni2+"
+    ],
+    [
+     "cpd00254",
+     "Mg"
+    ],
+    [
+     "cpd10516",
+     "Fe+3"
+    ],
+    [
+     "cpd11574",
+     "Molybdate"
+    ]
+   ],
+   "only_in_ours": [
+    [
+     "cpd00007",
+     "O2"
+    ]
+   ],
+   "different_bounds": []
+  }
+ }
+}

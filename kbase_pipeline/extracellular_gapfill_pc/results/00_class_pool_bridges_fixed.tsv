@@ -1,0 +1,79 @@
+reaction	class	class_member_C_counts	member	bounds_before	bounds_after	equation
+r__DASH__1789_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd00281_r0 (GABA, C4H9NO2)	(-1000.0, 1000.0)	(0.0, 1000.0)	GABA --> Carboxylic acid
+r__DASH__1793_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd01741_r0 (ddca, C12H23O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	ddca --> Carboxylic acid
+r__DASH__1792_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd01107_r0 (Decanoate, C10H19O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Decanoate --> Carboxylic acid
+r__DASH__1788_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd00508_r0 (3MOP, C6H9O3)	(-1000.0, 1000.0)	(0.0, 1000.0)	3MOP --> Carboxylic acid
+r__DASH__1795_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd05274_r0 (Palmitoleic acid, C16H29O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitoleic acid --> Carboxylic acid
+r__DASH__1796_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd00405_r0 (Hexadecanal, C16H32O)	(-1000.0, 1000.0)	(0.0, 1000.0)	Hexadecanal --> Carboxylic acid
+r__DASH__1799_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd05235_r0 (tetracosanoate, C24H47O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	tetracosanoate --> Carboxylic acid
+r__DASH__1797_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd01122_r0 (Linoleate, C18H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Linoleate --> Carboxylic acid
+r__DASH__1790_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd00800_r0 (8-Amino-7-oxononanoate, C9H17NO3)	(-1000.0, 1000.0)	(0.0, 1000.0)	8-Amino-7-oxononanoate --> Carboxylic acid
+r__DASH__1794_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd00214_r0 (Palmitate, C16H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitate --> Carboxylic acid
+r__DASH__1800_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd03847_r0 (Myristic acid, C14H27O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Myristic acid --> Carboxylic acid
+r__DASH__1798_r0	cpd00049_r0 (Carboxylic acid)	4,6,8,9,10,12,14,16,18,24	cpd03846_r0 (octanoate, C8H15O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	octanoate --> Carboxylic acid
+r__DASH__1665_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00399_r0 (Oleoyl-CoA, C39H65N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Oleoyl-CoA --> Acyl-CoA
+r__DASH__1677_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd15242_r0 (trans-Hexacos-2-enoyl-CoA, C47H81N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	trans-Hexacos-2-enoyl-CoA --> Acyl-CoA
+r__DASH__1671_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00327_r0 (strcoa, C39H67N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	strcoa --> Acyl-CoA
+r__DASH__1654_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd12689_r0 (3-Oxotetradecanoyl-CoA, C35H57N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Oxotetradecanoyl-CoA --> Acyl-CoA
+r__DASH__1658_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03128_r0 (Decanoyl-CoA, C31H51N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Decanoyl-CoA --> Acyl-CoA
+r__DASH__1666_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd01335_r0 (Octanoyl-CoA, C29H47N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Octanoyl-CoA --> Acyl-CoA
+r__DASH__1659_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00655_r0 (Dephospho-CoA, C21H33N7O13P2S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Dephospho-CoA --> Acyl-CoA
+r__DASH__1676_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd02060_r0 ((2E)-Dodecenoyl-CoA, C33H53N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(2E)-Dodecenoyl-CoA --> Acyl-CoA
+r__DASH__1655_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd01892_r0 (4-Hydroxybenzoyl-CoA, C28H37N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	4-Hydroxybenzoyl-CoA --> Acyl-CoA
+r__DASH__1643_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03118_r0 ((S)-Hydroxydecanoyl-CoA, C31H51N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(S)-Hydroxydecanoyl-CoA --> Acyl-CoA
+r__DASH__1664_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00070_r0 (Malonyl-CoA, C24H34N7O19P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Malonyl-CoA --> Acyl-CoA
+r__DASH__1680_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03127_r0 ((2E)-Tetradecenoyl-CoA, C35H57N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(2E)-Tetradecenoyl-CoA --> Acyl-CoA
+r__DASH__1667_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00192_r0 (4-Coumaroyl-CoA, C30H39N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	4-Coumaroyl-CoA --> Acyl-CoA
+r__DASH__1646_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03113_r0 ((S)-3-Hydroxyhexadecanoyl-CoA, C37H63N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(S)-3-Hydroxyhexadecanoyl-CoA --> Acyl-CoA
+r__DASH__1656_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00279_r0 (Acetoacetyl-CoA, C25H37N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Acetoacetyl-CoA --> Acyl-CoA
+r__DASH__1651_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd24265_r0 (3-oxo-cerotoyl-CoA, C47H81N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-oxo-cerotoyl-CoA --> Acyl-CoA
+r__DASH__1673_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd15297_r0 (Lignoceroyl-CoA, C45H79N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Lignoceroyl-CoA --> Acyl-CoA
+r__DASH__1652_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03114_r0 (3-Oxopalmitoyl-CoA, C37H61N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Oxopalmitoyl-CoA --> Acyl-CoA
+r__DASH__1669_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00782_r0 (Pimeloyl-CoA, C28H42N7O19P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Pimeloyl-CoA --> Acyl-CoA
+r__DASH__1674_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd01695_r0 (Myristoyl-CoA, C35H59N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Myristoyl-CoA --> Acyl-CoA
+r__DASH__1679_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd14937_r0 ((2E)-Octadecenoyl-CoA, C39H65N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(2E)-Octadecenoyl-CoA --> Acyl-CoA
+r__DASH__1663_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00416_r0 (Itaconyl-CoA, C26H36N7O19P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Itaconyl-CoA --> Acyl-CoA
+r__DASH__1648_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03115_r0 ((S)-3-Hydroxytetradecanoyl-CoA, C35H59N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(S)-3-Hydroxytetradecanoyl-CoA --> Acyl-CoA
+r__DASH__1661_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd26581_r0 (cerotoyl-CoA, C47H83N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	cerotoyl-CoA --> Acyl-CoA
+r__DASH__1653_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd14935_r0 (3-Oxostearoyl-CoA, C39H65N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Oxostearoyl-CoA --> Acyl-CoA
+r__DASH__1650_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03117_r0 (3-Oxododecanoyl-CoA, C33H53N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Oxododecanoyl-CoA --> Acyl-CoA
+r__DASH__1657_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00022_r0 (Acetyl-CoA, C23H35N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Acetyl-CoA --> Acyl-CoA
+r__DASH__1670_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00086_r0 (Propionyl-CoA, C24H37N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Propionyl-CoA --> Acyl-CoA
+r__DASH__1647_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd14936_r0 (3-Hydroxystearoyl-CoA, C39H67N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Hydroxystearoyl-CoA --> Acyl-CoA
+r__DASH__1675_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03129_r0 ((2E)-Decenoyl-CoA, C31H49N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	(2E)-Decenoyl-CoA --> Acyl-CoA
+r__DASH__1662_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00292_r0 (HMG-CoA, C27H40N7O20P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	HMG-CoA --> Acyl-CoA
+r__DASH__1660_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd01260_r0 (Lauroyl-CoA, C33H55N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Lauroyl-CoA --> Acyl-CoA
+r__DASH__1668_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00134_r0 (Palmitoyl-CoA, C37H63N7O17P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitoyl-CoA --> Acyl-CoA
+r__DASH__1649_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd03119_r0 (3-Oxodecanoyl-CoA, C31H49N7O18P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	3-Oxodecanoyl-CoA --> Acyl-CoA
+r__DASH__1672_r0	cpd11611_r0 (Acyl-CoA)	21,23,24,25,26,27,28,29,30,31,33,35,37,39,45,47	cpd00078_r0 (Succinyl-CoA, C25H36N7O19P3S)	(-1000.0, 1000.0)	(0.0, 1000.0)	Succinyl-CoA --> Acyl-CoA
+r647_c0	cpd11613_c0 (RNA)	9,10	cpd00038_c0 (GTP, C10H13N5O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	GTP --> PPi + RNA
+r652_c0	cpd11613_c0 (RNA)	9,10	cpd00062_c0 (UTP, C9H12N2O15P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	UTP --> PPi + RNA
+r648_m0	cpd11613_m0 (RNA)	9,10	cpd00002_m0 (ATP, C10H13N5O13P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	ATP --> PPi + RNA
+r653_m0	cpd11613_m0 (RNA)	9,10	cpd00062_m0 (UTP, C9H12N2O15P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	UTP --> PPi + RNA
+r649_m0	cpd11613_m0 (RNA)	9,10	cpd00038_m0 (GTP, C10H13N5O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	GTP --> PPi + RNA
+r__DASH__1784_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd03846_e0 (octanoate, C8H15O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	octanoate --> fatty acid
+r__DASH__1778_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01107_e0 (Decanoate, C10H19O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Decanoate --> fatty acid
+r__DASH__1785_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd05235_e0 (tetracosanoate, C24H47O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	tetracosanoate --> fatty acid
+r__DASH__1780_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00214_e0 (Palmitate, C16H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitate --> fatty acid
+r__DASH__1779_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01741_e0 (ddca, C12H23O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	ddca --> fatty acid
+r__DASH__1776_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00800_e0 (8-Amino-7-oxononanoate, C9H17NO3)	(-1000.0, 1000.0)	(0.0, 1000.0)	8-Amino-7-oxononanoate --> fatty acid
+r__DASH__1782_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00405_e0 (Hexadecanal, C16H32O)	(-1000.0, 1000.0)	(0.0, 1000.0)	Hexadecanal --> fatty acid
+r__DASH__1783_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01122_e0 (Linoleate, C18H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Linoleate --> fatty acid
+r__DASH__1774_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00508_e0 (3MOP, C6H9O3)	(-1000.0, 1000.0)	(0.0, 1000.0)	3MOP --> fatty acid
+r__DASH__1781_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd05274_e0 (Palmitoleic acid, C16H29O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitoleic acid --> fatty acid
+r__DASH__1786_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd03847_e0 (Myristic acid, C14H27O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Myristic acid --> fatty acid
+r__DASH__1775_e0	s-0666_e0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00281_e0 (GABA, C4H9NO2)	(-1000.0, 1000.0)	(0.0, 1000.0)	GABA --> fatty acid
+r__DASH__1740_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00405_m0 (Hexadecanal, C16H32O)	(-1000.0, 1000.0)	(0.0, 1000.0)	Hexadecanal --> fatty acid
+r__DASH__1738_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00214_m0 (Palmitate, C16H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitate --> fatty acid
+r__DASH__1739_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd05274_m0 (Palmitoleic acid, C16H29O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Palmitoleic acid --> fatty acid
+r__DASH__1736_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01107_m0 (Decanoate, C10H19O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Decanoate --> fatty acid
+r__DASH__1737_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01741_m0 (ddca, C12H23O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	ddca --> fatty acid
+r__DASH__1741_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd01122_m0 (Linoleate, C18H31O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Linoleate --> fatty acid
+r__DASH__1742_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd03846_m0 (octanoate, C8H15O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	octanoate --> fatty acid
+r__DASH__1734_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00800_m0 (8-Amino-7-oxononanoate, C9H17NO3)	(-1000.0, 1000.0)	(0.0, 1000.0)	8-Amino-7-oxononanoate --> fatty acid
+r__DASH__1733_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00281_m0 (GABA, C4H9NO2)	(-1000.0, 1000.0)	(0.0, 1000.0)	GABA --> fatty acid
+r__DASH__1744_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd03847_m0 (Myristic acid, C14H27O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Myristic acid --> fatty acid
+r__DASH__1743_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd05235_m0 (tetracosanoate, C24H47O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	tetracosanoate --> fatty acid
+r__DASH__1732_m0	s-0668_m0 (fatty acid)	4,6,8,9,10,12,14,16,18,24	cpd00508_m0 (3MOP, C6H9O3)	(-1000.0, 1000.0)	(0.0, 1000.0)	3MOP --> fatty acid
+r__DASH__1808_c0	s-1307_c0 (short-chain fatty acid)	8,10	cpd03846_c0 (octanoate, C8H15O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	octanoate --> short-chain fatty acid
+r__DASH__1807_c0	s-1307_c0 (short-chain fatty acid)	8,10	cpd01107_c0 (Decanoate, C10H19O2)	(-1000.0, 1000.0)	(0.0, 1000.0)	Decanoate --> short-chain fatty acid

@@ -1,0 +1,12 @@
+# Phchr4_2: OR-lists of gated genes per reaction group (for GPR strings).
+group	n	gpr_or_list_gate_pass	gpr_or_list_incl_cell_surface
+acetyl_esterase_CA_deacetylation	6	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903	gene_232 or gene_2190 or gene_3322 or gene_4994 or gene_4996 or gene_5874 or gene_6514 or gene_7027 or gene_7903
+beta_glucosidase	4	gene_20 or gene_1062 or gene_5980 or gene_10423	gene_20 or gene_1062 or gene_5980 or gene_10423
+cellulose_auxiliary_oxidative	1	gene_7349	gene_7349
+cellulose_endo_exo	27	gene_117 or gene_258 or gene_260 or gene_555 or gene_2103 or gene_2922 or gene_2924 or gene_2927 or gene_3334 or gene_3732 or gene_4127 or gene_4671 or gene_4945 or gene_5841 or gene_7427 or gene_8090 or gene_8718 or gene_8886 or gene_8937 or gene_8938 or gene_8939 or gene_9334 or gene_11048 or gene_11052 or gene_11053 or gene_11470 or gene_11505	gene_117 or gene_258 or gene_260 or gene_555 or gene_994 or gene_2103 or gene_2922 or gene_2924 or gene_2927 or gene_3334 or gene_3732 or gene_4127 or gene_4671 or gene_4945 or gene_5841 or gene_7427 or gene_8090 or gene_8718 or gene_8886 or gene_8937 or gene_8938 or gene_8939 or gene_9334 or gene_11048 or gene_11052 or gene_11053 or gene_11470 or gene_11505
+dextrin_hydrolysis	7	gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7072 or gene_7375 or gene_7884	gene_2300 or gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7072 or gene_7375 or gene_7884 or gene_11698
+hemicellulose_esterase	8	gene_2190 or gene_4994 or gene_4996 or gene_5805 or gene_6514 or gene_7027 or gene_7903 or gene_12136	gene_232 or gene_2190 or gene_3322 or gene_4994 or gene_4996 or gene_5805 or gene_5874 or gene_6514 or gene_7027 or gene_7903 or gene_12136
+hemicellulose_mannan	7	gene_3147 or gene_4682 or gene_5691 or gene_5967 or gene_7898 or gene_9286 or gene_12179	gene_3147 or gene_4682 or gene_5691 or gene_5967 or gene_7898 or gene_9286 or gene_12179
+hemicellulose_xylan_backbone	7	gene_77 or gene_2987 or gene_5143 or gene_6790 or gene_7431 or gene_10959 or gene_12278	gene_77 or gene_2987 or gene_5143 or gene_6790 or gene_7431 or gene_10959 or gene_12278
+hemicellulose_xylan_debranching	5	gene_1831 or gene_1876 or gene_2678 or gene_8767 or gene_10735	gene_1831 or gene_1876 or gene_2678 or gene_8767 or gene_10735
+hemicellulose_xyloglucan	2	gene_5485 or gene_6632	gene_5485 or gene_6632

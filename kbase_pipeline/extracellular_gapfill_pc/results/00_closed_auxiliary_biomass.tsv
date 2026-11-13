@@ -1,0 +1,3 @@
+reaction	bounds_before	bounds_after	reason
+biomass_c0	(-1000.0, 1000.0)	(0, 0)	auxiliary custom biomass stored reversible; reverse direction regenerates ATP
+biomass__DASH__SC5__DASH__notrace_c0	(-1000.0, 1000.0)	(0, 0)	auxiliary custom biomass stored reversible; reverse direction regenerates ATP

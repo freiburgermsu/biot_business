@@ -1,0 +1,16 @@
+model	exchange	uptake	reduced_cost	name
+04A	EX_cpd00065_e0	0.031287	-34.9878	L-Tryptophan
+04A	EX_cpd00218_e0	0.00075163	-34.9878	Niacin
+04A	EX_cpd00393_e0	2.1e-06	-34.9878	Folate
+04B	EX_cpd01329_e0	0.220381	-1.6897	Maltohexaose
+04B	EX_cpd15495_e0	0.0728493	-1.4081	Maltopentaose
+04B	EX_cpd01399_e0	0.0948798	-1.1265	Maltotetraose
+04B	EX_cpd00393_e0	2.1e-06	-0.9293	Folate
+04B	EX_cpd00220_e0	4.92e-06	-0.8918	Riboflavin
+04B	EX_cpd01262_e0	0.506517	-0.8449	Amylotriose
+04B	EX_cpd00065_e0	0.031287	-0.5773	L-Tryptophan
+04B	EX_cpd00179_e0	2.58775	-0.5632	Maltose
+04B	EX_cpd00076_e0	0.0996001	-0.5632	Sucrose
+04B	EX_cpd00066_e0	0.137367	-0.4881	L-Phenylalanine
+04B	EX_cpd00069_e0	0.12774	-0.4741	L-Tyrosine
+04B	EX_cpd00305_e0	2.096e-05	-0.46	Thiamin

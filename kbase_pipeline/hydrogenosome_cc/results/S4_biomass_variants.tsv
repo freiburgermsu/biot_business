@@ -1,0 +1,4 @@
+action	id	detail
+biomass_variant	bio1_nosterol	sterols removed: cpd01170_c0 -0.0144855, cpd01188_c0 -0.0144855, cpd02755_c0 -0.0144855, cpd03221_c0 -0.0144855, cpd14514_c0 -0.0144855; ubiquinone-8 removed: cpd15560_c0 -0.00489685
+biomass_variant	bio1_ergosterol	ergosterol coefficient -0.0724276 (sum of 5 sterols); ubiquinone-8 removed: cpd15560_c0 -0.00489685
+added_transport	rxn09646_c0	cpd01170_e0 <=> cpd01170_c0

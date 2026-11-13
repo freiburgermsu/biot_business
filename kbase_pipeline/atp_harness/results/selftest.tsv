@@ -1,0 +1,16 @@
+test	value	expected	pass	note
+load_kbase_model('Phch4_2', 255060) ref	255060/31/1	255060/31/1	True	2835 reactions
+final JSON glucose aerobic (CI)	30.5	30.5	True	
+final JSON no carbon aerobic	0.0	0.0	True	
+final JSON glucose anaerobic	2.0	2.0	True	
+final JSON notes survive (gpr_status, quarantined_by, kbase_id, bounds)	True	True	True	
+Hfix JSON glucose aerobic (CI)	30.0	30.0	True	
+AOX added irreversible	(0, 1000)	(0, 1000)	True	cpd00007_m0 + 2 cpd15291_m0 --> 2 cpd00001_m0 + 2 cpd15290_m0
+AOX gpr_status	pending_trackB_gpr	pending_trackB_gpr	True	
+add_aox=True, no KO: glucose aerobic	30.5	30.5	True	irreversible AOX cannot raise yield
+add_aox=True, CIII KO: glucose aerobic	12.5	12.5	True	
+AOX not quarantined	False	False	True	
+Hfix + test-only acetate module: acetate aerobic CI	8.25	8.25	True	CFCMM value; mismatch = open residual
+Hfix + test-only acetate module: acetate aerobic noCI	5.25	5.25	True	CFCMM value; mismatch = open residual
+Hfix + test-only acetate module: acetate aerobic AOX_CIIIko	2.25	2.25	True	CFCMM value; mismatch = open residual
+Hfix + test-only acetate module: acetate aerobic noCI_AOX_CIIIko	0.0	0.0	True	CFCMM value; mismatch = open residual

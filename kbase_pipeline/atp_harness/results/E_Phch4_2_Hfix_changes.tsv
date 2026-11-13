@@ -1,0 +1,9 @@
+step	reaction	H_added_to_coef	equation_after	evidence	condition	variant_kos	yield_before	action	variant	target	yield_after	kbase_id	bounds_before	bounds_after	justification	tags	gpr	equation	names	n_candidates
+H_rebalance	rxn00616_m0	1.0	cpd00015_m0 + cpd00080_m0 <=> cpd00095_m0 + cpd00982_m0	H-unbalanced (model formulas) m0 reaction on the glucose route																
+H_rebalance	rxn00097_m0	-1.0	2 cpd00008_m0 <=> cpd00002_m0 + cpd00018_m0	H-unbalanced (model formulas) m0 reaction on the acetate route																
+H_rebalance	rxn12212_m0	-1.0	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd15291_m0	H-unbalanced (model formulas) m0 reaction on the acetate route																
+acetate_greedy					acetate_aerobic		8.25	target_met	CI	8.25										
+acetate_greedy	rxn00506_m0				acetate_aerobic	frxn13726_m0	6.0	forbid_reverse	noCI	5.25	5.25	rxn00506_m0	(-1000, 1000)	(0, 1000)	ModelSEED DB reversibility '>' forbids the used direction		gene_4199	cpd00001_m0 + cpd00003_m0 + cpd00071_m0 --> cpd00004_m0 + cpd00029_m0 + 2 cpd00067_m0	Acetaldehyde + Acetate + H+ + H2O + NAD + NADH	2.0
+acetate_greedy					acetate_aerobic	frxn13726_m0	5.25	target_met	noCI	5.25										
+acetate_greedy					acetate_aerobic	frxn35348_m0	2.25	target_met	AOX_CIIIko	2.25										
+acetate_greedy					acetate_aerobic	frxn13726_m0;frxn35348_m0	0.0	target_met	noCI_AOX_CIIIko	0.0										

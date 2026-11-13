@@ -1,0 +1,12 @@
+compounds	name	formula	concentration	minFlux	maxFlux
+cpd00001	H2O	H2O	0.001	-100	100
+cpd00009	Phosphate	HO4P	0.001	-100	100
+cpd00011	CO2	CO2	0.001	-100	100
+cpd00067	H+	H	0.001	-100	100
+cpd00013	NH3	H4N	0.001	-100	100
+cpd00048	Sulfate	O4S	0.001	-100	100
+cpd10515	Fe+2	Fe	0.001	-100	100
+cpd00971	Na+	Na	0.001	-100	100
+cpd00205	K+	K	0.001	-100	100
+cpd00029	Acetate	C2H3O2	0.001	0	1
+cpd00007	O2	O2	0.001	0	0

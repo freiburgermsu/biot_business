@@ -1,0 +1,17 @@
+biomass	growth	fraction_of_max_growth	product	exchange	pFBA_at_max	pFBA_per_glc_eq_C_uptake	FVA_min	FVA_max
+bio1_ergosterol	0.055837	1.0	H2	EX_cpd11640_e0	3.3445	2.749	3.3445	3.41783
+bio1_ergosterol	0.055837	1.0	formate	EX_cpd00047_e0	0.10719	0.0881	0.03386	0.10719
+bio1_ergosterol	0.055837	1.0	acetate	EX_cpd00029_e0	1.74206	1.4319	1.74206	1.74206
+bio1_ergosterol	0.055837	1.0	ethanol	EX_cpd00363_e0	0.0	0.0	0.0	0.0
+bio1_ergosterol	0.055837	1.0	D-lactate	EX_cpd00221_e0	0.0	0.0	0.0	0.0
+bio1_ergosterol	0.055837	1.0	L-lactate	EX_cpd00159_e0	0.0	0.0	0.0	0.0
+bio1_ergosterol	0.055837	1.0	succinate	EX_cpd00036_e0	0.0	0.0	0.0	0.0
+bio1_ergosterol	0.055837	1.0	CO2	EX_cpd00011_e0	1.5727	1.2927	1.5727	100.0
+bio1_ergosterol	0.055837	0.9	H2	EX_cpd11640_e0	3.3445	2.749	1.75615	3.494
+bio1_ergosterol	0.055837	0.9	formate	EX_cpd00047_e0	0.10719	0.0881	0.0	0.51443
+bio1_ergosterol	0.055837	0.9	acetate	EX_cpd00029_e0	1.74206	1.4319	1.35887	1.79883
+bio1_ergosterol	0.055837	0.9	ethanol	EX_cpd00363_e0	0.0	0.0	0.0	0.16132
+bio1_ergosterol	0.055837	0.9	D-lactate	EX_cpd00221_e0	0.0	0.0	0.0	0.16132
+bio1_ergosterol	0.055837	0.9	L-lactate	EX_cpd00159_e0	0.0	0.0	0.0	0.0
+bio1_ergosterol	0.055837	0.9	succinate	EX_cpd00036_e0	0.0	0.0	0.0	0.41796
+bio1_ergosterol	0.055837	0.9	CO2	EX_cpd00011_e0	1.5727	1.2927	0.37052	100.0

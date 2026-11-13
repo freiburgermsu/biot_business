@@ -1,0 +1,8 @@
+round	reaction	direction	kind	name	equation	violations_on_final_model	still_violates_on_final_model	energy_route_pFBA
+1	rxn00570_c0	<	new	Hydroxylamine:oxygen oxidoreductase	cpd00001_c0 + cpd00067_c0 + cpd00075_c0 <=> cpd00007_c0 + cpd00165_c0	{}	False	
+1	rxn01188_c0	>	new	3-dehydroshikimate hydro-lyase	cpd01716_c0 --> cpd00001_c0 + cpd00197_c0	{}	False	
+1	rxn01827_c0	<	new	4-Hydroxyphenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)	cpd00007_c0 + cpd00868_c0 <=> cpd00011_c0 + cpd00426_c0	{}	False	
+1	rxn03783_c0	<	new	R05487	cpd00004_c0 + cpd00007_c0 + cpd00430_c0 <=> cpd00001_c0 + cpd00003_c0 + cpd03480_c0	{}	False	
+2	rxn01822_c0	<	new	4-hydroxyphenylacetate,NADPH:oxygen oxidoreductase (1-hydroxylating)	cpd00005_c0 + cpd00007_c0 + cpd00067_c0 + cpd00489_c0 <=> cpd00001_c0 + cpd00006_c0 + cpd00426_c0	{}	False	
+2	rxn03978_c0	>	new	ammonia:ferricytochrome-c oxidoreductase	2 cpd00001_c0 + cpd00013_c0 + 6 cpd00109_c0 <=> 8 cpd00067_c0 + cpd00075_c0 + 6 cpd00110_c0	{}	False	
+3	rxn01820_c0	<	new	4-hydroxyphenylacetate,NADH:oxygen oxidoreductase (1-hydroxylating)	cpd00004_c0 + cpd00007_c0 + cpd00067_c0 + cpd00489_c0 <=> cpd00001_c0 + cpd00003_c0 + cpd00426_c0	{}	False	

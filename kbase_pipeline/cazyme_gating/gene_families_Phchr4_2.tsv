@@ -1,0 +1,410 @@
+# Phchr4_2: gene_N -> CAZy families. strict = kb_hmmer dbCAN rule (domain bitscore>=100.0, hmm cov>=0.35);
+# relaxed = coverage only (c-Evalue<=1e-15 from hmmsearch --domE). merged = strict U JGI CAZ_anno (Phchr4_2 only).
+# Family sets list parent family; subfamily columns list best-scoring subfamily HMM per resolved region.
+gene_id	protein_id	protein_length	jgi_product_name	families_strict	subfamilies_strict	families_relaxed	subfamilies_relaxed	jgi_caz_anno	jgi_families	families_merged	subfamilies_merged	family_evidence	jgi_hmmer_agreement	strict_regions	suppressed_cross_family_hits	max_domain_bitscore
+gene_9	6236892	779	glycoside hydrolase family 92 protein	GH92		GH92		GH92	GH92	GH92		GH92:hmmer_strict+jgi	identical_families	GH92[-]@271-758:534.0/cov1.00		534.0
+gene_10	6403449	587	glycoside hydrolase family 79 protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@44-570:175.7/cov0.84		175.7
+gene_20	6236997	806	glycoside hydrolase	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@138-363:196.2/cov0.94		196.2
+gene_77	6110907	376	Glycosyl hydrolase family 10-domain containing protein	GH10		CBM1;GH10		CBM1;GH10	CBM1;GH10	CBM1;GH10		CBM1:hmmer_relaxed_only+jgi;GH10:hmmer_strict+jgi	partial_overlap	GH10[-]@81-374:339.1/cov1.00		339.1
+gene_92	4663904	853	Glycosyl hydrolase family 92-domain containing protein	GH92		GH92		GH92	GH92	GH92		GH92:hmmer_strict+jgi	identical_families	GH92[-]@269-830:369.7/cov0.99		369.7
+gene_99	6156216	757	Glycosyl hydrolase family 85-domain containing protein	GH85		GH85		GH85	GH85	GH85		GH85:hmmer_strict+jgi	identical_families	GH85[-]@63-402:216.0/cov0.95		216.0
+gene_117	4666479	317	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9;CBM1		AA9	AA9	AA9		AA9:hmmer_strict+jgi;CBM1:hmmer_relaxed_only	identical_families	AA9[-]@8-229:216.7/cov1.00		216.7
+gene_139	6238858	654	glycoside hydrolase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@199-493:305.4/cov1.00(2nd GH5_44 -187.3)		305.4
+gene_155	6239141	760	glycosyltransferase family 39 protein	GT39		GT39		GT39	GT39	GT39		GT39:hmmer_strict+jgi	identical_families	GT39[-]@73-313:242.8/cov1.00		242.8
+gene_195	6239563	363	polysaccharide lyase family 14 protein	PL14	PL14_4	PL14	PL14_4	PL14_4	PL14	PL14	PL14_4	PL14:hmmer_strict+jgi	identical_families	PL14[PL14_4]@139-357:265.3/cov1.00(2nd PL14_3 -82.8)		265.3
+gene_232	6240490	493	carbohydrate esterase family 4 protein			CE4		CE4	CE4	CE4		CE4:hmmer_relaxed_only+jgi	jgi_only			57.3
+gene_258	4685949	512	exo-cellobiohydrolase I precursor	GH7		CBM1;GH7		CBM1;GH7	CBM1;GH7	CBM1;GH7		CBM1:hmmer_relaxed_only+jgi;GH7:hmmer_strict+jgi	partial_overlap	GH7[-]@20-446:657.9/cov1.00		657.9
+gene_260	6240801	512	exo-cellobiohydrolase I precursor	GH7		CBM1;GH7		CBM1;GH7	CBM1;GH7	CBM1;GH7		CBM1:hmmer_relaxed_only+jgi;GH7:hmmer_strict+jgi	partial_overlap	GH7[-]@20-446:657.9/cov1.00		657.9
+gene_297	6108704	439	glycoside hydrolase	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@1-436:170.7/cov0.94		170.7
+gene_369	6242518	526	Nucleotide-diphospho-sugar transferase			GT32		GT32	GT32	GT32		GT32:hmmer_relaxed_only+jgi	jgi_only			76.9
+gene_392	6242922	588	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@20-583:505.8/cov1.00(2nd AA3_3 -322.4)		505.8
+gene_394	6390935	267	Spherulation-specific family 4	GH135		GH135		GH135	GH135	GH135		GH135:hmmer_strict+jgi	identical_families	GH135[-]@26-262:183.0/cov1.00		183.0
+gene_476	6390999	852	glycoside hydrolase family 3 protein	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@34-249:230.6/cov0.98		230.6
+gene_477	4718031	231	Fibronectin type III-like domain-domain containing protein					GH3	GH3	GH3		GH3:jgi	jgi_only			
+gene_481	6109946	547	Glycoside hydrolase superfamily	GH3		GH3				GH3		GH3:hmmer_strict	gene_not_in_TPM_file	GH3[-]@34-254:227.9/cov0.99		227.9
+gene_504	6245081	680	beta-glucan synthesis-associated	GH16	GH16_2	GH16	GH16_2	GH16_2	GH16	GH16	GH16_2	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_2]@248-627:440.4/cov1.00		440.4
+gene_539	6245731	682	Glycoside hydrolase superfamily	GH13	GH13_8	GH13	GH13_8	CBM48;GH13_8	CBM48;GH13	CBM48;GH13	GH13_8	CBM48:jgi;GH13:hmmer_strict+jgi	partial_overlap	GH13[GH13_8]@231-524:503.1/cov1.00(2nd GH13_9 -306.0)		503.1
+gene_555	6245968	238	Glycoside hydrolase	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@6-224:252.9/cov0.99		252.9
+gene_574	6246171	651	hypothetical protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@108-535:119.4/cov0.84		119.4
+gene_671	6247820	331	Glycosyl hydrolase catalytic core-domain containing protein	GH128		GH128		GH128	GH128	GH128		GH128:hmmer_strict+jgi	identical_families	GH128[-]@44-277:241.2/cov0.98		241.2
+gene_711	6248379	374	Glycosyl hydrolase catalytic core-domain containing protein	GH128		GH128		GH128	GH128	GH128		GH128:hmmer_strict+jgi	identical_families	GH128[-]@139-368:189.8/cov0.97		189.8
+gene_712	6248405	370	Glycosyl hydrolase catalytic core-domain containing protein	GH128		GH128		GH128	GH128	GH128		GH128:hmmer_strict+jgi	identical_families	GH128[-]@136-365:192.1/cov0.96		192.1
+gene_722	6248546	503	Six-hairpin glycosidase-like protein	GH125		GH125		GH125	GH125	GH125		GH125:hmmer_strict+jgi	identical_families	GH125[-]@73-482:445.8/cov1.00		445.8
+gene_751	6249021	872	alpha mannosidase-like protein	GH47		GH47		GH47	GH47	GH47		GH47:hmmer_strict+jgi	identical_families	GH47[-]@53-489:454.2/cov0.99		454.2
+gene_854	6250964	1007	NAD-dependent epimerase/dehydratase			GT2	GT2_Glycos_transf_2					GT2:hmmer_relaxed_only	gene_not_in_TPM_file			58.8
+gene_855	6157556	539	glycosyltransferase family 8 protein	GT8		GT8		GT8	GT8	GT8		GT8:hmmer_strict+jgi	identical_families	GT8[-]@206-466:139.8/cov0.89		139.8
+gene_873	6251359	257	flavo protein WrbA	AA6		AA6		AA6	AA6	AA6		AA6:hmmer_strict+jgi	identical_families	AA6[-]@59-254:291.5/cov0.99		291.5
+gene_994	6253434	590	family 9 glycosyl hydrolase	GH9		GH9		GH9	GH9	GH9		GH9:hmmer_strict+jgi	identical_families	GH9[-]@51-510:310.7/cov1.00		310.7
+gene_1013	6253727	468	hypothetical protein			GH109						GH109:hmmer_relaxed_only	neither_strict(relaxed_only)			54.4
+gene_1037	6254130	205	1%2C4-benzoquinone reductase	AA6		AA6		AA6	AA6	AA6		AA6:hmmer_strict+jgi	identical_families	AA6[-]@5-200:280.9/cov1.00		280.9
+gene_1047	6254270	575	glycosyltransferase family 57 protein	GT57		GT57		GT57	GT57	GT57		GT57:hmmer_strict+jgi	identical_families	GT57[-]@64-530:508.9/cov0.95		508.9
+gene_1062	6254490	932	Glycoside hydrolase superfamily	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@243-447:190.1/cov0.97		190.1
+gene_1064	6254557	390	Six-hairpin glycosidase	GH105		GH105		GH0	GH0	GH0;GH105		GH0:jgi;GH105:hmmer_strict	disjoint	GH105[-]@86-378:107.0/cov0.77		107.0
+gene_1129	6255474	867	glycoside hydrolase family 2 protein	GH2		GH2		GH2	GH2	GH2		GH2:hmmer_strict+jgi	identical_families	GH2[-]@2-778:296.6/cov0.64		296.6
+gene_1132	6255543	882	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1;GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_1	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_1]@194-366:222.3/cov0.99		222.3
+gene_1134	6255665	291	hypothetical protein			CE16						CE16:hmmer_relaxed_only	neither_strict(relaxed_only)			84.6
+gene_1204	6413300	587	alcohol oxidase	AA3	AA3_2	AA3	AA3_2			AA3	AA3_2	AA3:hmmer_strict	gene_not_in_TPM_file	AA3[AA3_2]@11-583:521.0/cov0.99(2nd AA3_3 -357.2)		521.0
+gene_1206	6256753	605	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@11-604:600.6/cov0.99(2nd AA3_3 -388.0)		600.6
+gene_1281	6391466	566	glycoside hydrolase family 18 protein	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@146-563:213.9/cov0.94		213.9
+gene_1295	6138149	1989	chitin synthase	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_2	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_2]@1236-1745:788.7/cov1.00		788.7
+gene_1386	6258704	467	FAD binding domain protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@25-456:291.4/cov0.98		291.4
+gene_1394	6258840	1000	Glycoside hydrolase superfamily	GH35		GH35		GH35	GH35	GH35		GH35:hmmer_strict+jgi	identical_families	GH35[-]@51-376:258.6/cov0.99		258.6
+gene_1413	6259445	467	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@24-456:291.4/cov0.98		291.4
+gene_1548	4875884	557	beta-hexosaminidase	GH20		GH20		GH20	GH20	GH20		GH20:hmmer_strict+jgi	identical_families	GH20[-]@163-508:281.4/cov0.98		281.4
+gene_1582	6261976	813	glycosyltransferase family 39 protein	GT39		GT39		GT39	GT39	GT39		GT39:hmmer_strict+jgi	identical_families	GT39[-]@133-372:233.6/cov1.00		233.6
+gene_1604	6111998	550	glycoside hydrolase family 47 protein	GH47		GH47		GH47	GH47	GH47		GH47:hmmer_strict+jgi	identical_families	GH47[-]@69-536:448.5/cov1.00		448.5
+gene_1613	6262374	784	copper radical oxidase	AA5	AA5_1	AA5	AA5_1	AA5_1	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@214-767:684.0/cov0.99		684.0
+gene_1620	6262467	546	glycosyltransferase family 22 protein	GT22		GT22		GT22	GT22	GT22		GT22:hmmer_strict+jgi	identical_families	GT22[-]@5-418:326.9/cov1.00		326.9
+gene_1650	6112339	277	cellulose binding iron reductase	AA8		AA8				AA8		AA8:hmmer_strict	gene_not_in_TPM_file	AA8[-]@25-203:162.2/cov1.00		162.2
+gene_1660	6397839	456	glycosyltransferase family 50 protein	GT50		GT50		GT50	GT50	GT50		GT50:hmmer_strict+jgi	identical_families	GT50[-]@184-451:274.2/cov1.00		274.2
+gene_1787	6264674	424	mannosyltransferase	GT58		GT58		GT58	GT58	GT58		GT58:hmmer_strict+jgi	identical_families	GT58[-]@35-393:446.5/cov0.99		446.5
+gene_1797	6264916	632	Glycoside hydrolase superfamily	GH5	GH5_50	GH5	GH5_50	GH5_50	GH5	GH5	GH5_50	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_50]@176-456:366.2/cov1.00(2nd GH5_49 -145.3)		366.2
+gene_1831	6265406	448	galactan 1%2C3-beta-galactosidase	GH43	GH43_24	CBM35;GH43	GH43_24	GH43_24	GH43	GH43	GH43_24	CBM35:hmmer_relaxed_only;GH43:hmmer_strict+jgi	identical_families	GH43[GH43_24]@45-283:277.9/cov1.00(2nd GH43_37 -169.1)		277.9
+gene_1873	6266135	382	glycosyltransferase family 15 protein	GT15		GT15		GT15	GT15	GT15		GT15:hmmer_strict+jgi	identical_families	GT15[-]@73-344:423.0/cov1.00		423.0
+gene_1876	6266184	598	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_14	GH43	GH43_14	GH43_14	GH43	GH43	GH43_14	GH43:hmmer_strict+jgi	identical_families	GH43[GH43_14]@37-328:463.2/cov1.00(2nd GH43_12 -155.9)		463.2
+gene_1893	6266441	2342	glycoside hydrolase family 13 and glycosyltransferase family 5 protein	GH13	GH13_22	GH13	GH13_22	GH13_22;GT5	GH13;GT5	GH13;GT5	GH13_22	GH13:hmmer_strict+jgi;GT5:jgi	partial_overlap	GH13[GH13_22]@98-498:565.6/cov1.00;GH13[GH13_22]@1147-1616:314.7/cov0.99	GT5(195)<GH13	565.6
+gene_1914	6266928	176	glycosyltransferase family 1 protein			GT28		GT1	GT1	GT1		GT1:jgi;GT28:hmmer_relaxed_only	jgi_only			57.2
+gene_1955	6267704	772	exo-beta-1%2C3-glucanase	GH55		GH55		GH55_2	GH55	GH55	GH55_2	GH55:hmmer_strict+jgi	identical_families	GH55[-]@32-771:949.9/cov0.99		949.9
+gene_1956	6267751	779	glycoside hydrolase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@306-614:333.7/cov1.00(2nd GH5_44 -223.7)		333.7
+gene_1982	6268309	1761	1-3-beta-glucan synthase	GT48		GT48		GT48	GT48	GT48		GT48:hmmer_strict+jgi	identical_families	GT48[-]@743-1527:1017.2/cov0.98		1017.2
+gene_2080	6270122	284	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	hmmer_only	CE16[-]@19-266:149.4/cov1.00		149.4
+gene_2081	6270137	286	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	hmmer_only	CE16[-]@27-270:128.7/cov1.00		128.7
+gene_2103	6270442	460	exocellobiohydrolase	GH6		CBM1;GH6		CBM1;GH6	CBM1;GH6	CBM1;GH6		CBM1:hmmer_relaxed_only+jgi;GH6:hmmer_strict+jgi	partial_overlap	GH6[-]@119-426:317.1/cov0.96		317.1
+gene_2190	6272099	307	hypothetical protein	CE16		CE16		CE16	CE16	CE16		CE16:hmmer_strict+jgi	identical_families	CE16[-]@30-302:244.1/cov1.00		244.1
+gene_2246	6273114	794	alpha-glucosidase	GH31		GH31		GH31_3	GH31	GH31	GH31_3	GH31:hmmer_strict+jgi	identical_families	GH31[-]@266-700:413.4/cov1.00		413.4
+gene_2267	6273422	808	Glycoside hydrolase	GH63		GH63		GH63	GH63	GH63		GH63:hmmer_strict+jgi	identical_families	GH63[-]@586-808:105.3/cov0.43		105.3
+gene_2277	6273541	567	D-lactate dehydrogenase cytochrome oxidoreductase			AA7						AA7:hmmer_relaxed_only	neither_strict(relaxed_only)			70.8
+gene_2300	6274029	534	alpha-amylase	GH13	GH13_1	GH13	GH13_1	GH13_1	GH13	GH13	GH13_1	GH13:hmmer_strict+jgi	identical_families	GH13[GH13_1]@58-360:412.6/cov1.00(2nd GH13_2 -251.9)		412.6
+gene_2303	6274167	416	hypothetical protein			GH105						GH105:hmmer_relaxed_only	neither_strict(relaxed_only)			75.8
+gene_2385	6275617	673	glycoside hydrolase family 79 protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@97-519:148.0/cov0.83		148.0
+gene_2396	6275790	853	putative beta-glucosidase from glycoside hydrolase family GH3	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@34-249:224.9/cov0.99		224.9
+gene_2484	6277073	732	Trehalose phosphorylase	GT4		GT4		GT4	GT4	GT4		GT4:hmmer_strict+jgi	identical_families	GT4[-]@491-664:120.8/cov0.94		120.8
+gene_2499	6277297	463	glycoside hydrolase family 88 protein	GH88		GH88		GH88	GH88	GH88		GH88:hmmer_strict+jgi	identical_families	GH88[-]@62-400:295.8/cov0.97		295.8
+gene_2545	5037653	382	manganese peroxidase isozyme 3	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@42-307:361.3/cov1.00		361.3
+gene_2629	6113333	777	Putative phosphatase regulatory subunit-domain containing protein	CBM21		CBM21		CBM21	CBM21	CBM21		CBM21:hmmer_strict+jgi	identical_families	CBM21[-]@308-414:104.1/cov0.97		104.1
+gene_2642	5052238	479	alpha-1%2C3-mannosyltransferase ALG2			GT4		GT4	GT4	GT4		GT4:hmmer_relaxed_only+jgi	jgi_only			89.7
+gene_2643	6112052	255	hypothetical protein	PL14	PL14_4	PL14	PL14_4			PL14	PL14_4	PL14:hmmer_strict	hmmer_only	PL14[PL14_4]@52-251:175.1/cov0.98(2nd PL14_3 -10.6)		175.1
+gene_2644	5052853	306	glycoside hydrolase/deacetylase			CE4						CE4:hmmer_relaxed_only	neither_strict(relaxed_only)			61.3
+gene_2656	6279597	872	glycoside hydrolase	GH5	GH5_12	GH5	GH5_12	GH5_12	GH5	GH5	GH5_12	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_12]@29-575:699.7/cov1.00		699.7
+gene_2659	6279687	306	hypothetical protein	PL14	PL14_4	PL14	PL14_4	PL14_4	PL14	PL14	PL14_4	PL14:hmmer_strict+jgi	identical_families	PL14[PL14_4]@82-300:266.2/cov0.99(2nd PL14_3 -83.2)		266.2
+gene_2664	6279726	891	alpha-glucosidase	GH31		GH31		GH31_1	GH31	GH31	GH31_1	GH31:hmmer_strict+jgi	identical_families	GH31[-]@248-764:473.5/cov1.00		473.5
+gene_2678	6279921	326	glycoside hydrolase family 43 protein	GH43	GH43_30	GH43	GH43_30	GH43_30	GH43	GH43	GH43_30	GH43:hmmer_strict+jgi	identical_families	GH43[GH43_30]@34-314:320.2/cov1.00(2nd GH43_3 -175.2)		320.2
+gene_2744	6280767	860	beta-glucosidase	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@35-251:207.8/cov0.99		207.8
+gene_2798	6196653	738	glycogen synthase	GT3		GT3		GT3	GT3	GT3		GT3:hmmer_strict+jgi	identical_families	GT3[-]@17-655:986.7/cov1.00		986.7
+gene_2800	6196662	587	Cryptococcal mannosyltransferase 1-domain containing protein	GT69		GT69				GT69		GT69:hmmer_strict	hmmer_only	GT69[-]@160-397:166.8/cov0.90		166.8
+gene_2813	6409702	475	hypothetical protein	PL42		PL42		PL42	PL42	PL42		PL42:hmmer_strict+jgi	identical_families	PL42[-]@37-371:274.5/cov0.94		274.5
+gene_2871	6197670	603	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@13-602:559.2/cov1.00(2nd AA3_3 -384.9)		559.2
+gene_2873	6197692	605	hypothetical protein	AA3	AA3_3	AA3	AA3_3	AA3_3	AA3	AA3	AA3_3	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_3]@7-602:753.2/cov1.00(2nd AA3_2 -365.2)		753.2
+gene_2880	6197782	603	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@13-602:555.8/cov1.00(2nd AA3_3 -381.4)		555.8
+gene_2881	4011380	603	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@13-602:570.8/cov1.00(2nd AA3_3 -378.8)		570.8
+gene_2906	6198243	250	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@17-151:103.2/cov0.60		103.2
+gene_2922	4020447	323	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9;CBM1		AA9	AA9	AA9		AA9:hmmer_strict+jgi;CBM1:hmmer_relaxed_only	identical_families	AA9[-]@8-231:248.8/cov0.98		248.8
+gene_2924	4020689	320	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9;CBM1		AA9;CBM1	AA9;CBM1	AA9;CBM1		AA9:hmmer_strict+jgi;CBM1:hmmer_relaxed_only+jgi	partial_overlap	AA9[-]@8-231:249.6/cov0.99		249.6
+gene_2927	6198566	327	glycoside hydrolase family 61 protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@9-228:199.6/cov0.99		199.6
+gene_2987	6409883	353	endo-beta-1%2C4-glucanase	GH10		GH10		GH10	GH10	GH10		GH10:hmmer_strict+jgi	identical_families	GH10[-]@40-349:306.6/cov0.99		306.6
+gene_3081	6200775	381	glycosyltransferase family 15 protein	GT15		GT15		GT15	GT15	GT15		GT15:hmmer_strict+jgi	identical_families	GT15[-]@71-342:428.2/cov1.00		428.2
+gene_3106	4045199	378	manganese peroxidase isozyme 1 precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@38-303:362.7/cov1.00		362.7
+gene_3109	6172117	375	manganese peroxidase isozyme 1 precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@38-295:330.3/cov1.00		330.3
+gene_3119	4046105	607	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@16-602:556.1/cov0.99(2nd AA3_3 -364.0)		556.1
+gene_3121	6201448	582	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@18-579:468.6/cov0.99(2nd AA3_3 -300.3)		468.6
+gene_3128	6201515	607	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@16-602:557.7/cov0.99(2nd AA3_3 -363.6)		557.7
+gene_3131	6201585	606	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@16-601:539.7/cov0.99(2nd AA3_3 -346.7)		539.7
+gene_3147	4049782	955	glycoside hydrolase	GH2		GH2		GH2	GH2	GH2		GH2:hmmer_strict+jgi	identical_families	GH2[-]@13-907:210.6/cov0.66		210.6
+gene_3223	6202632	703	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@55-645:604.2/cov1.00(2nd AA3_3 -428.3)		604.2
+gene_3229	6202785	321	Alg5-prov protein			GT2	GT2_Glycos_transf_2	GT2	GT2	GT2		GT2:hmmer_relaxed_only+jgi	jgi_only			92.4
+gene_3322	6204373	475	carbohydrate esterase family 4 protein			CE4		CE4	CE4	CE4		CE4:hmmer_relaxed_only+jgi	jgi_only			87.6
+gene_3334	6389728	511	Exoglucanase 1	GH7		CBM1;GH7		CBM1;GH7	CBM1;GH7	CBM1;GH7		CBM1:hmmer_relaxed_only+jgi;GH7:hmmer_strict+jgi	partial_overlap	GH7[-]@20-446:647.5/cov1.00		647.5
+gene_3344	6204831	338	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@83-314:290.8/cov0.99		290.8
+gene_3417	6205821	765	oligosaccharyl transferase STT3 subunit	GT66		GT66		GT66	GT66	GT66		GT66:hmmer_strict+jgi	identical_families	GT66[-]@20-732:638.1/cov0.85		638.1
+gene_3427	6410299	363	nucleotide-diphospho-sugar transferase			GT8		GT8	GT8	GT8		GT8:hmmer_relaxed_only+jgi	jgi_only			99.4
+gene_3428	6206051	362	nucleotide-diphospho-sugar transferase	GT8		GT8		GT8	GT8	GT8		GT8:hmmer_strict+jgi	identical_families	GT8[-]@64-311:106.0/cov0.90		106.0
+gene_3430	6152789	363	nucleotide-diphospho-sugar transferase			GT8		GT8	GT8	GT8		GT8:hmmer_relaxed_only+jgi	jgi_only			96.8
+gene_3440	6206155	142	carbohydrate-binding module family 13 protein			CBM13						CBM13:hmmer_relaxed_only	neither_strict(relaxed_only)			48.9
+gene_3497	6207208	621	Pyranose 2-oxidase	AA3	AA3_4	AA3	AA3_4	AA3_4	AA3	AA3	AA3_4	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_4]@12-616:874.0/cov1.00		874.0
+gene_3500	6207260	657	Putative glycosyl hydrolase of unknown function (DUF1680)-domain containing protein			GH127						GH127:hmmer_relaxed_only	neither_strict(relaxed_only)			58.9
+gene_3543	6207807	776	O-mannosyltransferase	GT39		GT39		GT39	GT39	GT39		GT39:hmmer_strict+jgi	identical_families	GT39[-]@65-307:234.8/cov1.00		234.8
+gene_3548	6410410	308	glycoside hydrolase family 18 protein			GH18		GH18	GH18	GH18		GH18:hmmer_relaxed_only+jgi	jgi_only			75.8
+gene_3693	6210676	606	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@14-602:559.3/cov0.99(2nd AA3_3 -376.6)		559.3
+gene_3732	4147120	510	major cellobiohydrolase	GH7		CBM1;GH7		CBM1;GH7	CBM1;GH7	CBM1;GH7		CBM1:hmmer_relaxed_only+jgi;GH7:hmmer_strict+jgi	partial_overlap	GH7[-]@20-446:650.4/cov1.00		650.4
+gene_3743	6211401	369	NAD(P)-binding protein			GH109						GH109:hmmer_relaxed_only	neither_strict(relaxed_only)			53.5
+gene_3773	6211795	1594	glycoside hydrolase family 13 protein	GH13	GH13_25	GH13	GH13_25	GH13_25;GH133	GH13;GH133	GH13;GH133	GH13_25	GH13:hmmer_strict+jgi;GH133:jgi	partial_overlap	GH13[GH13_25]@1125-1581:655.4/cov1.00	GH133(504)<GH13	655.4
+gene_3822	6212493	475	glycoside hydrolase family 5 protein	GH5	GH5_15	GH5	GH5_15	GH5_15	GH5	GH5	GH5_15	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_15]@72-256:149.9/cov0.56		149.9
+gene_3963	6214216	567	Glycoside hydrolase	GH47		GH47		GH47	GH47	GH47		GH47:hmmer_strict+jgi	identical_families	GH47[-]@77-553:458.4/cov1.00		458.4
+gene_4035	6215374	271	glycoside hydrolase family 16 protein	GH16	GH16_19	GH16	GH16_19			GH16	GH16_19	GH16:hmmer_strict	hmmer_only	GH16[GH16_19]@81-250:115.8/cov0.89(2nd GH16_18 -15.4)		115.8
+gene_4127	6107262	338	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@7-225:201.3/cov0.96		201.3
+gene_4130	6216478	315	putative peroxidase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@44-299:305.8/cov1.00		305.8
+gene_4152	6216753	630	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@30-624:504.9/cov0.99(2nd AA3_3 -340.3)		504.9
+gene_4165	6217047	974	Glycosyl hydrolases family 31-domain containing protein	GH31		GH31		GH31_1	GH31	GH31	GH31_1	GH31:hmmer_strict+jgi	identical_families	GH31[-]@303-848:492.1/cov1.00		492.1
+gene_4169	6217183	1000	Glycosyl hydrolases family 31-domain containing protein	GH31		GH31		GH31_1	GH31	GH31	GH31_1	GH31:hmmer_strict+jgi	identical_families	GH31[-]@315-873:482.2/cov1.00		482.2
+gene_4187	6217434	971	Glycosyl hydrolases family 31-domain containing protein	GH31		GH31		GH31_1	GH31	GH31	GH31_1	GH31:hmmer_strict+jgi	identical_families	GH31[-]@301-846:485.7/cov1.00		485.7
+gene_4209	6217828	153	ricin B-like lectin			CBM13						CBM13:hmmer_relaxed_only	neither_strict(relaxed_only)			53.3
+gene_4247	6218189	538	mannosyltransferase	GT33		GT33		GT33	GT33	GT33		GT33:hmmer_strict+jgi	identical_families	GT33[-]@32-533:483.1/cov0.99		483.1
+gene_4469	6222000	1114	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_2	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_2]@414-929:821.5/cov0.97		821.5
+gene_4471	6134213	433	glycosyltransferase family 76 protein	GT76		GT76		GT76	GT76	GT76		GT76:hmmer_strict+jgi	identical_families	GT76[-]@18-433:293.4/cov1.00		293.4
+gene_4497	6222439	778	glucan 1%2C3-beta-glucosidase	GH55		GH55		GH55_2	GH55	GH55	GH55_2	GH55:hmmer_strict+jgi	identical_families	GH55[-]@33-776:913.3/cov0.99		913.3
+gene_4628	6390339	478	hypothetical protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@37-475:216.9/cov0.90		216.9
+gene_4633	6224723	398	NAD(P)-binding protein			GH109						GH109:hmmer_relaxed_only	neither_strict(relaxed_only)			61.2
+gene_4634	6224738	398	NAD(P)-binding protein			GH109						GH109:hmmer_relaxed_only	neither_strict(relaxed_only)			55.5
+gene_4657	6411500	827	glycoside hydrolase family 92 protein	GH92		GH92		GH92	GH92	GH92		GH92:hmmer_strict+jgi	identical_families	GH92[-]@282-804:424.9/cov0.99		424.9
+gene_4667	6225204	757	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1	GT2	GT2	GT2	GT2_Chitin_synth_1	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_1]@104-267:248.5/cov1.00		248.5
+gene_4671	6225233	206	endoglucanase V-like protein					GH45_3	GH45	GH45	GH45_3	GH45:jgi	jgi_only			
+gene_4682	6390370	497	glycoside hydrolase	GH27		GH27		GH27	GH27	GH27		GH27:hmmer_strict+jgi	identical_families	GH27[-]@200-474:185.4/cov1.00		185.4
+gene_4761	4553029	690	Uncharacterized protein conserved in bacteria (DUF2264)-domain containing protein	GH154		GH154		GH154	GH154	GH154		GH154:hmmer_strict+jgi	identical_families	GH154[-]@15-364:420.2/cov1.00		420.2
+gene_4775	6226712	1103	Six-hairpin glycosidase-like protein					GH0	GH0	GH0		GH0:jgi	jgi_only			
+gene_4855	6227913	227	glycosyltransferase family 1 protein					GT1	GT1	GT1		GT1:jgi	jgi_only			
+gene_4888	6107039	564	glyoxal oxidase precursor	AA5	AA5_1	AA5	AA5_1	AA5_1	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@19-563:551.1/cov0.96		551.1
+gene_4917	6229097	253	Osmotin thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@25-250:218.0/cov1.00		218.0
+gene_4933	6229384	348	hypothetical protein	PL14	PL14_5	PL14	PL14_5	PL14_5	PL14	PL14	PL14_5	PL14:hmmer_strict+jgi	identical_families	PL14[PL14_5]@94-304:297.1/cov1.00(2nd PL14_3 -98.5)		297.1
+gene_4941	6229517	226	hypothetical protein			CBM1						CBM1:hmmer_relaxed_only	neither_strict(relaxed_only)			51.5
+gene_4942	6229526	400	glycoside hydrolase	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@4-358:253.1/cov0.96		253.1
+gene_4945	6411755	320	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@11-222:209.0/cov0.92		209.0
+gene_4994	6423020	319	hypothetical protein	CE16		CE16		CE16	CE16	CE16		CE16:hmmer_strict+jgi	identical_families	CE16[-]@32-304:121.5/cov0.99		121.5
+gene_4996	6155368	323	GDSL lipase/esterase	CE16		CE16				CE16		CE16:hmmer_strict	gene_not_in_TPM_file	CE16[-]@36-308:128.4/cov0.99		128.4
+gene_5025	4591563	516	expressed protein			GT1		GT1	GT1	GT1		GT1:hmmer_relaxed_only+jgi	jgi_only			97.6
+gene_5049	6231178	315	endo-beta-glucanase	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@61-295:307.8/cov0.99		307.8
+gene_5097	6232127	338	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@65-313:267.6/cov0.99		267.6
+gene_5140	6232798	648	copper radical oxidase	AA5	AA5_1	AA5	AA5_1	AA5_1	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@33-596:778.9/cov0.99		778.9
+gene_5143	6232824	290	endo-1%2C4-B-xylanase B	GH11		GH11		CBM1;GH11	CBM1;GH11	CBM1;GH11		CBM1:jgi;GH11:hmmer_strict+jgi	partial_overlap	GH11[-]@44-220:246.4/cov1.00		246.4
+gene_5166	4619354	602	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@15-600:566.4/cov0.99(2nd AA3_3 -373.7)		566.4
+gene_5167	6447509	264	GMC oxidoreductase-domain containing protein	AA3	AA3_2	AA3	AA3_2			AA3	AA3_2	AA3:hmmer_strict	gene_not_in_TPM_file	AA3[AA3_2]@12-264:217.2/cov0.37		217.2
+gene_5168	6411948	377	Glucose-methanol-choline oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@14-374:352.9/cov0.59(2nd AA3_3 -175.6)		352.9
+gene_5169	6233423	587	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@18-580:477.0/cov1.00(2nd AA3_3 -293.4)		477.0
+gene_5173	6233462	582	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@18-579:491.8/cov1.00(2nd AA3_3 -317.3)		491.8
+gene_5175	6233471	581	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@18-580:487.4/cov1.00(2nd AA3_3 -315.7)		487.4
+gene_5180	6233540	389	Haem peroxidase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@105-359:185.9/cov0.98		185.9
+gene_5259	6234763	453	Glycosyltransferase like family 2-domain containing protein	GT2	GT2_Glyco_tranf_2_3	GT2	GT2_Glyco_tranf_2_3	GT2	GT2	GT2	GT2_Glyco_tranf_2_3	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Glyco_tranf_2_3]@50-285:104.0/cov0.99		104.0
+gene_5311	4641949	463	chitinase	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@44-433:217.1/cov0.94		217.1
+gene_5419	5251524	372	ligninase precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@46-307:373.1/cov1.00		373.1
+gene_5485	6299559	854	family 74 glycoside hydrolase			GH74		CBM1;GH74	CBM1;GH74	CBM1;GH74		CBM1:jgi;GH74:hmmer_relaxed_only+jgi	jgi_only			81.8
+gene_5514	6300103	780	polysaccharide lyase family 8 protein	PL8	PL8_3	PL30;PL8	PL8_3	PL8_4	PL8	PL8	PL8_3;PL8_4	PL30:hmmer_relaxed_only;PL8:hmmer_strict+jgi	identical_families	PL8[PL8_3]@403-653:160.1/cov0.99(2nd PL8_4 -7.0)		160.1
+gene_5521	5265435	393	glycoside hydrolase family 16 protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@102-339:273.7/cov0.99		273.7
+gene_5541	5271131	1502	TPR-like protein					GT41	GT41	GT41		GT41:jgi	jgi_only			
+gene_5559	6301217	616	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@127-366:148.8/cov0.41		148.8
+gene_5576	6301663	650	hypothetical protein			GT31						GT31:hmmer_relaxed_only	neither_strict(relaxed_only)			48.2
+gene_5645	6303004	604	Beta-glucan synthesis-associated	GH16	GH16_2	GH16	GH16_2	GH16_2	GH16	GH16	GH16_2	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_2]@203-551:457.8/cov1.00		457.8
+gene_5653	6303211	595	Beta-glucan synthesis-associated	GH16	GH16_2	GH16	GH16_2	GH16_2	GH16	GH16	GH16_2	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_2]@192-542:447.8/cov1.00		447.8
+gene_5691	6303842	436	glycoside hydrolase	GH5	GH5_7	GH5	GH5_7	GH5_7	GH5	GH5	GH5_7	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_7]@67-381:264.5/cov1.00		264.5
+gene_5805	6305790	407	glucuronoyl esterase	CE15		CE15		CE15	CE15	CE15		CE15:hmmer_strict+jgi	identical_families	CE15[-]@43-372:276.9/cov1.00		276.9
+gene_5838	6306464	292	carbohydrate esterase family 1 protein	CE1		CE1				CE1		CE1:hmmer_strict	hmmer_only	CE1[-]@23-290:116.4/cov0.96		116.4
+gene_5841	6306490	386	endoglucanase	GH5	GH5_5	CBM1;GH5	GH5_5	CBM1;GH5_5	CBM1;GH5	CBM1;GH5	GH5_5	CBM1:hmmer_relaxed_only+jgi;GH5:hmmer_strict+jgi	partial_overlap	GH5[GH5_5]@78-362:302.0/cov0.99		302.0
+gene_5847	6306651	533	Glycoside hydrolase superfamily	GH20		GH20		GH20	GH20	GH20		GH20:hmmer_strict+jgi	identical_families	GH20[-]@1-321:165.0/cov0.94		165.0
+gene_5853	6306876	755	Chondroitin AC/alginate lyase	PL35		PL35		PL35	PL35	PL35		PL35:hmmer_strict+jgi	identical_families	PL35[-]@488-678:171.8/cov0.99		171.8
+gene_5859	6306959	463	glycosyltransferase family 21 protein	GT21		GT21		GT21	GT21	GT21		GT21:hmmer_strict+jgi	identical_families	GT21[-]@61-318:298.6/cov1.00		298.6
+gene_5871	6307256	1443	hypothetical protein	GT1		GT1		GT1	GT1	GT1		GT1:hmmer_strict+jgi	identical_families	GT1[-]@956-1381:205.3/cov0.98		205.3
+gene_5873	6307296	557	Glucanosyltransferase-domain containing protein	GH72		CBM43;GH72		CBM43;GH72	CBM43;GH72	CBM43;GH72		CBM43:hmmer_relaxed_only+jgi;GH72:hmmer_strict+jgi	partial_overlap	GH72[-]@21-343:319.1/cov0.99		319.1
+gene_5874	6307329	479	glycoside hydrolase/deacetylase			CE4		CE4	CE4	CE4		CE4:hmmer_relaxed_only+jgi	jgi_only			92.2
+gene_5894	5349601	494	class III chitinase			CBM5;GH18		GH18	GH18	GH18		CBM5:hmmer_relaxed_only;GH18:hmmer_relaxed_only+jgi	jgi_only			78.4
+gene_5967	6309047	438	alpha-galactosidase	GH27		GH27		GH27	GH27	GH27		GH27:hmmer_strict+jgi	identical_families	GH27[-]@40-396:266.4/cov0.98		266.4
+gene_5980	5366833	823	cellulose-binding beta-glucosidase	GH3		CBM1;GH3		CBM1;GH3	CBM1;GH3	CBM1;GH3		CBM1:hmmer_relaxed_only+jgi;GH3:hmmer_strict+jgi	partial_overlap	GH3[-]@148-355:197.7/cov0.95		197.7
+gene_5997	6309620	460	glucosyltransferase	GT59		GT59		GT59	GT59	GT59		GT59:hmmer_strict+jgi	identical_families	GT59[-]@24-419:363.9/cov1.00		363.9
+gene_6014	6309903	679	chondroitin AC/alginate lyase	PL38		PL38		PL38	PL38	PL38		PL38:hmmer_strict+jgi	identical_families	PL38[-]@271-537:228.0/cov0.88		228.0
+gene_6021	6310009	508	FAD-binding domain-containing protein			AA4						AA4:hmmer_relaxed_only	neither_strict(relaxed_only)			59.1
+gene_6022	6310020	462	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@24-324:269.3/cov0.56		269.3
+gene_6027	5376226	233	hypothetical protein	GH131		GH131		GH131	GH131	GH131		GH131:hmmer_strict+jgi	identical_families	GH131[-]@19-228:172.7/cov0.86		172.7
+gene_6042	6310441	309	Nucleotide-diphospho-sugar transferase	GT8		GT8		GT8	GT8	GT8		GT8:hmmer_strict+jgi	identical_families	GT8[-]@2-266:158.5/cov0.89		158.5
+gene_6064	6310770	526	alpha-1%2C6-mannosyltransferase subunit	GT22		GT22		GT22	GT22	GT22		GT22:hmmer_strict+jgi	identical_families	GT22[-]@4-426:257.7/cov0.93		257.7
+gene_6088	6163884	1209	glycosyltransferase family 8 protein	GT8		GT8		GT8	GT8	GT8		GT8:hmmer_strict+jgi	identical_families	GT8[-]@2-230:131.8/cov0.88		131.8
+gene_6154	6312222	694	glycosyltransferase family 22 protein	GT22		GT22		GT22	GT22	GT22		GT22:hmmer_strict+jgi	identical_families	GT22[-]@63-548:299.1/cov0.99		299.1
+gene_6217	6313284	870	chitin synthase	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1;GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_1	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_1]@197-356:240.2/cov1.00		240.2
+gene_6223	6416508	447	hypothetical protein	AA12		AA12		AA12	AA12	AA12		AA12:hmmer_strict+jgi	identical_families	AA12[-]@26-443:385.3/cov0.99		385.3
+gene_6414	6316318	422	exo-beta-1%2C3-glucanase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@86-392:376.9/cov1.00(2nd GH5_45 -220.6)		376.9
+gene_6451	6316820	197	LysM domain-domain containing protein			CBM50						CBM50:hmmer_relaxed_only	neither_strict(relaxed_only)			48.4
+gene_6476	6317240	748	alpha-N-acetylglucosaminidase	GH89		GH89		GH89	GH89	GH89		GH89:hmmer_strict+jgi	identical_families	GH89[-]@60-746:683.6/cov1.00		683.6
+gene_6480	6317276	557	Cryptococcal mannosyltransferase 1-domain containing protein	GT69		GT69		GT69	GT69	GT69		GT69:hmmer_strict+jgi	identical_families	GT69[-]@217-480:208.1/cov0.99		208.1
+gene_6484	6317315	1436	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_2	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_2]@644-1170:931.9/cov1.00		931.9
+gene_6514	6317811	367	acetyl xylan esterase			CBM1;CE1		CBM1;CE1	CBM1;CE1	CBM1;CE1		CBM1:hmmer_relaxed_only+jgi;CE1:hmmer_relaxed_only+jgi	jgi_only			59.1
+gene_6632	5077398	757	hypothetical protein			GH74		GH74	GH74	GH74		GH74:hmmer_relaxed_only+jgi	jgi_only			84.0
+gene_6663	6282910	605	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@12-604:565.2/cov1.00(2nd AA3_3 -431.4)		565.2
+gene_6689	6175705	652	Glycoside hydrolase superfamily			GH18		GH18	GH18	GH18		GH18:hmmer_relaxed_only+jgi	jgi_only			80.5
+gene_6769	6284337	780	trehalase-domain-containing protein	GH37		GH37		GH37	GH37	GH37		GH37:hmmer_strict+jgi	identical_families	GH37[-]@147-722:470.1/cov0.99		470.1
+gene_6790	6284612	409	endo-1%2C4-beta-xylanase A precursor	GH10		GH10		CBM1;GH10	CBM1;GH10	CBM1;GH10		CBM1:jgi;GH10:hmmer_strict+jgi	partial_overlap	GH10[-]@94-405:337.0/cov0.99		337.0
+gene_6791	6284679	404	glycoside hydrolase			GH17		GH17	GH17	GH17		GH17:hmmer_relaxed_only+jgi	jgi_only			91.9
+gene_6793	6284728	664	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@73-655:552.8/cov1.00(2nd AA3_3 -337.2)		552.8
+gene_6844	6285618	420	hypothetical protein	AA14		AA14		AA14	AA14	AA14		AA14:hmmer_strict+jgi	identical_families	AA14[-]@24-288:293.3/cov1.00		293.3
+gene_6883	6286310	850	glycoside hydrolase family 3 protein	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@33-248:245.1/cov0.99		245.1
+gene_6902	6286632	492	glycoside hydrolase			GH18		GH18	GH18	GH18		GH18:hmmer_relaxed_only+jgi	jgi_only			85.9
+gene_7027	6287992	359	hypothetical protein	CE16		CBM1;CE16		CE16	CE16	CE16		CBM1:hmmer_relaxed_only;CE16:hmmer_strict+jgi	identical_families	CE16[-]@87-351:259.7/cov0.99		259.7
+gene_7036	6161573	804	glycoside hydrolase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@272-596:284.5/cov1.00		284.5
+gene_7072	6288750	967	alpha-glucosidase	GH31		GH31		GH31_1	GH31	GH31	GH31_1	GH31:hmmer_strict+jgi	identical_families	GH31[-]@347-804:497.5/cov1.00		497.5
+gene_7094	6289101	510	Metallo-dependent hydrolase	CE9		CE9		CE9	CE9	CE9		CE9:hmmer_strict+jgi	identical_families	CE9[-]@10-277:213.9/cov0.63;CE9[-]@348-499:149.2/cov0.38		213.9
+gene_7208	6290787	155	ricin B-like lectin			CBM13		CBM13	CBM13	CBM13		CBM13:hmmer_relaxed_only+jgi	jgi_only			58.0
+gene_7213	6290852	1041	glycoside hydrolase family 35 protein	GH35		GH35		GH35	GH35	GH35		GH35:hmmer_strict+jgi	identical_families	GH35[-]@85-415:248.2/cov0.99		248.2
+gene_7337	6293034	712	beta-glucan synthesis-associated	GH16	GH16_2	GH16	GH16_2	GH16_2	GH16	GH16	GH16_2	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_2]@288-652:437.5/cov1.00		437.5
+gene_7349	6293230	773	Cellobiose dehydrogenase	AA3;AA8	AA3_1	AA3;AA8	AA3_1	AA8	AA8	AA3;AA8	AA3_1	AA3:hmmer_strict;AA8:hmmer_strict+jgi	partial_overlap	AA8[-]@24-202:205.9/cov1.00;AA3[AA3_1]@147-770:586.9/cov0.99(2nd AA3_2 -381.9)		586.9
+gene_7351	6293278	514	Glycoside hydrolase superfamily	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@55-416:238.3/cov0.96		238.3
+gene_7355	6293410	716	glycoside hydrolase family 15 protein	GH15		GH15		GH15	GH15	GH15		GH15:hmmer_strict+jgi	identical_families	GH15[-]@308-707:218.4/cov0.99		218.4
+gene_7375	6293771	574	glycoside hydrolase	GH13	GH13_32	CBM20;GH13	GH13_32	CBM20;GH13_32	CBM20;GH13	CBM20;GH13	GH13_32	CBM20:hmmer_relaxed_only+jgi;GH13:hmmer_strict+jgi	partial_overlap	GH13[GH13_32]@59-327:327.5/cov1.00(2nd GH13_15 -101.2)		327.5
+gene_7427	6294504	258	glycoside hydrolase family 12 protein	GH12		GH12		GH12	GH12	GH12		GH12:hmmer_strict+jgi	identical_families	GH12[-]@102-257:136.7/cov0.99		136.7
+gene_7431	6294592	382	Glycoside hydrolase superfamily	GH10		GH10		CBM1;GH10	CBM1;GH10	CBM1;GH10		CBM1:jgi;GH10:hmmer_strict+jgi	partial_overlap	GH10[-]@86-380:345.0/cov1.00		345.0
+gene_7441	6294744	277	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2	GT2	GT2	GT2	GT2_Glycos_transf_2	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Glycos_transf_2]@10-181:107.4/cov0.98		107.4
+gene_7491	6295364	840	glycoside hydrolase family 95 protein	GH95		GH95		GH95	GH95	GH95		GH95:hmmer_strict+jgi	identical_families	GH95[-]@28-825:588.4/cov0.97		588.4
+gene_7495	6295430	627	concanavalin A-like lectin/glucanase	GH16	GH16_4	GH16	GH16_4	GH16_4	GH16	GH16	GH16_4	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_4]@285-619:344.1/cov1.00(2nd GH16_3 -191.0)		344.1
+gene_7496	6295456	959	Glycosyl transferase family group 2-domain containing protein	GT2	GT2_Glyco_trans_2_3	GT2	GT2_Glyco_trans_2_3	GT0	GT0	GT0;GT2	GT2_Glyco_trans_2_3	GT0:jgi;GT2:hmmer_strict	disjoint	GT2[GT2_Glyco_trans_2_3]@576-796:197.6/cov0.98		197.6
+gene_7513	6295651	525	Glycosyl hydrolase family 71-domain containing protein	GH71		GH71		GH71	GH71	GH71		GH71:hmmer_strict+jgi	identical_families	GH71[-]@122-501:369.3/cov0.98		369.3
+gene_7514	5229093	437	glycoside hydrolase family 71 protein	GH71		GH71		GH71	GH71	GH71		GH71:hmmer_strict+jgi	identical_families	GH71[-]@32-413:358.9/cov0.98		358.9
+gene_7516	6295667	781	copper radical oxidase variant A	AA5	AA5_1	AA5	AA5_1	AA5_1	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@23-625:730.2/cov0.98		730.2
+gene_7560	6415680	561	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@20-456:214.6/cov0.96		214.6
+gene_7574	6297100	281	Glycosyl hydrolase catalytic core-domain containing protein	GH128		GH128		GH128	GH128	GH128		GH128:hmmer_strict+jgi	identical_families	GH128[-]@65-278:219.6/cov0.97		219.6
+gene_7594	6297388	598	aryl-alcohol-oxidase from pleurotus Eryingii	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@35-595:581.4/cov1.00(2nd AA3_3 -359.3)		581.4
+gene_7629	6297822	591	aryl-alcohol-oxidase from pleurotus Eryingii	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@15-575:559.2/cov1.00(2nd AA3_3 -402.3)		559.2
+gene_7636	6297930	476	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@24-367:257.1/cov0.56		257.1
+gene_7649	6298123	609	alpha amylase	GH13	GH13_40	GH13	GH13_40	GH13_40	GH13	GH13	GH13_40	GH13:hmmer_strict+jgi	identical_families	GH13[GH13_40]@48-414:592.2/cov1.00(2nd GH13_31 -77.1)		592.2
+gene_7737	6319169	1071	UDP-Glycosyltransferase/glycogen phosphorylase	GT1		GT1		GT1	GT1	GT1		GT1:hmmer_strict+jgi	identical_families	GT1[-]@590-1060:176.9/cov0.98		176.9
+gene_7790	6320053	342	arabinogalactan endo-1%2C4-beta-galactosidase	GH53		GH53		GH53	GH53	GH53		GH53:hmmer_strict+jgi	identical_families	GH53[-]@22-342:299.3/cov1.00		299.3
+gene_7793	6320122	398	carbohydrate esterase family 4 protein			CE4		CE4	CE4	CE4		CE4:hmmer_relaxed_only+jgi	jgi_only			88.3
+gene_7805	5477086	749	alpha-N-acetylglucosaminidase	GH89		GH89		GH89	GH89	GH89		GH89:hmmer_strict+jgi	identical_families	GH89[-]@61-747:682.2/cov0.97		682.2
+gene_7821	5480971	605	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@13-602:567.2/cov1.00(2nd AA3_3 -384.6)		567.2
+gene_7884	6321431	572	glucoamylase	CBM20;GH15		CBM20;GH15		CBM20;GH15	CBM20;GH15	CBM20;GH15		CBM20:hmmer_strict+jgi;GH15:hmmer_strict+jgi	identical_families	GH15[-]@35-450:250.8/cov0.97;CBM20[-]@479-566:102.8/cov0.98		250.8
+gene_7898	6321616	452	Glycoside hydrolase superfamily	GH5	GH5_7	GH5	GH5_7	CBM1;GH5_7	CBM1;GH5	CBM1;GH5	GH5_7	CBM1:jgi;GH5:hmmer_strict+jgi	partial_overlap	GH5[GH5_7]@126-415:285.4/cov0.99		285.4
+gene_7903	6321706	367	acetyl xylan esterase			CE1		CE1	CE1	CE1		CE1:hmmer_relaxed_only+jgi	jgi_only			53.5
+gene_7922	6321954	536	5%27-AMP-activated protein kinase beta subunit%2C interation domain-domain containing protein					CBM48	CBM48	CBM48		CBM48:jgi	jgi_only			
+gene_8009	5512562	255	Osmotin thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@25-253:232.4/cov1.00		232.4
+gene_8035	5516238	255	thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@25-255:234.8/cov1.00		234.8
+gene_8057	6393674	289	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@56-283:220.8/cov0.97		220.8
+gene_8083	6324042	593	glycoside hydrolase family 13 protein	GH13	GH13_40	GH13	GH13_40	GH13_40	GH13	GH13	GH13_40	GH13:hmmer_strict+jgi	identical_families	GH13[GH13_40]@41-405:590.6/cov1.00(2nd GH13_31 -82.8)		590.6
+gene_8090	6324151	335	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@9-233:196.5/cov0.99		196.5
+gene_8098	6324246	328	hypothetical protein	GH131		GH131		GH131	GH131	GH131		GH131:hmmer_strict+jgi	identical_families	GH131[-]@22-253:274.5/cov1.00		274.5
+gene_8119	5525050	385	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@59-293:235.7/cov0.97		235.7
+gene_8171	6325400	434	UDP-Glycosyltransferase/glycogen phosphorylase			GT1		GT1	GT1	GT1		GT1:hmmer_relaxed_only+jgi	jgi_only			99.3
+gene_8358	6328249	596	glycoside hydrolase	GH30	GH30_3	GH30	GH30_3	GH30_3	GH30	GH30	GH30_3	GH30:hmmer_strict+jgi	identical_families	GH30[GH30_3]@113-553:396.7/cov0.84(2nd GH30_1 -173.5)		396.7
+gene_8364	6328403	583	glucosyltransferase	GT57		GT57		GT57	GT57	GT57		GT57:hmmer_strict+jgi	identical_families	GT57[-]@18-496:445.5/cov0.99		445.5
+gene_8407	6329177	186	Uncharacterised protein family	GH128		GH128		GH128	GH128	GH128		GH128:hmmer_strict+jgi	identical_families	GH128[-]@1-183:189.0/cov0.85		189.0
+gene_8444	6329617	456	glycoside hydrolase	GH71		GH71		GH71	GH71	GH71		GH71:hmmer_strict+jgi	identical_families	GH71[-]@1-424:336.7/cov0.98		336.7
+gene_8572	6331140	386	carbohydrate esterase family 8 protein	CE8		CE8		CE8	CE8	CE8		CE8:hmmer_strict+jgi	identical_families	CE8[-]@45-375:191.5/cov0.99		191.5
+gene_8591	6331539	349	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@59-294:246.5/cov0.97		246.5
+gene_8615	6331904	557	N-acetylhexosaminidase	GH20		GH20		GH20	GH20	GH20		GH20:hmmer_strict+jgi	identical_families	GH20[-]@169-513:296.6/cov0.98		296.6
+gene_8619	6331945	567	N-acetylhexosaminidase	GH20		GH20				GH20		GH20:hmmer_strict	gene_not_in_TPM_file	GH20[-]@173-517:293.9/cov0.98		293.9
+gene_8631	6332147	751	glycoside hydrolase	GH37		GH37		GH37	GH37	GH37		GH37:hmmer_strict+jgi	identical_families	GH37[-]@82-545:419.1/cov0.87		419.1
+gene_8632	6332150	503	glycosyltransferase family 4 protein			GT4		GT4	GT4	GT4		GT4:hmmer_relaxed_only+jgi	jgi_only			79.8
+gene_8662	6417687	316	hypothetical protein	GH131		GH131		GH131	GH131	GH131		GH131:hmmer_strict+jgi	identical_families	GH131[-]@22-307:190.5/cov1.00		190.5
+gene_8718	5614446	245	endoglucanase	GH12		GH12		GH12	GH12	GH12		GH12:hmmer_strict+jgi	identical_families	GH12[-]@90-243:142.4/cov0.99		142.4
+gene_8738	6333209	986	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1	GT2	GT2	GT2	GT2_Chitin_synth_1	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_1]@261-423:268.0/cov1.00		268.0
+gene_8767	6333584	312	arabinanase	GH43	GH43_5	GH43	GH43_5	GH43_5	GH43	GH43	GH43_5	GH43:hmmer_strict+jgi	identical_families	GH43[GH43_5]@32-309:330.8/cov1.00(2nd GH43_6 -71.0)		330.8
+gene_8768	6333618	1583	glycosyltransferase family 24 protein	GT24		GT24		GT24	GT24	GT24		GT24:hmmer_strict+jgi	identical_families	GT24[-]@1264-1511:421.4/cov1.00		421.4
+gene_8803	6333992	571	FAD-linked oxidase-like protein			AA7						AA7:hmmer_relaxed_only	neither_strict(relaxed_only)			74.6
+gene_8886	5632188	339	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9;CBM1		AA9;CBM1	AA9;CBM1	AA9;CBM1		AA9:hmmer_strict+jgi;CBM1:hmmer_relaxed_only+jgi	partial_overlap	AA9[-]@5-221:248.6/cov0.99		248.6
+gene_8937	6120337	234	glycoside hydrolase family 61 protein D	AA9		AA9				AA9		AA9:hmmer_strict	gene_not_in_TPM_file	AA9[-]@6-217:198.8/cov0.99		198.8
+gene_8938	6428572	234	Glycoside hydrolase	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@6-218:208.3/cov1.00		208.3
+gene_8939	5638821	235	glycoside hydrolase family 61 protein D	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@6-218:205.3/cov0.99		205.3
+gene_9007	6336461	929	trehalose 6-phosphate phosphatase	GT20		GT20		GT20	GT20	GT20		GT20:hmmer_strict+jgi	identical_families	GT20[-]@88-602:531.2/cov0.93		531.2
+gene_9022	6119909	381	manganese peroxidase isozyme 2 precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@41-306:367.2/cov0.99		367.2
+gene_9065	6337487	527	glycoside hydrolase	GH5	GH5_50	GH5	GH5_50	GH5_50	GH5	GH5	GH5_50	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_50]@90-386:334.3/cov1.00(2nd GH5_49 -126.2)		334.3
+gene_9083	5666759	439	Six-hairpin glycosidase			GH105						GH105:hmmer_relaxed_only	neither_strict(relaxed_only)			98.3
+gene_9133	6338585	543	glycoside hydrolase family 47 protein	GH47		GH47		GH47	GH47	GH47		GH47:hmmer_strict+jgi	identical_families	GH47[-]@45-501:406.8/cov0.99		406.8
+gene_9248	5691133	530	glycoside hydrolase	GH51		GH51		GH51_1	GH51	GH51	GH51_1	GH51:hmmer_strict+jgi	identical_families	GH51[-]@3-530:398.1/cov0.73		398.1
+gene_9250	6340727	409	pectin lyase-like protein	GH28		GH28		GH28	GH28	GH28		GH28:hmmer_strict+jgi	identical_families	GH28[-]@35-399:253.3/cov0.96		253.3
+gene_9268	6341060	375	glycoside hydrolase family 16 protein	GH16	GH16_19	GH16	GH16_19	CBM18;GH16_19	CBM18;GH16	CBM18;GH16	GH16_19	CBM18:jgi;GH16:hmmer_strict+jgi	partial_overlap	GH16[GH16_19]@105-285:212.5/cov0.97(2nd GH16_18 -73.8)		212.5
+gene_9286	6341345	435	glycoside hydrolase	GH27		GH27		GH27	GH27	GH27		GH27:hmmer_strict+jgi	identical_families	GH27[-]@115-384:209.3/cov1.00		209.3
+gene_9293	6341452	233	glycoside hydrolase family 25 protein	GH25		GH25		GH25	GH25	GH25		GH25:hmmer_strict+jgi	identical_families	GH25[-]@31-216:187.2/cov0.99		187.2
+gene_9334	6342173	397	endoglucanase	GH5	GH5_5	GH5	GH5_5	CBM1;GH5_5	CBM1;GH5	CBM1;GH5	GH5_5	CBM1:jgi;GH5:hmmer_strict+jgi	partial_overlap	GH5[GH5_5]@93-374:365.8/cov1.00		365.8
+gene_9456	6344156	515	hypothetical protein	AA14		AA14		AA14	AA14	AA14		AA14:hmmer_strict+jgi	identical_families	AA14[-]@21-287:338.2/cov1.00		338.2
+gene_9510	6345160	651	alcohol oxidase	AA3	AA3_3	AA3	AA3_3	AA3_3	AA3	AA3	AA3_3	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_3]@5-625:891.1/cov1.00(2nd AA3_2 -484.9)		891.1
+gene_9566	6346107	86	expressed protein			CBM1						CBM1:hmmer_relaxed_only	neither_strict(relaxed_only)			50.6
+gene_9571	6346190	564	alpha%2Calpha-trehalose-phosphate synthase TPS1 subunit	GT20		GT20		GT20	GT20	GT20		GT20:hmmer_strict+jgi	identical_families	GT20[-]@4-502:639.3/cov0.98		639.3
+gene_9640	6347363	528	alpha amylase	GH13	GH13_5	GH13	GH13_5	GH13_5	GH13	GH13	GH13_5	GH13:hmmer_strict+jgi	identical_families	GH13[GH13_5]@66-406:454.5/cov0.99(2nd GH13_7 -270.2)		454.5
+gene_9649	6407930	535	hypothetical protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@42-526:142.0/cov0.91		142.0
+gene_9721	6348582	472	glycoside hydrolase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@132-442:311.2/cov1.00(2nd GH5_45 -160.0)		311.2
+gene_9751	6348918	613	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@11-600:571.6/cov1.00(2nd AA3_3 -397.2)		571.6
+gene_9752	6475216	648	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@11-645:476.8/cov1.00		476.8
+gene_9756	5783628	280	thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@28-257:226.2/cov1.00		226.2
+gene_9814	5789436	820	glycoside hydrolase family 92 protein	GH92		GH92		GH92	GH92	GH92		GH92:hmmer_strict+jgi	identical_families	GH92[-]@278-798:438.0/cov0.99		438.0
+gene_9830	6350432	787	glycoside hydrolase	GH5	GH5_12	GH5	GH5_12	GH5_12	GH5	GH5	GH5_12	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_12]@65-581:615.5/cov1.00		615.5
+gene_9832	6350467	447	NAD(P)-binding protein			GH109						GH109:hmmer_relaxed_only	gene_not_in_TPM_file			87.4
+gene_9851	6350763	540	glycosyltransferase family 22 protein	GT22		GT22		GT22	GT22	GT22		GT22:hmmer_strict+jgi	identical_families	GT22[-]@14-433:217.9/cov0.99		217.9
+gene_9853	6350794	483	FAD dependent oxidoreductase	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@52-289:149.8/cov0.42		149.8
+gene_9864	6350948	1781	1%2C3-beta-glucan synthase	GT48		GT48		GT48	GT48	GT48		GT48:hmmer_strict+jgi	identical_families	GT48[-]@760-1544:1029.9/cov0.98		1029.9
+gene_9963	6352639	540	Beta-glucosidase 1B	GH1		GH1		GH1	GH1	GH1		GH1:hmmer_strict+jgi	identical_families	GH1[-]@8-475:554.7/cov0.98		554.7
+gene_9990	6418890	257	thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@25-255:235.7/cov1.00		235.7
+gene_10025	6476288	412	glycoside hydrolase	GH18		GH18				GH18		GH18:hmmer_strict	gene_not_in_TPM_file	GH18[-]@2-392:207.0/cov0.93		207.0
+gene_10050	6353798	466	glycoside hydrolase	GH18		GH18		GH18	GH18	GH18		GH18:hmmer_strict+jgi	identical_families	GH18[-]@58-458:210.8/cov0.94		210.8
+gene_10062	6418951	485	hypothetical protein			GT1		GT1	GT1	GT1		GT1:hmmer_relaxed_only+jgi	jgi_only			93.6
+gene_10203	6356299	202	1%2C4-benzoquinone reductase	AA6		AA6		AA6	AA6	AA6		AA6:hmmer_strict+jgi	identical_families	AA6[-]@4-199:301.8/cov1.00		301.8
+gene_10215	6356460	382	Mn-dependent peroxidase precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@41-306:365.3/cov0.99		365.3
+gene_10294	5868217	619	glycoside hydrolase	GH51		GH51		GH51_2	GH51	GH51	GH51_2	GH51:hmmer_strict+jgi	identical_families	GH51[-]@124-501:228.5/cov0.50		228.5
+gene_10337	6358562	464	transferase	GT4		GT4		GT4	GT4	GT4		GT4:hmmer_strict+jgi	identical_families	GT4[-]@191-333:101.1/cov0.74		101.1
+gene_10348	6121559	377	nucleotide-diphospho-sugar transferase			GT8		GT8	GT8	GT8		GT8:hmmer_relaxed_only+jgi	jgi_only			88.3
+gene_10357	6358825	462	Beta-glucosidase 1A	GH1		GH1		GH1	GH1	GH1		GH1:hmmer_strict+jgi	identical_families	GH1[-]@2-461:566.3/cov0.99		566.3
+gene_10374	6359110	250	hypothetical protein					CBM1	CBM1	CBM1		CBM1:jgi	jgi_only			
+gene_10423	6359806	765	beta-xylosidase	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@68-323:205.4/cov0.98		205.4
+gene_10485	6360579	492	glycoside hydrolase	GH30	GH30_4	GH30	GH30_4	GH30_11	GH30	GH30	GH30_11;GH30_4	GH30:hmmer_strict+jgi	identical_families	GH30[GH30_4]@19-492:177.0/cov0.94(2nd GH30_5 -27.1)		177.0
+gene_10492	6360700	554	glycoside hydrolase	GH3		GH3		GH3	GH3	GH3		GH3:hmmer_strict+jgi	identical_families	GH3[-]@66-297:197.0/cov0.95		197.0
+gene_10654	6363405	866	glycogen phosphorylase	GT35		GT35		GT35	GT35	GT35		GT35:hmmer_strict+jgi	identical_families	GT35[-]@144-861:892.4/cov1.00		892.4
+gene_10677	6419547	363	glycosyltransferase family 17 protein	GT17		GT17		GT17	GT17	GT17		GT17:hmmer_strict+jgi	identical_families	GT17[-]@62-355:295.0/cov0.99		295.0
+gene_10680	6437321	694	glycoside hydrolase family 79 protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@117-524:135.2/cov0.75		135.2
+gene_10681	6363889	674	glycoside hydrolase family 79 protein	GH79		GH79		GH79	GH79	GH79		GH79:hmmer_strict+jgi	identical_families	GH79[-]@96-531:151.5/cov0.82		151.5
+gene_10697	6364155	373	SGNH hydrolase-type esterase domain-containing protein			CE2						CE2:hmmer_relaxed_only	neither_strict(relaxed_only)			74.6
+gene_10700	6364197	927	Glycosyltransferase family 20-domain containing protein	GT20		GT20		GT20	GT20	GT20		GT20:hmmer_strict+jgi	identical_families	GT20[-]@136-617:502.1/cov0.97		502.1
+gene_10711	6122438	372	lignin peroxidase precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:379.9/cov1.00		379.9
+gene_10712	6364413	404	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@57-293:245.1/cov0.97		245.1
+gene_10719	4242657	386	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@60-294:248.7/cov0.96		248.7
+gene_10726	6419594	602	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@14-600:576.8/cov1.00(2nd AA3_3 -389.8)		576.8
+gene_10735	6149273	998	hypothetical protein	GH115		GH115		GH115	GH115	GH115		GH115:hmmer_strict+jgi	identical_families	GH115[-]@34-756:814.1/cov0.86		814.1
+gene_10834	6366275	615	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@13-610:575.0/cov0.99(2nd AA3_3 -367.0)		575.0
+gene_10845	6169564	630	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@25-623:590.7/cov0.99(2nd AA3_3 -388.1)		590.7
+gene_10855	6395087	588	aryl-alcohol-oxidase from pleurotus Eryingii	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@36-586:550.7/cov1.00(2nd AA3_3 -347.8)		550.7
+gene_10883	6179313	125	hypothetical protein			GH16	GH16_4					GH16:hmmer_relaxed_only	gene_not_in_TPM_file			98.0
+gene_10959	6122992	338	Glycoside hydrolase superfamily	GH10		GH10		GH10	GH10	GH10		GH10:hmmer_strict+jgi	identical_families	GH10[-]@26-331:320.7/cov0.96		320.7
+gene_10974	6367984	502	Pectin lyase fold/virulence factor	GH28		CBM1;GH28		GH28	GH28	GH28		CBM1:hmmer_relaxed_only;GH28:hmmer_strict+jgi	identical_families	GH28[-]@57-374:171.8/cov0.97		171.8
+gene_11000	6122903	882	Glycosyl transferase family group 2-domain containing protein	GT2	GT2_Glyco_trans_2_3	GT2	GT2_Glyco_trans_2_3	GT0	GT0	GT0;GT2	GT2_Glyco_trans_2_3	GT0:jgi;GT2:hmmer_strict	disjoint	GT2[GT2_Glyco_trans_2_3]@498-717:193.5/cov0.98		193.5
+gene_11048	6369114	516	exo-cellobiohydrolase I precursor	GH7		CBM1;GH7		CBM1;GH7	CBM1;GH7	CBM1;GH7		CBM1:hmmer_relaxed_only+jgi;GH7:hmmer_strict+jgi	partial_overlap	GH7[-]@20-446:653.8/cov1.00		653.8
+gene_11052	4285573	449	cellulase	GH7		GH7		GH7	GH7	GH7		GH7:hmmer_strict+jgi	identical_families	GH7[-]@21-447:590.4/cov1.00		590.4
+gene_11053	6369164	508	cellulase	GH7		GH7		GH7	GH7	GH7		GH7:hmmer_strict+jgi	identical_families	GH7[-]@25-444:523.2/cov1.00		523.2
+gene_11081	6369510	491	FAD-linked oxidase-like protein			AA7						AA7:hmmer_relaxed_only	neither_strict(relaxed_only)			66.2
+gene_11131	6370496	423	hypothetical protein			GT25						GT25:hmmer_relaxed_only	neither_strict(relaxed_only)			70.5
+gene_11175	6371032	444	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@177-422:278.3/cov0.98		278.3
+gene_11196	6439160	312	putative laminarinase	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@61-292:286.1/cov0.99		286.1
+gene_11197	6371348	372	glycoside hydrolase	GH5	GH5_31	GH5	GH5_31	GH5_31	GH5	GH5	GH5_31	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_31]@45-332:411.5/cov1.00		411.5
+gene_11263	6372118	490	chondroitin AC/alginate lyase	PL38		PL38		PL38	PL38	PL38		PL38:hmmer_strict+jgi	identical_families	PL38[-]@67-357:283.1/cov0.97		283.1
+gene_11275	6372274	506	glycosyltransferase family 69 protein	GT69		GT69		GT69	GT69	GT69		GT69:hmmer_strict+jgi	identical_families	GT69[-]@143-382:270.9/cov1.00		270.9
+gene_11276	6372301	582	hypothetical protein			CE17						CE17:hmmer_relaxed_only	neither_strict(relaxed_only)			62.6
+gene_11289	6123281	421	pectin lyase-like protein	GH28		GH28		GH28	GH28	GH28		GH28:hmmer_strict+jgi	identical_families	GH28[-]@44-417:187.7/cov0.88		187.7
+gene_11291	6372570	390	exo-beta-1%2C3-glucanase	GH5	GH5_9	GH5	GH5_9	GH5_9	GH5	GH5	GH5_9	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_9]@54-360:373.7/cov1.00(2nd GH5_45 -216.3)		373.7
+gene_11298	6372665	627	capsular associated protein	GT90		GT90		GT90	GT90	GT90		GT90:hmmer_strict+jgi	identical_families	GT90[-]@303-617:213.8/cov0.97		213.8
+gene_11301	6372761	367	endo-polygalacturonase PG1	GH28		GH28		GH28	GH28	GH28		GH28:hmmer_strict+jgi	identical_families	GH28[-]@35-364:180.8/cov0.94		180.8
+gene_11308	6373043	1903	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2	GT2	GT2	GT2	GT2_Chitin_synth_2	GT2:hmmer_strict+jgi	identical_families	GT2[GT2_Chitin_synth_2]@1224-1732:781.8/cov1.00		781.8
+gene_11316	6373254	201	1%2C4-benzoquinone reductase	AA6		AA6		AA6	AA6	AA6		AA6:hmmer_strict+jgi	identical_families	AA6[-]@3-198:297.7/cov1.00		297.7
+gene_11349	6373803	405	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_1	GH16	GH16_1	GH16_1	GH16	GH16	GH16_1	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_1]@59-297:233.9/cov0.93		233.9
+gene_11354	6373847	628	Fet3 protein	AA1	AA1_2	AA1	AA1_2	AA1_2	AA1	AA1	AA1_2	AA1:hmmer_strict+jgi	identical_families	AA1[AA1_2]@38-398:467.2/cov0.99(2nd AA1_3 -276.1)		467.2
+gene_11411	6374595	573	FAD-binding domain-containing protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@131-333:151.5/cov0.38		151.5
+gene_11470	6375382	329	family 61 endoglucanase	AA9		AA9;CBM1				AA9		AA9:hmmer_strict;CBM1:hmmer_relaxed_only	gene_not_in_TPM_file	AA9[-]@11-230:203.4/cov0.99		203.4
+gene_11505	6375896	313	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9;CBM1		AA9	AA9	AA9		AA9:hmmer_strict+jgi;CBM1:hmmer_relaxed_only	identical_families	AA9[-]@8-229:216.8/cov1.00		216.8
+gene_11596	6380827	546	multicopper oxidase 3B	AA1	AA1_2	AA1	AA1_2	AA1	AA1	AA1	AA1_2	AA1:hmmer_strict+jgi	identical_families	AA1[AA1_2]@99-538:275.5/cov0.85(2nd AA1_3 -30.1)		275.5
+gene_11597	6380842	616	multicopper oxidase 2A	AA1	AA1_2	AA1	AA1_2	AA1	AA1	AA1	AA1_2	AA1:hmmer_strict+jgi	identical_families	AA1[AA1_2]@105-583:343.0/cov0.98(2nd AA1_3 -35.0)		343.0
+gene_11599	6395509	557	extracellular multicopper oxidase	AA1	AA1_2	AA1	AA1_2	AA1	AA1	AA1	AA1_2	AA1:hmmer_strict+jgi	identical_families	AA1[AA1_2]@52-531:306.0/cov0.98(2nd AA1_3 -27.4)		306.0
+gene_11606	6380956	590	multicopper oxidase 4A	AA1	AA1_2	AA1	AA1_2	AA1	AA1	AA1	AA1_2	AA1:hmmer_strict+jgi	identical_families	AA1[AA1_2]@93-565:359.3/cov0.98(2nd AA1_3 -4.2)		359.3
+gene_11615	6381085	1140	glycoside hydrolase family 38 protein	GH38		GH38		GH38	GH38	GH38		GH38:hmmer_strict+jgi	identical_families	GH38[-]@288-562:266.7/cov0.95		266.7
+gene_11628	4381412	340	Pectin lyase fold/virulence factor	CE8		CE8		CE8	CE8	CE8		CE8:hmmer_strict+jgi	identical_families	CE8[-]@32-327:218.6/cov0.98		218.6
+gene_11659	6381565	667	Six-hairpin glycosidase	GH78		GH78		GH78	GH78	GH78		GH78:hmmer_strict+jgi	identical_families	GH78[-]@67-632:263.0/cov0.98		263.0
+gene_11698	6382031	539	glycoside hydrolase family 13 protein	GH13	GH13_1	GH13	GH13_1	GH13_1	GH13	GH13	GH13_1	GH13:hmmer_strict+jgi	identical_families	GH13[GH13_1]@56-373:388.2/cov1.00(2nd GH13_2 -220.4)		388.2
+gene_11699	6382035	398	Glycosyl hydrolase family 61-domain containing protein	AA9		AA9		AA9	AA9	AA9		AA9:hmmer_strict+jgi	identical_families	AA9[-]@140-353:165.9/cov0.99		165.9
+gene_11716	6382182	520	Glycosyl-transferase for dystroglycan-domain containing protein	GT49		GT49		GT49	GT49	GT49		GT49:hmmer_strict+jgi	identical_families	GT49[-]@122-492:119.1/cov0.88		119.1
+gene_11807	6383598	602	hypothetical protein	AA3	AA3_3	AA3	AA3_3	AA3_3	AA3	AA3	AA3_3	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_3]@5-598:727.9/cov1.00(2nd AA3_2 -327.6)		727.9
+gene_11914	6378471	482	glycoside hydrolase	GH5	GH5_22	GH5	GH5_22	GH5_22	GH5	GH5	GH5_22	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_22]@48-344:393.3/cov1.00(2nd GH5_46 -217.1)		393.3
+gene_11915	6378475	476	glycoside hydrolase	GH5	GH5_22	GH5	GH5_22	GH5_22	GH5	GH5	GH5_22	GH5:hmmer_strict+jgi	identical_families	GH5[GH5_22]@47-340:416.3/cov1.00(2nd GH5_46 -227.4)		416.3
+gene_11960	6170843	457	Six-hairpin glycosidase-like protein			GH105		GH0	GH0	GH0		GH0:jgi;GH105:hmmer_relaxed_only	jgi_only			75.6
+gene_12015	6379880	371	lignin peroxidase LiP2 precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:366.1/cov1.00		366.1
+gene_12018	6123808	366	ligninase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:376.5/cov1.00		376.5
+gene_12019	6379922	372	Ligninase A	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:369.2/cov1.00		369.2
+gene_12026	6441565	378	lignin peroxidase precursor	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@44-305:371.6/cov1.00		371.6
+gene_12027	4373409	781	copper radical oxidase	AA5	AA5_1	AA5	AA5_1	AA5	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@244-781:543.3/cov0.39		543.3
+gene_12028	6380186	1008	copper radical oxidase	AA5	AA5_1	AA5	AA5_1	AA5	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@490-1008:556.9/cov0.39		556.9
+gene_12031	6380236	1016	copper radical oxidase	AA5	AA5_1	AA5	AA5_1	AA5	AA5	AA5	AA5_1	AA5:hmmer_strict+jgi	identical_families	AA5[AA5_1]@487-1016:545.9/cov0.39		545.9
+gene_12038	6380460	369	lignin peroxidase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@44-305:375.1/cov1.00		375.1
+gene_12039	6380463	372	ligninase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:370.3/cov1.00		370.3
+gene_12041	4376957	366	ligninase	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-306:366.8/cov1.00		366.8
+gene_12043	6441629	368	ligninase isozyme H8	AA2		AA2		AA2	AA2	AA2		AA2:hmmer_strict+jgi	identical_families	AA2[-]@45-302:362.5/cov1.00		362.5
+gene_12056	6380631	428	glycoside hydrolase family 16 protein	GH16	GH16_4	GH16	GH16_4	GH16_4	GH16	GH16	GH16_4	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_4]@97-425:376.7/cov1.00(2nd GH16_3 -219.0)		376.7
+gene_12058	6380661	882	Glycosyl transferase family group 2-domain containing protein	GT2	GT2_Glyco_trans_2_3	GT2	GT2_Glyco_trans_2_3	GT0	GT0	GT0;GT2	GT2_Glyco_trans_2_3	GT0:jgi;GT2:hmmer_strict	disjoint	GT2[GT2_Glyco_trans_2_3]@498-718:191.2/cov0.98		191.2
+gene_12127	6384987	423	Pectin lyase fold/virulence factor	GH28		GH28		GH28	GH28	GH28		GH28:hmmer_strict+jgi	identical_families	GH28[-]@39-355:179.2/cov0.81		179.2
+gene_12132	6124653	880	Putative phosphatase regulatory subunit-domain containing protein			CBM21		CBM21	CBM21	CBM21		CBM21:hmmer_relaxed_only+jgi	jgi_only			79.1
+gene_12136	4426359	472	hypothetical protein	CE15		CBM1;CE15		CBM1;CE15	CBM1;CE15	CBM1;CE15		CBM1:hmmer_relaxed_only+jgi;CE15:hmmer_strict+jgi	partial_overlap	CE15[-]@110-439:286.9/cov0.99		286.9
+gene_12164	6385445	594	glycoside hydrolase	GH47		GH47		GH47	GH47	GH47		GH47:hmmer_strict+jgi	identical_families	GH47[-]@106-584:485.4/cov1.00		485.4
+gene_12179	6385648	460	Glycoside hydrolase superfamily	GH5	GH5_7	CBM1;GH5	GH5_7	CBM1;GH5_7	CBM1;GH5	CBM1;GH5	GH5_7	CBM1:hmmer_relaxed_only+jgi;GH5:hmmer_strict+jgi	partial_overlap	GH5[GH5_7]@135-423:295.9/cov0.99		295.9
+gene_12278	6386896	399	endo-1%2C4-beta-xylanase C precursor	GH10		CBM1;GH10				GH10		CBM1:hmmer_relaxed_only;GH10:hmmer_strict	gene_not_in_TPM_file	GH10[-]@83-396:327.1/cov0.99		327.1
+gene_12293	6387028	606	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@11-603:569.2/cov1.00(2nd AA3_3 -425.4)		569.2
+gene_12307	4443528	604	alcohol oxidase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@11-601:590.3/cov1.00(2nd AA3_3 -439.9)		590.3
+gene_12372	6388133	259	thaumatin-like protein	GH152		GH152		GH152	GH152	GH152		GH152:hmmer_strict+jgi	identical_families	GH152[-]@25-255:238.7/cov1.00		238.7
+gene_12376	6388200	619	glycoside hydrolase family 16 protein	GH16	GH16_2	GH16	GH16_2	GH16_2	GH16	GH16	GH16_2	GH16:hmmer_strict+jgi	identical_families	GH16[GH16_2]@220-566:468.3/cov1.00		468.3
+gene_12440	6388815	300	hypothetical protein	PL14	PL14_4	PL14	PL14_4	PL14_4	PL14	PL14	PL14_4	PL14:hmmer_strict+jgi	identical_families	PL14[PL14_4]@62-287:258.6/cov0.97(2nd PL14_3 -77.3)		258.6
+gene_12449	6389019	599	GMC oxidoreductase	AA3	AA3_2	AA3	AA3_2	AA3_2	AA3	AA3	AA3_2	AA3:hmmer_strict+jgi	identical_families	AA3[AA3_2]@14-597:559.7/cov1.00(2nd AA3_3 -372.5)		559.7
+gene_12476	6389400	465	FAD binding domain protein	AA7		AA7				AA7		AA7:hmmer_strict	hmmer_only	AA7[-]@23-454:276.4/cov0.98		276.4

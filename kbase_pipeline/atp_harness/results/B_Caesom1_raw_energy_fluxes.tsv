@@ -1,0 +1,21 @@
+model	variant	condition	reaction	flux	tags	name	kbase_id	equation
+Caesom1_raw	base	glucose_aerobic	rxn00062_c0	1000.0	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_aerobic	rxn01353_c0	-500.0	NTP_kinase/ligase	ATP:dGDP phosphotransferase_c0	rxn01353_c0	cpd00002_c0 + cpd00295_c0 <=> cpd00008_c0 + cpd00241_c0
+Caesom1_raw	base	glucose_aerobic	rxn38902_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38902_c0	cpd00001_c0 + cpd00241_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_aerobic	rxn38903_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38903_c0	cpd00001_c0 + cpd00002_c0 <=> cpd00009_c0 + cpd00067_c0 + cpd00295_c0
+Caesom1_raw	base	glucose_aerobic	RTRANS45RXN2T451845ALPHA45GLUCO_hf70fc60e_e0	1.0	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00027_e0 + cpd00067_e0 <=> cpd00027_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_aerobic	r__DASH__1517_e0	-0.5	H+_translocating	CustomReaction_e0	r-1517_e0	cpd00067_e0 + cpd00794_e0 <=> cpd00067_c0 + cpd00794_c0
+Caesom1_raw	base	glucose_aerobic	RTRANS45RXN2T451845CPD45956947_h188bcd81_e0	-0.375	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-CPD-45-9569-47-PROTON-47--47-CPD-45-9569-47-PROTON-46-33-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00067_e0 + cpd00212_e0 <=> cpd00067_c0 + cpd00212_c0
+Caesom1_raw	base	glucose_aerobic	rxn05144_c0	-0.125	phospho-hydrolase	Pyridoxal 5-phosphate synthase_c0	rxn05144_c0	cpd00053_c0 + cpd00102_c0 + cpd00171_c0 <=> 3 cpd00001_c0 + cpd00009_c0 + cpd00016_c0 + cpd00023_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_anaerobic	rxn00062_c0	1000.0	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_anaerobic	rxn01353_c0	-500.0	NTP_kinase/ligase	ATP:dGDP phosphotransferase_c0	rxn01353_c0	cpd00002_c0 + cpd00295_c0 <=> cpd00008_c0 + cpd00241_c0
+Caesom1_raw	base	glucose_anaerobic	rxn38902_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38902_c0	cpd00001_c0 + cpd00241_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_anaerobic	rxn38903_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38903_c0	cpd00001_c0 + cpd00002_c0 <=> cpd00009_c0 + cpd00067_c0 + cpd00295_c0
+Caesom1_raw	base	glucose_anaerobic	RTRANS45RXN2T451845ALPHA45GLUCO_hf70fc60e_e0	1.0	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-ALPHA-45-GLUCOSE-47-PROTON-47--47-ALPHA-45-GLUCOSE-47-PROTON-46-43-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00027_e0 + cpd00067_e0 <=> cpd00027_c0 + cpd00067_c0
+Caesom1_raw	base	glucose_anaerobic	r__DASH__1517_e0	-0.5	H+_translocating	CustomReaction_e0	r-1517_e0	cpd00067_e0 + cpd00794_e0 <=> cpd00067_c0 + cpd00794_c0
+Caesom1_raw	base	glucose_anaerobic	RTRANS45RXN2T451845CPD45956947_h188bcd81_e0	-0.375	H+_translocating	CustomReaction_e0	R-TRANS-45-RXN2T-45-18-45-CPD-45-9569-47-PROTON-47--47-CPD-45-9569-47-PROTON-46-33-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0	cpd00067_e0 + cpd00212_e0 <=> cpd00067_c0 + cpd00212_c0
+Caesom1_raw	base	glucose_anaerobic	rxn05144_c0	-0.125	phospho-hydrolase	Pyridoxal 5-phosphate synthase_c0	rxn05144_c0	cpd00053_c0 + cpd00102_c0 + cpd00171_c0 <=> 3 cpd00001_c0 + cpd00009_c0 + cpd00016_c0 + cpd00023_c0 + cpd00067_c0
+Caesom1_raw	base	no_carbon_aerobic	rxn00062_c0	1000.0	NTP_kinase/ligase;phospho-hydrolase	ATP phosphohydrolase_c0	rxn00062_c0	cpd00001_c0 + cpd00002_c0 --> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	no_carbon_aerobic	rxn01353_c0	-500.0	NTP_kinase/ligase	ATP:dGDP phosphotransferase_c0	rxn01353_c0	cpd00002_c0 + cpd00295_c0 <=> cpd00008_c0 + cpd00241_c0
+Caesom1_raw	base	no_carbon_aerobic	rxn38902_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38902_c0	cpd00001_c0 + cpd00241_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+Caesom1_raw	base	no_carbon_aerobic	rxn38903_c0	-500.0	NTP_kinase/ligase;phospho-hydrolase	CustomReaction_c0	rxn38903_c0	cpd00001_c0 + cpd00002_c0 <=> cpd00009_c0 + cpd00067_c0 + cpd00295_c0

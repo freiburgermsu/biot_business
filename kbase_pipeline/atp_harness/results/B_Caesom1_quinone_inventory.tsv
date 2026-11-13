@@ -1,0 +1,31 @@
+metabolite	name	class	compartment	n_reactions	reactions
+Cytochromes-45-C-45-Reduced_c0	a reduced cytochrome c	cytc	c0	0	
+cpd00109_c0	Cytochrome c3+	cytc	c0	1	RXN2T__DASH__45__DASH__78__DASH__45__DASH__L2R_c0
+cpd00110_c0	Cytochrome c2+	cytc	c0	0	
+cpd00410_c0	Cytochrome c	cytc	c0	0	
+cpd01351_c0	Ubiquinone-9	Q	c0	2	RNADH45DEHYDROG45A45RXN45NADH4_h3d9f43a0_m0;RXN2T__DASH__45__DASH__503__DASH__45__DASH__L2R_c0
+cpd11665_c0	QH2	Q	c0	3	RXN2T__DASH__45__DASH__505__DASH__45__DASH__L2R_c0;rxn36851_c0;rxn38877_c0
+cpd11669_c0	Q	Q	c0	0	
+cpd12052_c0	Apocytochrome c	cytc	c0	0	
+cpd15290_c0	Ubiquinone-6	Q	c0	3	RXN2T__DASH__45__DASH__505__DASH__45__DASH__L2R_c0;rxn36851_c0;rxn38877_c0
+cpd15560_c0	Ubiquinone-8	Q	c0	1	bio1
+cpd15561_c0	Ubiquinol-8	Q	c0	1	DHHB__DASH__45__DASH__METHYLTRANSFER__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0
+cpd25914_c0	ubiquinol(9)	Q	c0	2	RNADH45DEHYDROG45A45RXN45NADH4_h3d9f43a0_m0;RXN2T__DASH__45__DASH__503__DASH__45__DASH__L2R_c0
+cpd00109_m0	Cytochrome c3+	cytc	m0	3	D__DASH__DASH__DASH__LACDcm_c0;NCP1_m0;rxn00146_m0
+cpd00110_m0	Cytochrome c2+	cytc	m0	3	D__DASH__DASH__DASH__LACDcm_c0;NCP1_m0;rxn00146_m0
+cpd00410_m0	Cytochrome c	cytc	m0	0	
+cpd01351_m0	Ubiquinone-9	Q	m0	2	DYS1_m0;rxn13083_m0
+cpd11451_m0	mql7	Q	m0	0	
+cpd11665_m0	QH2	Q	m0	13	DYS1_m0;nadh__DASH__q__DASH__cyto_m0;nadh__DASH__q__DASH__mito_m0;r0117_m0;r0119_m0;r0120_m0;r1010_c0;r__DASH__0477_c0;r__DASH__1002_m0;rxn06109_m0;rxn13083_m0;rxn33889_m0;rxn38995_m0
+cpd11669_m0	Q	Q	m0	8	nadh__DASH__q__DASH__cyto_m0;nadh__DASH__q__DASH__mito_m0;r0117_m0;r0119_m0;r0120_m0;r1010_c0;rxn06109_m0;rxn33889_m0
+cpd12052_m0	Apocytochrome c	cytc	m0	0	
+cpd12783_m0	Menaquinol	Q	m0	0	
+cpd15290_m0	Ubiquinone-6	Q	m0	3	r__DASH__0477_c0;r__DASH__1002_m0;rxn38995_m0
+cpd15291_m0	Ubiquinol-6	Q	m0	0	
+cpd00109_p0	Cytochrome c3+	cytc	p0	0	
+cpd00110_p0	Cytochrome c2+	cytc	p0	0	
+cpd00109_z0	Cytochrome c3+	cytc	z0	0	
+cpd00110_z0	Cytochrome c2+	cytc	z0	0	
+cpd11665_z0	QH2	Q	z0	0	
+cpd11669_z0	Q	Q	z0	0	
+cpd15290_z0	Ubiquinone-6	Q	z0	0	

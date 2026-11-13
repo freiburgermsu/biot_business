@@ -1,0 +1,4 @@
+stage	biomass	media	growth
+pre-gapfill	bio1	MaltExtract_anaerobic	0.0
+pre-gapfill	bio1_nosterol	MaltExtract_anaerobic	0.0
+pre-gapfill	bio1_ergosterol	MaltExtract_anaerobic+ergosterol	0.0

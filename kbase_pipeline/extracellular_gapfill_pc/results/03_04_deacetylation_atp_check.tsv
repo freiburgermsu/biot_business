@@ -1,0 +1,13 @@
+model	substrate	DS(PLACEHOLDER)	condition	ATP(ca_unit)	ATP(glucan_unit + DS acetate co-fed)	PRIMARY: ATP(ca)-ATP(co-fed)	deacetylation_generates_no_ATP	ATP(glucan_unit alone)	ATP(acetate alone)	secondary: ATP(ca)-ATP(glucan)-DS*ATP(acetate alone)	note
+03_after_extracellular+transport	SACA	2.45	aerobic	30.0	30.0	0.0	True	30.0	0.0	0.0	
+03_after_extracellular+transport	SACA	2.45	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+03_after_extracellular+transport	GFCA	1.8	aerobic	30.0	30.0	0.0	True	30.0	0.0	0.0	
+03_after_extracellular+transport	GFCA	1.8	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+04A_after_gapfill_malt	SACA	2.45	aerobic	52.6	52.6	0.0	True	30.0	8.0	3.0	secondary > 0 = co-feeding synergy (acetate alone needs anaplerosis), not ATP from deacetylation
+04A_after_gapfill_malt	SACA	2.45	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+04A_after_gapfill_malt	GFCA	1.8	aerobic	47.2	47.2	0.0	True	30.0	8.0	2.8	secondary > 0 = co-feeding synergy (acetate alone needs anaplerosis), not ATP from deacetylation
+04A_after_gapfill_malt	GFCA	1.8	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+04B_after_gapfill_malt+minimal	SACA	2.45	aerobic	52.6	52.6	0.0	True	30.0	8.0	3.0	secondary > 0 = co-feeding synergy (acetate alone needs anaplerosis), not ATP from deacetylation
+04B_after_gapfill_malt+minimal	SACA	2.45	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	
+04B_after_gapfill_malt+minimal	GFCA	1.8	aerobic	47.2	47.2	0.0	True	30.0	8.0	2.8	secondary > 0 = co-feeding synergy (acetate alone needs anaplerosis), not ATP from deacetylation
+04B_after_gapfill_malt+minimal	GFCA	1.8	anaerobic	2.0	2.0	0.0	True	2.0	0.0	0.0	

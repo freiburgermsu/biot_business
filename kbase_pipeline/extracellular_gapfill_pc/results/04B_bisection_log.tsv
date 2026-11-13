@@ -1,0 +1,55 @@
+depth	n_tested	n_base_accepted	violations	items
+0	21	0	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [4.2273, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00003_c0<;rxn00109_c0>;rxn00202_c0<;rxn00527_c0<;rxn00570_c0<;rxn00676_c0>;rxn00898_c0>;rxn00962_c0<;rxn00993_c0>;rxn01188_c0>;rxn01419_c0>;rxn01461_c0< ...
+1	10	0	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [2.2979, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00003_c0<;rxn00109_c0>;rxn00202_c0<;rxn00527_c0<;rxn00570_c0<;rxn00676_c0>;rxn00898_c0>;rxn00962_c0<;rxn00993_c0>;rxn01188_c0>
+2	5	0	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00003_c0<;rxn00109_c0>;rxn00202_c0<;rxn00527_c0<;rxn00570_c0<
+3	2	0	{}	rxn00003_c0<;rxn00109_c0>
+3	3	2	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00202_c0<;rxn00527_c0<;rxn00570_c0<
+4	1	2	{}	rxn00202_c0<
+4	2	3	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00527_c0<;rxn00570_c0<
+5	1	3	{}	rxn00527_c0<
+5	1	4	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00570_c0<
+2	5	4	"{""glucose_anaerobic"": [2.2979, 2.0]}"	rxn00676_c0>;rxn00898_c0>;rxn00962_c0<;rxn00993_c0>;rxn01188_c0>
+3	2	4	{}	rxn00676_c0>;rxn00898_c0>
+3	3	6	"{""glucose_anaerobic"": [2.2979, 2.0]}"	rxn00962_c0<;rxn00993_c0>;rxn01188_c0>
+4	1	6	{}	rxn00962_c0<
+4	2	7	"{""glucose_anaerobic"": [2.2979, 2.0]}"	rxn00993_c0>;rxn01188_c0>
+5	1	7	{}	rxn00993_c0>
+5	1	8	"{""glucose_anaerobic"": [2.2979, 2.0]}"	rxn01188_c0>
+1	11	8	"{""glucose_anaerobic"": [4.2273, 2.0]}"	rxn01419_c0>;rxn01461_c0<;rxn01462_c0<;rxn01827_c0<;rxn02466_c0>;rxn02835_c0>;rxn03034_c0<;rxn03750_c0<;rxn03783_c0<;rxn04794_c0>;rxn08114_c0<
+2	5	8	"{""glucose_anaerobic"": [2.7279, 2.0]}"	rxn01419_c0>;rxn01461_c0<;rxn01462_c0<;rxn01827_c0<;rxn02466_c0>
+3	2	8	{}	rxn01419_c0>;rxn01461_c0<
+3	3	10	"{""glucose_anaerobic"": [2.7279, 2.0]}"	rxn01462_c0<;rxn01827_c0<;rxn02466_c0>
+4	1	10	{}	rxn01462_c0<
+4	2	11	"{""glucose_anaerobic"": [2.7279, 2.0]}"	rxn01827_c0<;rxn02466_c0>
+5	1	11	"{""glucose_anaerobic"": [2.7279, 2.0]}"	rxn01827_c0<
+5	1	11	{}	rxn02466_c0>
+2	6	12	"{""glucose_anaerobic"": [4.2273, 2.0]}"	rxn02835_c0>;rxn03034_c0<;rxn03750_c0<;rxn03783_c0<;rxn04794_c0>;rxn08114_c0<
+3	3	12	{}	rxn02835_c0>;rxn03034_c0<;rxn03750_c0<
+3	3	15	"{""glucose_anaerobic"": [4.2273, 2.0]}"	rxn03783_c0<;rxn04794_c0>;rxn08114_c0<
+4	1	15	"{""glucose_anaerobic"": [4.2273, 2.0]}"	rxn03783_c0<
+4	2	15	{}	rxn04794_c0>;rxn08114_c0<
+0	22	0	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [1000.0, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""no_carbon_anaerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn00003_c0<;rxn00033_c0<;rxn00146_c0<;rxn00202_c0<;rxn00527_c0<;rxn00540_c0>;rxn00676_c0>;rxn00898_c0>;rxn00993_c0>;rxn01255_c0>;rxn01419_c0>;rxn01461_c0< ...
+1	11	0	{}	rxn00003_c0<;rxn00033_c0<;rxn00146_c0<;rxn00202_c0<;rxn00527_c0<;rxn00540_c0>;rxn00676_c0>;rxn00898_c0>;rxn00993_c0>;rxn01255_c0>;rxn01419_c0>
+1	11	11	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [1000.0, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""no_carbon_anaerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn01461_c0<;rxn01462_c0<;rxn01822_c0<;rxn02466_c0>;rxn02743_c0<;rxn02835_c0>;rxn02948_c0<;rxn03034_c0<;rxn03978_c0>;rxn04794_c0>;rxn08114_c0<
+2	5	11	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01461_c0<;rxn01462_c0<;rxn01822_c0<;rxn02466_c0>;rxn02743_c0<
+3	2	11	{}	rxn01461_c0<;rxn01462_c0<
+3	3	13	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01822_c0<;rxn02466_c0>;rxn02743_c0<
+4	1	13	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01822_c0<
+4	2	13	{}	rxn02466_c0>;rxn02743_c0<
+2	6	15	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [1000.0, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""no_carbon_anaerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn02835_c0>;rxn02948_c0<;rxn03034_c0<;rxn03978_c0>;rxn04794_c0>;rxn08114_c0<
+3	3	15	{}	rxn02835_c0>;rxn02948_c0<;rxn03034_c0<
+3	3	18	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [1000.0, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""no_carbon_anaerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn03978_c0>;rxn04794_c0>;rxn08114_c0<
+4	1	18	"{""glucose_aerobic"": [1000.0, 30.0], ""glucose_aerobic_noCI"": [1000.0, 22.0], ""glucose_anaerobic"": [1000.0, 2.0], ""no_carbon_aerobic"": [1000.0, 0.0], ""no_carbon_anaerobic"": [1000.0, 0.0], ""acetate_aerobic"": [998.0, 8.25]}"	rxn03978_c0>
+4	2	18	{}	rxn04794_c0>;rxn08114_c0<
+0	21	0	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn00003_c0<;rxn00033_c0<;rxn00202_c0<;rxn00527_c0<;rxn00540_c0>;rxn00676_c0>;rxn00898_c0>;rxn00993_c0>;rxn01255_c0>;rxn01419_c0>;rxn01434_c0>;rxn01461_c0< ...
+1	10	0	{}	rxn00003_c0<;rxn00033_c0<;rxn00202_c0<;rxn00527_c0<;rxn00540_c0>;rxn00676_c0>;rxn00898_c0>;rxn00993_c0>;rxn01255_c0>;rxn01419_c0>
+1	11	10	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01434_c0>;rxn01461_c0<;rxn01462_c0<;rxn01820_c0<;rxn02466_c0>;rxn02743_c0<;rxn02835_c0>;rxn02948_c0<;rxn03034_c0<;rxn04794_c0>;rxn08114_c0<
+2	5	10	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01434_c0>;rxn01461_c0<;rxn01462_c0<;rxn01820_c0<;rxn02466_c0>
+3	2	10	{}	rxn01434_c0>;rxn01461_c0<
+3	3	12	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01462_c0<;rxn01820_c0<;rxn02466_c0>
+4	1	12	{}	rxn01462_c0<
+4	2	13	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01820_c0<;rxn02466_c0>
+5	1	13	"{""glucose_anaerobic"": [3.4072, 2.0]}"	rxn01820_c0<
+5	1	13	{}	rxn02466_c0>
+2	6	14	{}	rxn02743_c0<;rxn02835_c0>;rxn02948_c0<;rxn03034_c0<;rxn04794_c0>;rxn08114_c0<
+0	19	0	{}	rxn00003_c0<;rxn00202_c0<;rxn00527_c0<;rxn00540_c0>;rxn00676_c0>;rxn00898_c0>;rxn01255_c0>;rxn01269_c0>;rxn01419_c0>;rxn01434_c0>;rxn01461_c0<;rxn01462_c0< ...

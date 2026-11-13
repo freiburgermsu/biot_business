@@ -1,0 +1,101 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	kos
+00_base_as_loaded	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0	
+00_base_as_loaded	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+00_base_as_loaded	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+00_base_as_loaded	CI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	
+00_base_as_loaded	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+00_base_as_loaded	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	-0.0	frxn13726_m0
+00_base_as_loaded	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+00_base_as_loaded	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+00_base_as_loaded	noCI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+00_base_as_loaded	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+00_base_as_loaded	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+00_base_as_loaded	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+00_base_as_loaded	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+00_base_as_loaded	AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+00_base_as_loaded	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+00_base_as_loaded	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00_base_as_loaded	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00_base_as_loaded	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00_base_as_loaded	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+00_base_as_loaded	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+00b_after_class_pool_fix	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0	
+00b_after_class_pool_fix	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	-0.0	
+00b_after_class_pool_fix	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+00b_after_class_pool_fix	CI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	
+00b_after_class_pool_fix	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+00b_after_class_pool_fix	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0	frxn13726_m0
+00b_after_class_pool_fix	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+00b_after_class_pool_fix	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+00b_after_class_pool_fix	noCI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+00b_after_class_pool_fix	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+00b_after_class_pool_fix	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+00b_after_class_pool_fix	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+00b_after_class_pool_fix	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+00b_after_class_pool_fix	AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+00b_after_class_pool_fix	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+00b_after_class_pool_fix	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00b_after_class_pool_fix	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00b_after_class_pool_fix	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+00b_after_class_pool_fix	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+00b_after_class_pool_fix	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+03_after_extracellular+transport	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0	
+03_after_extracellular+transport	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+03_after_extracellular+transport	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+03_after_extracellular+transport	CI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	
+03_after_extracellular+transport	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+03_after_extracellular+transport	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0	frxn13726_m0
+03_after_extracellular+transport	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+03_after_extracellular+transport	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+03_after_extracellular+transport	noCI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+03_after_extracellular+transport	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+03_after_extracellular+transport	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+03_after_extracellular+transport	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	-0.0	frxn35348_m0
+03_after_extracellular+transport	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+03_after_extracellular+transport	AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+03_after_extracellular+transport	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+03_after_extracellular+transport	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+03_after_extracellular+transport	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+03_after_extracellular+transport	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+03_after_extracellular+transport	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+03_after_extracellular+transport	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+04A_after_gapfill_malt	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	-0.0	
+04A_after_gapfill_malt	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+04A_after_gapfill_malt	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+04A_after_gapfill_malt	CI	acetate_aerobic	cpd00029	True	8.0	optimal	ok	0.0	
+04A_after_gapfill_malt	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+04A_after_gapfill_malt	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0	frxn13726_m0
+04A_after_gapfill_malt	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+04A_after_gapfill_malt	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+04A_after_gapfill_malt	noCI	acetate_aerobic	cpd00029	True	4.2	optimal	ok	0.0	frxn13726_m0
+04A_after_gapfill_malt	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+04A_after_gapfill_malt	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+04A_after_gapfill_malt	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+04A_after_gapfill_malt	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+04A_after_gapfill_malt	AOX_CIIIko	acetate_aerobic	cpd00029	True	2.0	optimal	ok	0.0	frxn35348_m0
+04A_after_gapfill_malt	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+04A_after_gapfill_malt	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04A_after_gapfill_malt	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04A_after_gapfill_malt	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04A_after_gapfill_malt	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+04A_after_gapfill_malt	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+04B_after_gapfill_malt+minimal	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	-0.0	
+04B_after_gapfill_malt+minimal	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+04B_after_gapfill_malt+minimal	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+04B_after_gapfill_malt+minimal	CI	acetate_aerobic	cpd00029	True	8.0	optimal	ok	0.0	
+04B_after_gapfill_malt+minimal	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+04B_after_gapfill_malt+minimal	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0	frxn13726_m0
+04B_after_gapfill_malt+minimal	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+04B_after_gapfill_malt+minimal	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+04B_after_gapfill_malt+minimal	noCI	acetate_aerobic	cpd00029	True	4.2	optimal	ok	0.0	frxn13726_m0
+04B_after_gapfill_malt+minimal	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+04B_after_gapfill_malt+minimal	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+04B_after_gapfill_malt+minimal	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+04B_after_gapfill_malt+minimal	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+04B_after_gapfill_malt+minimal	AOX_CIIIko	acetate_aerobic	cpd00029	True	2.0	optimal	ok	-0.0	frxn35348_m0
+04B_after_gapfill_malt+minimal	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+04B_after_gapfill_malt+minimal	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04B_after_gapfill_malt+minimal	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04B_after_gapfill_malt+minimal	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+04B_after_gapfill_malt+minimal	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+04B_after_gapfill_malt+minimal	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0

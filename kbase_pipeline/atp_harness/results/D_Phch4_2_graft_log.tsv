@@ -1,0 +1,70 @@
+step	reaction	role	bounds	gpr_status	equation	old_equation	native_gpr	change	equation_after	kbase_id	reason	bounds_before	action	equivalent
+added	frxn13726_m0	Complex I, NADH:ubiquinone-6 oxidoreductase (4 H+ m0->c0)	(0, 1000)	pending_trackB_gpr	cpd00004_m0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0									
+added	frxn35348_m0	Complex III, ubiquinol-6:cytochrome c reductase (4 H+ to c0)	(0, 1000)	pending_trackB_gpr	2 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 4 cpd00067_c0 + 2 cpd00110_m0 + cpd15290_m0									
+added	rxn35347_m0	Complex IV, cytochrome c oxidase (4 H+ m0->c0 per O2)	(0, 1000)	pending_trackB_gpr	cpd00007_m0 + 8 cpd00067_m0 + 4 cpd00110_m0 --> 2 cpd00001_m0 + 4 cpd00067_c0 + 4 cpd00109_m0									
+added	rxn08173_m0	F1Fo ATP synthase (4 H+ c0->m0 per ATP)	(0, 1000)	pending_trackB_gpr	cpd00008_m0 + cpd00009_m0 + 4 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3 cpd00067_m0									
+added	rxn09780_c0	ADP/ATP carrier, H+-coupled (1 H+ c0->m0)	(-1000.0, 1000)	pending_trackB_gpr	cpd00002_m0 + cpd00008_c0 + cpd00067_c0 <=> cpd00002_c0 + cpd00008_m0 + cpd00067_m0									
+added	rxn09523_m0	internal NADH dehydrogenase NDI1 (non-pumping)	(0, 1000)	pending_trackB_gpr	cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0									
+added	rxn09524_m0	external NADH dehydrogenase NDE1/2 (non-pumping, cytosolic NADH)	(0, 1000)	pending_trackB_gpr	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0									
+added	rxn09417_m0	succinate dehydrogenase (Complex II)	(-1000.0, 1000)	native_draft_gpr_kept(trackB_pending)	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0									
+added	rxn09121_c0	Pi c0<->m0 (uncoupled; CFCMM charges the Pi/H+ cost in rxn09780_c0)	(-1000.0, 1000)	pending_trackB_gpr	cpd00009_c0 <=> cpd00009_m0									
+replaced	rxn09417_m0					cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0	gene_7347							
+quinone	rxn38995_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0					
+quinone	r0117_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	4 H-POm_m0 + cpd00004_c0 + cpd11669_m0 --> 4 H-PO_c0 + cpd00003_c0 + cpd15291_m0					
+quinone	rxn06109_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00036_m0 + cpd11669_m0 <=> cpd00106_m0 + cpd15291_m0					
+quinone	r__DASH__0363_c0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00001_c0 + cpd00264_c0 + cpd15290_m0 --> cpd00434_c0 + cpd00726_c0 + cpd15291_m0					
+quinone	q__DASH__cyto__DASH__c_m0							cpd11665_m0 -> cpd15291_m0 (coef -1)	2 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 4 cpd00067_c0 + 2 cpd00110_m0 + cpd11669_m0					
+quinone	r__DASH__0471_m0							cpd11665_m0 -> cpd15291_m0 (coef -1)	1.5 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 1.5 cpd00067_c0 + 2 cpd00110_m0 + cpd15290_m0					
+quinone	r0119_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	4 H-POm_m0 + cpd00004_m0 + cpd11669_m0 --> 4 H-PO_c0 + cpd00003_m0 + cpd15291_m0					
+quinone	r0120_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00004_c0 + cpd11669_m0 --> cpd00003_c0 + cpd15291_m0					
+quinone	rxn33889_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00004_m0 + cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + cpd15291_m0					
+quinone	nadh__DASH__q__DASH__cyto_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00004_c0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd15291_m0					
+quinone	r0116_m0							cpd11665_m0 -> cpd15291_m0 (coef -1)	0.5 cpd00007_m0 + cpd15291_m0 --> cpd00001_m0 + cpd11669_m0					
+quinone	r__DASH__0477_c0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00067_c0 + cpd15290_m0 + s-0689_c0 --> cpd00011_c0 + cpd15291_m0					
+quinone	nadh__DASH__q__DASH__mito_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00004_m0 + 5 cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0					
+quinone	r__DASH__0571_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00017_m0 + cpd00067_m0 + cpd03442_m0 <=> cpd00019_m0 + cpd15291_m0					
+quinone	rxn12212_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00982_m0 + cpd11669_m0 --> cpd00015_m0 + cpd00067_m0 + cpd15291_m0					
+quinone	r281_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00004_m0 + 2 cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + cpd00067_c0 + cpd15291_m0					
+quinone	r__DASH__1002_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd15291_m0					
+quinone	rxn13083_m0							cpd11665_m0 -> cpd15291_m0 (coef 1)	cpd00982_m0 + cpd01351_m0 --> cpd00015_m0 + cpd15291_m0					
+quinone	r0119_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	4 H-POm_m0 + cpd00004_m0 + cpd15290_m0 --> 4 H-PO_c0 + cpd00003_m0 + cpd15291_m0					
+quinone	r0120_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00004_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0					
+quinone	rxn06942_m0							cpd11669_m0 -> cpd15290_m0 (coef 1)	cpd00017_m0 + cpd03449_m0 <-- cpd00019_m0 + cpd00067_m0 + cpd15290_m0					
+quinone	rxn33889_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0					
+quinone	nadh__DASH__q__DASH__cyto_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00004_c0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd15291_m0					
+quinone	r0116_m0							cpd11669_m0 -> cpd15290_m0 (coef 1)	0.5 cpd00007_m0 + cpd15291_m0 --> cpd00001_m0 + cpd15290_m0					
+quinone	nadh__DASH__q__DASH__mito_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00004_m0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0					
+quinone	r0117_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	4 H-POm_m0 + cpd00004_c0 + cpd15290_m0 --> 4 H-PO_c0 + cpd00003_c0 + cpd15291_m0					
+quinone	rxn06109_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00036_m0 + cpd15290_m0 <=> cpd00106_m0 + cpd15291_m0					
+quinone	rxn12212_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd00067_m0 + cpd15291_m0					
+quinone	q__DASH__cyto__DASH__c_m0							cpd11669_m0 -> cpd15290_m0 (coef 1)	2 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 4 cpd00067_c0 + 2 cpd00110_m0 + cpd15290_m0					
+quinone	r281_m0							cpd11669_m0 -> cpd15290_m0 (coef -1)	cpd00004_m0 + 2 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd00067_c0 + cpd15291_m0					
+quarantined	nadh__DASH__q__DASH__cyto_m0				cpd00004_c0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_c0 + 4 cpd00067_c0 + cpd15291_m0					R-nadh-q-cyto_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	f__DASH__atpase_m0				cpd00008_m0 + cpd00009_m0 + 4.7 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 4.7 cpd00067_m0					R-f-atpase_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(0, 1000)		
+quarantined	q__DASH__cyto__DASH__c_m0				2 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 4 cpd00067_c0 + 2 cpd00110_m0 + cpd15290_m0					R-q-cyto-c_m0	native complex-III-like quinol:cyt c reductase	(0, 1000)		
+quarantined	nadh__DASH__q__DASH__mito_m0				cpd00004_m0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0					R-nadh-q-mito_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r0826_m0				cpd00005_c0 + 2 cpd00109_m0 --> cpd00006_c0 + cpd00067_m0 + 2 cpd00110_m0					R-r0826_m0	native NAD(P)H:cytochrome c reductase (bypasses Complex III; absent from CFCMM)	(0, 1000)		
+quarantined	rxn33889_m0				cpd00004_m0 + cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd15291_m0					rxn33889_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	ATPS3m_m0				cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0					R-ATPS3m_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(0, 1000)		
+quarantined	RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0				cpd00002_m0 + cpd00008_c0 + cpd00067_c0 --> cpd00002_c0 + cpd00008_m0 + cpd00067_m0					R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0	native c0<->m0 ATP/ADP carrier (CFCMM rxn09780_c0 is the H+-coupled one kept)	(0, 1000)		
+quarantined	rxn36851_c0				cpd00003_c0 + cpd11665_c0 <-- cpd00004_c0 + cpd00067_c0 + cpd15290_c0					rxn36851_c0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(-1000, 0)		
+quarantined	RCYTOCHROME45C45OXIDASE45RXN45L_he4cb8dbf_m0				4 Cytochromes-45-C-45-Reduced_c0 + cpd00007_m0 + 8 cpd00067_m0 --> 2 cpd00001_m0 + 4 cpd00067_c0 + 4 cpd00109_c0					R-CYTOCHROME-45-C-45-OXIDASE-45-RXN-45-L2R-91-CCO-45-MIT-93_m0	native terminal oxidase (cyt c / quinol + O2)	(0, 1000)		
+quarantined	R1461046246245RXN45L2R91CCO_h4104cc9e_c0				2 cpd00067_m0 + 2 cpd00109_c0 + cpd25914_c0 --> 2 Cytochromes-45-C-45-Reduced_c0 + 4 cpd00067_c0 + cpd01351_c0					R-1-46-10-46-2-46-2-45-RXN-45-L2R-91-CCO-45-MIT-93_c0	native complex-III-like quinol:cyt c reductase	(0, 1000)		
+quarantined	ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0				cpd00008_m0 + cpd00009_m0 + 4 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3 cpd00067_m0					R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(0, 1000)		
+quarantined	RNADH45DEHYDROG45A45RXN45NADH4_h3d9f43a0_m0				cpd00004_m0 + 5 cpd00067_m0 + cpd01351_c0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd25914_c0					R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r0119_m0				4 H-POm_m0 + cpd00004_m0 + cpd15290_m0 --> 4 H-PO_c0 + cpd00003_m0 + cpd15291_m0					R-r0119_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r0116_m0				0.5 cpd00007_m0 + cpd15291_m0 --> cpd00001_m0 + cpd15290_m0					R-r0116_m0	native terminal oxidase (cyt c / quinol + O2)	(0, 1000)		
+quarantined	r0122_m0				3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0 <-- 3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0					R-r0122_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(-1000, 0)		
+quarantined	r0128_m0				3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0 --> 3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0					R-r0128_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(0, 1000)		
+quarantined	r0117_m0				4 H-POm_m0 + cpd00004_c0 + cpd15290_m0 --> 4 H-PO_c0 + cpd00003_c0 + cpd15291_m0					R-r0117_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r0120_m0				cpd00004_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0					R-r0120_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r281_m0				cpd00004_m0 + 2 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + cpd00067_c0 + cpd15291_m0					R-r281_m0	native NAD(P)H:quinone oxidoreductase (CI/NDH-2 duplicate)	(0, 1000)		
+quarantined	r__DASH__0246_m0				cpd00008_m0 + cpd00009_m0 + 3 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2 cpd00067_m0					r-0246_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(0, 1000)		
+quarantined	r__DASH__0471_m0				1.5 cpd00067_m0 + 2 cpd00109_m0 + cpd15291_m0 --> 1.5 cpd00067_c0 + 2 cpd00110_m0 + cpd15290_m0					r-0471_m0	native complex-III-like quinol:cyt c reductase	(0, 1000)		
+quarantined	r__DASH__0470_m0				cpd00007_m0 + 2 cpd00067_m0 + 4 cpd00110_m0 --> 2 cpd00001_m0 + 2 cpd00067_c0 + 4 cpd00109_m0					r-0470_m0	native terminal oxidase (cyt c / quinol + O2)	(0, 1000)		
+quarantined	r247_m0				3.87 H-PO-m_m0 + cpd00001_m0 + cpd00002_m0 <-- 3.87 H-PO-c_c0 + cpd00008_m0 + cpd00009_m0					R-r247_m0	native mitochondrial F1Fo duplicate (different H+/ATP)	(-1000, 0)		
+quarantined	r253_c0				4 H-PO-c_c0 + 0.5 cpd00007_c0 + 2 cpd00110_c0 --> 4 H-PO-e_e0 + cpd00001_c0 + 2 cpd00109_c0					R-r253_c0	native terminal oxidase (cyt c / quinol + O2)	(0, 1000)		
+support_transport	O2tm_m0												not_added	r__DASH__1434_m0
+support_transport	CO2tm_m0												not_added	r__DASH__1193_m0
+support_transport	H2Otm_c0												not_added	r__DASH__1317_m0
+support_transport	rxn09121_c0												added	

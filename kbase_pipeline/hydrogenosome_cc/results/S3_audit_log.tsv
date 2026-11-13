@@ -1,0 +1,10 @@
+iter	condition	atp_before	reaction	kbase_id	action	category	bounds_before	bounds_after	equation	route_size	route	stage
+0	no_carbon_aerobic	1000.0	POS5__DASH__2_m0	R-POS5-2_m0	forbid_reverse	NTP-forming kinase/ligase (not whitelisted)	(-1000.0, 1000.0)	(0, 1000.0)	cpd00002_m0 + m36_m0 --> cpd00006_m0 + cpd00008_m0	9.0	rxn00062_c0:1.0 rxn01663_c0:-0.2 rxn00511_c0:0.2 rxn00317_c0:-0.2 POS5__DASH__2_m0:-1.0 U105_m0:-1.0 rxn29240_c0:1.0 rxn09121_c0:1.0 rxn05319_c0:1.0	S3
+1	no_carbon_aerobic	0.0			clean							S3
+1	no_carbon_anaerobic	0.0			clean							S3
+0	redox_sink:cpd00004_c0	0.0			clean							S3
+0	redox_sink:cpd00005_c0	0.0			clean							S3
+0	redox_sink:cpd00004_m0	0.0			clean							S3
+0	redox_sink:cpd15291_m0	0.0			clean							S3
+0	redox_sink:cpd11620_m0	0.0			clean							S3
+0	redox_sink:cpd00005_m0	0.0			clean							S3

@@ -1,0 +1,26 @@
+check	pass	detail
+module directions as specified	True	{}
+no obsolete ModelSEED ids in the module	True	[]
+ferredoxin cpd11620/cpd11621 and H2 cpd11640 species present	True	
+added reactions element-balanced (model formulas; Fd R-group ignored)	True	[]
+anaerobic glucose ATP within 2..4	True	4.0
+O2 offered gives the same ATP as anaerobic (aerobic irrelevant)	True	4.0 vs 4.0
+O2 not taken up in the O2-offered test	True	EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
+no-carbon ATP = 0 (anaerobic and aerobic)	True	(0.0, 0.0)
+acetate anaerobic ATP = 0	True	0.0
+max-ATP products: H2 secreted	True	EX_cpd00067_e0:2.0004;EX_cpd00047_e0:0.0004;EX_cpd00027_e0:-1.0;EX_cpd00036_e0:0.0004;EX_cpd00011_e0:1.9988;EX_cpd00029_e0:1.9996;EX_cpd00001_e0:-1.9992;EX_cpd11640_e0:3.9984
+no electron creation: no carbon + 10 free ATP gives 0 H2/formate/acetate/ethanol/succinate/lactate	True	{'cpd11640': 0.0, 'cpd00047': 0.0, 'cpd00029': 0.0, 'cpd00363': 0.0, 'cpd00036': 0.0, 'cpd00221': 0.0}
+no open F-type ATP synthase across m0	True	[]
+no open respiratory quinone / cytochrome c reaction	True	[]
+module GPR genes exist in Caecom1_GeneCatalog_20171213.gff3	True	[]
+core hydrogenosome enzymes carry a GPR (upstream energy_markers not silently changed)	True	[]
+no_gene_evidence reactions carry no GPR	True	[]
+JSON round trip keeps bounds and notes	True	[]
+gapfilled bio1_nosterol: growth > 0 on MaltExtract_anaerobic	True	0.05507598121162599
+gapfilled bio1_nosterol: ATP-safe (glc anaerobic <= 4, no carbon 0)	True	(4.0, 0.0)
+gapfilled bio1_nosterol: no electron creation (no carbon + 10 free ATP -> 0 reduced products)	True	{'cpd11640': 0.0, 'cpd00047': 0.0, 'cpd00029': 0.0, 'cpd00363': 0.0, 'cpd00036': 0.0, 'cpd00221': 0.0}
+gapfilled bio1_nosterol: S1 review blocks not re-opened by the gapfill	True	[]
+gapfilled bio1_ergosterol: growth > 0 on MaltExtract_anaerobic	True	0.055836616319714864
+gapfilled bio1_ergosterol: ATP-safe (glc anaerobic <= 4, no carbon 0)	True	(4.0, 0.0)
+gapfilled bio1_ergosterol: no electron creation (no carbon + 10 free ATP -> 0 reduced products)	True	{'cpd11640': 0.0, 'cpd00047': 0.0, 'cpd00029': 0.0, 'cpd00363': 0.0, 'cpd00036': 0.0, 'cpd00221': 0.0}
+gapfilled bio1_ergosterol: S1 review blocks not re-opened by the gapfill	True	[]

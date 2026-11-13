@@ -1,0 +1,533 @@
+# Caecom1: gene_N -> CAZy families. strict = kb_hmmer dbCAN rule (domain bitscore>=100.0, hmm cov>=0.35);
+# relaxed = coverage only (c-Evalue<=1e-15 from hmmsearch --domE). merged = strict U JGI CAZ_anno (Phchr4_2 only).
+# Family sets list parent family; subfamily columns list best-scoring subfamily HMM per resolved region.
+gene_id	protein_id	protein_length	jgi_product_name	families_strict	subfamilies_strict	families_relaxed	subfamilies_relaxed	jgi_caz_anno	jgi_families	families_merged	subfamilies_merged	family_evidence	jgi_hmmer_agreement	strict_regions	suppressed_cross_family_hits	max_domain_bitscore
+gene_19	428431	803	protein O-mannosyl-transferase 1	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@69-314:227.2/cov1.00		227.2
+gene_38	521055	2418	expressed protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@2212-2407:266.4/cov0.99		266.4
+gene_80	618519	788	putative cellulase	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@24-454:387.4/cov1.00		387.4
+gene_93	442420	1056	family 5 glycoside hydrolase	GH5	GH5_2	GH5;GT2	GH5_2;GT2_Glycos_transf_2			GH5	GH5_2	GH5:hmmer_strict;GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	GH5[GH5_2]@5-241:251.8/cov0.98		251.8
+gene_111	414136	2402	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1097-1599:204.0/cov0.94		204.0
+gene_166	414263	1776	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1109-1620:746.3/cov0.99		746.3
+gene_167	428631	1791	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1113-1624:743.0/cov1.00		743.0
+gene_171	521270	455	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@48-247:214.8/cov1.00		214.8
+gene_206	397260	739	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1			GT2	GT2_Chitin_synth_1	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_1]@90-250:244.6/cov1.00		244.6
+gene_237	428701	557	Glycosyl hydrolase family 53-domain containing protein	GH53		GH53				GH53		GH53:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH53[-]@60-426:380.2/cov1.00		380.2
+gene_240	414341	302	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@60-257:185.1/cov0.95		185.1
+gene_250	442479	327	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-293:285.0/cov0.89		285.0
+gene_252	442481	327	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-293:285.4/cov0.89		285.4
+gene_272	516254	954	Glycosyl hydrolases family 31-domain containing protein	GH31		GH31				GH31		GH31:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH31[-]@358-806:536.1/cov1.00		536.1
+gene_325	78900	1060	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@399-935:816.0/cov0.99		816.0
+gene_326	397205	570	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@35-540:810.0/cov0.96		810.0
+gene_406	199944	374	GA21819	GT8		GT8				GT8		GT8:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT8[-]@3-242:156.0/cov0.89		156.0
+gene_453	428862	237	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2			GT2	GT2_Glycos_transf_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Glycos_transf_2]@5-176:114.9/cov0.99		114.9
+gene_622	518852	871	beta-glucosidase precursor	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@59-270:202.8/cov0.99		202.8
+gene_694	443275	391	expressed protein	GT10		GT10				GT10		GT10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT10[-]@51-377:231.0/cov0.75		231.0
+gene_695	443277	252	expressed protein	GT10		GT10				GT10		GT10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT10[-]@1-252:223.7/cov0.66		223.7
+gene_704	521567	1547	beta-galactosidase	GH2		CBM13;GH2				GH2		CBM13:hmmer_relaxed_only;GH2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH2[-]@57-994:599.1/cov0.95		599.1
+gene_705	443292	1639	beta-galactosidase	GH2		CBM13;GH2				GH2		CBM13:hmmer_relaxed_only;GH2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH2[-]@56-992:599.5/cov0.97		599.5
+gene_782	398227	778	Glycosyltransferase family 20-domain containing protein	GT20		GT20				GT20		GT20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT20[-]@1-467:646.3/cov0.98		646.3
+gene_867	397762	349	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			95.0
+gene_917	272434	715	glycoside hydrolase	GH13	GH13_8	GH13	GH13_8			GH13	GH13_8	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_8]@265-558:510.9/cov1.00(2nd GH13_9 -315.2)		510.9
+gene_922	443826	614	putative lipo protein	GH43	GH43_4	GH43	GH43_4			GH43	GH43_4	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_4]@157-500:359.5/cov1.00(2nd GH43_3 -244.3)		359.5
+gene_1023	445130	484	expressed protein			CBM63						CBM63:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			71.4
+gene_1045	79653	741	Dolichyl-phosphate-mannose-protein mannosyltransferase-domain containing protein	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@60-299:233.0/cov1.00		233.0
+gene_1072	445208	436	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@218-352:100.7/cov0.95		100.7
+gene_1113	20302	1265	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@467-981:827.7/cov0.97		827.7
+gene_1139	444194	1181	Glycosyl hydrolases family 31-domain containing protein	GH31		CBM26;GH31				GH31		CBM26:hmmer_relaxed_only;GH31:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH31[-]@580-1059:483.5/cov1.00		483.5
+gene_1163	21011	339	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_10	GH16	GH16_10			GH16	GH16_10	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_10]@37-236:292.3/cov0.99		292.3
+gene_1164	21012	317	hypothetical protein	GH16	GH16_10	GH16	GH16_10			GH16	GH16_10	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_10]@1-181:252.7/cov0.89		252.7
+gene_1165	522010	256	family 16 glycoside hydrolase	GH16	GH16_10	GH16	GH16_10			GH16	GH16_10	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_10]@37-236:294.0/cov0.99		294.0
+gene_1254	444245	351	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@149-335:110.7/cov1.00		110.7
+gene_1255	619327	534	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@133-318:102.9/cov1.00		102.9
+gene_1256	522022	333	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@131-317:107.1/cov1.00		107.1
+gene_1257	575899	335	Glycoside hydrolase superfamily			GH25						GH25:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.0
+gene_1279	619347	526	expressed protein	CE15		CE15				CE15		CE15:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE15[-]@53-377:266.3/cov1.00		266.3
+gene_1357	445595	339	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-305:301.5/cov0.94		301.5
+gene_1359	522681	503	exoglucanase Cel6A	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@155-469:302.1/cov0.96		302.1
+gene_1360	445604	339	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-305:304.5/cov0.94		304.5
+gene_1361	104395	601	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_19	CBM13;GH43	GH43_19			GH43	GH43_19	CBM13:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_19]@235-465:200.8/cov1.00(2nd GH43_20 -52.4)		200.8
+gene_1381	445641	339	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-305:298.8/cov0.94		298.8
+gene_1404	444382	527	expressed protein			GT22						GT22:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			86.8
+gene_1418	576999	306	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			81.8
+gene_1454	38226	1182	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@510-1027:820.7/cov0.97		820.7
+gene_1470	619651	1020	Glycosyl hydrolases family 38 N-terminal domain-domain containing protein	GH38		GH38				GH38		GH38:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH38[-]@254-522:276.4/cov0.97		276.4
+gene_1501	398432	417	Glycoside hydrolase	GH47		GH47				GH47		GH47:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH47[-]@1-415:421.4/cov0.96		421.4
+gene_1502	522420	868	Glycoside hydrolase	GH47		GH47				GH47		GH47:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH47[-]@16-450:450.4/cov1.00		450.4
+gene_1543	444654	342	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@43-301:141.2/cov0.95		141.2
+gene_1606	444797	704	Glycosyltransferase family 20-domain containing protein	GT20		GT20				GT20		GT20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT20[-]@1-469:471.7/cov0.98		471.7
+gene_1642	445735	301	SGNH hydrolase-type esterase domain-containing protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@30-293:154.8/cov1.00		154.8
+gene_1645	445740	485	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@53-338:327.0/cov0.99(2nd GH5_25 -178.8)		327.0
+gene_1858	488431	602	Glycosyl hydrolase family 26-domain containing protein	GH26		CBM35;GH26				GH26		CBM35:hmmer_relaxed_only;GH26:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH26[-]@286-592:282.9/cov1.00		282.9
+gene_1963	446115	418	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@47-303:118.7/cov1.00		118.7
+gene_2053	516456	230	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@26-226:268.7/cov0.99		268.7
+gene_2117	430401	598	glycoside hydrolase family 30 Gh30A	GH30	GH30_5	GH30	GH30_5			GH30	GH30_5	GH30:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH30[GH30_5]@80-547:494.4/cov0.98(2nd GH30_4 -344.0)		494.4
+gene_2209	620628	577	Glycoside hydrolase superfamily	GH5	GH5_1	GH5	GH5_1			GH5	GH5_1	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_1]@235-549:421.5/cov1.00(2nd GH5_24 -210.1)		421.5
+gene_2220	523322	630	Glycoside hydrolase superfamily	GH5	GH5_5	GH5	GH5_5			GH5	GH5_5	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_5]@22-308:351.6/cov0.99		351.6
+gene_2247	447107	342	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			60.8
+gene_2258	620452	398	hypothetical protein			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			99.8
+gene_2259	430509	545	glycoside hydrolase family protein			CBM13;CE1						CBM13:hmmer_relaxed_only;CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			91.6
+gene_2261	523353	395	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@154-393:107.4/cov0.94		107.4
+gene_2315	487957	328	SGNH hydrolase-type esterase domain-containing protein	CE12		CE12				CE12		CE12:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE12[-]@90-303:161.7/cov1.00		161.7
+gene_2316	522639	979	expressed protein	CE12;PL4	PL4_2	CE12;PL4	PL4_2			CE12;PL4	PL4_2	CE12:hmmer_strict;PL4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL4[PL4_2]@13-590:380.5/cov0.97(2nd PL4_4 -100.4);CE12[-]@741-954:156.9/cov1.00		380.5
+gene_2318	415557	361	SGNH hydrolase-type esterase domain-containing protein	CE12		CE12				CE12		CE12:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE12[-]@122-335:160.9/cov0.99		160.9
+gene_2319	522642	491	non-catalytic protein 1	CBM29		CBM29				CBM29		CBM29:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM29[-]@192-333:150.8/cov0.99;CBM29[-]@351-488:181.1/cov1.00		181.1
+gene_2330	621823	1469	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@813-1321:778.7/cov0.99		778.7
+gene_2350	609020	325	Lysozyme-like domain-containing protein			GH24						GH24:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			56.8
+gene_2351	450563	330	Lysozyme-like domain-containing protein			GH24						GH24:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			57.3
+gene_2352	490788	257	Lysozyme-like domain-containing protein			GH24						GH24:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			56.4
+gene_2365	621851	332	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@131-316:108.5/cov1.00		108.5
+gene_2403	523479	1117	hypothetical protein	GH115		GH115				GH115		GH115:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH115[-]@111-1096:571.7/cov0.98		571.7
+gene_2426	447425	900	Glycosyl hydrolases family 31-domain containing protein	GH31		GH31				GH31		GH31:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH31[-]@214-768:506.3/cov1.00		506.3
+gene_2508	162374	735	cellulase Cel48A precursor	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@29-651:872.9/cov1.00		872.9
+gene_2566	489878	2832	expressed protein			GT4						GT4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			70.1
+gene_2641	432511	812	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_10	CBM22;GH43	GH43_10			GH43	GH43_10	CBM22:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_10]@26-295:331.2/cov1.00(2nd GH43_36 -145.3)		331.2
+gene_2743	447295	701	Nucleotide-diphospho-sugar transferase			GT2	GT2_Glyco_tranf_2_3					GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			51.9
+gene_2744	544813	901	Putative phosphatase regulatory subunit-domain containing protein			CBM21						CBM21:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			91.8
+gene_2745	620544	940	Putative phosphatase regulatory subunit-domain containing protein			CBM21						CBM21:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			84.3
+gene_2749	165915	170	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			92.3
+gene_2782	620335	789	cellulase Cel9A precursor	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@25-460:387.4/cov1.00		387.4
+gene_2785	488607	788	putative cellulase	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@25-459:398.6/cov1.00		398.6
+gene_2819	519230	237	endo-beta-1%2C4-glucanase	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@36-235:305.2/cov0.99		305.2
+gene_2820	214639	574	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@373-572:300.0/cov0.99		300.0
+gene_2839	621081	740	expressed protein	CBM13		CBM13				CBM13		CBM13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM13[-]@471-636:120.7/cov0.73		120.7
+gene_2867	487619	1286	expressed protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@46-234:191.0/cov0.97		191.0
+gene_2868	429601	318	acetyl xylan esterase A	CE6		CE6				CE6		CE6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE6[-]@88-196:100.1/cov1.00		100.1
+gene_2905	619643	585	glycosyl hydrolase family 67 middle domain-containing protein	GH67		GH67				GH67		GH67:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH67[-]@31-578:775.9/cov0.79		775.9
+gene_2906	429622	366	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			74.5
+gene_2912	66505	350	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@44-301:114.1/cov1.00		114.1
+gene_2934	449208	483	expressed protein			GH18						GH18:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			48.4
+gene_2997	251916	157	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			57.4
+gene_2998	490456	532	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			84.5
+gene_2999	621614	518	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			86.0
+gene_3015	223378	640	beta-glucosidase	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@52-640:471.5/cov0.98		471.5
+gene_3016	448933	652	beta-glucosidase Cel1C	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@64-651:467.7/cov0.98		467.7
+gene_3169	401210	366	Glycoside hydrolase superfamily	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@1-239:252.0/cov0.76		252.0
+gene_3175	401170	269	Nucleotide-diphospho-sugar transferase	GT8		GT8				GT8		GT8:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT8[-]@8-236:110.0/cov0.81		110.0
+gene_3198	451007	440	hypothetical protein	GT4		GT4				GT4		GT4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT4[-]@190-341:113.9/cov0.91		113.9
+gene_3234	417337	507	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@173-421:175.0/cov0.98		175.0
+gene_3247	449848	510	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@169-418:161.6/cov0.98		161.6
+gene_3299	449665	748	protein O-D-mannosyltransferase	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@63-303:228.4/cov1.00		228.4
+gene_3314	416533	771	Six-hairpin glycosidase-like protein	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@33-619:380.8/cov0.99		380.8
+gene_3342	192044	791	hypothetical protein	GH11		CE4;GH11				GH11		CE4:hmmer_relaxed_only;GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@46-234:191.4/cov0.97		191.4
+gene_3343	192067	646	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		CE4;GH11				GH11		CE4:hmmer_relaxed_only;GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@46-234:190.8/cov0.97		190.8
+gene_3344	599672	317	Concanavalin A-like lectin/glucanase domain-containing protein			GH11						GH11:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			92.5
+gene_3345	448064	306	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@97-233:101.9/cov0.92		101.9
+gene_3355	448089	1057	Glycosyltransferase family 20-domain containing protein	GT20		GT20				GT20		GT20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT20[-]@202-676:534.5/cov0.89		534.5
+gene_3366	127826	492	Glycoside hydrolase superfamily	GH13	GH13_28	GH13	GH13_28			GH13	GH13_28	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_28]@44-302:339.6/cov1.00(2nd GH13_32 -223.9)		339.6
+gene_3367	446159	494	Glycoside hydrolase superfamily	GH13	GH13_28	GH13	GH13_28			GH13	GH13_28	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_28]@44-302:337.0/cov1.00(2nd GH13_32 -218.5)		337.0
+gene_3395	523000	802	putative cellulase	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@26-456:377.9/cov1.00		377.9
+gene_3396	620163	755	putative cellulase	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@26-456:377.7/cov1.00		377.7
+gene_3416	431763	595	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@265-511:170.3/cov0.98		170.3
+gene_3421	400846	372	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@35-285:161.4/cov1.00		161.4
+gene_3444	450232	483	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			88.1
+gene_3491	622120	814	hypothetical protein	CBM87;CE18		CBM87;CE18				CBM87;CE18		CBM87:hmmer_strict;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM87[-]@31-254:122.0/cov0.96;CE18[-]@255-615:204.4/cov0.98		204.4
+gene_3560	448723	807	expressed protein	GH141		GH141				GH141		GH141:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH141[-]@18-483:276.1/cov0.71		276.1
+gene_3620	447942	860	Glycosyl transferase	GT35		GT35				GT35		GT35:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT35[-]@135-851:939.5/cov1.00		939.5
+gene_3643	448516	457	Glycoside hydrolase superfamily	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@21-331:316.5/cov0.99		316.5
+gene_3746	449553	479	alpha-amylase	GH13	GH13_28	GH13	GH13_28			GH13	GH13_28	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_28]@71-329:334.2/cov1.00(2nd GH13_32 -215.9)		334.2
+gene_3768	449602	315	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_3	GH16	GH16_3			GH16	GH16_3	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_3]@47-312:221.7/cov1.00(2nd GH16_4 -33.7)		221.7
+gene_3792	523916	434	endo-1%2C4-beta-mannosidase	GH5	GH5_7	GH5	GH5_7			GH5	GH5_7	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_7]@60-383:284.5/cov0.99		284.5
+gene_3890	450904	548	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@337-473:110.6/cov0.93		110.6
+gene_3891	267796	162	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			89.8
+gene_3892	267811	343	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			60.9
+gene_3893	621975	293	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			86.8
+gene_3899	519374	396	acetylxylan esterase	CE6		CE6				CE6		CE6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE6[-]@86-195:101.1/cov0.99		101.1
+gene_3901	432060	476	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@265-402:101.7/cov0.96		101.7
+gene_3978	525407	504	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@27-406:177.4/cov0.90		177.4
+gene_3991	491304	1342	SGNH hydrolase-type esterase domain-containing protein	CE2		CE2				CE2		CE2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE2[-]@344-567:222.2/cov1.00;CE2[-]@769-991:222.7/cov1.00		222.7
+gene_4068	433525	920	Chitin synthase-domain containing protein			GT2	GT2_Chitin_synth_2					GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			97.7
+gene_4172	209919	405	acetylxylan esterase	CE6		CE6				CE6		CE6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE6[-]@88-197:107.3/cov1.00		107.3
+gene_4187	416619	620	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@92-461:264.6/cov0.97		264.6
+gene_4189	399837	394	Glycoside hydrolase	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@30-394:275.6/cov0.98		275.6
+gene_4199	620853	1676	glucanotransferase domain of human glycogen debranching enzyme-domain containing protein	GH13	GH13_25	GH13	GH13_25			GH13	GH13_25	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_25]@1181-1658:587.8/cov1.00	GH133(437)<GH13	587.8
+gene_4253	432020	528	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@60-330:262.7/cov1.00(2nd GH5_25 -130.0)		262.7
+gene_4255	450861	459	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@105-457:213.6/cov0.95		213.6
+gene_4263	453999	317	expressed protein			CBM87						CBM87:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			86.7
+gene_4264	454001	320	hypothetical protein			CBM87						CBM87:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			72.8
+gene_4350	621565	1702	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@49-244:111.8/cov0.90;GH11[-]@294-477:144.2/cov0.95;GH11[-]@536-728:123.3/cov0.95;GH11[-]@790-974:116.3/cov0.95		144.2
+gene_4351	621566	364	expressed protein			GH11						GH11:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			50.1
+gene_4352	250068	779	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_35	GH43	GH43_35			GH43	GH43_35	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_35]@306-599:280.3/cov0.98(2nd GH43_16 -164.5)		280.3
+gene_4356	250097	518	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@242-480:116.9/cov0.94		116.9
+gene_4489	523963	472	chitobiosyldiphosphodolichol beta-mannosyltransferase-like	GT33		GT33				GT33		GT33:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT33[-]@42-469:552.2/cov0.99		552.2
+gene_4531	621732	652	Mannan endo-1%2C4-beta-mannosidase A	CBM35;GH26		CBM35;GH26				CBM35;GH26		CBM35:hmmer_strict;GH26:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM35[-]@23-138:113.0/cov0.98;GH26[-]@157-458:304.7/cov1.00		304.7
+gene_4636	524747	694	hypothetical protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@246-612:213.7/cov0.99		213.7
+gene_4644	490484	274	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@31-222:139.9/cov1.00		139.9
+gene_4667	450068	773	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@392-770:241.1/cov0.95		241.1
+gene_4737	452974	398	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			78.3
+gene_4782	452429	152	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@1-150:198.8/cov0.74		198.8
+gene_4788	452437	342	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			90.7
+gene_4807	263004	530	Glycoside hydrolase superfamily	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@21-324:305.5/cov0.99		305.5
+gene_4813	263126	1260	1%2C 4-beta cellobiohydrolase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@154-440:253.7/cov0.95;GH6[-]@531-816:251.2/cov0.95;GH6[-]@896-1181:196.4/cov0.80		253.7
+gene_4836	221871	181	hypothetical protein	GH30	GH30_5	GH30	GH30_5			GH30	GH30_5	GH30:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH30[GH30_5]@1-174:124.5/cov0.36		124.5
+gene_4842	417014	457	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@255-455:287.6/cov0.99		287.6
+gene_4852	545585	662	Hyaluronan synthase 1			GT2	GT2_Glyco_tranf_2_3					GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			51.4
+gene_4863	621184	926	hypothetical protein			GH24						GH24:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			87.6
+gene_4922	433145	396	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			90.5
+gene_4948	453560	434	Glycoside hydrolase superfamily	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@21-312:277.2/cov0.83		277.2
+gene_5052	402230	807	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1;GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_1	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_1]@137-299:246.1/cov1.00		246.1
+gene_5165	453802	423	Glycoside hydrolase superfamily	GH13	GH13_20	GH13	GH13_20			GH13	GH13_20	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_20]@46-396:177.8/cov0.99(2nd GH13_2 -75.5)		177.8
+gene_5170	492706	1020	Putative phosphatase regulatory subunit-domain containing protein			CBM21						CBM21:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			68.3
+gene_5183	455493	387	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.6
+gene_5227	622075	814	Six-hairpin glycosidase-like protein	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@225-655:366.7/cov1.00		366.7
+gene_5255	579025	576	hypothetical protein			GH11						GH11:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			82.1
+gene_5302	451060	420	Dockerin type 1			GH26						GH26:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			89.9
+gene_5332	432545	650	expressed protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@256-623:215.1/cov0.99		215.1
+gene_5390	432475	389	expressed protein			CBM63						CBM63:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			54.6
+gene_5466	524590	301	putative histo-blood group ABO system transferase	GT6		GT6				GT6		GT6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT6[-]@24-254:194.5/cov0.79		194.5
+gene_5475	177435	661	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-227:131.2/cov0.97;GH11[-]@341-524:131.2/cov0.97		131.2
+gene_5500	620648	646	Glycosyltransferase family 17-domain containing protein	GT17		GT17				GT17		GT17:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT17[-]@162-318:112.3/cov0.47		112.3
+gene_5517	452806	495	1%2C 4-beta cellobiohydrolase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@181-462:283.0/cov0.94		283.0
+gene_5548	624439	1179	hypothetical protein	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@31-350:250.3/cov0.97		250.3
+gene_5602	261484	669	expressed protein	CE15		CE15				CE15		CE15:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE15[-]@53-378:261.7/cov1.00		261.7
+gene_5606	621816	1115	expressed protein	CBM87;CE18		CBM87;CE18				CBM87;CE18		CBM87:hmmer_strict;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM87[-]@34-254:103.8/cov0.98;CE18[-]@255-622:213.3/cov0.99		213.3
+gene_5609	400938	488	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			96.3
+gene_5678	454468	507	D-lactate dehydrogenase 2 mitochondrial precursor			AA4						AA4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			83.7
+gene_5682	433548	382	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@43-231:194.1/cov0.96		194.1
+gene_5726	278778	1184	expressed protein	GH3;GH6		GH3;GH6				GH3;GH6		GH3:hmmer_strict;GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@1-141:137.5/cov0.69;GH6[-]@691-997:251.4/cov0.94		251.4
+gene_5757	621750	847	putative alfa-L-rhamnosidase	GH78		CBM67;GH78				GH78		CBM67:hmmer_relaxed_only;GH78:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH78[-]@300-831:390.4/cov0.98		390.4
+gene_5761	450336	309	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@54-301:132.8/cov1.00		132.8
+gene_5771	258576	1080	CotH protein-domain containing protein			CBM29						CBM29:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			52.7
+gene_5775	417587	752	putative cellulase	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@28-647:871.4/cov1.00		871.4
+gene_5787	400904	766	putative cellulase	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@28-648:872.6/cov1.00		872.6
+gene_5788	621773	743	putative cellulase	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@28-631:814.5/cov1.00		814.5
+gene_5826	527089	440	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-232:197.0/cov0.97		197.0
+gene_5827	527090	344	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-232:195.6/cov0.97		195.6
+gene_5828	454788	344	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@47-289:135.5/cov1.00		135.5
+gene_5829	454791	346	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@47-292:133.1/cov1.00		133.1
+gene_5842	623630	765	cellulase Cel48A precursor	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@29-651:877.9/cov1.00		877.9
+gene_5866	453444	658	Glycoside hydrolase	GH47		GH47				GH47		GH47:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH47[-]@120-538:418.0/cov1.00		418.0
+gene_5875	519541	289	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@40-283:127.0/cov0.94		127.0
+gene_5897	246743	509	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@242-479:132.8/cov0.93		132.8
+gene_5950	452234	477	GPI mannosyltransferase 2	GT76		GT76				GT76		GT76:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT76[-]@19-477:358.1/cov1.00		358.1
+gene_5970	451310	491	Glycosyltransferase family 17-domain containing protein	GT17		GT17				GT17		GT17:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT17[-]@4-143:109.3/cov0.47		109.3
+gene_5981	451322	3107	expressed protein			GT4						GT4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			57.5
+gene_6088	490883	571	Six-hairpin glycosidase-like protein	GH95		GH95				GH95		GH95:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH95[-]@1-290:299.5/cov0.39		299.5
+gene_6093	431978	282	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@75-271:266.4/cov0.99		266.4
+gene_6102	228501	506	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@43-232:195.0/cov0.95		195.0
+gene_6105	228531	432	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-233:200.2/cov0.96		200.2
+gene_6107	431379	1060	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@239-514:298.4/cov1.00(2nd GH5_25 -154.1);GH5[GH5_4]@636-911:301.3/cov1.00(2nd GH5_25 -154.4)		301.3
+gene_6148	456103	514	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@245-489:119.6/cov0.94		119.6
+gene_6149	69273	506	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@237-478:118.6/cov0.94		118.6
+gene_6150	624180	516	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@241-485:119.3/cov0.95		119.3
+gene_6151	581171	397	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@155-391:144.0/cov0.93		144.0
+gene_6152	456111	233	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-232:129.8/cov0.78		129.8
+gene_6160	434246	518	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@244-486:117.6/cov0.95		117.6
+gene_6188	623781	738	Dolichyl-phosphate-mannose-protein mannosyltransferase-domain containing protein	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@56-295:245.9/cov1.00		245.9
+gene_6263	492779	299	Nucleotide-diphospho-sugar transferase			GT32						GT32:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			70.9
+gene_6264	623220	646	beta-glucosidase Cel1C	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@58-645:464.3/cov0.98		464.3
+gene_6265	433339	645	beta-glucosidase Cel1C	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@57-644:464.6/cov0.98		464.6
+gene_6359	527941	462	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			74.6
+gene_6393	525528	586	Glycoside hydrolase superfamily	GH5	GH5_5	GH5	GH5_5			GH5	GH5_5	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_5]@22-308:353.5/cov0.99		353.5
+gene_6422	452911	810	Glycosyltransferase family 17-domain containing protein			GT17						GT17:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			96.7
+gene_6423	19529	782	Glycosyltransferase family 17-domain containing protein			GT17						GT17:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			98.5
+gene_6449	453342	473	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@53-335:301.6/cov1.00(2nd GH5_25 -159.3)		301.6
+gene_6476	76451	1795	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-234:178.7/cov0.94;GH11[-]@393-583:181.2/cov0.94;GH11[-]@654-844:181.7/cov0.94;GH11[-]@927-1117:181.5/cov0.94;GH11[-]@1190-1380:180.9/cov0.94;GH11[-]@1449-1639:180.3/cov0.94		181.7
+gene_6478	456688	211	expressed protein			CBM1						CBM1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			51.2
+gene_6486	456707	307	xylosidase/arabinofuranosidase Xsa43E	GH43	GH43_29	GH43	GH43_29			GH43	GH43_29	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_29]@1-287:354.6/cov0.98(2nd GH43_2 -117.6)		354.6
+gene_6523	417162	2173	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1612-2128:827.1/cov0.96		827.1
+gene_6610	433096	340	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			97.2
+gene_6637	528218	491	glycosyl hydrolase%2C family 43	GH43	GH43_2	GH43	GH43_2			GH43	GH43_2	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_2]@28-312:337.1/cov1.00(2nd GH43_29 -102.1)		337.1
+gene_6661	577333	282	SGNH hydrolase-type esterase domain-containing protein			CE6						CE6:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			63.5
+gene_6675	526816	340	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@29-224:198.8/cov0.99		198.8
+gene_6686	623289	821	beta-glucosidase-related glycosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@566-782:170.6/cov0.94		170.6
+gene_6687	433384	270	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2			GT2	GT2_Glycos_transf_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Glycos_transf_2]@25-192:117.8/cov0.76		117.8
+gene_6787	404575	684	glycogen branching enzyme	GH13	GH13_8	GH13	GH13_8			GH13	GH13_8	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_8]@234-527:509.1/cov1.00(2nd GH13_9 -315.4)		509.1
+gene_6789	404568	680	glycoside hydrolase	GH13	GH13_8	GH13	GH13_8			GH13	GH13_8	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_8]@228-522:480.1/cov1.00(2nd GH13_9 -285.8)		480.1
+gene_6833	452611	464	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@113-462:194.7/cov0.95		194.7
+gene_6903	54782	853	glycosyltransferase family 2%2C chitin synthase	GT2	GT2_Chitin_synth_1	GT2	GT2_Chitin_synth_1			GT2	GT2_Chitin_synth_1	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_1]@179-340:244.5/cov1.00		244.5
+gene_6944	525609	416	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2			GT2	GT2_Glycos_transf_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Glycos_transf_2]@43-209:125.8/cov0.78		125.8
+gene_6991	454962	471	cellobiohydrolase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@152-436:289.5/cov0.96		289.5
+gene_7010	419597	304	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@90-291:268.3/cov0.99		268.3
+gene_7056	622735	440	acetylxylan esterase			CE6						CE6:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			96.0
+gene_7057	432777	380	acetylxylan esterase	CE6		CE6				CE6		CE6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE6[-]@88-196:100.5/cov1.00		100.5
+gene_7084	455564	401	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_3	GH16	GH16_3			GH16	GH16_3	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_3]@133-398:215.9/cov1.00(2nd GH16_4 -44.3)		215.9
+gene_7137	528376	1013	expressed protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@232-596:239.1/cov0.99		239.1
+gene_7184	457026	442	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@232-368:107.4/cov0.94		107.4
+gene_7275	529138	587	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_16	CBM6;GH43	GH43_16			GH43	GH43_16	CBM6:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@39-345:427.0/cov0.98(2nd GH43_29 -247.7)		427.0
+gene_7308	519660	582	expressed protein			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			61.9
+gene_7332	546801	306	expressed protein			CBM35						CBM35:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			58.2
+gene_7374	433644	331	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			97.4
+gene_7375	454701	255	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			98.9
+gene_7421	452525	349	Glycoside hydrolase superfamily	GH30	GH30_5	GH30	GH30_5			GH30	GH30_5	GH30:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH30[GH30_5]@1-342:344.8/cov0.72(2nd GH30_4 -228.9)		344.8
+gene_7494	434865	565	Glycosyl hydrolases family 18-domain containing protein	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@207-565:225.3/cov0.95		225.3
+gene_7504	580337	465	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			75.5
+gene_7558	435797	576	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@230-467:122.1/cov0.93		122.1
+gene_7709	624056	569	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			80.5
+gene_7710	527615	273	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			66.9
+gene_7712	403367	263	carbohydrate esterase family 4 protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@53-189:105.7/cov0.93		105.7
+gene_7754	419615	454	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@32-227:197.4/cov0.99		197.4
+gene_7756	455015	410	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@129-314:202.1/cov0.99		202.1
+gene_7775	56904	826	beta-glucosidase-related glycosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@576-787:187.6/cov0.79		187.6
+gene_7785	419753	1197	hypothetical protein	GH115		GH115				GH115		GH115:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH115[-]@80-884:588.4/cov0.89		588.4
+gene_7868	74471	326	alpha-N-arabinofuranosidase	GH43	GH43_1	GH43	GH43_1			GH43	GH43_1	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_1]@8-317:506.4/cov1.00(2nd GH43_29 -296.9)		506.4
+gene_7870	494361	326	alpha-N-arabinofuranosidase	GH43	GH43_1	GH43	GH43_1			GH43	GH43_1	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_1]@8-317:506.4/cov1.00(2nd GH43_29 -296.9)		506.4
+gene_7884	420199	1830	glycosyltransferase family 2 protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1153-1662:772.5/cov1.00		772.5
+gene_7928	50203	139	Ricin B lectin domain-containing protein			CBM13						CBM13:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			67.5
+gene_7935	50264	1152	family 5 glycoside hydrolase	GH5	GH5_2	GH5;GT2	GH5_2;GT2_Glyco_trans_2_3			GH5	GH5_2	GH5:hmmer_strict;GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	GH5[GH5_2]@99-335:246.3/cov0.99		246.3
+gene_7937	433742	476	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-228:145.3/cov0.97		145.3
+gene_7938	433747	764	Endo-1%2C4-beta-xylanase A	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-228:140.7/cov0.96;GH11[-]@425-609:145.8/cov0.96		145.8
+gene_7939	433751	447	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@43-228:141.6/cov0.97		141.6
+gene_7941	403091	450	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@64-314:169.6/cov1.00		169.6
+gene_7944	403089	237	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			84.0
+gene_7946	519729	374	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@157-360:275.9/cov0.99		275.9
+gene_7947	456043	425	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@210-413:270.9/cov0.99		270.9
+gene_7974	457837	538	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@190-439:173.3/cov0.97		173.3
+gene_7976	519814	655	Alg9-like mannosyltransferase family-domain containing protein	GT22		GT22				GT22		GT22:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT22[-]@60-504:303.3/cov1.00		303.3
+gene_8014	528202	588	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			97.9
+gene_8015	494730	394	hypothetical protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@184-317:102.9/cov0.90		102.9
+gene_8016	457122	458	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@216-455:130.6/cov0.96		130.6
+gene_8018	434587	280	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-271:125.5/cov0.95		125.5
+gene_8027	457886	371	endo-1%2C4-beta-xylanase	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@21-332:291.8/cov0.97		291.8
+gene_8051	576045	1117	family 5 glycoside hydrolase	GH5	GH5_2	GH5;GT2	GH5_2;GT2_Glycos_transf_2			GH5	GH5_2	GH5:hmmer_strict;GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	GH5[GH5_2]@66-301:252.4/cov0.97		252.4
+gene_8052	526445	1100	family 5 glycoside hydrolase	GH5	GH5_2	GH5;GT2	GH5_2;GT2_Glycos_transf_2			GH5	GH5_2	GH5:hmmer_strict;GT2:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	GH5[GH5_2]@59-295:239.5/cov0.97		239.5
+gene_8073	58834	624	Six-hairpin glycosidase-like protein	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@38-468:367.2/cov1.00		367.2
+gene_8080	493746	383	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			87.8
+gene_8081	455461	316	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			77.2
+gene_8116	236390	370	expressed protein			GT92						GT92:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			47.6
+gene_8275	458708	411	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@113-351:120.5/cov0.92		120.5
+gene_8356	580126	187	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@2-180:100.4/cov0.62		100.4
+gene_8358	527507	306	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@30-286:131.8/cov1.00		131.8
+gene_8363	527512	760	Glycosyltransferase family 17-domain containing protein			GT17						GT17:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			98.6
+gene_8487	68170	460	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@53-335:297.9/cov1.00(2nd GH5_25 -148.9)		297.9
+gene_8488	624134	454	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@53-335:301.1/cov1.00(2nd GH5_25 -148.2)		301.1
+gene_8537	80452	891	Pectin lyase fold/virulence factor	PL1	PL1_7	PL1	PL1_7			PL1	PL1_7	PL1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL1[PL1_7]@236-418:248.9/cov0.99(2nd PL1_9 -32.7);PL1[PL1_7]@642-824:248.7/cov0.99(2nd PL1_9 -30.1)		248.9
+gene_8549	434467	378	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.6
+gene_8570	454550	256	acetyl xylan esterase A			CE6						CE6:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			98.6
+gene_8636	583962	288	hypothetical protein			CBM26						CBM26:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			47.3
+gene_8651	459296	538	endo-1%2C4-beta-xylanase D	GH43	GH43_16	GH43	GH43_16			GH43	GH43_16	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@37-358:371.6/cov0.98(2nd GH43_29 -211.3)		371.6
+gene_8688	625070	1244	Six-hairpin glycosidase-like protein	GH48		GH48				GH48		GH48:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH48[-]@29-651:864.9/cov1.00		864.9
+gene_8690	458307	357	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@155-341:110.6/cov1.00		110.6
+gene_8724	434958	579	Six-hairpin glycosidase-like protein	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@22-446:383.8/cov1.00		383.8
+gene_8765	457958	350	Glycoside hydrolase	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@1-348:188.8/cov0.94		188.8
+gene_8773	495240	609	Six-hairpin glycosidase-like protein	GH8		GH8				GH8		GH8:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH8[-]@148-482:235.0/cov0.94		235.0
+gene_8779	624940	807	putative cellulase	GH9		GH9				GH9		GH9:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH9[-]@26-456:379.1/cov1.00		379.1
+gene_8800	459576	491	Mannosyltransferase putative-domain containing protein	GT71		GT71				GT71		GT71:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT71[-]@170-412:178.1/cov0.98		178.1
+gene_8827	591947	756	Glycosyl hydrolase family 10-domain containing protein	GH10		CBM13;GH10				GH10		CBM13:hmmer_relaxed_only;GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@20-329:299.8/cov0.98		299.8
+gene_8844	421937	532	expressed protein	GH124		GH124				GH124		GH124:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH124[-]@7-360:216.3/cov0.61		216.3
+gene_8872	434502	713	Glycogen synthase	GT3		GT3				GT3		GT3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT3[-]@14-675:951.1/cov1.00		951.1
+gene_8915	625493	576	mannanase mana	GH5	GH5_7	GH5	GH5_7			GH5	GH5_7	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_7]@55-354:296.9/cov0.99		296.9
+gene_8945	487836	185	hypothetical protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			73.4
+gene_8950	487841	370	Domain of unknown function (DUF1792)-domain containing protein	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@115-343:262.0/cov1.00		262.0
+gene_8952	543865	238	hypothetical protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			95.0
+gene_8960	625838	1024	hypothetical protein	CE18		CE18				CE18		CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@236-613:212.0/cov0.99		212.0
+gene_8963	552017	786	expressed protein	CE18		CE18				CE18		CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@219-589:211.9/cov0.99		211.9
+gene_9066	458750	397	hypothetical protein	GT1		GT1				GT1		GT1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT1[-]@3-391:101.4/cov0.97		101.4
+gene_9077	625249	492	expressed protein	GH64		GH64				GH64		GH64:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH64[-]@123-491:310.2/cov0.99		310.2
+gene_9085	457398	753	beta-xylosidase	GH43	GH43_16	CBM13;GH43	GH43_16			GH43	GH43_16	CBM13:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@44-349:431.7/cov0.99(2nd GH43_29 -253.5)		431.7
+gene_9096	88284	1076	hypothetical protein	CE6;GH43	GH43_16	CE6;GH43	GH43_16			CE6;GH43	GH43_16	CE6:hmmer_strict;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@35-339:430.1/cov0.98(2nd GH43_29 -261.9);CE6[-]@645-754:111.0/cov1.00		430.1
+gene_9147	528501	970	alpha-l-rhamnosidase GHF78	GH78		CBM67;GH78				GH78		CBM67:hmmer_relaxed_only;GH78:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH78[-]@458-926:384.7/cov1.00		384.7
+gene_9155	457751	812	beta-glucosidase-related glycosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@511-789:197.0/cov0.89		197.0
+gene_9180	434180	533	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			86.8
+gene_9252	495880	390	hypothetical protein			GH25						GH25:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.1
+gene_9256	529128	632	Glycoside hydrolase superfamily	GH30	GH30_5	GH30	GH30_5			GH30	GH30_5	GH30:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH30[GH30_5]@144-610:492.6/cov0.98(2nd GH30_4 -326.2)		492.6
+gene_9327	404900	274	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-271:125.7/cov0.95		125.7
+gene_9328	529032	468	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@226-465:130.5/cov0.96		130.5
+gene_9357	405277	403	chitinase	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@23-402:275.0/cov0.96		275.0
+gene_9391	421066	351	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@30-228:166.3/cov0.95		166.3
+gene_9421	404322	348	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-270:129.6/cov0.92		129.6
+gene_9496	625796	2040	expressed protein			CBM21						CBM21:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			59.9
+gene_9557	450765	338	glycosyltransferase%2C SP_1767 family	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@86-311:254.6/cov0.99		254.6
+gene_9558	621925	984	Domain of unknown function (DUF1792)-domain containing protein	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@875-983:139.2/cov0.47		139.2
+gene_9559	450772	266	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2			GT2	GT2_Glycos_transf_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Glycos_transf_2]@28-190:119.9/cov0.96		119.9
+gene_9560	450773	361	Domain of unknown function (DUF1792)-domain containing protein	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@109-334:266.7/cov1.00		266.7
+gene_9562	490910	185	expressed protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			75.3
+gene_9563	450783	333	glycosyltransferase	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@81-306:267.0/cov1.00		267.0
+gene_9565	621930	312	hypothetical protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			94.9
+gene_9621	459331	413	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_29	GH43	GH43_29			GH43	GH43_29	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_29]@122-405:371.7/cov1.00(2nd GH43_2 -135.9)		371.7
+gene_9622	118738	413	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_29	GH43	GH43_29			GH43	GH43_29	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_29]@122-405:369.8/cov1.00(2nd GH43_2 -135.9)		369.8
+gene_9684	155276	382	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@43-231:194.1/cov0.96		194.1
+gene_9721	405803	282	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@32-228:178.8/cov1.00		178.8
+gene_9722	529927	437	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@29-224:171.2/cov1.00		171.2
+gene_9723	496967	389	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@30-225:169.0/cov1.00		169.0
+gene_9725	529930	411	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@31-227:175.1/cov1.00		175.1
+gene_9726	529931	546	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@30-223:191.0/cov1.00		191.0
+gene_9737	582250	559	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@46-229:126.6/cov0.97;GH11[-]@330-513:126.0/cov0.97		126.6
+gene_9754	405745	764	oligosaccharyl transferas-like proteine subunit	GT66		GT66				GT66		GT66:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT66[-]@17-761:622.7/cov0.92		622.7
+gene_9770	126623	377	acetylxylan esterase	CE6		CE6				CE6		CE6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE6[-]@88-197:102.6/cov1.00		102.6
+gene_9800	435169	646	hypothetical protein	GT4		GT4				GT4		GT4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT4[-]@413-592:106.8/cov0.97		106.8
+gene_9801	421053	520	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@308-512:265.5/cov0.99		265.5
+gene_9818	457207	292	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			58.4
+gene_9863	460209	899	Domain of unknown function (DUF1792)-domain containing protein	GT101;GT17		GT101;GT17				GT101;GT17		GT101:hmmer_strict;GT17:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT17[-]@218-524:119.3/cov0.83;GT101[-]@641-866:244.6/cov1.00		244.6
+gene_9891	593371	487	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_35	GH43	GH43_35			GH43	GH43_35	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_35]@9-308:278.9/cov1.00(2nd GH43_16 -166.2)		278.9
+gene_9932	461431	226	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@1-137:148.5/cov0.69		148.5
+gene_9939	625257	874	hypothetical protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@257-618:226.1/cov0.99		226.1
+gene_9940	528989	694	hypothetical protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@257-618:225.0/cov0.99		225.0
+gene_9941	528990	1380	expressed protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@256-622:215.3/cov0.99		215.3
+gene_9977	435971	583	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_19	GH43	GH43_19			GH43	GH43_19	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_19]@228-459:188.2/cov1.00(2nd GH43_18 -49.0)		188.2
+gene_10035	456122	525	1%2C 4-beta cellobiohydrolase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@177-490:244.4/cov0.95		244.4
+gene_10086	127506	527	glycosyl hydrolase%2C family 43	GH43	GH43_2	GH43	GH43_2			GH43	GH43_2	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_2]@28-295:361.3/cov1.00(2nd GH43_29 -116.6)		361.3
+gene_10141	138853	224	Ricin B lectin domain-containing protein			CBM13						CBM13:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			64.1
+gene_10146	625934	770	expressed protein			CBM21						CBM21:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			53.8
+gene_10176	457372	394	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@33-226:139.4/cov0.94		139.4
+gene_10177	550260	514	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@32-231:144.1/cov0.96		144.1
+gene_10212	463189	192	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			72.7
+gene_10236	457683	617	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	CBM61;GH43	GH43_37	CBM61;GH43	GH43_37			CBM61;GH43	GH43_37	CBM61:hmmer_strict;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_37]@184-415:312.0/cov1.00(2nd GH43_24 -158.5);CBM61[-]@475-613:122.7/cov1.00		312.0
+gene_10257	496648	320	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			75.0
+gene_10266	459233	1053	Six-hairpin glycosidase-like protein	GH95		CBM13;GH95				GH95		CBM13:hmmer_relaxed_only;GH95:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH95[-]@264-996:919.3/cov0.98		919.3
+gene_10313	105464	1608	beta-galactosidase	GH2		CBM13;GH2				GH2		CBM13:hmmer_relaxed_only;GH2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH2[-]@54-988:591.3/cov0.97		591.3
+gene_10375	95509	431	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-228:135.3/cov0.96		135.3
+gene_10426	591842	422	hypothetical protein			GH25						GH25:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			78.8
+gene_10443	434870	445	putative cellulase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@97-411:298.4/cov0.96		298.4
+gene_10478	459446	538	protein XynD	GH43	GH43_16	CBM6;GH43	GH43_16			GH43	GH43_16	CBM6:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@38-346:421.0/cov0.99(2nd GH43_29 -234.8)		421.0
+gene_10509	422713	369	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@167-366:286.8/cov0.99		286.8
+gene_10593	462141	768	Dolichyl-phosphate-mannose-protein mannosyltransferase-domain containing protein	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@87-327:223.9/cov1.00		223.9
+gene_10606	582796	187	Nucleotide-diphospho-sugar transferase	GT2	GT2_Glycos_transf_2	GT2	GT2_Glycos_transf_2			GT2	GT2_Glycos_transf_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Glycos_transf_2]@29-180:112.1/cov0.84		112.1
+gene_10629	550655	635	SGNH hydrolase-type esterase domain-containing protein	CE2		CE2				CE2		CE2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE2[-]@132-293:104.7/cov0.62;CE2[-]@424-617:142.9/cov1.00		142.9
+gene_10630	624964	764	SGNH hydrolase-type esterase domain-containing protein	CE2		CE2				CE2		CE2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE2[-]@153-384:191.6/cov1.00;CE2[-]@515-746:193.1/cov1.00		193.1
+gene_10631	100875	457	SGNH hydrolase-type esterase domain-containing protein	CE2		CE2				CE2		CE2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE2[-]@207-439:184.8/cov1.00		184.8
+gene_10635	624971	157	expressed protein	CE2		CE2				CE2		CE2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE2[-]@1-141:118.8/cov0.62		118.8
+gene_10709	461536	274	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-272:119.7/cov0.95		119.7
+gene_10759	436213	238	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			91.5
+gene_10824	422950	550	Alg9-like mannosyltransferase family-domain containing protein	GT22		GT22				GT22		GT22:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT22[-]@5-453:270.6/cov0.92		270.6
+gene_10855	461147	324	Pectin lyase fold/virulence factor	CE8		CE8				CE8		CE8:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE8[-]@27-310:244.8/cov0.93		244.8
+gene_10862	551836	494	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@275-478:108.3/cov1.00		108.3
+gene_10885	157167	660	beta-glucosidase Cel1C	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@69-658:474.1/cov0.99		474.1
+gene_10985	405990	264	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			61.4
+gene_10986	461364	390	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			61.7
+gene_10990	626238	712	expressed protein	CBM13		CBM13;GH39				CBM13		CBM13:hmmer_strict;GH39:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	CBM13[-]@446-621:100.0/cov0.70		100.0
+gene_11030	405379	277	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-272:128.1/cov0.97		128.1
+gene_11031	405376	282	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-272:125.3/cov0.97		125.3
+gene_11036	435727	351	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-270:122.4/cov0.94		122.4
+gene_11073	150837	537	expressed protein	CE15		CE15				CE15		CE15:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE15[-]@175-504:295.5/cov1.00		295.5
+gene_11094	627135	749	pullulanase%2C type I	GH13	GH13_14	GH13	GH13_14			GH13	GH13_14	GH13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH13[GH13_14]@273-595:379.6/cov1.00(2nd GH13_13 -120.0)		379.6
+gene_11156	530621	293	Glycosyl hydrolase family 26-domain containing protein	GH26		GH26				GH26		GH26:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH26[-]@146-292:129.2/cov0.43		129.2
+gene_11181	181455	649	endo-1%2C4-beta-xylanase	GH11		CE1;GH11				GH11		CE1:hmmer_relaxed_only;GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@450-638:191.5/cov0.97		191.5
+gene_11192	406674	237	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			84.0
+gene_11195	153032	300	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@98-298:288.2/cov0.99		288.2
+gene_11212	520216	334	alpha-N-arabinofuranosidase	GH43	GH43_1	GH43	GH43_1			GH43	GH43_1	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_1]@8-317:510.1/cov1.00(2nd GH43_29 -298.8)		510.1
+gene_11256	463451	203	Ricin B lectin domain-containing protein			CBM13						CBM13:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			56.6
+gene_11275	161448	341	putative family 6 glycosyltransferase	GT6		GT6				GT6		GT6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT6[-]@45-287:221.7/cov0.79		221.7
+gene_11288	405388	266	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@30-259:131.6/cov0.92		131.6
+gene_11324	436664	569	Mannan endo-1%2C4-beta-mannosidase B	CBM35;GH26		CBM35;GH26				CBM35;GH26		CBM35:hmmer_strict;GH26:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM35[-]@23-138:112.9/cov0.98;GH26[-]@157-458:303.2/cov1.00		303.2
+gene_11325	172700	506	Mannan endo-1%2C4-beta-mannosidase B	GH26		CBM35;GH26				GH26		CBM35:hmmer_relaxed_only;GH26:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH26[-]@89-390:308.6/cov1.00		308.6
+gene_11360	149694	374	glycosyltransferase	GT1		GT1				GT1		GT1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT1[-]@151-372:115.1/cov0.50		115.1
+gene_11376	423462	417	catalytic domain of chitinase A1 from bacillus Circulans Wl 12	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@32-415:288.4/cov0.95		288.4
+gene_11436	464914	330	alpha/beta superfamily hydrolase			CE19						CE19:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			53.0
+gene_11442	191241	490	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			93.3
+gene_11448	437042	305	Pectate lyase-domain containing protein	PL3	PL3_2	PL3	PL3_2			PL3	PL3_2	PL3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL3[PL3_2]@81-282:209.2/cov0.98(2nd PL3_4 -67.5)		209.2
+gene_11450	423024	282	putative pectate lyase	PL3	PL3_2	PL3	PL3_2			PL3	PL3_2	PL3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL3[PL3_2]@58-259:209.3/cov0.98(2nd PL3_4 -67.5)		209.3
+gene_11468	553039	768	Glycogen synthase	GT3		GT3				GT3		GT3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT3[-]@17-712:950.6/cov0.99		950.6
+gene_11476	462001	510	SGNH hydrolase-type esterase domain-containing protein	CBM22		CBM22;CE6				CBM22		CBM22:hmmer_strict;CE6:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	CBM22[-]@305-437:107.6/cov0.98		107.6
+gene_11477	423038	563	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@243-487:115.2/cov0.93		115.2
+gene_11588	461902	521	glycoside hydrolase family 3 protein	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@65-292:198.3/cov0.98		198.3
+gene_11628	453759	332	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@31-229:177.0/cov1.00		177.0
+gene_11706	175532	426	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.9
+gene_11724	437022	813	expressed protein	CBM87;CE18		CBM87;CE18				CBM87;CE18		CBM87:hmmer_strict;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM87[-]@34-257:101.4/cov0.95;CE18[-]@258-620:224.9/cov0.94		224.9
+gene_11780	531494	298	Mannosyltransferase putative-domain containing protein			GT71						GT71:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			95.4
+gene_11809	437134	620	Pectin lyase fold/virulence factor	PL1	PL1_2	PL1	PL1_2			PL1	PL1_2	PL1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL1[PL1_2]@203-384:186.6/cov0.99		186.6
+gene_11812	627289	829	beta-glucosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@525-790:198.6/cov0.90		198.6
+gene_11946	210419	1454	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@504-1030:779.2/cov0.97		779.2
+gene_11958	105866	1856	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@1270-1791:828.9/cov0.96		828.9
+gene_11960	105877	763	beta-glucosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@60-271:214.8/cov0.99		214.8
+gene_11968	625375	526	putative glucan-binding protein D			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			60.7
+gene_11969	459067	860	Glycosyltransferase family 20-domain containing protein	GT20		GT20				GT20		GT20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT20[-]@40-514:665.1/cov0.99		665.1
+gene_11979	422659	478	expressed protein			CBM63						CBM63:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			56.5
+gene_12001	498387	315	SGNH hydrolase-type esterase domain-containing protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			98.0
+gene_12067	463370	478	putative cellulase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@149-462:240.9/cov0.95		240.9
+gene_12095	607487	392	Glycoside hydrolase superfamily	GH10		GH10				GH10		GH10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH10[-]@93-294:146.8/cov0.55		146.8
+gene_12186	464119	457	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			51.4
+gene_12200	423270	452	Alpha-1%2C3/1%2C6-mannosyltransferase ALG2	GT4		GT4				GT4		GT4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT4[-]@209-400:108.6/cov0.92		108.6
+gene_12202	464545	532	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_22	CBM6;GH43	GH43_22			GH43	GH43_22	CBM6:hmmer_relaxed_only;GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_22]@231-503:182.4/cov0.93(2nd GH43_21 -54.5)		182.4
+gene_12232	531040	707	Glycosyltransferase family 17-domain containing protein	GT17		GT17				GT17		GT17:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT17[-]@215-365:101.2/cov0.47		101.2
+gene_12242	532347	738	expressed protein	CE18		CE18				CE18		CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@259-627:222.3/cov0.99		222.3
+gene_12276	464242	767	expressed protein	PL4	PL4_2	PL4	PL4_2			PL4	PL4_2	PL4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL4[PL4_2]@15-587:412.8/cov0.98(2nd PL4_4 -116.2)		412.8
+gene_12299	462777	226	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			93.3
+gene_12319	154705	2887	expressed protein			GT4						GT4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			65.3
+gene_12337	462513	722	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@341-582:274.3/cov0.45		274.3
+gene_12518	627247	496	Glycosyl hydrolase%2C five-bladed beta-propellor domain-containing protein	GH43	GH43_2	GH43	GH43_2			GH43	GH43_2	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_2]@28-312:335.2/cov1.00(2nd GH43_29 -100.8)		335.2
+gene_12570	607045	167	Mannosyltransferase putative-domain containing protein			GT71						GT71:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			87.1
+gene_12600	406578	796	expressed protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@229-598:227.1/cov0.99		227.1
+gene_12682	462074	295	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			58.5
+gene_12683	161169	901	crystal structures of clostridium Thermocellum Xyloglucanase			GH74						GH74:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			69.6
+gene_12776	120470	431	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			78.4
+gene_12802	465561	820	beta-glucosidase-related glycosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@527-781:184.4/cov0.79		184.4
+gene_12875	531244	724	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			91.3
+gene_12902	460030	515	expressed protein			GT4						GT4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			78.3
+gene_13092	467035	412	Mannosyltransferase (PIG-M)-domain containing protein	GT50		GT50				GT50		GT50:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT50[-]@128-384:292.6/cov1.00		292.6
+gene_13235	498021	252	Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase-domain containing protein	GH73		GH73				GH73		GH73:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH73[-]@107-243:112.4/cov0.92		112.4
+gene_13237	596610	334	Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase-domain containing protein	GH73		GH73				GH73		GH73:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH73[-]@193-325:113.8/cov0.89		113.8
+gene_13260	465501	361	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			93.3
+gene_13279	466501	691	Dolichyl-phosphate-mannose-protein mannosyltransferase-domain containing protein	GT39		GT39				GT39		GT39:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT39[-]@14-258:181.3/cov1.00		181.3
+gene_13313	462963	311	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@108-308:280.7/cov0.99		280.7
+gene_13402	185039	369	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			79.7
+gene_13437	466378	212	expressed protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			55.3
+gene_13446	520156	326	cellobiohydrolase Cel6B	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@1-292:289.4/cov0.89		289.4
+gene_13447	437239	445	putative cellulase	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@97-411:298.4/cov0.96		298.4
+gene_13505	626998	367	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@166-351:121.2/cov1.00		121.2
+gene_13506	626999	1602	UDP-glucose:Glycoprotein Glucosyltransferase-domain containing protein	GT24		GT24				GT24		GT24:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT24[-]@1287-1534:438.6/cov1.00		438.6
+gene_13507	531024	535	Pectin lyase fold/virulence factor	PL1	PL1_6	PL1	PL1_6			PL1	PL1_6	PL1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	PL1[PL1_6]@131-357:259.1/cov0.97(2nd PL1_7 -144.0)		259.1
+gene_13576	407514	748	Glycosyltransferase family 20-domain containing protein	GT20		GT20				GT20		GT20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT20[-]@9-468:540.2/cov0.85		540.2
+gene_13683	465258	405	hypothetical protein			GT1						GT1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			58.1
+gene_13759	255720	1062	expressed protein	CBM87;CE18		CBM87;CE18				CBM87;CE18		CBM87:hmmer_strict;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM87[-]@33-256:111.1/cov0.97;CE18[-]@257-623:212.3/cov0.99		212.3
+gene_13824	463170	111	Mannosyl-glycoprotein endo-beta-N-acetylglucosamidase-like domain-containing protein			GH73						GH73:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			80.0
+gene_13833	492261	273	Glycosyl transferase family 11-domain containing protein	GT11		GT11				GT11		GT11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT11[-]@1-270:167.2/cov0.95		167.2
+gene_13850	554838	653	Glycoside hydrolase superfamily	GH20		GH20				GH20		GH20:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH20[-]@98-421:124.3/cov0.97		124.3
+gene_13858	423736	1041	Chitin synthase-domain containing protein	GT2	GT2_Chitin_synth_2	GT2	GT2_Chitin_synth_2			GT2	GT2_Chitin_synth_2	GT2:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT2[GT2_Chitin_synth_2]@499-1013:683.5/cov0.98		683.5
+gene_13886	235393	413	oxidoreductase domain protein			GH109						GH109:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			52.5
+gene_13901	531563	315	expressed protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			53.2
+gene_13916	407698	263	carbohydrate esterase family 4 protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@53-189:105.7/cov0.93		105.7
+gene_13977	601572	272	hypothetical protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			99.6
+gene_14278	532022	187	expressed protein			GH25						GH25:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			63.1
+gene_14385	629274	515	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@285-476:226.1/cov1.00		226.1
+gene_14418	626868	304	expressed protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@47-294:113.5/cov0.85		113.5
+gene_14518	466099	340	hypothetical protein			CE4						CE4:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			95.4
+gene_14618	408374	519	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@243-491:122.9/cov0.94		122.9
+gene_14735	517968	275	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@33-273:133.2/cov0.98		133.2
+gene_14786	271377	163	RlpA-like double-psi beta-barrel-containing protein domain-containing protein	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@1-149:220.8/cov0.74		220.8
+gene_14801	628646	426	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@54-338:205.9/cov0.97		205.9
+gene_14938	465051	283	Concanavalin A-like lectin/glucanase domain-containing protein	GH16	GH16_21	GH16	GH16_21			GH16	GH16_21	GH16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH16[GH16_21]@87-276:107.7/cov0.85		107.7
+gene_14950	463469	718	expressed protein	CBM13		CBM13;GH39				CBM13		CBM13:hmmer_strict;GH39:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)	CBM13[-]@465-634:116.1/cov0.77		116.1
+gene_15047	589658	355	glycosyltransferase	GT101		GT101				GT101		GT101:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT101[-]@110-331:273.2/cov1.00		273.2
+gene_15179	465285	350	expressed protein	CE4		CE4				CE4		CE4:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE4[-]@140-274:108.6/cov0.92		108.6
+gene_15204	502057	301	Glycoside hydrolase superfamily	GH25		GH25				GH25		GH25:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH25[-]@81-268:112.3/cov1.00		112.3
+gene_15264	407825	302	Glycoside hydrolase	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@2-301:172.8/cov0.79		172.8
+gene_15456	581481	313	Glycoside hydrolase superfamily	GH114		GH114				GH114		GH114:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH114[-]@26-221:207.3/cov1.00		207.3
+gene_15841	517943	368	dolichyl-P-Man:Man(5)GlcNAc(2)-PP-dolichyl mannosyltransferase	GT58		GT58				GT58		GT58:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT58[-]@82-334:296.2/cov0.72		296.2
+gene_16292	629647	348	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@156-345:248.7/cov0.99		248.7
+gene_16349	465716	586	protein XynD	GH43	GH43_16	GH43	GH43_16			GH43	GH43_16	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_16]@42-348:417.3/cov0.99(2nd GH43_29 -238.9)		417.3
+gene_16875	496111	451	hypothetical protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			80.5
+gene_17040	465410	494	family 43 glycosyl hydrolase	GH43	GH43_35	GH43	GH43_35			GH43	GH43_35	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_35]@8-341:387.0/cov1.00(2nd GH43_29 -273.0)		387.0
+gene_17120	499875	331	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@50-294:132.0/cov1.00		132.0
+gene_17121	465601	133	expressed protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			68.1
+gene_17692	609856	726	hypothetical protein			GH74						GH74:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			48.4
+gene_17824	584189	334	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@1-124:140.7/cov0.40		140.7
+gene_18294	558159	767	Glycoside hydrolase superfamily	GH18		GH18				GH18		GH18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH18[-]@408-764:192.6/cov0.95		192.6
+gene_19199	476558	493	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@145-382:115.5/cov0.94		115.5
+gene_19201	426505	334	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			97.2
+gene_19257	608943	1221	hypothetical protein	GT8		GT8				GT8		GT8:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT8[-]@1-235:143.9/cov0.88		143.9
+gene_19415	556840	519	Alpha/Beta hydrolase fold	CE1		CE1				CE1		CE1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE1[-]@243-491:122.9/cov0.94		122.9
+gene_19639	592855	312	SGNH hydrolase-type esterase domain-containing protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			96.1
+gene_19641	592863	444	hypothetical protein			GT92						GT92:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			64.4
+gene_20138	406636	264	hypothetical protein	GT10		GT10				GT10		GT10:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT10[-]@1-264:224.9/cov0.60		224.9
+gene_20140	422729	361	expressed protein			GT34						GT34:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			81.2
+gene_20583	466317	620	beta-glucosidase	GH1		GH1				GH1		GH1:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH1[-]@33-619:473.7/cov0.98		473.7
+gene_20625	566855	342	hypothetical protein			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			53.8
+gene_21209	536429	435	SGNH hydrolase-type esterase domain-containing protein			CBM22						CBM22:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			56.8
+gene_21553	470987	391	Glycoside hydrolase superfamily	GH5	GH5_4	GH5	GH5_4			GH5	GH5_4	GH5:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH5[GH5_4]@53-331:277.5/cov0.88(2nd GH5_25 -145.9)		277.5
+gene_21557	439987	560	endo-1%2C4-beta-xylanase	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@361-549:192.2/cov0.96		192.2
+gene_21603	630705	963	hypothetical protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@296-590:164.7/cov0.75		164.7
+gene_21915	412318	595	Alg9-like mannosyltransferase family-domain containing protein	GT22		GT22				GT22		GT22:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT22[-]@68-468:347.8/cov1.00		347.8
+gene_22585	531059	282	expressed protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			89.0
+gene_22586	553906	333	Glycosyl transferase	GT11		GT11				GT11		GT11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT11[-]@51-331:232.8/cov0.99		232.8
+gene_22921	480626	394	Alpha/Beta hydrolase fold			CE1						CE1:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			64.1
+gene_23050	16536	994	expressed protein	CE18		CBM87;CE18				CE18		CBM87:hmmer_relaxed_only;CE18:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE18[-]@256-621:201.5/cov0.99		201.5
+gene_23051	424724	485	cellulosomal glycoside hydrolase family 6 exoglucanase Cel6A	GH6		GH6				GH6		GH6:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH6[-]@136-451:307.5/cov0.96		307.5
+gene_23168	108390	506	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@44-228:139.5/cov0.97		139.5
+gene_23718	510014	422	Alg9-like mannosyltransferase family-domain containing protein	GT22		GT22				GT22		GT22:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT22[-]@1-295:208.0/cov0.80		208.0
+gene_23844	556442	380	endo-1%2C4-beta-xylanase	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@46-241:193.3/cov1.00		193.3
+gene_23915	627520	1145	GDSL-like Lipase/Acylhydrolase-domain containing protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@49-293:118.7/cov0.99;CE16[-]@342-586:125.9/cov1.00;CE16[-]@616-860:124.9/cov1.00;CE16[-]@884-1128:127.9/cov1.00		127.9
+gene_23977	633620	374	endoglucanase 45A	GH45		GH45				GH45		GH45:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH45[-]@157-360:275.9/cov0.99		275.9
+gene_24013	633492	745	Concanavalin A-like lectin/glucanase domain-containing protein	GH11		GH11				GH11		GH11:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH11[-]@178-360:104.1/cov0.86		104.1
+gene_24607	518314	884	Trehalase-domain containing protein	GH37		GH37				GH37		GH37:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH37[-]@252-857:384.9/cov0.99		384.9
+gene_24828	604044	281	Mannosyltransferase putative-domain containing protein			GT71						GT71:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			81.6
+gene_25104	629964	854	beta-glucosidase	GH3		GH3				GH3		GH3:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH3[-]@598-815:171.3/cov0.91		171.3
+gene_25525	102244	547	Glycosyltransferase family 17-domain containing protein	GT17		GT17				GT17		GT17:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GT17[-]@55-207:104.7/cov0.46		104.7
+gene_25691	501122	461	Glycosyltransferase family 92-domain containing protein			GT92						GT92:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			64.4
+gene_25961	508785	135	Concanavalin A-like lectin/glucanase domain-containing protein			GH16	GH16_27					GH16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			45.2
+gene_25991	532037	307	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@45-293:110.5/cov0.91		110.5
+gene_26134	89920	672	hypothetical protein	CBM13		CBM13				CBM13		CBM13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM13[-]@417-572:101.7/cov0.71		101.7
+gene_26622	561668	167	hypothetical protein			CE16						CE16:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			87.7
+gene_27353	531186	307	hypothetical protein	CE16		CE16				CE16		CE16:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CE16[-]@45-293:110.5/cov0.91		110.5
+gene_27750	584590	700	expressed protein	CBM13		CBM13				CBM13		CBM13:hmmer_strict	NA(no JGI CAZ_anno for this organism)	CBM13[-]@445-598:101.9/cov0.70		101.9
+gene_28974	606138	326	alpha-N-arabinofuranosidase	GH43	GH43_1	GH43	GH43_1			GH43	GH43_1	GH43:hmmer_strict	NA(no JGI CAZ_anno for this organism)	GH43[GH43_1]@8-317:506.4/cov1.00(2nd GH43_29 -296.9)		506.4
+gene_29036	595725	929	expressed protein			CBM87;CE18						CBM87:hmmer_relaxed_only;CE18:hmmer_relaxed_only	NA(no JGI CAZ_anno for this organism)			80.9

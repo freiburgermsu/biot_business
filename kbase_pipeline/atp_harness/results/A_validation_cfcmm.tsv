@@ -1,0 +1,51 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	unknown_formula_secreted	kos	exchanges	paper_value	reproduced
+CFCMM_251530/2/2	CI(full CFCMM)	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00007_e0:-5.9994;EX_cpd00001_e0:5.9994;EX_cpd00363_e0:0.0002;EX_cpd00011_e0:5.9996	30	True
+CFCMM_251530/2/2	CI(full CFCMM)	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0	2	True
+CFCMM_251530/2/2	CI(full CFCMM)	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0				0	True
+CFCMM_251530/2/2	CI(full CFCMM)	acetate_aerobic	cpd00029	True	8.25	optimal	ok	0.0			EX_cpd00067_e0:-0.9999;EX_cpd00137_e0:0.0;EX_cpd00007_e0:-1.9998;EX_cpd00029_e0:-1.0;EX_cpd00001_e0:1.9999;EX_cpd00011_e0:1.9998	8.25	True
+CFCMM_251530/2/2	CI(full CFCMM)	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0				0	True
+CFCMM_251530/2/2	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0		frxn13726_m0	EX_cpd00361_e0:0.0001;EX_cpd00027_e0:-1.0;EX_cpd00007_e0:-5.9994;EX_cpd00001_e0:5.9995;EX_cpd00011_e0:5.9995	22	True
+CFCMM_251530/2/2	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_251530/2/2	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0			
+CFCMM_251530/2/2	noCI	acetate_aerobic	cpd00029	True	5.25	optimal	ok	0.0		frxn13726_m0	EX_cpd00067_e0:-0.9999;EX_cpd00137_e0:0.0;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00001_e0:1.9999;EX_cpd00011_e0:1.9998		
+CFCMM_251530/2/2	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0			
+CFCMM_251530/2/2	noCI_noTH	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00361_e0:0.0001;EX_cpd00027_e0:-1.0;EX_cpd00007_e0:-5.9994;EX_cpd00001_e0:5.9995;EX_cpd00011_e0:5.9995	22	True
+CFCMM_251530/2/2	noCI_noTH	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_251530/2/2	noCI_noTH	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0			
+CFCMM_251530/2/2	noCI_noTH	acetate_aerobic	cpd00029	True	5.25	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00067_e0:-0.9999;EX_cpd00137_e0:0.0;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00001_e0:1.9999;EX_cpd00011_e0:1.9998		
+CFCMM_251530/2/2	noCI_noTH	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;rxn00083_m0			
+CFCMM_251530/2/2	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0		frxn35348_m0	EX_cpd00067_e0:0.0001;EX_cpd00027_e0:-1.0;EX_cpd00007_e0:-5.9993;EX_cpd00001_e0:5.9992;EX_cpd00363_e0:0.0002;EX_cpd00011_e0:5.9995	12	True
+CFCMM_251530/2/2	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_251530/2/2	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn35348_m0			
+CFCMM_251530/2/2	AOX_CIIIko	acetate_aerobic	cpd00029	True	2.25	optimal	ok	-0.0		frxn35348_m0	EX_cpd00067_e0:-0.9999;EX_cpd00137_e0:0.0;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00001_e0:1.9999;EX_cpd00011_e0:1.9999		
+CFCMM_251530/2/2	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn35348_m0			
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0		frxn13726_m0;frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00007_e0:-5.9988;EX_cpd00001_e0:5.9988;EX_cpd00363_e0:0.0004;EX_cpd00011_e0:5.9992	4	True
+CFCMM_251530/2/2	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0;frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_251530/2/2	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0;frxn35348_m0			
+CFCMM_251530/2/2	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;frxn35348_m0			
+CFCMM_251530/2/2	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;frxn35348_m0			
+CFCMM_from_S11.mstemplate	CI(full CFCMM)	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00001_e0:5.9994;EX_cpd00363_e0:0.0002;EX_cpd00007_e0:-5.9994;EX_cpd00011_e0:5.9996	30	True
+CFCMM_from_S11.mstemplate	CI(full CFCMM)	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0			EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0	2	True
+CFCMM_from_S11.mstemplate	CI(full CFCMM)	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0				0	True
+CFCMM_from_S11.mstemplate	CI(full CFCMM)	acetate_aerobic	cpd00029	True	8.25	optimal	ok	-0.0			EX_cpd00001_e0:1.9999;EX_cpd00067_e0:-0.9999;EX_cpd00007_e0:-1.9998;EX_cpd00029_e0:-1.0;EX_cpd00137_e0:0.0;EX_cpd00011_e0:1.9998	8.25	True
+CFCMM_from_S11.mstemplate	CI(full CFCMM)	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0				0	True
+CFCMM_from_S11.mstemplate	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0		frxn13726_m0	EX_cpd00027_e0:-1.0;EX_cpd00001_e0:5.9995;EX_cpd00007_e0:-5.9994;EX_cpd00011_e0:5.9995;EX_cpd00361_e0:0.0001	22	True
+CFCMM_from_S11.mstemplate	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_from_S11.mstemplate	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0			
+CFCMM_from_S11.mstemplate	noCI	acetate_aerobic	cpd00029	True	5.25	optimal	ok	0.0		frxn13726_m0	EX_cpd00001_e0:1.9999;EX_cpd00067_e0:-0.9999;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00137_e0:0.0;EX_cpd00011_e0:1.9998		
+CFCMM_from_S11.mstemplate	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0			
+CFCMM_from_S11.mstemplate	noCI_noTH	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00027_e0:-1.0;EX_cpd00001_e0:5.9995;EX_cpd00007_e0:-5.9994;EX_cpd00011_e0:5.9995;EX_cpd00361_e0:0.0001	22	True
+CFCMM_from_S11.mstemplate	noCI_noTH	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_from_S11.mstemplate	noCI_noTH	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0;rxn00083_m0			
+CFCMM_from_S11.mstemplate	noCI_noTH	acetate_aerobic	cpd00029	True	5.25	optimal	ok	0.0		frxn13726_m0;rxn00083_m0	EX_cpd00001_e0:1.9999;EX_cpd00067_e0:-0.9999;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00137_e0:0.0;EX_cpd00011_e0:1.9998		
+CFCMM_from_S11.mstemplate	noCI_noTH	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;rxn00083_m0			
+CFCMM_from_S11.mstemplate	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0		frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00001_e0:5.9993;EX_cpd00363_e0:0.0002;EX_cpd00007_e0:-5.9993;EX_cpd00011_e0:5.9995	12	True
+CFCMM_from_S11.mstemplate	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_from_S11.mstemplate	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn35348_m0			
+CFCMM_from_S11.mstemplate	AOX_CIIIko	acetate_aerobic	cpd00029	True	2.25	optimal	ok	0.0		frxn35348_m0	EX_cpd00001_e0:1.9999;EX_cpd00067_e0:-0.9999;EX_cpd00007_e0:-1.9999;EX_cpd00029_e0:-1.0;EX_cpd00137_e0:0.0;EX_cpd00011_e0:1.9999		
+CFCMM_from_S11.mstemplate	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn35348_m0			
+CFCMM_from_S11.mstemplate	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	-0.0		frxn13726_m0;frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00001_e0:5.9988;EX_cpd00363_e0:0.0004;EX_cpd00007_e0:-5.9988;EX_cpd00011_e0:5.9992	4	True
+CFCMM_from_S11.mstemplate	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0		frxn13726_m0;frxn35348_m0	EX_cpd00027_e0:-1.0;EX_cpd00363_e0:2.0;EX_cpd00011_e0:2.0		
+CFCMM_from_S11.mstemplate	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0		frxn13726_m0;frxn35348_m0			
+CFCMM_from_S11.mstemplate	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;frxn35348_m0			
+CFCMM_from_S11.mstemplate	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0		frxn13726_m0;frxn35348_m0			

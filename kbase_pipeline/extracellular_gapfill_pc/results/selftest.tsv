@@ -1,0 +1,17 @@
+test	pass	detail
+all added reactions element-balanced (ModelSEED DB formulas)	True	[]
+all added reactions charge-balanced (ModelSEED DB charges)	True	
+every reaction has a gene_N GPR	True	
+deacetylation GPR = 6 secreted CE genes	True	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903
+DS placeholder recorded on metabolite	True	
+all extracellular reactions irreversible	True	
+draft carbon-creating cellulose reaction closed; cpd11746 ATP <= 30	True	(1, 20.0)
+arbitrary DS values balanced	True	
+DS=3 formula	True	C12H16O8
+fallback tier 'no_secretion_evidence' when no gate_pass gene	True	no_secretion_evidence
+oxidative AA9 reaction balanced and needs O2	True	
+every medium compound has an EX_	True	
+no medium compound without e0 species	True	
+transporters added only with gene evidence and source match	True	9
+class-pool fix idempotent	True	(78, 0)
+JSON round-trip keeps CA formula and DS note	True	

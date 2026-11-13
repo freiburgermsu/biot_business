@@ -1,0 +1,5 @@
+round	status	n_items	n_new	n_reversed	n_rejected	rejected	seconds
+1	solution	21	21	0	4	rxn00570_c0<;rxn01188_c0>;rxn01827_c0<;rxn03783_c0<	55.0
+2	solution	22	22	0	2	rxn01822_c0<;rxn03978_c0>	30.0
+3	solution	21	21	0	1	rxn01820_c0<	25.7
+4	solution	19	19	0	0		11.1

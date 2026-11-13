@@ -1,0 +1,24 @@
+modelseedpy 0.4.3
+Set parameter Username
+2026-11-12 18:44:23,496 gurobipy INFO Set parameter Username
+Set parameter LicenseID to value 2806771
+2026-11-12 18:44:23,497 gurobipy INFO Set parameter LicenseID to value 2806771
+Academic license - for non-commercial use only - expires 2027-04-14
+2026-11-12 18:44:23,499 gurobipy INFO Academic license - for non-commercial use only - expires 2027-04-14
+2026-11-12 18:44:55,522 atp_safe_gapfill INFO MSGapfill built in 8.1s: 12011 gapfill-model reactions, 9138 candidates, 491 re-openings reverted
+2026-11-12 18:45:22,682 atp_safe_gapfill INFO gapfill round 1: 43 items, 2 rejected (27.2s)
+2026-11-12 18:45:42,614 atp_safe_gapfill INFO gapfill round 2: 42 items, 1 rejected (19.7s)
+2026-11-12 18:45:52,474 atp_safe_gapfill INFO gapfill round 3: 43 items, 0 rejected (9.6s)
+cobrakbase 0.4.0
+Read LP format model from file /tmp/tmpuewpmggd.lp
+2026-11-12 18:46:07,979 gurobipy INFO Read LP format model from file /tmp/tmpuewpmggd.lp
+Reading time = 0.01 seconds
+2026-11-12 18:46:07,979 gurobipy INFO Reading time = 0.01 seconds
+: 9219 rows, 5832 columns, 19202 nonzeros
+2026-11-12 18:46:07,979 gurobipy INFO : 9219 rows, 5832 columns, 19202 nonzeros
+2026-11-12 18:46:17,649 atp_safe_gapfill INFO MSGapfill built in 8.2s: 12011 gapfill-model reactions, 9095 candidates, 534 re-openings reverted
+2026-11-12 18:47:05,728 atp_safe_gapfill INFO gapfill round 1: 18 items, 4 rejected (48.1s)
+2026-11-12 18:47:50,855 atp_safe_gapfill INFO gapfill round 2: 22 items, 2 rejected (44.8s)
+2026-11-12 18:48:26,645 atp_safe_gapfill INFO gapfill round 3: 21 items, 1 rejected (35.4s)
+2026-11-12 18:48:39,135 atp_safe_gapfill INFO gapfill round 4: 19 items, 0 rejected (12.2s)
+2026-11-12 18:50:03,108 extracellular_gapfill_pc INFO done in 339.6s

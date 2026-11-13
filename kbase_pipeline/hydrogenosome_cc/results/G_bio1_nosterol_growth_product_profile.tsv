@@ -1,0 +1,17 @@
+biomass	growth	fraction_of_max_growth	product	exchange	pFBA_at_max	pFBA_per_glc_eq_C_uptake	FVA_min	FVA_max
+bio1_nosterol	0.055076	1.0	H2	EX_cpd11640_e0	3.35533	2.8031	3.35533	3.4282
+bio1_nosterol	0.055076	1.0	formate	EX_cpd00047_e0	0.10627	0.0888	0.0334	0.10627
+bio1_nosterol	0.055076	1.0	acetate	EX_cpd00029_e0	1.7468	1.4593	1.7468	1.7468
+bio1_nosterol	0.055076	1.0	ethanol	EX_cpd00363_e0	0.0	0.0	0.0	0.0
+bio1_nosterol	0.055076	1.0	D-lactate	EX_cpd00221_e0	0.0	0.0	0.0	0.0
+bio1_nosterol	0.055076	1.0	L-lactate	EX_cpd00159_e0	0.0	0.0	0.0	0.0
+bio1_nosterol	0.055076	1.0	succinate	EX_cpd00036_e0	0.0	0.0	0.0	0.0
+bio1_nosterol	0.055076	1.0	CO2	EX_cpd00011_e0	1.57921	1.3193	1.57921	100.0
+bio1_nosterol	0.055076	0.9	H2	EX_cpd11640_e0	3.35533	2.8031	0.09404	3.50334
+bio1_nosterol	0.055076	0.9	formate	EX_cpd00047_e0	0.10627	0.0888	0.0	0.5136
+bio1_nosterol	0.055076	0.9	acetate	EX_cpd00029_e0	1.7468	1.4593	1.36313	1.80296
+bio1_nosterol	0.055076	0.9	ethanol	EX_cpd00363_e0	0.0	0.0	0.0	0.16118
+bio1_nosterol	0.055076	0.9	D-lactate	EX_cpd00221_e0	0.0	0.0	0.0	0.16118
+bio1_nosterol	0.055076	0.9	L-lactate	EX_cpd00159_e0	0.0	0.0	0.0	0.0
+bio1_nosterol	0.055076	0.9	succinate	EX_cpd00036_e0	0.0	0.0	0.0	0.41796
+bio1_nosterol	0.055076	0.9	CO2	EX_cpd00011_e0	1.57921	1.3193	0.37637	100.0

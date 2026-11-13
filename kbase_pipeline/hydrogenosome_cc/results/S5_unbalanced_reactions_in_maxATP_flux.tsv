@@ -1,0 +1,6 @@
+reaction	flux_pFBA_maxATP_glc_anaerobic	imbalance_model_formulas	compartments	gpr	equation
+rxn00781_c0	2.0	"{""H"": 1}"	c0	gene_12326 or gene_12946	cpd00003_c0 + cpd00009_c0 + cpd00102_c0 <=> cpd00004_c0 + cpd00067_c0 + cpd00203_c0
+rxn00545_c0	1.0	"{""H"": 1}"	c0	gene_6453	cpd00002_c0 + cpd00072_c0 --> cpd00008_c0 + cpd00067_c0 + cpd00290_c0
+rxn01100_c0	-2.0	"{""H"": 1}"	c0	gene_9652	cpd00002_c0 + cpd00169_c0 <=> cpd00008_c0 + cpd00203_c0
+rxn00511_c0	0.2	"{""H"": -4}"	c0	gene_936	cpd00005_c0 + cpd00024_c0 + cpd00039_c0 + 5 cpd00067_c0 <=> cpd00001_c0 + cpd00006_c0 + cpd00351_c0
+rxn00317_c0	-0.2	"{""H"": 1}"	c0		cpd00024_c0 + cpd00039_c0 <=> cpd00023_c0 + cpd00067_c0 + cpd02522_c0

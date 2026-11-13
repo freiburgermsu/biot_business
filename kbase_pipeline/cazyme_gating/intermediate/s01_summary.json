@@ -1,0 +1,58 @@
+{
+ "n_rows_csv": 2400,
+ "n_rows_after_exact_dedup": 2400,
+ "n_hmms_searched": 344,
+ "n_parent_families_searched": 156,
+ "filter": "strict: domain bitscore >= 100.0 and hmm coverage >= 0.35; relaxed: coverage only",
+ "orgs": {
+  "Phchr4_2": {
+   "n_hit_rows": 1106,
+   "n_rows_pass_strict": 593,
+   "n_rows_pass_relaxed": 970,
+   "n_genes_any_row": 417,
+   "n_genes_strict": 347,
+   "n_genes_relaxed": 399,
+   "n_genes_with_cross_family_suppression_strict": 2,
+   "n_hits_genes_missing_protein": 0,
+   "n_genes_jgi_caz": 356,
+   "n_genes_merged": 381,
+   "agreement_counts": {
+    "identical_families": 293,
+    "jgi_only": 34,
+    "partial_overlap": 25,
+    "neither_strict(relaxed_only)": 22,
+    "hmmer_only": 15,
+    "gene_not_in_TPM_file": 13,
+    "disjoint": 4
+   },
+   "tpm_universe": {
+    "n_genes": 10870,
+    "jgi_annotated": 356,
+    "hmmer_strict_annotated": 337,
+    "both": 322,
+    "jgi_only": 34,
+    "hmmer_only": 15,
+    "gene_level_jaccard": 0.868,
+    "both_with_identical_family_sets": 293,
+    "both_with_any_shared_family": 318,
+    "jgi_only_genes_whose_families_were_not_searched": 3
+   }
+  },
+  "Caecom1": {
+   "n_hit_rows": 1294,
+   "n_rows_pass_strict": 662,
+   "n_rows_pass_relaxed": 1255,
+   "n_genes_any_row": 538,
+   "n_genes_strict": 400,
+   "n_genes_relaxed": 529,
+   "n_genes_with_cross_family_suppression_strict": 1,
+   "n_hits_genes_missing_protein": 0
+  }
+ },
+ "tpm_id_check": {
+  "n_tpm_rows": 10870,
+  "n_geneid_not_in_gff": 0,
+  "n_proteinid_mismatch": 0,
+  "examples": []
+ }
+}

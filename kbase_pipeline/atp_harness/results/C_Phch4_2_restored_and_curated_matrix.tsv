@@ -1,0 +1,11 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	unknown_formula_secreted	kos	exchanges
+Phch4_2_directions_restored	base	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:1.0;EX_cpd11791_e0:1.0;EX_cpd00027_e0:-1.0
+Phch4_2_directions_restored	base	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			EX_cpd00001_e0:1.0;EX_cpd11791_e0:1.0;EX_cpd00027_e0:-1.0
+Phch4_2_directions_restored	base	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
+Phch4_2_directions_restored	base	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
+Phch4_2_directions_restored	base	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0			
+Phch4_2_curated_pregraft	base	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0			EX_cpd00001_e0:1.4997;EX_cpd00159_e0:0.0004;EX_cpd00007_e0:-0.7499;EX_cpd00067_e0:1.5001;EX_cpd00036_e0:1.4997;EX_cpd00027_e0:-1.0
+Phch4_2_curated_pregraft	base	glucose_anaerobic	cpd00027	False	3.5	optimal	ok	0.2502			EX_cpd00001_e0:0.7505;EX_cpd00040_e0:0.7463;EX_cpd00011_e0:-0.7463;EX_cpd00118_e0:0.2502;EX_cpd00067_e0:0.0007;EX_cpd00036_e0:1.0007;EX_cpd00027_e0:-1.0;EX_cpd00013_e0:-0.5003
+Phch4_2_curated_pregraft	base	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0			
+Phch4_2_curated_pregraft	base	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0			
+Phch4_2_curated_pregraft	base	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0			

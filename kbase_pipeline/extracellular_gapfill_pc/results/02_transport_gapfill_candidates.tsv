@@ -1,0 +1,7 @@
+cpd	name	audit_class	decision	reason
+cpd00263	Pyridoxol	no_uptake_route	gapfill_candidate	pyridoxol: NCS1 family (TPN1-like) present but substrate cannot be resolved from the family
+cpd00104	BIOT	no_uptake_route	gapfill_candidate	biotin: VHT1 is an MFS (PF07690, >100 genes) - not specific
+cpd00098	Choline	no_uptake_route	gapfill_candidate	choline: gene_1576 'plasma-membrane choline transporter domain' (CTL/PNS1 family, function unclear)
+cpd00971	Na+	no_uptake_route	gapfill_candidate	Na+: no specific uptake evidence checked; not a bio1 precursor
+cpd00063	Ca2+	no_uptake_route	gapfill_candidate	Ca2+: only 2 genes with the generic ion-channel domain PF00520 (cannot separate Cch1 from K+/Na+ channels)
+cpd11574	Molybdate	no_e0_species	gapfill_candidate	molybdate: no MOT1/MOT2-type transporter family hit; not a bio1 precursor

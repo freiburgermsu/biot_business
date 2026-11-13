@@ -1,0 +1,59 @@
+cpd	msdb_name	msdb_formula	msdb_charge	is_obsolete	linked_compound	expected_formula	expected_from	formula_check	formula_detail	media	note
+cpd00001	H2O	H2O	0	0	null	H2O	CSV:water	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00007	O2	O2	0	0	null	O2	CSV:dioxygen	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00009	Phosphate	HO4P	-2	0	null	HPO4	CSV:inorganic_phosphate	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00011	CO2	CO2	0	0	null	CO2	CSV:carbon_dioxide	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00013	NH3	H4N	1	0	cpd19013	NH4	CSV:ammonium	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	ModelSEED 'NH3' is stored as NH4+ (H4N, charge +1); same compound used for ammonium
+cpd00023	L-Glutamate	C5H8NO4	-1	0	null	C5H9NO4	CSV:L-glutamate_glutamine	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00027	D-Glucose	C6H12O6	0	0	null	C6H12O6	CSV:glucose	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic	
+cpd00029	Acetate	C2H3O2	-1	0	null	C2H4O2	expected (added compound)	protonation_only	dH=-1, msdb_charge=-1	ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00030	Mn2+	Mn	2	0	cpd20863	Mn	CSV:manganese	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00033	Glycine	C2H5NO2	0	0	null	C2H5NO2	CSV:L-glycine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00034	Zn2+	Zn	2	0	null	Zn	CSV:zinc	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00035	L-Alanine	C3H7NO2	0	0	null	C3H7NO2	CSV:L-alanine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00039	L-Lysine	C6H15N2O2	1	0	null	C6H14N2O2	CSV:L-lysine	protonation_only	dH=+1, msdb_charge=1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00041	L-Aspartate	C4H6NO4	-1	0	null	C4H7NO4	CSV:L-aspartate_asparagine	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00048	Sulfate	O4S	-2	0	null	SO4	CSV:sulfate	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00051	L-Arginine	C6H15N4O2	1	0	null	C6H14N4O2	CSV:L-arginine	protonation_only	dH=+1, msdb_charge=1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00053	L-Glutamine	C5H9N2O3	-1	0	null	C5H10N2O3	CSV:L-glutamate_glutamine	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00054	L-Serine	C3H7NO3	0	0	null	C3H7NO3	CSV:L-serine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00058	Cu2+	Cu	2	0	null	Cu	CSV:copper	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00060	L-Methionine	C5H11NO2S	0	0	null	C5H11NO2S	CSV:L-methionine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00063	Ca2+	Ca	2	0	null	Ca	CSV:calcium	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00065	L-Tryptophan	C11H12N2O2	0	0	null	C11H12N2O2	CSV:L-tryptophan	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00066	L-Phenylalanine	C9H11NO2	0	0	null	C9H11NO2	CSV:L-phenylalanine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00067	H+	H	1	0	null	H	expected (added compound)	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00069	L-Tyrosine	C9H11NO3	0	0	null	C9H11NO3	CSV:L-tyrosine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00076	Sucrose	C12H22O11	0	0	null	C12H22O11	CSV:sucrose	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00082	D-Fructose	C6H12O6	0	0	cpd19102	C6H12O6	CSV:fructose	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00084	L-Cysteine	C3H7NO2S	0	0	null	C3H7NO2S	CSV:L-cysteine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00098	Choline	C5H14NO	1	0	null	C5H14NO	CSV:choline	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00099	Cl-	Cl	-1	0	null	Cl	CSV:chloride	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00104	BIOT	C10H15N2O3S	-1	0	null	C10H16N2O3S	CSV:biotin	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00107	L-Leucine	C6H13NO2	0	0	null	C6H13NO2	CSV:L-leucine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00119	L-Histidine	C6H9N3O2	0	0	null	C6H9N3O2	CSV:L-histidine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00121	L-Inositol	C6H12O6	0	0	null	C6H12O6	CSV:myo-inositol	exact		MaltExtract_aerobic,MaltExtract_anaerobic	ModelSEED primary name 'L-Inositol' is misleading; InChIKey CDAISMWEOUEBRE-GPIVLXJGSA-N and aliases (myo-inositol, KEGG C00137) identify myo-inositol - correct ID
+cpd00129	L-Proline	C5H9NO2	0	0	null	C5H9NO2	CSV:L-proline	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00132	L-Asparagine	C4H7N2O3	-1	0	null	C4H8N2O3	CSV:L-aspartate_asparagine	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00149	Co2+	Co	2	0	null	Co	expected (added compound)	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00156	L-Valine	C5H11NO2	0	0	null	C5H11NO2	CSV:L-valine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00161	L-Threonine	C4H9NO3	0	0	null	C4H9NO3	CSV:L-threonine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00179	Maltose	C12H22O11	0	0	cpd01355	C12H22O11	CSV:maltose	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00205	K+	K	1	0	null	K	CSV:potassium	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd00218	Niacin	C6H4NO2	-1	0	null	C6H5NO2	CSV:nicotinate	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00220	Riboflavin	C17H19N4O6	-1	0	null	C17H20N4O6	CSV:riboflavin	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00242	H2CO3	CHO3	-1	0	null	HCO3	CSV:bicarbonate	exact		MaltExtract_aerobic,MaltExtract_anaerobic	ModelSEED 'H2CO3' is stored as bicarbonate (CHO3, charge -1)
+cpd00254	Mg	Mg	2	0	null	Mg	CSV:magnesium	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00263	Pyridoxol	C8H11NO3	0	0	null	C8H11NO3	CSV:pyridoxine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00305	Thiamin	C12H18N4OS	2	0	null	C12H17N4OS	CSV:thiamine	protonation_only	dH=+1, msdb_charge=2	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00322	L-Isoleucine	C6H13NO2	0	0	null	C6H13NO2	CSV:L-isoleucine	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00393	Folate	C19H18N7O6	-1	0	null	C19H19N7O6	CSV:folate	protonation_only	dH=-1, msdb_charge=-1	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00644	PAN	C9H15NO5	-2	0	null	C9H17NO5	CSV:pantothenate	protonation_only	dH=-2, msdb_charge=-2	MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd00971	Na+	Na	1	0	cpd16174	Na	CSV:sodium	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd01262	Amylotriose	C18H32O16	0	0	null	C18H32O16	CSV:maltotriose	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd01329	Maltohexaose	C36H62O31	0	0	null	C36H62O31	expected (Glc)n alpha-1,4 oligomer	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd01399	Maltotetraose	C24H42O21	0	0	null	C24H42O21	expected (Glc)n alpha-1,4 oligomer	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd10515	Fe+2	Fe	2	0	null	Fe	CSV:iron	exact		MaltExtract_aerobic,MaltExtract_anaerobic,ATP_glc_aerobic,ATP_glc_anaerobic,ATP_nocarbon,ATP_acetate_aerobic,ATP_acetate_anaerobic	
+cpd10516	Fe+3	Fe	3	0	null	Fe	CSV:iron	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd11574	Molybdate	MoO4	-2	0	null	MoO4	CSV:molybdate	exact		MaltExtract_aerobic,MaltExtract_anaerobic	
+cpd15495	Maltopentaose	C30H52O26	0	0	null	C30H52O26	expected (Glc)n alpha-1,4 oligomer	exact		MaltExtract_aerobic,MaltExtract_anaerobic	

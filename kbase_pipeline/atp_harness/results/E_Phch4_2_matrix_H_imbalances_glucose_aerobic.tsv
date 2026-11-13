@@ -1,0 +1,9 @@
+reaction	kbase_id	H_imbalance_model_formulas	H_imbalance_DB_formulas	flux	equation
+rxn00248_m0	rxn00248_m0	0	-1.0	2.0	cpd00003_m0 + cpd00130_m0 <=> cpd00004_m0 + cpd00032_m0 + cpd00067_m0
+rxn00154_m0	rxn00154_m0	0	-1.0	2.0	cpd00003_m0 + cpd00010_m0 + cpd00020_m0 --> cpd00004_m0 + cpd00011_m0 + cpd00022_m0
+rxn00505_m0	rxn00505_m0	0	-1.0	2.0	cpd00003_m0 + cpd00260_m0 <=> cpd00004_m0 + cpd00011_m0 + cpd00024_m0
+rxn00616_m0	rxn00616_m0	-1	0.0	1.9878	cpd00015_m0 + cpd00067_m0 + cpd00080_m0 <=> cpd00095_m0 + cpd00982_m0
+rxn08094_m0	rxn08094_m0	0	-1.0	2.0	cpd00003_m0 + cpd00010_m0 + cpd00024_m0 <=> cpd00004_m0 + cpd00011_m0 + cpd00078_m0
+r__DASH__1002_m0	r-1002_m0	0	-1.0	1.9878	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd15291_m0
+frxn13726_m0	frxn13726_m0	0	1.0	8.0	cpd00004_m0 + 5 cpd00067_m0 + cpd15290_m0 --> cpd00003_m0 + 4 cpd00067_c0 + cpd15291_m0
+rxn09524_m0	rxn09524_m0	0	1.0	0.0122	cpd00004_c0 + cpd00067_c0 + cpd15290_m0 --> cpd00003_c0 + cpd15291_m0
