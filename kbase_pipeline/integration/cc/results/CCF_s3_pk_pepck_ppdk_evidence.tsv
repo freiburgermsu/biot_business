@@ -1,0 +1,9 @@
+role	kos	kofam_assigned_genes	best_hits(score/threshold)	model_reactions(bounds)
+pyruvate kinase	K00873;K12406			absent
+PPDK	K01006		gene_12803:K01006@0.205 gene_15484:K01006@0.195	absent
+PEP synthase	K01007		gene_15484:K01007@0.553 gene_8444:K01007@0.548	rxn00147_c0(0.0, 1000.0) rxn00147_m0(0.0, 1000.0)
+PEPCK GTP	K01596	gene_561 gene_1599 gene_6820 gene_11494	gene_6820:K01596@3.117 gene_11494:K01596@3.089	rxn00305_c0(-1000, 1000)
+PEPCK ATP	K01610			rxn00247_c0(0, 0)
+PPi-PFK	K00895;K21071		gene_3764:K21071@0.655 gene_6453:K21071@0.597	rxn00786_c0(-1000.0, 1000.0) rxn01116_c0(-1000.0, 1000.0)
+ATP-PFK	K00850;K16370	gene_2292 gene_3764 gene_6453	gene_3764:K00850@1.925 gene_6453:K00850@1.798	rxn00545_c0(0.0, 1000.0)
+NDK	K00940	gene_728 gene_729 gene_6490	gene_6490:K00940@1.732 gene_728:K00940@1.052	rxn00237_c0(-1000.0, 1000.0)

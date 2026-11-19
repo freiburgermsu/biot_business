@@ -1,0 +1,4456 @@
+{
+ "_comment": "fba_tools EditMetabolicModelParams; add workspace, fbamodel_id (the SOURCE object) and fbamodel_output_id. reactions_to_remove is a comma-separated string (fba_tools functions.pm splits it on ',').",
+ "_limitations": [
+  "drain_list (SK_/DM_ bounds) cannot be set by edit_metabolic_model",
+  "reaction rxf00176_c0: template reaction rxf00176_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxf10325_m0: template reaction rxf10325_m reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxf10424_m0: template reaction rxf10424_m reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxf10913_m0: template reaction rxf10913_m reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00003_c0: template reaction rxn00003_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00077_c0: template reaction rxn00077_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00078_c0: template reaction rxn00078_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00088_c0: template reaction rxn00088_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00100_c0: template reaction rxn00100_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00105_c0: template reaction rxn00105_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00122_c0: template reaction rxn00122_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00124_c0: template reaction rxn00124_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00190_c0: template reaction rxn00190_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00224_c0: template reaction rxn00224_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00239_c0: template reaction rxn00239_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00290_c0: template reaction rxn00290_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00333_c0: template reaction rxn00333_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00346_c0: template reaction rxn00346_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00437_c0: template reaction rxn00437_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00495_c0: template reaction rxn00495_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00653_c0: template reaction rxn00653_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00654_c0: template reaction rxn00654_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00674_c0: template reaction rxn00674_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00692_c0: template reaction rxn00692_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00834_c0: template reaction rxn00834_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00858_c0: template reaction rxn00858_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00898_c0: template reaction rxn00898_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00906_c0: template reaction rxn00906_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00908_c0: template reaction rxn00908_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00912_c0: template reaction rxn00912_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00916_c0: template reaction rxn00916_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00938_c0: template reaction rxn00938_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00952_c0: template reaction rxn00952_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00959_c0: template reaction rxn00959_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00979_c0: template reaction rxn00979_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00991_c0: template reaction rxn00991_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01022_c0: template reaction rxn01022_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01039_c0: template reaction rxn01039_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01249_c0: template reaction rxn01249_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01251_c0: template reaction rxn01251_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01257_c0: template reaction rxn01257_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01396_c0: template reaction rxn01396_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01406_c0: template reaction rxn01406_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01437_c0: template reaction rxn01437_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01438_c0: template reaction rxn01438_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01454_c0: template reaction rxn01454_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01537_c0: template reaction rxn01537_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01539_c0: template reaction rxn01539_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01602_c0: template reaction rxn01602_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01607_c0: template reaction rxn01607_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01613_c0: template reaction rxn01613_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01647_c0: template reaction rxn01647_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01653_c0: template reaction rxn01653_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01669_c0: template reaction rxn01669_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01726_c0: template reaction rxn01726_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01726_m0: not in the template but 'rxn01726' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00010_c0, cpd00022_c0, cpd00266_c0, cpd01682_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn01807_c0: template reaction rxn01807_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01927_c0: template reaction rxn01927_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01930_c0: template reaction rxn01930_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02063_c0: template reaction rxn02063_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02154_c0: template reaction rxn02154_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02155_c0: template reaction rxn02155_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02175_c0: template reaction rxn02175_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02181_c0: template reaction rxn02181_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02200_c0: template reaction rxn02200_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02201_c0: template reaction rxn02201_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02261_c0: template reaction rxn02261_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02277_c0: template reaction rxn02277_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02304_c0: template reaction rxn02304_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02305_c0: template reaction rxn02305_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02341_c0: template reaction rxn02341_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02402_c0: template reaction rxn02402_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02484_c0: template reaction rxn02484_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02503_c0: template reaction rxn02503_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02504_c0: template reaction rxn02504_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02989_c0: template reaction rxn02989_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03004_c0: template reaction rxn03004_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03075_c0: template reaction rxn03075_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03147_c0: template reaction rxn03147_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03167_c0: template reaction rxn03167_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03224_c0: template reaction rxn03224_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03445_c0: template reaction rxn03445_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03796_c0: template reaction rxn03796_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03894_c0: template reaction rxn03894_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03911_c0: template reaction rxn03911_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03913_c0: template reaction rxn03913_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn04147_c0: template reaction rxn04147_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn04680_c0: template reaction rxn04680_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn04954_c0: template reaction rxn04954_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05039_c0: template reaction rxn05039_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05040_c0: template reaction rxn05040_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05104_c0: template reaction rxn05104_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05106_c0: template reaction rxn05106_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05108_c0: template reaction rxn05108_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05114_c0: template reaction rxn05114_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05115_c0: template reaction rxn05115_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05212_c0: template reaction rxn05212_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05292_c0: template reaction rxn05292_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05467_c0: template reaction rxn05467_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05468_c0: template reaction rxn05468_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05488_c0: template reaction rxn05488_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05514_c0: template reaction rxn05514_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05616_c0: template reaction rxn05616_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05618_c0: template reaction rxn05618_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn05645_c0: template reaction rxn05645_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn06023_c0: template reaction rxn06023_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn06864_c0: template reaction rxn06864_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn07292_c0: template reaction rxn07292_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn07325_c0: template reaction rxn07325_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn08173_m0: fba_tools creates modelcompound(s) cpd00067_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08173_m0: not in the template but 'rxn08173' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00001_c0, cpd00002_c0, cpd00008_c0, cpd00009_c0, cpd00067_c0, cpd00067_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08473_c0: fba_tools creates modelcompound(s) cpd00067_p0, cpd10515_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn08473_c0: not in the template but 'rxn08473' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00067_c0, cpd00067_p0, cpd10515_c0, cpd10515_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn08981_c0: template reaction rxn08981_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn09121_c0: not in the template but 'rxn09121' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00009_e0, cpd00009_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09390_c0: fba_tools creates modelcompound(s) cpd00034_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn09390_c0: not in the template but 'rxn09390' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00034_e0, cpd00034_p0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09523_m0: fba_tools creates modelcompound(s) cpd15291_c0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
+  "reaction rxn09523_m0: not in the template but 'rxn09523' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_c0, cpd15291_c0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09524_m0: not in the template but 'rxn09524' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00003_c0, cpd00004_c0, cpd00067_c0, cpd15290_m0, cpd15291_m0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn09657_c0: template reaction rxn09657_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn09780_c0: not in the template but 'rxn09780' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00002_c0, cpd00002_m0, cpd00008_c0, cpd00008_m0, cpd00067_c0, cpd00067_m0); stoichiometry rows zero the ones absent from the curated reaction",
+  "reaction rxn10474_c0: template reaction rxn10474_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn11683_c0: template reaction rxn11683_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn12510_c0: template reaction rxn12510_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn12512_c0: template reaction rxn12512_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn12649_c0: template reaction rxn12649_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn13204_c0: template reaction rxn13204_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn13234_c0: template reaction rxn13234_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn13782_c0: template reaction rxn13782_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn13783_c0: template reaction rxn13783_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn13784_c0: template reaction rxn13784_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction"
+ ],
+ "biomass_compounds_to_change": [
+  {
+   "biomass_coefficient": "-0.00489685351114816",
+   "biomass_compound_id": "cpd15290_m0",
+   "biomass_id": "bio1"
+  },
+  {
+   "biomass_coefficient": "0",
+   "biomass_compound_id": "cpd15560_c0",
+   "biomass_id": "bio1"
+  }
+ ],
+ "biomasses_to_add": [],
+ "compounds_to_add": [
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "0",
+   "add_compound_formula": "C9.6H13.6O6.8",
+   "add_compound_id": "ca_unit_GFCA",
+   "add_compound_name": "cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide))"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "0",
+   "add_compound_formula": "C10.9H14.9O7.45",
+   "add_compound_id": "ca_unit_SACA",
+   "add_compound_name": "cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide))"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "2",
+   "add_compound_formula": "Mn",
+   "add_compound_id": "cpd00030",
+   "add_compound_name": "Mn2+"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "2",
+   "add_compound_formula": "Zn",
+   "add_compound_id": "cpd00034",
+   "add_compound_name": "Zn2+"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "2",
+   "add_compound_formula": "Co",
+   "add_compound_id": "cpd00149",
+   "add_compound_name": "Co2+"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-1",
+   "add_compound_formula": "C9H7O2",
+   "add_compound_id": "cpd00333",
+   "add_compound_name": "(E)-Cinnamate [c0]"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-4",
+   "add_compound_formula": "C28H36N7O17P3S",
+   "add_compound_id": "cpd00401",
+   "add_compound_name": "Benzoyl-CoA [c0]"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-4",
+   "add_compound_formula": "C30H38N7O17P3S",
+   "add_compound_id": "cpd00422",
+   "add_compound_name": "Cinnamoyl-CoA [c0]"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-1",
+   "add_compound_formula": "C3H5O3",
+   "add_compound_id": "cpd00745",
+   "add_compound_name": "Hydracrylic acid [c0]"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "0",
+   "add_compound_formula": "C36H62O31",
+   "add_compound_id": "cpd01329",
+   "add_compound_name": "Maltohexaose"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-3",
+   "add_compound_formula": "C30H39N7O18P3S",
+   "add_compound_id": "cpd04390",
+   "add_compound_name": "Benzoyl acetyl-CoA [c0]"
+  },
+  {
+   "add_compartment_id": "c0",
+   "add_compound_charge": "-2",
+   "add_compound_formula": "C9H12N3O9P",
+   "add_compound_id": "cpd11310",
+   "add_compound_name": "5-phosphoribosyl-5-carboxyaminoimidazole [c0]"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "-2",
+   "add_compound_formula": "MoO4",
+   "add_compound_id": "cpd11574",
+   "add_compound_name": "Molybdate"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "0",
+   "add_compound_formula": "C30H52O26",
+   "add_compound_id": "cpd15495",
+   "add_compound_name": "Maltopentaose"
+  },
+  {
+   "add_compartment_id": "e0",
+   "add_compound_charge": "0",
+   "add_compound_formula": "C6H10O5",
+   "add_compound_id": "glucan_unit",
+   "add_compound_name": "cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq)"
+  }
+ ],
+ "compounds_to_change": [],
+ "edit_compound_stoichiometry": [
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "BGL_e0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "BGL_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00158_e0",
+   "stoich_reaction_id": "BGL_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "ca_unit_GFCA_e0",
+   "stoich_reaction_id": "CADEAC_GFCA_e0"
+  },
+  {
+   "stoich_coefficient": "-1.8",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "CADEAC_GFCA_e0"
+  },
+  {
+   "stoich_coefficient": "1.8",
+   "stoich_compound_id": "cpd00029_e0",
+   "stoich_reaction_id": "CADEAC_GFCA_e0"
+  },
+  {
+   "stoich_coefficient": "1.8",
+   "stoich_compound_id": "cpd00067_e0",
+   "stoich_reaction_id": "CADEAC_GFCA_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "glucan_unit_e0",
+   "stoich_reaction_id": "CADEAC_GFCA_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "ca_unit_SACA_e0",
+   "stoich_reaction_id": "CADEAC_SACA_e0"
+  },
+  {
+   "stoich_coefficient": "-2.45",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "CADEAC_SACA_e0"
+  },
+  {
+   "stoich_coefficient": "2.45",
+   "stoich_compound_id": "cpd00029_e0",
+   "stoich_reaction_id": "CADEAC_SACA_e0"
+  },
+  {
+   "stoich_coefficient": "2.45",
+   "stoich_compound_id": "cpd00067_e0",
+   "stoich_reaction_id": "CADEAC_SACA_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "glucan_unit_e0",
+   "stoich_reaction_id": "CADEAC_SACA_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "CBH_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00158_e0",
+   "stoich_reaction_id": "CBH_e0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "glucan_unit_e0",
+   "stoich_reaction_id": "CBH_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00011_c0",
+   "stoich_reaction_id": "CO2tm_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00011_m0",
+   "stoich_reaction_id": "CO2tm_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXENDO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00179_e0",
+   "stoich_reaction_id": "DEXENDO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd01399_e0",
+   "stoich_reaction_id": "DEXENDO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXENDO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00179_e0",
+   "stoich_reaction_id": "DEXENDO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd01262_e0",
+   "stoich_reaction_id": "DEXENDO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15495_e0",
+   "stoich_reaction_id": "DEXENDO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXENDO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "3.0",
+   "stoich_compound_id": "cpd00179_e0",
+   "stoich_reaction_id": "DEXENDO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd01329_e0",
+   "stoich_reaction_id": "DEXENDO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXEXO_DP2_e0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "DEXEXO_DP2_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00179_e0",
+   "stoich_reaction_id": "DEXEXO_DP2_e0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXEXO_DP3_e0"
+  },
+  {
+   "stoich_coefficient": "3.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "DEXEXO_DP3_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd01262_e0",
+   "stoich_reaction_id": "DEXEXO_DP3_e0"
+  },
+  {
+   "stoich_coefficient": "-3.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXEXO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "DEXEXO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd01399_e0",
+   "stoich_reaction_id": "DEXEXO_DP4_e0"
+  },
+  {
+   "stoich_coefficient": "-4.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXEXO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "5.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "DEXEXO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15495_e0",
+   "stoich_reaction_id": "DEXEXO_DP5_e0"
+  },
+  {
+   "stoich_coefficient": "-5.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "DEXEXO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "6.0",
+   "stoich_compound_id": "cpd00027_e0",
+   "stoich_reaction_id": "DEXEXO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd01329_e0",
+   "stoich_reaction_id": "DEXEXO_DP6_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "EG_e0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00158_e0",
+   "stoich_reaction_id": "EG_e0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "glucan_unit_e0",
+   "stoich_reaction_id": "EG_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_c0",
+   "stoich_reaction_id": "H2Otm_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "H2Otm_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "LPMO_CDH_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00007_e0",
+   "stoich_reaction_id": "LPMO_CDH_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00158_e0",
+   "stoich_reaction_id": "LPMO_CDH_e0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00801_e0",
+   "stoich_reaction_id": "LPMO_CDH_e0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "glucan_unit_e0",
+   "stoich_reaction_id": "LPMO_CDH_e0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00007_c0",
+   "stoich_reaction_id": "O2tm_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00007_m0",
+   "stoich_reaction_id": "O2tm_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00003_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00004_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-5.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "frxn13726_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "frxn16346_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00007_m0",
+   "stoich_reaction_id": "frxn16346_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "frxn16346_m0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "frxn16346_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-2.0",
+   "stoich_compound_id": "cpd00109_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00110_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "frxn35348_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00010_c0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00010_m0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00022_c0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00022_m0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00266_c0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00266_m0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd01682_c0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd01682_m0",
+   "stoich_reaction_id": "rxn01726_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00001_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00002_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00002_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00008_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00008_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00009_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "3.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_p0",
+   "stoich_reaction_id": "rxn08173_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_e0",
+   "stoich_reaction_id": "rxn08473_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_p0",
+   "stoich_reaction_id": "rxn08473_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd10515_e0",
+   "stoich_reaction_id": "rxn08473_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd10515_p0",
+   "stoich_reaction_id": "rxn08473_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00009_c0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_e0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00009_m0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00009_p0",
+   "stoich_reaction_id": "rxn09121_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00034_c0",
+   "stoich_reaction_id": "rxn09390_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00034_e0",
+   "stoich_reaction_id": "rxn09390_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00034_p0",
+   "stoich_reaction_id": "rxn09390_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00003_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00003_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00004_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00004_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd15290_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd15291_c0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn09523_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00001_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00007_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00067_c0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-8.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "4.0",
+   "stoich_compound_id": "cpd00109_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-4.0",
+   "stoich_compound_id": "cpd00110_m0",
+   "stoich_reaction_id": "rxn35347_m0"
+  },
+  {
+   "stoich_coefficient": "-3.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "R-r0134_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "R-r0460_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "M-m252_c0",
+   "stoich_reaction_id": "R-r910_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00239_c0",
+   "stoich_reaction_id": "R-r910_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "M-s-0888_c0",
+   "stoich_reaction_id": "r-0337_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00424_c0",
+   "stoich_reaction_id": "r-0337_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "M-s-0888_c0",
+   "stoich_reaction_id": "r-0339_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00424_c0",
+   "stoich_reaction_id": "r-0339_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-0363_c0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-0363_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-0571_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-0571_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "r-1002_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "r-1002_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00077_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00097_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00414_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn00616_m0"
+  },
+  {
+   "stoich_coefficient": "2.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01019_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01138_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01242_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01244_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01548_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn01917_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn02503_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn02504_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11669_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn06109_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn08066_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn09753_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11669_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd15290_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn12212_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn13311_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd00067_m0",
+   "stoich_reaction_id": "rxn30339_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "cpd11665_m0",
+   "stoich_reaction_id": "rxn38995_m0"
+  },
+  {
+   "stoich_coefficient": "1.0",
+   "stoich_compound_id": "cpd15291_m0",
+   "stoich_reaction_id": "rxn38995_m0"
+  }
+ ],
+ "reactions_to_add": [
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_1062 or gene_20 or gene_5980",
+   "add_reaction_id": "BGL",
+   "add_reaction_name": "extracellular beta-glucosidase: cellobiose hydrolysis",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903",
+   "add_reaction_id": "CADEAC_GFCA",
+   "add_reaction_name": "cellulose acetate deacetylation (GFCA, DS=1.8 PLACEHOLDER)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_7027 or gene_7903",
+   "add_reaction_id": "CADEAC_SACA",
+   "add_reaction_name": "cellulose acetate deacetylation (SACA, DS=2.45 PLACEHOLDER)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_11048 or gene_11052 or gene_11053 or gene_2103 or gene_258 or gene_260 or gene_3334 or gene_3732",
+   "add_reaction_id": "CBH",
+   "add_reaction_name": "cellobiohydrolase (exo, processive) cellulose -> cellobiose",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "CO2tm",
+   "add_reaction_name": "Carbon dioxide transporter_m0",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7375",
+   "add_reaction_id": "DEXENDO_DP4",
+   "add_reaction_name": "endo-hydrolysis of DP4 malto-oligosaccharide (alpha-amylase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7375",
+   "add_reaction_id": "DEXENDO_DP5",
+   "add_reaction_name": "endo-hydrolysis of DP5 malto-oligosaccharide (alpha-amylase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7375",
+   "add_reaction_id": "DEXENDO_DP6",
+   "add_reaction_name": "endo-hydrolysis of DP6 malto-oligosaccharide (alpha-amylase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7884",
+   "add_reaction_id": "DEXEXO_DP2",
+   "add_reaction_name": "exo-hydrolysis of DP2 malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7884",
+   "add_reaction_id": "DEXEXO_DP3",
+   "add_reaction_name": "exo-hydrolysis of DP3 malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7884",
+   "add_reaction_id": "DEXEXO_DP4",
+   "add_reaction_name": "exo-hydrolysis of DP4 malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7884",
+   "add_reaction_id": "DEXEXO_DP5",
+   "add_reaction_name": "exo-hydrolysis of DP5 malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2664 or gene_4165 or gene_4169 or gene_4187 or gene_7884",
+   "add_reaction_id": "DEXEXO_DP6",
+   "add_reaction_name": "exo-hydrolysis of DP6 malto-oligosaccharide to glucose (glucoamylase/alpha-glucosidase)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_4671 or gene_5841 or gene_7427 or gene_8718 or gene_9334",
+   "add_reaction_id": "EG",
+   "add_reaction_name": "endo-beta-1,4-glucanase cellulose -> soluble cellodextrins (as cellobiose)",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "H2Otm",
+   "add_reaction_name": "TRANS-RXNBWI-115401.ce.maizeexp.OH_OH_m0",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_11470 and gene_7349) or (gene_11505 and gene_7349) or (gene_117 and gene_7349) or (gene_2922 and gene_7349) or (gene_2924 and gene_7349) or (gene_2927 and gene_7349) or (gene_4127 and gene_7349) or (gene_4945 and gene_7349) or (gene_555 and gene_7349) or (gene_7349 and gene_8090) or (gene_7349 and gene_8886) or (gene_7349 and gene_8937) or (gene_7349 and gene_8938) or (gene_7349 and gene_8939)",
+   "add_reaction_id": "LPMO_CDH",
+   "add_reaction_name": "LPMO (AA9) oxidative cleavage, electrons from CDH (AA3_1) oxidising cellobiose",
+   "reaction_compartment_id": "e0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "O2tm",
+   "add_reaction_name": "Oxygen transport_m0",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_1065 and gene_11300 and gene_11791 and gene_147 and gene_2403 and gene_4747 and gene_495 and gene_511 and gene_513 and gene_5197 and gene_5509 and gene_5556 and gene_5618 and gene_5683 and gene_5920 and gene_6268 and gene_645 and gene_7599 and gene_7693 and gene_806 and gene_8096 and gene_8762 and gene_8901 and gene_922 and gene_9484 and gene_9673)",
+   "add_reaction_id": "frxn13726",
+   "add_reaction_name": "NADH dehydrogenase-Complex-I (ubiquinone-6)",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_8346",
+   "add_reaction_id": "frxn16346",
+   "add_reaction_name": "Alternative oxidase (ubiquinol-6), irreversible",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_11254 and gene_2252 and gene_3622 and gene_5436 and gene_6694 and gene_938)",
+   "add_reaction_id": "frxn35348",
+   "add_reaction_name": "ubiquinol-cytochrome c oxidoreductase Complex III",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxf00176",
+   "add_reaction_name": "rxf00176_c",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxf10325",
+   "add_reaction_name": "rxf10325_m",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_5568 and gene_8085)",
+   "add_reaction_id": "rxf10424",
+   "add_reaction_name": "rxf10424_m [m0]",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxf10913",
+   "add_reaction_name": "rxf10913_m",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_1706 or gene_4901",
+   "add_reaction_id": "rxn00003",
+   "add_reaction_name": "pyruvate:pyruvate acetaldehydetransferase (decarboxylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_4439 or gene_7206",
+   "add_reaction_id": "rxn00077",
+   "add_reaction_name": "ATP:NAD+ 2'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_7206",
+   "add_reaction_id": "rxn00078",
+   "add_reaction_name": "ATP:NADH 2'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10103 or gene_5655 or gene_9580",
+   "add_reaction_id": "rxn00088",
+   "add_reaction_name": "NADP+ 2'-phosphohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2184",
+   "add_reaction_id": "rxn00100",
+   "add_reaction_name": "ATP:dephospho-CoA 3'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_7095 or gene_9437",
+   "add_reaction_id": "rxn00105",
+   "add_reaction_name": "ATP:nicotinamide-nucleotide adenylyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10376 or gene_3954 or gene_3997 or gene_4081",
+   "add_reaction_id": "rxn00122",
+   "add_reaction_name": "ATP:FMN adenylyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3296",
+   "add_reaction_id": "rxn00124",
+   "add_reaction_name": "ATP:pyridoxal 5'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_3976",
+   "add_reaction_id": "rxn00190",
+   "add_reaction_name": "Deamido-NAD+:L-glutamine amido-ligase (AMP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00224",
+   "add_reaction_name": "protoheme ferro-lyase (protoporphyrin-forming)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3671",
+   "add_reaction_id": "rxn00239",
+   "add_reaction_name": "ATP:GMP phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00290",
+   "add_reaction_name": "succinyl-CoA:acetoacetate CoA-transferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00333",
+   "add_reaction_name": "Glycolate:oxygen 2-oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2242",
+   "add_reaction_id": "rxn00346",
+   "add_reaction_name": "L-aspartate 1-carboxy-lyase (beta-alanine-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_9532",
+   "add_reaction_id": "rxn00437",
+   "add_reaction_name": "ATP:thiamine-diphosphate phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7247",
+   "add_reaction_id": "rxn00495",
+   "add_reaction_name": "L-phenylalanine ammonia-lyase (trans-cinnamate-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_12291 or gene_1718 or gene_4199 or gene_4755 or gene_4757 or gene_779",
+   "add_reaction_id": "rxn00653",
+   "add_reaction_name": "3-aminopropanal:NAD+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2969",
+   "add_reaction_id": "rxn00654",
+   "add_reaction_name": "N-Carbamoyl-beta-alanine amidohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_12334 or gene_9958 or gene_9961",
+   "add_reaction_id": "rxn00674",
+   "add_reaction_name": "Propanoate:CoA ligase (AMP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10047",
+   "add_reaction_id": "rxn00692",
+   "add_reaction_name": "5,10-Methylenetetrahydrofolate:glycine hydroxymethyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_75",
+   "add_reaction_id": "rxn00834",
+   "add_reaction_name": "IMP:NAD+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2533 or gene_6118 or gene_7425",
+   "add_reaction_id": "rxn00858",
+   "add_reaction_name": "Agmatine amidinohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_4696 or gene_8075",
+   "add_reaction_id": "rxn00898",
+   "add_reaction_name": "2,3-Dihydroxy-3-methylbutanoate hydro-lyase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_604",
+   "add_reaction_id": "rxn00906",
+   "add_reaction_name": "5,10-methylenetetrahydrofolate:NAD+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_11601 or gene_3221 or gene_6074",
+   "add_reaction_id": "rxn00908",
+   "add_reaction_name": "glycine synthase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_7112",
+   "add_reaction_id": "rxn00912",
+   "add_reaction_name": "5,10-Methylenetetrahydrofolate:3-methyl-2-oxobutanoate hydroxymethyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_6741",
+   "add_reaction_id": "rxn00916",
+   "add_reaction_name": "Xanthosine-5'-phosphate:ammonia ligase (AMP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10375 or gene_10989 or gene_3726 or gene_466 or gene_5512 or gene_6495 or gene_6728 or gene_9912",
+   "add_reaction_id": "rxn00938",
+   "add_reaction_name": "Nicotinamide amidohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2824 or gene_7816",
+   "add_reaction_id": "rxn00952",
+   "add_reaction_name": "O-acetyl-L-homoserine:hydrogen sulfide S-(3-amino-3-carboxypropyl)transferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00959",
+   "add_reaction_name": "benzoate,NADPH:oxygen oxidoreductase (4-hydroxylating)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00979",
+   "add_reaction_name": "glycolaldehyde:NAD+ oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn00991",
+   "add_reaction_name": "(S)-3-hydroxy-3-methylglutaryl-CoA acetoacetate-lyase (acetyl-CoA-forming)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_82 or gene_8348",
+   "add_reaction_id": "rxn01022",
+   "add_reaction_name": "S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn01039",
+   "add_reaction_name": "R01426",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_11465 or gene_11798 or gene_4502 or gene_4518 or gene_4519 or gene_9095",
+   "add_reaction_id": "rxn01249",
+   "add_reaction_name": "Pyridoxine:NADP+ 4-oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_12107 or gene_12109 or gene_8343",
+   "add_reaction_id": "rxn01251",
+   "add_reaction_name": "Pyridoxamine:oxygen oxidoreductase (deaminating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5801",
+   "add_reaction_id": "rxn01257",
+   "add_reaction_name": "chorismate:L-glutamine aminotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3296",
+   "add_reaction_id": "rxn01396",
+   "add_reaction_name": "ATP:pyridoxine 5'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10427 or gene_10444",
+   "add_reaction_id": "rxn01406",
+   "add_reaction_name": "S-adenosylmethioninamine:putrescine 3-aminopropyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7073 or gene_7074",
+   "add_reaction_id": "rxn01437",
+   "add_reaction_name": "N-Formyl-L-kynurenine amidohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_1856",
+   "add_reaction_id": "rxn01438",
+   "add_reaction_name": "L-Kynurenine,NADPH:oxygen oxidoreductase (3-hydroxylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn01454",
+   "add_reaction_name": "acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2660",
+   "add_reaction_id": "rxn01537",
+   "add_reaction_name": "Thiamin hydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_10103 or gene_5655 or gene_9580",
+   "add_reaction_id": "rxn01539",
+   "add_reaction_name": "thiamin monophosphate phosphohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5574",
+   "add_reaction_id": "rxn01602",
+   "add_reaction_name": "dihydrofolate:NADP+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn01607",
+   "add_reaction_name": "ATP:(R)-mevalonate 5-phosphotransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5828 or gene_5829 or gene_7079 or gene_7224",
+   "add_reaction_id": "rxn01613",
+   "add_reaction_name": "trans-Cinnamate:CoA ligase (AMP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_9750",
+   "add_reaction_id": "rxn01647",
+   "add_reaction_name": "Nicotinate D-ribonucleoside:orthophosphate ribosyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_9213",
+   "add_reaction_id": "rxn01653",
+   "add_reaction_name": "5-Formyltetrahydrofolate cyclo-ligase (ADP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2628 or gene_2630",
+   "add_reaction_id": "rxn01669",
+   "add_reaction_name": "Nicotinamide-D-ribonucleotide amidohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3307",
+   "add_reaction_id": "rxn01726",
+   "add_reaction_name": "Acetyl-CoA:carnitine O-acetyltransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3307",
+   "add_reaction_id": "rxn01726",
+   "add_reaction_name": "Acetyl-CoA:carnitine O-acetyltransferase",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3296",
+   "add_reaction_id": "rxn01807",
+   "add_reaction_name": "ATP:pyridoxal 5'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7519",
+   "add_reaction_id": "rxn01927",
+   "add_reaction_name": "3-Hydroxyanthranilate:oxygen 3,4-oxidoreductase (decyclizing) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_2025",
+   "add_reaction_id": "rxn01930",
+   "add_reaction_name": "3-Hydroxy-L-kynurenine hydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn02063",
+   "add_reaction_name": "squalene,NADPH:oxygen oxidoreductase (2,3-epoxidizing)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_5250 or gene_5251",
+   "add_reaction_id": "rxn02154",
+   "add_reaction_name": "Deamino-NAD+ nucleotidohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_7095",
+   "add_reaction_id": "rxn02155",
+   "add_reaction_name": "ATP:nicotinamide-nucleotide adenylyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn02175",
+   "add_reaction_name": "ATP:pantetheine-4'-phosphate adenylyltransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10122",
+   "add_reaction_id": "rxn02181",
+   "add_reaction_name": "3-Hydroxypropionyl-CoA hydro-lyase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10040",
+   "add_reaction_id": "rxn02200",
+   "add_reaction_name": "2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_10040",
+   "add_reaction_id": "rxn02201",
+   "add_reaction_name": "2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine-diphosphate:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_2107",
+   "add_reaction_id": "rxn02261",
+   "add_reaction_name": "R03158 [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_9415",
+   "add_reaction_id": "rxn02277",
+   "add_reaction_name": "7,8-Diaminononanoate:carbon-dioxide cyclo-ligase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn02304",
+   "add_reaction_name": "protoporphyrinogen-IX:oxygen oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_4771",
+   "add_reaction_id": "rxn02305",
+   "add_reaction_name": "2-methyl-4-amino-5-hydroxymethylpyrimidine-diphosphate:4-methyl-5-(2-phosphoethyl)-thiazole 2-methyl-4-aminopyridine-5-methenyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_4835",
+   "add_reaction_id": "rxn02341",
+   "add_reaction_name": "N-[(R)-4'-Phosphopantothenoyl]-L-cysteine carboxy-lyase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_440",
+   "add_reaction_id": "rxn02402",
+   "add_reaction_name": "Nicotinate-nucleotide:pyrophosphate phosphoribosyltransferase (carboxylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_2660",
+   "add_reaction_id": "rxn02484",
+   "add_reaction_name": "ATP:4-amino-5-hydroxymethyl-2-methylpyrimidine 5-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10040",
+   "add_reaction_id": "rxn02503",
+   "add_reaction_name": "ATP:2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine 6'-pyrophosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10040",
+   "add_reaction_id": "rxn02504",
+   "add_reaction_name": "2-amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-dihydropteridine glycolaldehyde-lyase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn02989",
+   "add_reaction_name": "R04293",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5448",
+   "add_reaction_id": "rxn03004",
+   "add_reaction_name": "10-Formyltetrahydrofolate:5'-phosphoribosylglycinamide formyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_4771",
+   "add_reaction_id": "rxn03075",
+   "add_reaction_name": "ATP:4-methyl-5-(2-hydroxyethyl)-thiazole 2-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_3852",
+   "add_reaction_id": "rxn03147",
+   "add_reaction_name": "1-(5-Phosphoribosyl)-5-amino-4-carboxyimidazole:L-aspartate ligase (ADP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_1803 or gene_2371",
+   "add_reaction_id": "rxn03167",
+   "add_reaction_name": "2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydropteridine triphosphate phosphohydrolase (alkaline optimum) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn03224",
+   "add_reaction_name": "S-adenosyl-L-methionine:3-hexaprenyl-4,5-dihydroxylate O-methyltransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1928",
+   "add_reaction_id": "rxn03445",
+   "add_reaction_name": "O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_4084 or gene_5511 or gene_5854",
+   "add_reaction_id": "rxn03796",
+   "add_reaction_name": "R05506 [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn03894",
+   "add_reaction_name": "R05616",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn03911",
+   "add_reaction_name": "4,4-dimethyl-5a-cholesta-8,24-dien-3b-ol:NADP+ D14-oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn03913",
+   "add_reaction_name": "ergosterol:NADP+ Delta24(24(1))-oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn04147",
+   "add_reaction_name": "squalene synthase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn04680",
+   "add_reaction_name": "R06866",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn04954",
+   "add_reaction_name": "5-methyltetrahydrofolate:NAD+ oxidoreductase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05039",
+   "add_reaction_name": "R07280",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_3899",
+   "add_reaction_id": "rxn05040",
+   "add_reaction_name": "D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2-one 4-phosphate-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05104",
+   "add_reaction_name": "S-methyl-5-thio-D-ribulose-1-phosphate hydro-lyase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_9028",
+   "add_reaction_id": "rxn05106",
+   "add_reaction_name": "2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1558 or gene_618",
+   "add_reaction_id": "rxn05108",
+   "add_reaction_name": "R07396 [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_137",
+   "add_reaction_id": "rxn05114",
+   "add_reaction_name": "5-amino-1-(5-phospho-D-ribosyl)imidazole:carbon-dioxide ligase (ADP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_137",
+   "add_reaction_id": "rxn05115",
+   "add_reaction_name": "5-carboxyamino-1-(5-phospho-D-ribosyl)imidazole carboxymutase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_11624 or gene_5152 or gene_5953 or gene_8800",
+   "add_reaction_id": "rxn05212",
+   "add_reaction_name": "RXN0-14.ce [Ctr high-affinity copper transporter (Ctr carries Cu+ after ]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_11355",
+   "add_reaction_id": "rxn05292",
+   "add_reaction_name": "TRANS-RXNBWI-115528.ce [FTR1 high-affinity iron permease (Fe3+; with FET3 ferroxidas]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05467",
+   "add_reaction_name": "CO2 transporter via diffusion [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05468",
+   "add_reaction_name": "TRANS-RXNAVI-26568.ce [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_4201",
+   "add_reaction_id": "rxn05488",
+   "add_reaction_name": "acetate reversible transport via proton symport [Gpr1/Fun34/YaaH (ATO/ADY2-like) acetate transporter family; ]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05514",
+   "add_reaction_name": "calcium transport in/out via proton antiporter",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10342 or gene_5581 or gene_609 or gene_6469",
+   "add_reaction_id": "rxn05616",
+   "add_reaction_name": "TRANS-RXN-141.ce [CorA (ALR1/2-like) Mg2+ channel; MRS2 (mitochondrial) is the]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_12173 or gene_5883",
+   "add_reaction_id": "rxn05618",
+   "add_reaction_name": "manganese transport in via proton symport [Nramp (SMF1/2-like) Mn2+/H+ symporter]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn05645",
+   "add_reaction_name": "riboflavin transport in via proton symport",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_660 or gene_9438",
+   "add_reaction_id": "rxn06023",
+   "add_reaction_name": "CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10388",
+   "add_reaction_id": "rxn06864",
+   "add_reaction_name": "Biotinyl-5'-AMP:apo-[carboxylase] ligase (AMP-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_2104",
+   "add_reaction_id": "rxn07292",
+   "add_reaction_name": "L-cysteine:[ThiI] sulfurtransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn07325",
+   "add_reaction_name": "R07494",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_3270 and gene_4834 and gene_9868) or gene_8653",
+   "add_reaction_id": "rxn08173",
+   "add_reaction_name": "F(1)-ATPase",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_12173 or gene_5883",
+   "add_reaction_id": "rxn08473",
+   "add_reaction_name": "Transport of Fe2+ [Nramp Fe2+/H+ symporter (Nramp also carries Fe2+)]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_11629",
+   "add_reaction_id": "rxn08981",
+   "add_reaction_name": "nicotinic acid mononucleotide pyrophosphorylase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3900 or gene_8036",
+   "add_reaction_id": "rxn09121",
+   "add_reaction_name": "phosphate transport cytosol/mito",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_12277 or gene_2926 or gene_3931 or gene_3947 or gene_7799 or gene_9582",
+   "add_reaction_id": "rxn09390",
+   "add_reaction_name": "zinc (Zn+2) transport via diffusion (extracellular to periplasm) [ZIP (ZRT1/2-like) Zn2+ uniporter]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7573",
+   "add_reaction_id": "rxn09523",
+   "add_reaction_name": "Mitochondrial matrix NADH dehydrogenase",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_7573",
+   "add_reaction_id": "rxn09524",
+   "add_reaction_name": "NADH dehydrogenase, cytosolic/mitochondrial",
+   "reaction_compartment_id": "m0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_11259 or gene_2886 or gene_6256 or gene_8921",
+   "add_reaction_id": "rxn09657",
+   "add_reaction_name": "Thiamine transporter [NCS1 purine-cytosine permease family (THI7/NRT1-like); genes]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5612",
+   "add_reaction_id": "rxn09780",
+   "add_reaction_name": "ADP/ATP transporter, mitochondrial_c0",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10342 or gene_5581 or gene_609 or gene_6469",
+   "add_reaction_id": "rxn10474",
+   "add_reaction_name": "cobalt (Co+2) transport via diffusion (extracellular to periplasm) [CorA (ALR1-like) Mg2+/Co2+ channel]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn11683",
+   "add_reaction_name": "R07509",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn12510",
+   "add_reaction_name": "ATP:pantothenate 4'-phosphotransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_9220",
+   "add_reaction_id": "rxn12512",
+   "add_reaction_name": "(R)-4'-Phosphopantothenate:L-cysteine ligase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_5574",
+   "add_reaction_id": "rxn12649",
+   "add_reaction_name": "5,6,7,8-tetrahydrofolate:NADP+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn13204",
+   "add_reaction_name": "3-Hexaprenyl-4,5-dihydroxybenzoate hydroxylase, mitochondrial",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn13234",
+   "add_reaction_name": "C-22 sterol desaturase (NAD)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn13782",
+   "add_reaction_name": "Protein biosynthesis",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn13783",
+   "add_reaction_name": "DNA replication",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn13784",
+   "add_reaction_name": "RNA transcription",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "(gene_5767 and gene_6694 and gene_9635)",
+   "add_reaction_id": "rxn35347",
+   "add_reaction_name": "cytochrome c oxidase Complex IV",
+   "reaction_compartment_id": "m0"
+  }
+ ],
+ "reactions_to_change": [
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-45-HYDROXYISOBUTYRATE-45-DEHYDROGENASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-45-HYDROXYISOBUTYRYL-45-COA-45-HYDROLASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-13394-47-WATER-47--47-L-45-ALPHA-45-ALANINE-47-ASN-46-37-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-CPD-45-210-47-WATER-47--47-ARG-47-TYR-46-23-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-3-46-4-46-13-46-5-45-RXN-45-GLYCYLGLYCINE-47-WATER-47--47-GLY-47-GLY-46-29-46--45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ADENINE-45-DEAMINASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ADENODEAMIN-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ARYLFORMAMIDASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ASPARAGHYD-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-ATPSYN-45-RXN-45-L2R-91-CCO-45-VAC-45-LUM-93_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ATPSYN-45-RXN-45-R2L-91-CCO-45-EXTRACELLULAR-93_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-ATPS_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-CYSTATHIONINE-45-BETA-45-LYASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-DCMP-45-DEAMINASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GCVMULTI-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GLUCISOM-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-GLUTAMINESYN-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-NICOTINAMID-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-10058-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-7644-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-8772-45-BETA-45-L-45-ARABINOSE-47-NADPH-47-PROTON-47--47-L-45-ARABITOL-47-NADP-46-47-46--45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9601-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9615-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9615-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9644-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN-45-9673-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-132-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-133-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-134-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-135-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-160-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-258-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-259-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-260-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-261-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-262-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-263-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-264-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-265-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-266-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-267-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-278-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-315-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-316-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-317-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-318-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-319-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-320-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-321-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-322-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-323-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-324-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-325-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-326-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-327-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-328-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-329-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-330-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-331-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-332-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-333-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-334-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-335-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-336-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-337-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-338-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-339-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-340-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-341-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-41-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-450-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-451-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-452-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-54-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-7-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN2T-45-9-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-RXN3O-45-12-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-15-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-218-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-218-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-223-45-L2R-91-CCO-45-MIT-93_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-267-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-48-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-50-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-73-45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-TRANS-45-RXN2T-45-91-45-GLUCONATE-47-PROTON-47--47-GLUCONATE-47-PROTON-46-35-46--45-L2R-91-CCO-45-PM-45-FUNGI-93_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-UREASE-45-RXN-45-L2R_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0197_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-r0205_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0211_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0232_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0239_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0241_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0247_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0248_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0261_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0264_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-r0275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0323_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0326_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0379_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0430_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0440_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0450_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0451_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0588_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0589_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0590_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0613_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0627_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0628_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0629_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0630_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0690_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0763_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0772_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0775_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0777_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0782_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0791_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0806_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0807_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0808_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0822_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0823_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0824_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0826_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0854_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0857_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0861_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0863_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0864_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0866_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0867_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0868_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1018_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1020_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1022_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1053_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1076_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1077_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1078_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1087_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-r1093_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1134_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1135_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1161_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r246_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r316_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r646_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r647_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r648_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r649_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r651_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r652_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r653_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r756_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r910_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r92_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-tr-cu_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-tr-k_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0014_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0079_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0083_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0103_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "r-0104_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0107_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0231_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0239_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0240_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0259_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0260_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0337_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0339_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0343_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0363_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0407_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0408_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0409_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0410_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0411_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0412_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0413_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0592_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0651_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0704_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0826_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-0944_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1002_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1028_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1044_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1199_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1267_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1268_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1269_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1270_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1271_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1272_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1273_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1444_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "r-1531_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00001_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00002_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00006_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00020_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00022_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00029_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00048_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00060_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00062_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00065_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00076_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00077_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00095_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00116_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00120_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00126_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00127_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00130_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00132_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00134_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00137_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00138_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00139_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00140_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00141_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00145_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00154_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00161_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00165_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00168_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_gpr": "gene_12334 or gene_9961",
+   "change_reaction_id": "rxn00175_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00178_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00179_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00183_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00184_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00187_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00189_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00192_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00194_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00205_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00208_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00209_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00216_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00236_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00244_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00247_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00250_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00257_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00262_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00263_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00269_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00289_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00299_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00300_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00302_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00338_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00350_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00351_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00363_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00377_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00379_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00380_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00383_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00391_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00394_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00408_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00412_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00414_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00414_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00416_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00420_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00429_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00432_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00436_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00470_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00470_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00478_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00484_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00503_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00506_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00506_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00508_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00509_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00545_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00549_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00550_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00575_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00592_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00599_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00605_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00610_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00615_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00634_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00646_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00649_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00650_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00689_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00690_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00693_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00708_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00710_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00711_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00717_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00727_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00728_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00737_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00737_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00740_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00743_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00770_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00775_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00789_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00790_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00791_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00792_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00829_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00831_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00836_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00838_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00863_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00872_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00873_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn00881_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00913_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00917_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00920_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00927_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00947_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00947_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00953_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00959_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn00988_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01000_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01003_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01018_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01019_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01069_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01101_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01107_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01115_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01145_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01213_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01217_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01218_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01225_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01226_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01252_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01256_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01274_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01286_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01303_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01332_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn01358_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01360_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01362_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01445_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01450_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01466_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01476_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01486_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01501_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01507_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01514_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01519_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01520_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01521_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn01548_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn01548_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01603_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01618_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn01649_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01670_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01677_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01746_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01791_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01800_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn01825_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01833_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01842_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01851_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01961_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01964_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn01975_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02004_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02160_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02166_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02173_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02174_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02200_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02201_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02212_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02213_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02222_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn02224_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02250_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02275_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02288_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02288_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02297_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02302_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02303_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02356_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02358_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02400_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02435_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02473_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02507_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02596_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02748_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02834_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn02866_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02889_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02895_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn02938_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03003_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03063_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03080_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03084_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn03108_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn03174_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03384_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03390_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03392_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03419_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03437_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03446_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03891_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03892_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03912_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn03974_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04140_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04376_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04377_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04382_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04453_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn04571_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05028_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05030_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05063_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05091_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05092_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05144_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05229_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05231_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05232_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05233_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05234_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05235_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05236_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05239_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05287_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05351_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05352_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05353_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05354_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05355_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn05357_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05733_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05736_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05736_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05913_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn05957_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06078_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06138_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06151_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06280_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06367_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06434_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06435_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06437_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06438_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06441_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06443_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06445_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06446_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06673_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06682_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn06937_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn07653_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08448_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08448_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08449_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08449_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08454_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08454_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08456_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08457_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08599_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn08775_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09119_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09400_c0"
+  },
+  {
+   "change_reaction_gpr": "(gene_2507 and gene_7347)",
+   "change_reaction_id": "rxn09417_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09420_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09421_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09423_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09424_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09427_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09429_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09435_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09437_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09438_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09440_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09441_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09443_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09471_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09472_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09516_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09531_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09532_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09559_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn09566_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09632_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09753_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn09878_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10075_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10583_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn10584_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn11274_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn11747_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn12008_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12212_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12633_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12635_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12637_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12639_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12641_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12642_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12643_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12646_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12897_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12918_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn12947_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13011_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13171_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13182_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13209_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "rxn13297_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13300_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13311_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13341_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13659_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn13808_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn14012_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn14395_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15001_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15001_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15108_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15361_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn15669_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18039_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18041_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18042_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18044_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn18045_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn19316_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn19316_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn20627_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn22781_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn24344_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn25625_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn25762_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26129_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26746_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26776_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26892_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26894_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn26896_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn29991_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30074_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30381_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30417_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30439_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn30654_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn32380_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn32381_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn32436_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn32907_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn33164_m0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn33374_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn34008_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn35242_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn37323_x0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "rxn38995_m0"
+  }
+ ],
+ "reactions_to_remove": "R-1-46-10-46-2-46-2-45-RXN-45-L2R-91-CCO-45-MIT-93_c0,R-ATPS3m_m0,R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-CYTOCHROME-45-C-45-OXIDASE-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0,R-RXN-45-2043-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0,R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-262-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-263-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-264-45-L2R-91-CCO-45-MIT-93_m0,R-f-atpase_m0,R-nadh-q-cyto_m0,R-nadh-q-mito_m0,R-q-cyto-c_m0,R-r0116_m0,R-r0117_m0,R-r0119_m0,R-r0120_m0,R-r0122_m0,R-r0128_m0,R-r0826_m0,R-r247_m0,R-r253_c0,R-r281_m0,r-0246_m0,r-0470_m0,r-0471_m0,rxn05941_c0,rxn06942_m0,rxn13083_m0,rxn13146_c0,rxn33889_m0,rxn38902_c0,rxn38903_c0"
+}

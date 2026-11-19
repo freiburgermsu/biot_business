@@ -1,0 +1,15 @@
+Pyruvate + H+ <=> Pyruvate + H+ (-1000, 1000)
+(-1000, 1000) noC 750.0 glc 771.0
+(0, 1000) noC 750.0 glc 771.0
+route vmax 750.0
+-1.0 H2Otm_c0 (-999999.0, 999999.0) H2O <=> H2O 
+1.333 frxn35348_m0 (0.0, 1000.0) 2 H+ + 2 Cytochrome c3+ + Ubiquinol-6 --> 4 H+ + 2 Cytochrome c2+ + Ubiquinone-6 gene_11254 and gene_2252 
+-1.333 r__DASH__1379_m0 (-1000.0, 1000.0) L-Lactate <=> L-Lactate gene_8144
+1.0 rxn00062_c0 (0.0, 1000.0) H2O + ATP --> ADP + Phosphate + H+ (gene_259 or gene_8197) o
+-1.333 rxn00145_m0 (-1000.0, 1000.0) 2.0 Cytochrome c3+ + L-Lactate <=> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+ gene_7290 or gene_7290
+1.333 rxn00499_c0 (-1000.0, 1000.0) NAD + L-Lactate <=> NADH + Pyruvate + H+ gene_10045
+1.0 rxn08173_m0 (0.0, 1000.0) ADP + Phosphate + 4 H+ --> H2O + ATP + 3 H+ (gene_1505 and gene_3270 
+1.0 rxn09121_c0 (-1000.0, 1000.0) Phosphate <=> Phosphate gene_3900 or gene_8036
+1.333 rxn09524_m0 (0.0, 1000.0) NADH + H+ + Ubiquinone-6 --> NAD + Ubiquinol-6 gene_7573
+1.0 rxn09780_c0 (-1000.0, 1000.0) ATP + ADP + H+ <=> ATP + ADP + H+ gene_5612
+1.333 rxf10424_m0 (0, 1000) Pyruvate + H+ --> Pyruvate + H+ 

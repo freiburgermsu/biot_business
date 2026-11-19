@@ -1,0 +1,252 @@
+# KEGG modules fetched 2026-11-13 (rest.kegg.jp/get/<module>); parsed by make_kegg_module_table.py
+module	module_name	group	role	ko	definition	ec	rn
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00789	S-adenosylmethionine synthetase	2.5.1.6	R00177
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K01611	S-adenosylmethionine decarboxylase	4.1.1.50	R00178
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00797	spermidine synthase	2.5.1.16	R01920
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K01243	S-adenosylhomocysteine nucleosidase	3.2.2.9	R01401
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K01244	5'-methylthioadenosine nucleosidase	3.2.2.16	R01401
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00899	5-methylthioribose kinase	2.7.1.100	R04143
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00772	5'-methylthioadenosine phosphorylase	2.4.2.28	R01402
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K05810	5'-methylthioadenosine phosphorylase	2.4.2.28	R01402
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08963	methylthioribose-1-phosphate isomerase	5.3.1.23	R04420
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08964	methylthioribulose-1-phosphate dehydratase	4.2.1.109	R07392
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K16054	methylthioribulose-1-phosphate dehydratase	4.2.1.109	R07392
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K09880	enolase-phosphatase E1	3.1.3.77	R07395
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K16054	enolase-phosphatase E1	3.1.3.77	R07395
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08965	2,3-diketo-5-methylthiopentyl-1-phosphate enolase	5.3.2.5	R07393
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08966	2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase	3.1.3.87	R07394
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08967	1,2-dihydroxy-3-keto-5-methylthiopentene dioxygenase	1.13.11.53	R07364
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00815	tyrosine aminotransferase	2.6.1.5	R07396
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K08969	L-glutamine---4-(methylsulfanyl)-2-oxobutanoate aminotransferase	2.6.1.117	R12507
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K23977	L-glutamine---4-(methylsulfanyl)-2-oxobutanoate aminotransferase	2.6.1.117	R12507
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00832	aromatic-amino-acid transaminase	2.6.1.57	R07396
+M00034	Methionine salvage pathway	polyamine_spermidine	bio1_precursor	K00838	aromatic amino acid aminotransferase	2.6.1.57	R07396
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K00764	amidophosphoribosyltransferase	2.4.2.14	R01072
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01945	phosphoribosylamine--glycine ligase	6.3.4.13	R04144
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11787	phosphoribosylamine--glycine ligase	6.3.4.13	R04144
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11788	phosphoribosylamine--glycine ligase	6.3.4.13	R04144
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K00601	phosphoribosylglycinamide formyltransferase	2.1.2.2	R04325
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11175	phosphoribosylglycinamide formyltransferase	2.1.2.2	R04325
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11787	phosphoribosylglycinamide formyltransferase	2.1.2.2	R04325
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01492	phosphoribosylglycinamide formyltransferase	2.1.2.2	R04325
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K08289	phosphoribosylglycinamide formyltransferase 2	6.3.1.21	R06974
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01952	phosphoribosylformylglycinamidine synthase	6.3.5.3	R04463
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K23269	phosphoribosylformylglycinamidine synthase	6.3.5.3	R04463
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K23264	phosphoribosylformylglycinamidine synthase	6.3.5.3	R04463
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K23265	phosphoribosylformylglycinamidine synthase	6.3.5.3	R04463
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K23270	phosphoribosylformylglycinamidine synthase	6.3.5.3	R04463
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01933	phosphoribosylformylglycinamidine cyclo-ligase	6.3.3.1	R04208
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11787	phosphoribosylformylglycinamidine cyclo-ligase	6.3.3.1	R04208
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11788	phosphoribosylformylglycinamidine cyclo-ligase	6.3.3.1	R04208
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01587	phosphoribosylaminoimidazole carboxylase	4.1.1.21	R04209
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11808	phosphoribosylaminoimidazole carboxylase	4.1.1.21	R04209
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01589	5-(carboxyamino)imidazole ribonucleotide synthase	6.3.4.18	R07405
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01588	5-(carboxyamino)imidazole ribonucleotide mutase	5.4.99.18	R07404
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01923	phosphoribosylaminoimidazole-succinocarboxamide synthase	6.3.2.6	R04591
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01587	phosphoribosylaminoimidazole-succinocarboxamide synthase	6.3.2.6	R04591
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K13713	fusion protein PurCD	6.3.2.6 6.3.4.13	R04144 R04591
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01756	adenylosuccinate lyase	4.3.2.2	R04559
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K00602	phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase	2.1.2.3 3.5.4.10	R04560 R01127
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K01492	phosphoribosylaminoimidazolecarboxamide formyltransferase	2.1.2.3	R04560
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K06863	5-formaminoimidazole-4-carboxamide-1-(beta)-D-ribofuranosyl 5'-monophosphate synthetase	6.3.4.23	R06975
+M00048	De novo purine biosynthesis, PRPP + glutamine => IMP	purine_IMP_GTP	bio1_precursor	K11176	IMP cyclohydrolase	3.5.4.10	R01127
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	purine_IMP_GTP	bio1_precursor	K00088	IMP dehydrogenase	1.1.1.205	R01130
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	purine_IMP_GTP	bio1_precursor	K01951	GMP synthase	6.3.5.2	R01230 R01231
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	purine_IMP_GTP	bio1_precursor	K00942	guanylate kinase	2.7.4.8	R00332
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	purine_IMP_GTP	bio1_precursor	K00940	nucleoside-diphosphate kinase	2.7.4.6	R00330
+M00050	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP	purine_IMP_GTP	bio1_precursor	K18533	nucleoside-diphosphate kinase	2.7.4.6	R00330
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K00278	L-aspartate oxidase	1.4.3.16	R00481
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K06989	aspartate dehydrogenase	1.4.1.21	R07410 R07407
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K03517	quinolinate synthase	2.5.1.72	R04292
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K00767	nicotinate-nucleotide pyrophosphorylase (carboxylating)	2.4.2.19	R03348
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K00969	nicotinate-nucleotide adenylyltransferase	2.7.7.18	R03005
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K06210	nicotinate-nucleotide adenylyltransferase	2.7.7.18	R03005
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K01916	NAD+ synthase	6.3.1.5	R00189
+M00115	NAD biosynthesis, aspartate => quinolinate => NAD	nicotinate_NAD	vitamin	K01950	NAD+ synthase (glutamine-hydrolysing)	6.3.5.1	R00257
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K00826	branched-chain amino acid aminotransferase	2.6.1.42	R01214
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K00606	3-methyl-2-oxobutanoate hydroxymethyltransferase	2.1.2.11	R01226
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K00077	2-dehydropantoate 2-reductase	1.1.1.169	R02472
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K01579	aspartate 1-decarboxylase	4.1.1.11	R00489
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K01918	pantoate--beta-alanine ligase	6.3.2.1	R02473
+M00119	Pantothenate biosynthesis, valine/L-aspartate => pantothenate	pantothenate_CoA	vitamin	K13799	pantoate--beta-alanine ligase	6.3.2.1	R02473
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K00867	pantothenate kinase	2.7.1.33	R03018
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K03525	pantothenate kinase	2.7.1.33	R03018
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K01947	pantothenate kinase	2.7.1.33	R03018
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K09680	pantothenate kinase	2.7.1.33	R03018
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K01922	phosphopantothenate---cysteine ligase (ATP)	6.3.2.51	R04230
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K21977	phosphopantothenate---cysteine ligase (CTP)	6.3.2.5	R04231
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K13038	phosphopantothenate---cysteine ligase (CTP)	6.3.2.5	R04231
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K01598	phosphopantothenoylcysteine decarboxylase	4.1.1.36	R03269
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K13038	phosphopantothenoylcysteine decarboxylase	4.1.1.36	R03269
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K02318	pantetheine-phosphate adenylyltransferase	2.7.7.3	R03035
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K00954	pantetheine-phosphate adenylyltransferase	2.7.7.3	R03035
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K02201	pantetheine-phosphate adenylyltransferase	2.7.7.3	R03035
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K02318	dephospho-CoA kinase	2.7.1.24	R00130
+M00120	Coenzyme A biosynthesis, pantothenate => CoA	pantothenate_CoA	vitamin	K00859	dephospho-CoA kinase	2.7.1.24	R00130
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K00652	bioF; 8-amino-7-oxononanoate synthase	2.3.1.47	R10124 R03210
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K00833	bioA; adenosylmethionine---8-amino-7-oxononanoate aminotransferase	2.6.1.62	R03231
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K19563	bioA; lysine---8-amino-7-oxononanoate aminotransferase	2.6.1.105	R10699
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K19562	BIO3-BIO1; bifunctional dethiobiotin synthetase / adenosylmethionine---8-amino-7-oxononanoate aminotransferase	6.3.3.3 2.6.1.62	R03231 R03182
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K01935	bioD; dethiobiotin synthetase	6.3.3.3	R03182
+M00123	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K01012	bioB; biotin synthetase	2.8.1.6	R01078
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K03472	D-erythrose 4-phosphate dehydrogenase	1.2.1.72	R01825
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K03473	erythronate-4-phosphate dehydrogenase	1.1.1.290	R04210
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K00831	phosphoserine aminotransferase	2.6.1.52	R05085
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K00097	4-hydroxythreonine-4-phosphate dehydrogenase	1.1.1.262	R05681
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K03474	pyridoxine 5-phosphate synthase	2.6.99.2	R05838
+M00124	Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P	pyridoxal	vitamin	K00275	pyridoxamine 5'-phosphate oxidase	1.4.3.5	R00278
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K01497	GTP cyclohydrolase II	3.5.4.25	R00425
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K14652	GTP cyclohydrolase II	3.5.4.25	R00425
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K01498	diaminohydroxyphosphoribosylaminopyrimidine deaminase	3.5.4.26	R03459
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K11752	diaminohydroxyphosphoribosylaminopyrimidine deaminase	3.5.4.26	R03459
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00082	5-amino-6-(5-phosphoribosylamino)uracil reductase	1.1.1.193	R03458
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K11752	5-amino-6-(5-phosphoribosylamino)uracil reductase	1.1.1.193	R03458
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K22912	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K20860	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K20861	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K20862	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K21063	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K21064	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase	3.1.3.104	R07280
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K02858	3,4-dihydroxy 2-butanone 4-phosphate synthase	4.1.99.12	R07281
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K14652	3,4-dihydroxy 2-butanone 4-phosphate synthase	4.1.99.12	R07281
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00794	6,7-dimethyl-8-ribityllumazine synthase	2.5.1.78	R04457
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00793	riboflavin synthase	2.5.1.9	R00066
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K20884	riboflavin kinase	2.7.1.26	R00549
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K11753	riboflavin kinase	2.7.1.26	R00549
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K22949	FMN adenylyltransferase	2.7.7.2	R00161
+M00125	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K11753	FMN adenylyltransferase	2.7.7.2	R00161
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K01495	GTP cyclohydrolase I	3.5.4.16	R00428 R05046 R05048 R04639
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K09007	GTP cyclohydrolase I	3.5.4.16	R00428 R05046 R05048 R04639
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K22391	GTP cyclohydrolase I	3.5.4.16	R00428 R05046 R05048 R04639
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K01077	alkaline phosphatase	3.1.3.1	R04620
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K01113	alkaline phosphatase	3.1.3.1	R04620
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K08310	dihydroneopterin triphosphate diphosphatase	3.6.1.67	R04638
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K19965	dihydroneopterin triphosphate diphosphatase	3.6.1.67	R04638
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13939	dihydroneopterin aldolase	4.1.2.25	R03504
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13940	dihydroneopterin aldolase	4.1.2.25	R03504
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K01633	dihydroneopterin aldolase	4.1.2.25	R03504
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13939	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase	2.7.6.3	R03503
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13940	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase	2.7.6.3	R03503
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K00950	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase	2.7.6.3	R03503
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13941	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase	2.7.6.3	R03503
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13939	dihydropteroate synthase	2.5.1.15	R03066 R03067
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K00796	dihydropteroate synthase	2.5.1.15	R03066 R03067
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13941	dihydropteroate synthase	2.5.1.15	R03066 R03067
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K11754	dihydrofolate synthase	6.3.2.12	R02237
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K20457	dihydrofolate synthase	6.3.2.12	R02237
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K00287	dihydrofolate reductase	1.5.1.3	R00936 R00939
+M00126	Tetrahydrofolate biosynthesis, GTP => THF	folate	vitamin	K13998	dihydrofolate reductase	1.5.1.3	R00936 R00939
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03148	thiF; sulfur carrier protein ThiS adenylyltransferase	2.7.7.73	R07459
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03154	thiS; sulfur carrier protein		
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03151	thiI; tRNA uracil 4-sulfurtransferase	2.8.1.4	R07461
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03150	thiH; 2-iminoacetate synthase	4.1.99.19	R10246
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03149	thiG; thiazole synthase	2.8.1.10	R10247
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K03147	thiC; phosphomethylpyrimidine synthase	4.1.99.17	R03472
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K00941	thiD; phosphomethylpyrimidine kinase	2.7.4.7	R04509
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K00788	thiE; thiamine-phosphate pyrophosphorylase	2.5.1.3	R10712
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K14153	thiDE,thiDN; phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.4.7 2.5.1.3	R04509 R10712
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K21219	thiDE,thiDN; phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.4.7 2.5.1.3	R04509 R10712
+M00127	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP	thiamine	vitamin	K00946	thiL; thiamine-monophosphate kinase	2.7.4.16	R00617
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K01585	arginine decarboxylase	4.1.1.19	R00566
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K01584	arginine decarboxylase	4.1.1.19	R00566
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K02626	arginine decarboxylase	4.1.1.19	R00566
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K01480	agmatinase	3.5.3.11	R01157
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K01611	S-adenosylmethionine decarboxylase	4.1.1.50	R00178
+M00133	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine	polyamine_spermidine	bio1_precursor	K00797	spermidine synthase	2.5.1.16	R01920
+M00134	Polyamine biosynthesis, arginine => ornithine => putrescine	polyamine_spermidine	bio1_precursor	K01476	arginase	3.5.3.1	R00551
+M00134	Polyamine biosynthesis, arginine => ornithine => putrescine	polyamine_spermidine	bio1_precursor	K27545	arginine dihydrolase	3.5.3.27	R13308
+M00134	Polyamine biosynthesis, arginine => ornithine => putrescine	polyamine_spermidine	bio1_precursor	K01581	ornithine decarboxylase	4.1.1.17	R00670
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	biotin	vitamin	K16593	bioI; pimeloyl-[acyl-carrier protein] synthase	1.14.14.46	R10123
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	biotin	vitamin	K00652	bioF; 8-amino-7-oxononanoate synthase	2.3.1.47	R10124
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	biotin	vitamin	K19563	bioA; lysine---8-amino-7-oxononanoate aminotransferase	2.6.1.105	R10699
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	biotin	vitamin	K01935	bioD; dethiobiotin synthetase	6.3.3.3	R03182
+M00573	Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin	biotin	vitamin	K01012	bioB; biotin synthetase	2.8.1.6	R01078
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K01906	bioW; 6-carboxyhexanoate--CoA ligase	6.2.1.14	R03209
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K00652	bioF; 8-amino-7-oxononanoate synthase	2.3.1.47	R03210
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K00833	bioA; adenosylmethionine---8-amino-7-oxononanoate aminotransferase	2.6.1.62	R03231
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K19563	bioA; lysine---8-amino-7-oxononanoate aminotransferase	2.6.1.105	R10699
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K01935	bioD; dethiobiotin synthetase	6.3.3.3	R03182
+M00577	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin	biotin	vitamin	K01012	bioB; biotin synthetase	2.8.1.6	R01078
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K14652	GTP cyclohydrolase II	3.5.4.25	R00425
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K22100	2,5-diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one isomerase/dehydratase	4.2.1.160	R11072
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K01633	7,8-dihydroneopterin aldolase	4.1.2.25	R03504
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K13941	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase	2.7.6.3 2.5.1.15	R03503 R03066 R03067
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K22099	dihydrofolate synthase	6.3.2.12	R02237
+M00840	Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF	folate	vitamin	K00287	dihydrofolate reductase	1.5.1.3	R00936 R00939
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	folate	vitamin	K01495	GTP cyclohydrolase IA	3.5.4.16	R00428 R05046 R05048 R04639
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	folate	vitamin	K22101	dihydroneopterin triphosphate aldolase (PTPS-III)	4.1.2.60	R11719
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	folate	vitamin	K13941	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase	2.7.6.3 2.5.1.15	R03503 R03067 R03066
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	folate	vitamin	K11754	dihydrofolate synthase	6.3.2.12	R02237
+M00841	Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF	folate	vitamin	K13998	dihydrofolate reductase	1.5.1.3	R00936 R00939
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03148	thiF; sulfur carrier protein ThiS adenylyltransferase	2.7.7.73	R07459
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03154	thiS; sulfur carrier protein		
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03151	thiI; tRNA uracil 4-sulfurtransferase	2.8.1.4	R07461
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03153	thiO; glycine oxidase	1.4.3.19	R07463
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03149	thiG; thiazole synthase	2.8.1.10	R10247
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K10810	tenI; thiazole tautomerase (transcriptional regulator TenI)	5.3.99.10	R09977
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K03147	thiC; phosphomethylpyrimidine synthase	4.1.99.17	R03472
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K00941	thiD; phosphomethylpyrimidine kinase	2.7.4.7	R04509
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K00788	thiE; thiamine-phosphate pyrophosphorylase	2.5.1.3	R10712
+M00895	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP	thiamine	vitamin	K00946	thiL; thiamine-monophosphate kinase	2.7.4.16	R00617
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K22699	thi4; sulfide-dependent adenosine diphosphate thiazole synthase	2.4.2.59	R12026
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K03147	thiC; phosphomethylpyrimidine synthase	4.1.99.17	R03472
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K00941	thiD; phosphomethylpyrimidine kinase	2.7.4.7	R04509
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K00788	thiE,thiN; thiamine-phosphate diphosphorylase	2.5.1.3	R10712
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K21220	thiE,thiN; thiamine-phosphate diphosphorylase	2.5.1.3	R10712
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K21219	thiDN; phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.4.7 2.5.1.3	R04509 R10712
+M00896	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP	thiamine	vitamin	K00946	thiL; thiamine-monophosphate kinase	2.7.4.16	R00617
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	thiamine	vitamin	K03146	THI1; cysteine-dependent adenosine diphosphate thiazole synthase	2.4.2.60	R10685
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	thiamine	vitamin	K03147	THIC; phosphomethylpyrimidine synthase	4.1.99.17	R03472
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	thiamine	vitamin	K14153	TH1; phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.4.7 2.5.1.3	R04509 R10712
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	thiamine	vitamin	K22911	TH2; thiamine phosphate phosphatase	3.1.3.100	R02135
+M00897	Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP	thiamine	vitamin	K00949	TPK1; thiamine pyrophosphokinase	2.7.6.2	R00619
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	thiamine	vitamin	K03146	THI4; cysteine-dependent adenosine diphosphate thiazole synthase	2.4.2.60	R10685
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	thiamine	vitamin	K18278	THI5; pyrimidine precursor biosynthesis enzyme		R10686
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	thiamine	vitamin	K00877	THI20; phosphomethylpyrimidine kinase	2.7.4.7	R04509
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	thiamine	vitamin	K14154	THI6; thiamine-phosphate diphosphorylase	2.5.1.3	R10712
+M00898	Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP	thiamine	vitamin	K00949	THI80; thiamine pyrophosphokinase	2.7.6.2	R00619
+M00899	Thiamine salvage pathway, HMP/HET => TMP	thiamine	vitamin	K00878	thiM; hydroxyethylthiazole kinase	2.7.1.50	R04448
+M00899	Thiamine salvage pathway, HMP/HET => TMP	thiamine	vitamin	K00941	thiD; hydroxymethylpyrimidine/phosphomethylpyrimidine kinase	2.7.1.49 2.7.4.7	R03471 R04509
+M00899	Thiamine salvage pathway, HMP/HET => TMP	thiamine	vitamin	K00788	thiE; thiamine-phosphate pyrophosphorylase	2.5.1.3	R03223
+M00899	Thiamine salvage pathway, HMP/HET => TMP	thiamine	vitamin	K14153	thiDE,thiDN hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.1.49 2.7.4.7 2.5.1.3	R03471 R04509 R03223
+M00899	Thiamine salvage pathway, HMP/HET => TMP	thiamine	vitamin	K21219	thiDE,thiDN hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase	2.7.1.49 2.7.4.7 2.5.1.3	R03471 R04509 R03223
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K01497	GTP cyclohydrolase II	3.5.4.25	R00425
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K14654	2,5-diamino-6-(ribosylamino)-4(3H)-pyrimidinone 5'-phosphate reductase	1.1.1.302	R09375 R09376
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K14655	2,5-diamino-6-(5-phospho-D-ribitylamino)-pyrimidin-4(3H)-one deaminase		R09377
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K02858	3,4-dihydroxy 2-butanone 4-phosphate synthase	4.1.99.12	R07281
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00794	6,7-dimethyl-8-ribityllumazine synthase	2.5.1.78	R04457
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00793	riboflavin synthase	2.5.1.9	R00066
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00861	riboflavin kinase	2.7.1.26	R00549
+M00911	Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD	riboflavin	vitamin	K00953	FAD synthetase	2.7.7.2	R00161
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00453	tryptophan 2,3-dioxygenase	1.13.11.11	R00678
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00463	indoleamine 2,3-dioxygenase	1.13.11.52	R00678
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K01432	kynurenine formamidase	3.5.1.9	R01959
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K14263	kynurenine formamidase	3.5.1.9	R01959
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K07130	kynurenine formamidase	3.5.1.9	R01959
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00486	kynurenine 3-monooxygenase	1.14.13.9	R01960
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K01556	kynureninase	3.7.1.3	R02668
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00452	3-hydroxyanthranilate 3,4-dioxygenase	1.13.11.6	R02665
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00767	nicotinate-nucleotide pyrophosphorylase (carboxylating)	2.4.2.19	R03348
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K00969	nicotinate-nucleotide adenylyltransferase	2.7.7.18	R03005
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K06210	nicotinate-nucleotide adenylyltransferase	2.7.7.18	R03005
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K01916	NAD+ synthase	6.3.1.5	R00189
+M00912	NAD biosynthesis, tryptophan => quinolinate => NAD	nicotinate_NAD	vitamin	K01950	NAD+ synthase (glutamine-hydrolysing)	6.3.5.1	R00257
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	pantothenate_CoA	vitamin	K00606	3-methyl-2-oxobutanoate hydroxymethyltransferase	2.1.2.11	R01226
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	pantothenate_CoA	vitamin	K00077	2-dehydropantoate 2-reductase	1.1.1.169	R02472
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	pantothenate_CoA	vitamin	K13367	polyamine oxidase	1.5.3.17	R09076
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	pantothenate_CoA	vitamin	K00128	aldehyde dehydrogenase (NAD+)	1.2.1.3	R00904
+M00913	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate	pantothenate_CoA	vitamin	K01918	pantoate--beta-alanine ligase	6.3.2.1	R02473
+M00916	Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P	pyridoxal	vitamin	K06215	pdxS; pyridoxal 5'-phosphate synthase pdxS subunit	4.3.3.6	R10089
+M00916	Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P	pyridoxal	vitamin	K08681	pdxT; pyridoxal 5'-phosphate synthase pdxT subunit	4.3.3.6	R10089
+M00950	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K00652	bioF; 8-amino-7-oxononanoate synthase	2.3.1.47	R10124 R03210
+M00950	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K25570	bioU; 8-amino-7-oxononanoate carboxylating dehydrogenase	2.6.1.121	R12935
+M00950	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K01935	bioD; dethiobiotin synthetase	6.3.3.3	R12934
+M00950	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin	biotin	vitamin	K01012	bioB; biotin synthase	2.8.1.6	R01078
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K13950	para-aminobenzoate synthetase (fungal ABZ1)	2.6.1.85	R01716
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K01665	para-aminobenzoate synthetase component I	2.6.1.85	R01716
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K01664	para-aminobenzoate synthetase component II	2.6.1.85	R01716
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K03342	para-aminobenzoate synthetase / 4-amino-4-deoxychorismate lyase	2.6.1.85 4.1.3.38	R01716 R05553
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K02619	4-amino-4-deoxychorismate lyase	4.1.3.38	R05553
+map00790_pABA	Folate biosynthesis map00790: chorismate -> 4-aminobenzoate (no KEGG module)	folate	vitamin	K18482	4-amino-4-deoxychorismate lyase (fungal ABZ2)	4.1.3.38	R05553
+map00760_NADK	Nicotinate and nicotinamide metabolism map00760: NAD+ -> NADP+ (no KEGG module)	nicotinate_NAD	vitamin	K00858	NAD+ kinase	2.7.1.23	R00104
+map00760_NADK	Nicotinate and nicotinamide metabolism map00760: NAD+ -> NADP+ (no KEGG module)	nicotinate_NAD	vitamin	K19386	NADH kinase	2.7.1.86	R00105

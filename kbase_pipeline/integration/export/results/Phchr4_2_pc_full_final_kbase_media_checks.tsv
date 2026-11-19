@@ -1,0 +1,8 @@
+media_object	test	roundtrip_on_kbase_media	chain	equal
+MaltExtract_aerobic	growth bio1 (SK_/DM_ at model bounds, as the chain)	0.612993	0.612993	True
+MaltExtract_aerobic_gapfill	growth bio1 (SK_/DM_ at model bounds, as the chain)	0.711416	0.711416	True
+ATP_glc_aerobic	max ATP hydrolysis c0 (carbon <= 1)	30.0	30.0	True
+ATP_glc_anaerobic	max ATP hydrolysis c0 (carbon <= 1)	2.0	2.0	True
+ATP_nocarbon	max ATP hydrolysis c0 (carbon <= 1)	0.0	0.0	True
+ATP_acetate_aerobic	max ATP hydrolysis c0 (carbon <= 1)	8.0	8.0	True
+ATP_acetate_anaerobic	max ATP hydrolysis c0 (carbon <= 1)	0.0	0.0	True

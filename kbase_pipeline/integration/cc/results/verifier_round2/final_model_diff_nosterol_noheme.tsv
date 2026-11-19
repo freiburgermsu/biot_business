@@ -1,0 +1,34 @@
+label	reaction	change	before	after	gpr_before	gpr_after	name
+nosterol_noheme	r0822_c0	orientation	=	>	gene_7044	gene_7044	CustomReaction_c0
+nosterol_noheme	rxf00051_c0	removed	<				rxf00051_c
+nosterol_noheme	rxf11419_c0	added		<			rxf11419_c
+nosterol_noheme	rxn00015_c0	added		>			putrescine:putrescine 4-aminobutyltransferase (ammonia-forming)
+nosterol_noheme	rxn00128_c0	removed	<				S-adenosyl-L-methionine methylthioadenosine-lyase (1-aminocyclopropane-1-carboxylate-forming)
+nosterol_noheme	rxn00306_c0	removed	>				Succinate:CoA ligase (GDP-forming)
+nosterol_noheme	rxn00508_c0	added		>			Succinate-semialdehyde:NAD+ oxidoreductase
+nosterol_noheme	rxn00509_c0	removed	>				Succinate-semialdehyde:NADP+ oxidoreductase
+nosterol_noheme	rxn00520_c0	added		>			Succinate:CoA ligase (IDP-forming)
+nosterol_noheme	rxn00738_c0	removed	<				1-aminocyclopropane-1-carboxylate aminohydrolase (isomerizing)
+nosterol_noheme	rxn00904_c0	added		<			L-Valine:pyruvate aminotransferase
+nosterol_noheme	rxn00910_c0	added		<			5-methyltetrahydrofolate:NADP+ oxidoreductase
+nosterol_noheme	rxn00950_c0	removed	>				Cystathionine L-homocysteine-lyase (deaminating)
+nosterol_noheme	rxn01022_c0	added		>		gene_12630 or gene_19993	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase
+nosterol_noheme	rxn01045_c0	removed	<				L-Valine:NAD+ oxidoreductase(deaminating)
+nosterol_noheme	rxn01405_c0	added		<			Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-diamine-forming)
+nosterol_noheme	rxn01573_c0	removed	<				L-Isoleucine:NAD+ oxidoreductase(deaminating)
+nosterol_noheme	rxn01575_c0	added		<			L-Isoleucine:2-oxoglutarate aminotransferase
+nosterol_noheme	rxn02061_c0	added		>		gene_14690	S-adenosylmethioninamine:spermidine 3-aminopropyltransferase
+nosterol_noheme	rxn03057_c0	added		=		gene_2669	5-Methylthio-5-deoxy-D-ribose-1-phosphate ketol-isomerase
+nosterol_noheme	rxn03063_c0	orientation	<	>	gene_19443	gene_19443	S-Adenosyl-L-methionine:zymosterol C-methyltransferase_c0
+nosterol_noheme	rxn03264_c0	added		>		gene_8428	ATP:L-selenomethione S-adenosyltransferase
+nosterol_noheme	rxn03419_c0	orientation	=	>	gene_7248	gene_7248	formamidopyrimidine nucleoside triphosphate amidohydrolase
+nosterol_noheme	rxn04786_c0	added		>			L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase
+nosterol_noheme	rxn04954_c0	removed	<				5-methyltetrahydrofolate:NAD+ oxidoreductase
+nosterol_noheme	rxn05106_c0	added		>		gene_4829	2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase
+nosterol_noheme	rxn05221_c0	added		>			Na+/Proline-L symporter
+nosterol_noheme	rxn05596_c0	removed	<				TRANS-RXNBWI-115525.ce.maizeexp.K+_K+
+nosterol_noheme	rxn05638_c0	removed	>				TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO
+nosterol_noheme	rxn07465_c0	added		>			L-2,4-diaminobutanoate carboxy-lyase
+nosterol_noheme	rxn10180_c0	added		>			TRANS-RXN-117.cp
+nosterol_noheme	rxn10868_c0	added		<			ammonium transport out via K+ antiport
+nosterol_noheme	rxn12049_c0	added		>		gene_14690	S-adenosylmethioninamine:cadaverine 3-aminopropyltransferase

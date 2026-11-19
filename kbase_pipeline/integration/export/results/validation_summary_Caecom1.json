@@ -1,0 +1,94 @@
+[
+ {
+  "PASS": true,
+  "atp": {
+   "ATP_glucose_anaerobic": 4.0,
+   "n": 10,
+   "non_identical": 0,
+   "not_equal_chain": 0
+  },
+  "growth_or_scenarios": {
+   "n": 4,
+   "non_identical": 0,
+   "not_equal_chain": 0,
+   "simulation_blank": 0.454548801
+  },
+  "jsonschema_errors": 0,
+  "kbase_media": {
+   "n": 4,
+   "not_equal": 0
+  },
+  "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
+  "roundtrip_PASS": true,
+  "typespec_PASS": true
+ },
+ {
+  "PASS": true,
+  "atp": {
+   "ATP_glucose_anaerobic": 4.0,
+   "n": 10,
+   "non_identical": 0,
+   "not_equal_chain": 0
+  },
+  "growth_or_scenarios": {
+   "n": 4,
+   "non_identical": 0,
+   "not_equal_chain": 0,
+   "simulation_blank": 0.454548801
+  },
+  "jsonschema_errors": 0,
+  "kbase_media": {
+   "n": 4,
+   "not_equal": 0
+  },
+  "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+  "roundtrip_PASS": true,
+  "typespec_PASS": true
+ },
+ {
+  "PASS": true,
+  "atp": {
+   "ATP_glucose_anaerobic": 4.0,
+   "n": 10,
+   "non_identical": 0,
+   "not_equal_chain": 0
+  },
+  "growth_or_scenarios": {
+   "n": 4,
+   "non_identical": 0,
+   "not_equal_chain": 0,
+   "simulation_blank": 0.454548801
+  },
+  "jsonschema_errors": 0,
+  "kbase_media": {
+   "n": 4,
+   "not_equal": 0
+  },
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
+  "roundtrip_PASS": true,
+  "typespec_PASS": true
+ },
+ {
+  "PASS": true,
+  "atp": {
+   "ATP_glucose_anaerobic": 4.0,
+   "n": 10,
+   "non_identical": 0,
+   "not_equal_chain": 0
+  },
+  "growth_or_scenarios": {
+   "n": 4,
+   "non_identical": 0,
+   "not_equal_chain": 0,
+   "simulation_blank": 0.454548801
+  },
+  "jsonschema_errors": 0,
+  "kbase_media": {
+   "n": 4,
+   "not_equal": 0
+  },
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
+  "roundtrip_PASS": true,
+  "typespec_PASS": true
+ }
+]

@@ -1,0 +1,9 @@
+reaction	class	class_member_C_counts	member	bounds_before	bounds_after	equation
+r646_c0	cpd11613_c0 (RNA)	9,10	cpd00002_c0 (ATP, C10H13N5O13P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	ATP --> PPi + RNA
+r647_c0	cpd11613_c0 (RNA)	9,10	cpd00038_c0 (GTP, C10H13N5O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	GTP --> PPi + RNA
+r650_c0	cpd11613_c0 (RNA)	9,10	cpd00052_c0 (CTP, C9H13N3O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	CTP --> PPi + RNA
+r652_c0	cpd11613_c0 (RNA)	9,10	cpd00062_c0 (UTP, C9H12N2O15P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	UTP --> PPi + RNA
+r648_m0	cpd11613_m0 (RNA)	9,10	cpd00002_m0 (ATP, C10H13N5O13P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	ATP --> PPi + RNA
+r649_m0	cpd11613_m0 (RNA)	9,10	cpd00038_m0 (GTP, C10H13N5O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	GTP --> PPi + RNA
+r651_m0	cpd11613_m0 (RNA)	9,10	cpd00052_m0 (CTP, C9H13N3O14P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	CTP --> PPi + RNA
+r653_m0	cpd11613_m0 (RNA)	9,10	cpd00062_m0 (UTP, C9H12N2O15P3)	(-1000.0, 1000.0)	(0.0, 1000.0)	UTP --> PPi + RNA

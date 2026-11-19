@@ -1,0 +1,9 @@
+reaction	db_dir_model_orientation	match_mode	bounds	flux_at_optimum	anti_db_flux	whitelisted	chain_db_direction	gpr	name	eq
+rxn00288_m0	<	exact	(-1000.0, 1000.0)	0.0	False	True	<	gene_7347	CustomReaction_m0	FAD + Succinate <=> Fumarate + FADH2
+rxn00616_m0	<	exact	(-1000.0, 1000.0)	0.0	False	True	<	gene_7896	CustomReaction_m0	FAD + Glycerol-3-phosphate <=> Glycerone-phosphate + FADH2
+rxn00781_c0	<	exact	(-1000.0, 1000.0)	2.21685062	True	True	<	gene_11795	D-glyceraldehyde-3-phosphate:NAD+ oxidoreductase (	NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate
+rxn01022_c0	<	exact	(0.0, 1000.0)	0.00203106	True	True	<	gene_82 or gene_8348	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thi	Phosphate + 5-Methylthioadenosine --> Adenine + methylthioribose-1-phosphate
+rxn01225_c0	<	exact	(0.0, 1000.0)	0.0	False	True	<	gene_1636	Guanine aminohydrolase_c0	H2O + H+ + Guanine --> NH3 + XAN
+rxn03063_c0	<	exact	(0.0, 1000.0)	0.01802438	True	True	<	gene_9185	S-Adenosyl-L-methionine:zymosterol C-methyltransfe	S-Adenosyl-L-methionine + Zymosterol --> S-Adenosyl-homocysteine + H+ + Fecosterol
+rxn09417_m0	>	exact	(-1000.0, 1000.0)	1.64269737	False	False	>	gene_2507 and gene_7347	Succinic dehydrogenase_m0	Succinate + Ubiquinone-6 <=> Fumarate + Ubiquinol-6
+rxn34008_c0	<	h2o	(0.0, 1000.0)	0.0	False	True	<	gene_3617 or gene_995	CustomReaction_c0	3.0 NADPH + 5.0 H+ + Sulfite --> 3.0 H2O + 3.0 NADP + H2S

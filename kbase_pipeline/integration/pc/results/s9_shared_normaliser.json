@@ -1,0 +1,14 @@
+{
+ "stat": "max",
+ "linear": true,
+ "n_pooled": 5212,
+ "conditions": [
+  "blank",
+  "SACA",
+  "GFCA",
+  "cellulose"
+ ],
+ "value": 17587.700000000004,
+ "argmax_reaction": "tr__DASH__pi_e0",
+ "argmax_condition": "GFCA"
+}

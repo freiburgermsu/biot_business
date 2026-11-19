@@ -1,0 +1,205 @@
+ENTRY       M00950            Pathway   Module
+NAME        Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+DEFINITION  K00652 K25570 K01935 K01012
+DIAGRAM     M00950  Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+CLASS       Pathway modules; Metabolism of cofactors and vitamins; Cofactor and vitamin metabolism
+PATHWAY     map00780  Biotin metabolism
+            map01240  Biosynthesis of cofactors
+            map01100  Metabolic pathways
+ORTHOLOGY   K00652  bioF; 8-amino-7-oxononanoate synthase [EC:2.3.1.47] [RN:R10124 R03210]
+            K25570  bioU; 8-amino-7-oxononanoate carboxylating dehydrogenase [EC:2.6.1.121] [RN:R12935]
+            K01935  bioD; dethiobiotin synthetase [EC:6.3.3.3] [RN:R12934]
+            K01012  bioB; biotin synthase [EC:2.8.1.6] [RN:R01078]
+COMPLETE    syn  Synechocystis sp. PCC 6803
+            syz  Synechocystis sp. PCC 6803
+            syy  Synechocystis sp. PCC 6803 GT-S
+            syt  Synechocystis sp. PCC 6803 GT-I
+            sys  Synechocystis sp. PCC 6803 PCC-N
+            syq  Synechocystis sp. PCC 6803 PCC-P
+            syj  Synechocystis sp. PCC 6714
+            syo  Synechocystis sp. IPPAS B-1465
+            synh  Synechocystis sp. PCC 7338
+            syns  Synechocystis sp. LKSZ1
+            wna  Woronichinia naegeliana
+            cyn  Cyanothece sp. PCC 7425
+            cep  Crinalium epipsammum
+            amr  Acaryochloris marina
+            acam  Acaryochloris sp. 'Moss Beach'
+            lsc  Leptodesmis sichuanensis
+            lsk  Leptothermofonsia sichuanensis
+            hhg  Halomicronema hongdechloris
+            dsl  Dactylococcopsis salina
+            pseu  Thalassoporum mexicanum
+            pser  Pseudanabaena sp. ABRG5-3
+            pgx  Pseudanabaena galeata
+            synp  Pseudanabaenococcus habilitatus
+            chon  Chondrocystis sp. NIES-4102
+            gen  Geminocystis sp. NIES-3709
+            gee  Geminocystis sp. NIES-3708
+            csn  Cyanobacterium stanieri
+            cyl  Cyanobacterium sp. HL-69
+            cyr  Cyanobacterium sp. IPPAS B-1200
+            syp  Picosynechococcus sp. PCC 7002
+            syv  Picosynechococcus sp. PCC 73109
+            syl  Picosynechococcus sp. PCC 7003
+            lep  Leptolyngbya sp. PCC 7376
+            synn  Synechococcus sp. NIES-970
+            pip  Picosynechococcus sp. PCC 11901
+            adq  Annamia dubia
+            mar  Microcystis aeruginosa
+            mpk  Microcystis panniformis
+            miq  Microcystis sp. MC19
+            mvz  Microcystis viridis
+            mibl  Microcystis sp. BLCC-F210
+            micd  Microcystis ichthyoblabe
+            mprc  Microcystis protocystis
+            hao  Halothece sp. PCC 7418
+            enn  Euhalothece natronophila
+            cyt  Crocosphaera subtropica
+            cwa  Crocosphaera watsonii
+            cyp  Rippkaea orientalis PCC 8801
+            cyh  Rippkaea orientalis PCC 8802
+            cyc  Gloeothece citriformis
+            cyj  Gloeothece verrucosa
+            ter  Trichodesmium erythraeum
+            pagh  Planktothrix agardhii
+            ppsu  Planktothrix pseudagardhii
+            prun  Planktothrix rubescens
+            lfs  Limnospira fusiformis
+            lix  Limnospira indica
+            arp  Limnospira platensis
+            csau  Capilliphycus salinus
+            oxy  Oxynema aestuarii
+            oac  Oxynema acuminatum
+            phor  Sodalinema alkaliphilum
+            pyh  [Phormidium] yuhuli
+            mic  Allocoleopsis franciscana
+            mpro  Moorena producens
+            gei  Geitlerinema sp. PCC 7407
+            gvi  Gloeobacter violaceus
+            glj  Gloeobacter kilaueensis
+            gml  Gloeobacter morelensis
+            ana  Nostoc sp. PCC 7120
+            npu  Nostoc punctiforme
+            nos  Nostoc sp. PCC 7107
+            nop  Nostoc sp. PCC 7524
+            non  Nostoc sp. NIES-3756
+            nfl  Nostoc flagelliforme
+            noe  Nostoc sp. CENA543
+            nsh  Nostoc sphaeroides
+            ned  Nostoc edaphicum
+            npz  Nostoc piscinale
+            nlk  Nostoc linckia
+            ncw  Nostoc carneum
+            ncf  Nostoc cf. commune
+            nost  Nostoc sp. ATCC 53789
+            nosu  Nostoc sp. UHCC 0702
+            nosq  Nostoc sp. UHCC 0926
+            nosz  Nostoc sp. UHCC 0302
+            nosc  Nostoc sp. UHCC 0870
+            ava  Trichormus variabilis
+            naz  'Nostoc azollae' 0708
+            anb  Anabaena sp. 90
+            acy  Anabaena cylindrica
+            awa  Anabaena sp. WA102
+            ann  Anabaena sp. YBS01
+            csg  Cylindrospermum stagnale
+            rsin  Richelia sinica
+            hbq  Halotia branconii
+            nsph  Nodularia sphaerocarpa
+            aee  Anabaenopsis elenkinii
+            alih  Aliinostoc sp. HNIBRCY26
+            amat  Aliinostoc maniaoense
+            calo  Calothrix sp. PCC 7507
+            calt  Calothrix sp. PCC 6303
+            calh  Calothrix sp. 336/3
+            caln  Calothrix sp. NIES-2098
+            cals  Calothrix sp. NIES-3974
+            mdp  Microchaete diplosiphon
+            fis  Fischerella sp. NIES-3754
+            ahyd  Aetokthonos hydrillicola Thurmond2011
+            dou  Dolichospermum sp. UHCC 0315A
+            dfs  Dolichospermum flos-aquae
+            dht  Dolichospermum heterosporum
+            dcm  Dolichospermum compactum
+            dot  Dolichospermum sp. DET69
+            doz  Dolichospermum sp. UKL201
+            doc  Dolichospermum sp. DL01
+            crk  Cylindrospermopsis raciborskii
+            aflo  Aphanizomenon flos-aquae
+            stoq  Sphaerospermopsis torques-reginae
+            rcs  Raphidiopsis curvata
+            ccur  Cylindrospermopsis curvispora
+            ocf  Okeanomitos corallinicola
+            toq  Tolypothrix sp. PCC 7910
+            ttq  Tolypothrix tenuis
+            toi  Tolypothrix sp. PCC 7601
+            toz  Tolypothrix sp. PCC 7712
+            alax  Aulosira laxa
+            scyt  Scytonema sp. HK-05
+            scys  Kalymmatonema gypsitolerans
+            bsen  Brasilonema sennae
+            box  Brasilonema octagenarum
+            ncn  Nostocales cyanobacterium HT-58-2
+            plp  Pleurocapsa sp. PCC 7327
+            scs  Stanieria cyanosphaera
+            stan  Stanieria sp. NIES-3757
+            glt  Gloeomargarita lithophora
+            gcy  Gloeomargaritales cyanobacterium VI4D9
+            dtb  Desertifilum tharense
+            hdo  Halococcus dombrowskii
+            sali  Salinarchaeum sp. Harcht-Bsk1
+            saim  Salinarchaeum sp. IM2453
+            hab  Haloarcula sp. CBA1115
+            hta  Haloarcula taiwanensis
+            halj  Haloarcula sp. JP-L23
+            hmu  Halomicrobium mukohataei
+            halz  Halomicrobium mukohataei JP60
+            hall  Halomicrobium sp. LC1Hm
+            hazp  Halomicrobium sp. ZPS1
+            hali  Halorientalis sp. IM1011
+            hrr  Halosimplex rubrum
+            hpel  Halosimplex pelagicum
+            hlt  Halosimplex litoreum
+            haad  Halocatena salina
+            nph  Natronomonas pharaonis
+            nho  Natronomonas halophila
+            nsal  Natronomonas salina
+            hme  Haloferax mediterranei
+            hbo  Halogeometricum borinquense
+            htu  Haloterrigena turkmenica
+            hsal  Haloterrigena salifodinae
+            hakz  Haloterrigena alkaliphila
+            nat  Natrinema gari
+            npe  Natrinema pellirubrum
+            nvr  Natrinema versiforme
+            npl  Natrinema pallidum
+            nay  Natrinema zhouii
+            haly  Natrinema halophilum
+            hjt  Natrinema thermotolerans
+            hlo  Natrinema longum
+            nge  Natronobacterium gregoryi
+            nou  Natronococcus occultus
+            hlr  Halostagnicola larsenii
+            naj  Natrarchaeobaculum aegyptiacum
+            nara  Natrialbaceae archaeon AArc-T1-2
+            nbg  Natronorubrum bangense
+            nas  Natronorubrum aibiense
+            hda  Natronorubrum daqingense
+REACTION    R10124  C19845 -> C01092
+            R03210  C01063 -> C01092
+            R12935  C01092 -> C22458
+            R12934  C22458 -> C01909
+            R01078  C01909 -> C00120
+COMPOUND    C19845  Pimeloyl-[acyl-carrier protein]
+            C01092  8-Amino-7-oxononanoate
+            C01063  Pimeloyl-CoA
+            C22458  8-Amino-7-(carboxyamino)nonanoate
+            C01909  Dethiobiotin
+            C00120  Biotin
+REFERENCE   PMID:32042199
+  AUTHORS   Sakaki K, Ohishi K, Shimizu T, Kobayashi I, Mori N, Matsuda K, Tomita T, Watanabe H, Tanaka K, Kuzuyama T, Nishiyama M.
+  TITLE     A suicide enzyme catalyzes multiple reactions for biotin biosynthesis in cyanobacteria.
+  JOURNAL   Nat Chem Biol 16:415-422 (2020)
+            DOI:10.1038/s41589-019-0461-9
+///

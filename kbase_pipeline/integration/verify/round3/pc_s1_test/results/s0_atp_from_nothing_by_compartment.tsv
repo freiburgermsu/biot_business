@@ -1,0 +1,37 @@
+compartment	aerobic	H+_exchange_open	max_ATP_no_carbon	status	pass	route
+c0	True	True	1000.0	unbounded(capped)	False	rxn00062_c0:1000.0 | rxn00001_c0:-400.0 | rxn00119_c0:200.0 | rxn00132_c0:-200.0 | rxn00772_c0:-200.0 | rxn01127_c0:200.0 | rxn01507_c0:200.0 | rxn01519_c0:-200.0 | rxn01521_c0:-200.0 | rxn01678_c0:-200.0 | rxn15108_c0:-200.0
+c0	True	False	1000.0	unbounded(capped)	False	rxn00062_c0:1000.0 | rxn00001_c0:-400.0 | rxn00119_c0:200.0 | rxn00132_c0:-200.0 | rxn00772_c0:-200.0 | rxn01127_c0:200.0 | rxn01507_c0:200.0 | rxn01519_c0:-200.0 | rxn01521_c0:-200.0 | rxn01678_c0:-200.0 | rxn15108_c0:-200.0
+c0	False	True	1000.0	unbounded(capped)	False	rxn00062_c0:1000.0 | rxn00001_c0:-400.0 | rxn00119_c0:200.0 | rxn00132_c0:-200.0 | rxn00772_c0:-200.0 | rxn01127_c0:200.0 | rxn01507_c0:200.0 | rxn01519_c0:-200.0 | rxn01521_c0:-200.0 | rxn01678_c0:-200.0 | rxn15108_c0:-200.0
+c0	False	False	1000.0	unbounded(capped)	False	rxn00062_c0:1000.0 | rxn00001_c0:-400.0 | rxn00119_c0:200.0 | rxn00132_c0:-200.0 | rxn00772_c0:-200.0 | rxn01127_c0:200.0 | rxn01507_c0:200.0 | rxn01519_c0:-200.0 | rxn01521_c0:-200.0 | rxn01678_c0:-200.0 | rxn15108_c0:-200.0
+e0	True	True	0.0	optimal	True	
+e0	True	False	0.0	optimal	True	
+e0	False	True	0.0	optimal	True	
+e0	False	False	0.0	optimal	True	
+g0	True	True	0.0	optimal	True	
+g0	True	False	0.0	optimal	True	
+g0	False	True	0.0	optimal	True	
+g0	False	False	0.0	optimal	True	
+m0	True	True	1000.0	unbounded(capped)	False	rxn00062_m0:1000.0 | ATPS3m_m0:678.5714 | q__DASH__cyto__DASH__c_m0:535.7143 | r0120_m0:535.7143 | RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0:-214.2857 | r__DASH__1380_e0:-214.2857 | rxn00420_c0:214.2857 | rxn01100_c0:-214.2857 | r__DASH__1444_m0:-107.1429 | r__DASH__2008_c0:-107.1429 | rxn00001_c0:-107.1429 | rxn00120_c0:107.1429
+m0	True	False	1000.0	unbounded(capped)	False	ATPS3m_m0:1000.0 | rxn00062_m0:1000.0 | q__DASH__cyto__DASH__c_m0:412.844 | r0120_m0:412.844 | ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0:-330.2752 | rxn00001_c0:-316.5138 | rxn00120_c0:316.5138 | rxn00839_c0:247.7064 | rxn10583_c0:247.7064 | RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0:-220.1835 | r__DASH__1380_e0:-220.1835 | rxn00420_c0:220.1835
+m0	False	True	1000.0	unbounded(capped)	False	ATPS3m_m0:1000.0 | rxn00062_m0:1000.0 | q__DASH__cyto__DASH__c_m0:412.844 | r0120_m0:412.844 | ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0:-330.2752 | rxn00001_c0:-316.5138 | rxn00120_c0:316.5138 | rxn00839_c0:247.7064 | rxn10583_c0:247.7064 | RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0:-220.1835 | r__DASH__1380_e0:-220.1835 | rxn00420_c0:220.1835
+m0	False	False	1000.0	unbounded(capped)	False	ATPS3m_m0:1000.0 | rxn00062_m0:1000.0 | q__DASH__cyto__DASH__c_m0:412.844 | r0120_m0:412.844 | ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0:-330.2752 | rxn00001_c0:-316.5138 | rxn00120_c0:316.5138 | rxn00839_c0:247.7064 | rxn10583_c0:247.7064 | RTRANS45RXN2T4522545L2R91CCO45_h14016430_m0:-220.1835 | r__DASH__1380_e0:-220.1835 | rxn00420_c0:220.1835
+n0	True	True	0.0	optimal	True	
+n0	True	False	0.0	optimal	True	
+n0	False	True	0.0	optimal	True	
+n0	False	False	0.0	optimal	True	
+r0	True	True	0.0	optimal	True	
+r0	True	False	0.0	optimal	True	
+r0	False	True	0.0	optimal	True	
+r0	False	False	0.0	optimal	True	
+v0	True	True	0.0	optimal	True	
+v0	True	False	0.0	optimal	True	
+v0	False	True	0.0	optimal	True	
+v0	False	False	0.0	optimal	True	
+x0	True	True	1000.0	unbounded(capped)	False	r__DASH__1267_x0:-1000.0 | rxn00062_x0:1000.0
+x0	True	False	1000.0	unbounded(capped)	False	r__DASH__1267_x0:-1000.0 | rxn00062_x0:1000.0
+x0	False	True	1000.0	unbounded(capped)	False	r__DASH__1267_x0:-1000.0 | rxn00062_x0:1000.0
+x0	False	False	1000.0	unbounded(capped)	False	r__DASH__1267_x0:-1000.0 | rxn00062_x0:1000.0
+z0	True	True	0.0	optimal	True	
+z0	True	False	0.0	optimal	True	
+z0	False	True	0.0	optimal	True	
+z0	False	False	0.0	optimal	True	

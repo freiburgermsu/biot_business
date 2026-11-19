@@ -1,0 +1,13 @@
+Read parameters from file gurobi.env
+Trp: s0 max 0.1374; s1 max 0; route reactions blocked in s1: 17; reopening all -> 0.1374; minimal set -> 0.1374
+   rxn01000_c0	flux_s0=-0.0137	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:>	layers=[]	gpr=gene_5678	H+ + Prephenate --> H2O + CO2 + Phenylpyruvate
+   rxn01256_c0	flux_s0=-0.0137	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:>	layers=[]	gpr=gene_8070	Chorismate --> Prephenate
+Phe: s0 max 0.03129; s1 max 0; route reactions blocked in s1: 14; reopening all -> 0.03129; minimal set -> 0.03129
+   rxn00727_c0	flux_s0=-0.00313	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:>	layers=[]	gpr=gene_7155	L-Glutamine + Chorismate --> Pyruvate + L-Glutamate + H+ + Anthranilate
+   rxn00791_c0	flux_s0=-0.00313	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:<	layers=[]	gpr=gene_8722	Anthranilate + PRPP --> PPi + H+ + N-5-phosphoribosyl-anthranilate
+   rxn01964_c0	flux_s0=-0.00313	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:>	layers=[]	gpr=gene_1494	L-Serine + Indoleglycerol phosphate --> H2O + L-Tryptophan + Glyceraldehyde3-phosphate
+   rxn02507_c0	flux_s0=-0.00313	s1_bounds=(0.0, 1000.0)	rule=fungi_template_12998/5/7:>	layers=[]	gpr=gene_7155	H+ + 1-(2-carboxyphenylamino)-1-deoxyribulose 5-phosphate --> H2O + CO2 + Indoleglycerol phosphate
+Tyr s0 max 0.0 -> not producible in the draft
+Arg: s0 max 525.5; s1 max 0; route reactions blocked in s1: 8; reopening all -> 0.7135; minimal set -> 0.7135
+   UREASE__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0	flux_s0=-0.1	s1_bounds=(0.0, 1000.0)	rule=hydrolysis_rule:general_hydrolase	layers=[]	gpr=gene_9494	H2O + Urea --> 2.0 ammonia + CO2
+   rxn00394_c0	flux_s0=-0.1	s1_bounds=(0.0, 1000.0)	rule=hydrolysis_rule:general_hydrolase	layers=[]	gpr=gene_2116	H2O + L-Arginine --> Ornithine + Urea

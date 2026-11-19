@@ -79,6 +79,25 @@ def fetch_object(ref):
     return bt.fetch_kbase_object(ref, cache_dir=CACHE)
 
 
+def load_source(source, label=None):
+    """Source FBAModel as {'info','data'}: a workspace ref (read-only fetch, cached) OR a local file holding a
+    KBaseFBA.FBAModel data dict (e.g. trackA_v2/results/full/<org>_full.fbamodel.json, the platform-verified Track A
+    v2 drafts that are not workspace objects; integration round 2026-11-13). For a file, info is synthesised exactly
+    as biot_model_tools.load_fbamodel_file does (label 'ws/obj/ver'-like, default 'local/<stem>/1')."""
+    if os.path.isfile(str(source)):
+        with open(source) as fh:
+            data = json.load(fh)
+        if isinstance(data, dict) and "modelreactions" not in data and "data" in data:
+            data = data["data"]
+        ref = label or f"local/{os.path.basename(source).split('.')[0]}/1"
+        ws, obj, ver = (str(ref).split("/") + ["0", "0", "0"])[:3]
+        info = [int(obj) if obj.isdigit() else 0, data.get("id", os.path.basename(source)), "KBaseFBA.FBAModel-15.0",
+                "", int(ver) if ver.isdigit() else 0, "", int(ws) if ws.isdigit() else 0, ref, "", 0,
+                {"source_file": os.path.abspath(source)}]
+        return {"info": info, "data": data}
+    return fetch_object(source)
+
+
 def fetch_included(ref, paths, tag):
     """Read only the listed object paths (Workspace get_objects2 'included'); cached."""
     os.makedirs(CACHE, exist_ok=True)
@@ -191,8 +210,11 @@ def cobra_rxn_id_for_kbase(kid):
 # --------------------------------------------------------------------------------------
 # helpers
 # --------------------------------------------------------------------------------------
-def gpr_dnf(rule):
-    """Absorbed disjunctive normal form of a GPR string: frozenset of frozensets of gene ids."""
+def gpr_dnf(rule, absorb=True):
+    """Absorbed disjunctive normal form of a GPR string: frozenset of frozensets of gene ids.
+    absorb=False (integration export round): keep every distinct AND clause, also those that are supersets of
+    another clause (logically redundant, e.g. a full F1Fo subunit set next to a 3-gene subset), so the exported
+    proteins list every gene of the curated GPR. Logic and min/max expression scores are the same either way."""
     if not rule or not rule.strip():
         return frozenset()
     g = cobra.core.gene.GPR.from_string(rule)
@@ -213,7 +235,8 @@ def gpr_dnf(rule):
         raise ValueError(f"unsupported GPR node {ast.dump(node)} in '{rule}'")
 
     s = rec(g.body)
-    s = {c for c in s if not any(o < c for o in s)}
+    if absorb:
+        s = {c for c in s if not any(o < c for o in s)}
     return frozenset(s)
 
 
@@ -335,10 +358,18 @@ def reaction_category(rxn, source_biomass_ids, source_rxn_cobra_ids):
 # export
 # --------------------------------------------------------------------------------------
 def export_model(model, source, template=None, genome_ids=None, model_id=None, name=None,
-                 quarantine="remove", provenance=None):
-    """Return (fbamodel_data_dict, report). `source` = {'info','data'} of the source FBAModel."""
+                 quarantine="remove", provenance=None, zero_biomass="keep", gpr_layout="absorbed"):
+    """Return (fbamodel_data_dict, report). `source` = {'info','data'} of the source FBAModel.
+    zero_biomass: 'keep' (default, round-1/2 behaviour: a (0,0) biomass is exported and logged as
+    biomass_bounds_not_exportable) or 'remove' (integration round: a biomass at (0,0) in the curated model is
+    left out and listed in removed_reactions.tsv, like a (0,0) reaction; KBase biomasses carry no bounds, so a
+    kept closed biomass would be OPEN on KBase)."""
     if quarantine not in ("remove", "zero_bounds"):
         raise ValueError(quarantine)
+    if zero_biomass not in ("keep", "remove"):
+        raise ValueError(zero_biomass)
+    if gpr_layout not in ("absorbed", "as_curated"):    # as_curated: rebuilt proteins keep redundant AND clauses
+        raise ValueError(gpr_layout)
     src = copy.deepcopy(source["data"])
     rxn_c2k, met_c2k = kbase_id_maps(src)
     src_rxn = {r["id"]: r for r in src["modelreactions"]}
@@ -448,11 +479,22 @@ def export_model(model, source, template=None, genome_ids=None, model_id=None, n
             stoich[met_kid[m.id]] = _r(c)
         if cat == "biomass":
             kid = r.id
+            if r.bounds == (0.0, 0.0) and zero_biomass == "remove":
+                rep["removed"].append({"kbase_id": kid, "cobra_id": r.id, "in_source": kid in src_bio,
+                                       "source_direction": "biomass",
+                                       "reason": "biomass at (0,0) in curated model (KBase biomasses have no bounds; "
+                                                 "a kept closed biomass would be open on KBase)",
+                                       "gpr": "", "equation_kbase_ids": f"{len(stoich)} biomass compounds"})
+                exported_cobra.add(r.id)
+                continue
             if r.bounds != (0.0, 1000.0):
                 log("biomass_bounds_not_exportable", kid, r.id, str(r.bounds), "(0, 1000)",
                     "KBase biomass has no bounds; select the objective per FBA run")
             if kid in src_bio:
                 e = src_bio[kid]
+                if r.name and r.name != e.get("name"):      # integration export round: renamed variant biomass
+                    log("biomass_name_changed", kid, r.id, e.get("name", ""), r.name)
+                    e["name"] = r.name
                 old = {x["modelcompound_ref"].split("/")[-1]: _r(x["coefficient"]) for x in e["biomasscompounds"]}
                 if old != stoich:
                     e["biomasscompounds"] = [{"modelcompound_ref": f"~/modelcompounds/id/{k}", "coefficient": v,
@@ -500,6 +542,7 @@ def export_model(model, source, template=None, genome_ids=None, model_id=None, n
         for t in tags:
             log("bounds_note", kid, r.id, str(r.bounds), f"{d} maxforflux={fwd} maxrevflux={rev}", t)
         dnf = gpr_dnf(r.gene_reaction_rule)
+        pdnf = dnf if gpr_layout == "absorbed" else gpr_dnf(r.gene_reaction_rule, absorb=False)
         cmp = compartment_of(kid, cmp_ids, fallback=None)
         if cmp is None:
             cmps = {m.compartment for m in r.metabolites}
@@ -525,7 +568,7 @@ def export_model(model, source, template=None, genome_ids=None, model_id=None, n
                 rep["edit"].setdefault("stoich", []).append((kid, old, stoich))
             sg = source_gpr_string(e)
             if gpr_dnf(sg) != dnf:
-                e["modelReactionProteins"] = proteins_from_dnf(dnf, "Curated GPR (kbase_export)")
+                e["modelReactionProteins"] = proteins_from_dnf(pdnf, "Curated GPR (kbase_export)")
                 log("gpr_changed", kid, r.id, sg, dnf_to_string(dnf), r.notes.get("gpr_status", ""))
             sa = dict(e.get("string_attributes") or {})
             sa.update(curation_attributes(r))
@@ -543,7 +586,7 @@ def export_model(model, source, template=None, genome_ids=None, model_id=None, n
                  "reaction_ref": rref, "modelcompartment_ref": f"~/modelcompartments/id/{cmp}",
                  "modelReactionReagents": [{"modelcompound_ref": f"~/modelcompounds/id/{k}", "coefficient": v}
                                            for k, v in sorted(stoich.items())],
-                 "modelReactionProteins": proteins_from_dnf(dnf, "Curated GPR (kbase_export)"),
+                 "modelReactionProteins": proteins_from_dnf(pdnf, "Curated GPR (kbase_export)"),
                  "protons": 0, "probability": float(prob) if prob else 0, "aliases": [], "dblinks": {},
                  "gapfill_data": {}, "numerical_attributes": {}, "string_attributes": curation_attributes(r)}
             out_rxns.append(e)
@@ -563,7 +606,8 @@ def export_model(model, source, template=None, genome_ids=None, model_id=None, n
                                "source_direction": src_rxn[kid]["direction"],
                                "reason": "absent from curated cobra model", "gpr": source_gpr_string(src_rxn[kid]),
                                "equation_kbase_ids": ""})
-    for bid in sorted(set(src_bio) - set(out_bios)):
+    removed_bio = {x["kbase_id"] for x in rep["removed"] if x["source_direction"] == "biomass"}
+    for bid in sorted(set(src_bio) - set(out_bios) - removed_bio):
         log("biomass_absent_in_curated_model", bid, "", note="dropped from export")
     out_rxns.sort(key=lambda e: e["id"])
 
@@ -681,7 +725,11 @@ def edit_metabolic_model_params(out, rep):
             if old.get(c, 0) != new.get(c, 0):
                 p["biomass_compounds_to_change"].append({"biomass_id": target, "biomass_compound_id": c,
                                                          "biomass_coefficient": repr(new.get(c, 0))})
-    removed = [x["kbase_id"] for x in rep["removed"] if x["in_source"]]
+    removed = [x["kbase_id"] for x in rep["removed"] if x["in_source"] and x["source_direction"] != "biomass"]
+    for x in rep["removed"]:
+        if x["source_direction"] == "biomass":
+            notes.append(f"biomass {x['kbase_id']} is (0,0) in the curated model and left out of the full export; "
+                         "edit_metabolic_model cannot delete a biomass -> it stays (open) in the edited object")
     p["reactions_to_remove"] = ",".join(removed)
     for kid, cmp, base, e, in_tpl, tid in rep["edit"].get("added", []):
         p["reactions_to_add"].append({"add_reaction_id": base, "reaction_compartment_id": cmp,
@@ -801,22 +849,79 @@ def load_curated(path):
     return cobra.io.model_from_dict(cobra.io.model_to_dict(m, sort=True))
 
 
+BIOMASS_ID = re.compile(r"^bio\d+(_[A-Za-z0-9]+)*$")
+
+
+def select_biomass(model, keep, rename_to=None):
+    """Integration export round (2026-11-19). Keep ONE biomass reaction (`keep`) and remove every other bio*
+    reaction; optionally rename the kept one (e.g. 'bio1_ergosterol_hemin' -> 'bio1', so that fba_tools' default
+    target_reaction 'bio1' selects it). Mutates `model`; returns log rows. Used for the Caecom1 variant models:
+    each variant model was gapfilled for its own biomass only, and a (0,0) biomass would be OPEN on KBase."""
+    if keep not in model.reactions:
+        raise ValueError(f"biomass {keep} not in model")
+    rows = []
+    others = sorted(r.id for r in model.reactions if BIOMASS_ID.match(r.id) and r.id != keep)
+    for rid in others:
+        r = model.reactions.get_by_id(rid)
+        rows.append({"biomass": rid, "action": "removed", "bounds_in_curated_model": str(r.bounds),
+                     "n_compounds": len(r.metabolites),
+                     "reason": "not the variant of this object" + (" (closed (0,0) in the curated model)"
+                                                                     if r.bounds == (0.0, 0.0) else "")})
+    model.remove_reactions(others)
+    r = model.reactions.get_by_id(keep)
+    r.notes["biomass_variant"] = keep
+    if rename_to and rename_to != keep:
+        if rename_to in model.reactions:
+            raise ValueError(f"cannot rename {keep} to {rename_to}: id exists")
+        r.id = rename_to
+        model.repair()
+        r.name = f"{keep} (C2 biomass variant; exported as {rename_to})"
+        model.objective = rename_to
+    rows.append({"biomass": keep, "action": f"kept as {r.id}", "bounds_in_curated_model": str(r.bounds),
+                 "n_compounds": len(r.metabolites), "reason": "variant of this object"})
+    return rows
+
+
 def export_file(cobra_json, source_ref, out_json, model_id=None, name=None, quarantine="remove",
-                genome_check=True, provenance_tsvs=()):
+                genome_check=True, provenance_tsvs=(), zero_biomass="keep", source_label=None,
+                template_ref=None, keep_biomass=None, rename_biomass=None, gpr_layout="absorbed"):
+    """template_ref (integration export round): pin out['template_ref'] / out['template_refs'] to this ref (e.g.
+    '12998/5/7', the version 'NewKBaseModelTemplates/Fungi' resolves to). keep_biomass / rename_biomass: see
+    select_biomass; the model actually exported is written as <stem>.curated_input.json for validation."""
     model = load_curated(cobra_json)
-    source = fetch_object(source_ref)
+    bio_rows = []
+    if keep_biomass:
+        bio_rows = select_biomass(model, keep_biomass, rename_biomass)
+    source = load_source(source_ref, source_label)
     template = template_index(source["data"]["template_ref"])
     gids = genome_feature_ids(source["data"]["genome_ref"]) if genome_check and source["data"].get("genome_ref") else None
     out, rep = export_model(model, source, template, gids, model_id, name, quarantine,
-                            load_provenance(provenance_tsvs))
+                            load_provenance(provenance_tsvs), zero_biomass, gpr_layout)
+    if template_ref:
+        rep["changes"].append({"kind": "template_ref_pinned", "kbase_id": "", "cobra_id": "",
+                               "before": f"{out.get('template_ref')} {out.get('template_refs')}",
+                               "after": template_ref, "note": "resolved with get_object_info3 (read-only)"})
+        out["template_ref"] = template_ref
+        out["template_refs"] = [template_ref]
+        rep["summary"]["template_ref"] = template_ref
+        rep["summary"]["change_counts"] = _count(rep["changes"])
+    rep["summary"]["biomass_selection"] = bio_rows
     stem = write_outputs(out, rep, out_json)
+    if bio_rows:
+        write_tsv(bio_rows, stem + ".biomass_selection.tsv",
+                  ["biomass", "action", "bounds_in_curated_model", "n_compounds", "reason"])
+    cobra.io.save_json_model(model, stem + ".curated_input.json", sort=True)
     return out, rep, stem
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cobra_json")
-    ap.add_argument("source_ref", help="KBase ref of the FBAModel the curated model came from (read only)")
+    ap.add_argument("source_ref", help="KBase ref of the FBAModel the curated model came from (read only), or a local "
+                                       "FBAModel data JSON (e.g. trackA_v2/results/full/<org>_full.fbamodel.json)")
+    ap.add_argument("--source-label", help="ref-like label for a local source file (default local/<stem>/1)")
+    ap.add_argument("--zero-biomass", choices=["keep", "remove"], default="keep",
+                    help="remove: leave (0,0) biomasses out (listed in removed_reactions.tsv)")
     ap.add_argument("out_json")
     ap.add_argument("--model-id")
     ap.add_argument("--name")
@@ -824,9 +929,16 @@ def main(argv=None):
     ap.add_argument("--no-genome-check", action="store_true")
     ap.add_argument("--provenance-tsv", action="append", default=[],
                     help="curation log TSV with a 'reaction' column (repeatable); annotates the sidecars")
+    ap.add_argument("--template-ref", help="pin template_ref/template_refs to this ref (e.g. 12998/5/7)")
+    ap.add_argument("--keep-biomass", help="keep only this biomass reaction (others removed, listed in "
+                                           "<stem>.biomass_selection.tsv)")
+    ap.add_argument("--rename-biomass", help="new id of the kept biomass (e.g. bio1)")
+    ap.add_argument("--gpr-layout", choices=["absorbed", "as_curated"], default="absorbed",
+                    help="as_curated: rebuilt proteins keep logically redundant AND clauses (every curated gene)")
     a = ap.parse_args(argv)
     out, rep, stem = export_file(a.cobra_json, a.source_ref, a.out_json, a.model_id, a.name, a.quarantine,
-                                 not a.no_genome_check, a.provenance_tsv)
+                                 not a.no_genome_check, a.provenance_tsv, a.zero_biomass, a.source_label,
+                                 a.template_ref, a.keep_biomass, a.rename_biomass, a.gpr_layout)
     s = rep["summary"]
     print(json.dumps({k: s[k] for k in ("source_ref", "source_reactions", "exported_reactions", "removed_zero_bounds",
                                         "removed_absent", "exported_compounds", "biomasses", "change_counts")},

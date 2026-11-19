@@ -1,0 +1,5 @@
+media_object	sinks	curated	roundtrip
+MaltExtract_aerobic	chain (SK_ at model bounds)	0.612993	0.612993
+MaltExtract_aerobic	KBase (only SK_cpd11416_c0 open)	0.612993	0.612993
+MaltExtract_aerobic_gapfill	chain (SK_ at model bounds)	0.711416	0.711416
+MaltExtract_aerobic_gapfill	KBase (only SK_cpd11416_c0 open)	0.711416	0.711416

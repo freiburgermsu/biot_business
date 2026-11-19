@@ -1,0 +1,41 @@
+biomass	test	value	expected	n_tests	detail
+bio1_nosterol_noheme	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0		
+bio1_nosterol_noheme	reductant drains (NAD(P)H, quinols, FADH2, reduced Fd) + H2/formate export, no carbon, every compartment	0.0	0	48.0	
+bio1_nosterol_noheme	electron creation: no carbon + 10 free ATP (H2/formate/acetate/ethanol/succinate/D-lactate)	0.0	0		
+bio1_nosterol_noheme	O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	6.0	
+bio1_nosterol_noheme	H2O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	8.0	
+bio1_nosterol_noheme	reactions open in a DB-forbidden direction (excl. whitelist)	0.0	0		
+bio1_nosterol_noheme	growth on inorganic ions only (no CO2, no organics)	0.0	0		
+bio1_nosterol_noheme	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6)	520.0	n_flagged=0; n_catabolised=14; top: EX_cpd00027_e0 4.0/6C; EX_cpd00158_e0 8.0/12C; EX_cpd00179_e0 8.0/12C; EX_cpd01262_e0 12.0/18C; EX_cpd01329_e0 24.0/36C
+bio1_nosterol_noheme	carbon balance at max growth, simulation medium (C_in - C_out - mu x biomass C)	0.0245	~0		"{""growth_h-1"": 0.454549, ""C_uptake"": 62.2652, ""C_secreted"": 47.704, ""C_to_biomass"": 14.5368, ""biomass_formula_less_species"": 4}"
+bio1_nosterol_noheme	carbon created by C-unbalanced reactions at max growth (pFBA, simulation medium)	-0.02448	~0		rxn06023_c0:-0.02448
+bio1_nosterol_hemin	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0		
+bio1_nosterol_hemin	reductant drains (NAD(P)H, quinols, FADH2, reduced Fd) + H2/formate export, no carbon, every compartment	0.0	0	48.0	
+bio1_nosterol_hemin	electron creation: no carbon + 10 free ATP (H2/formate/acetate/ethanol/succinate/D-lactate)	0.0	0		
+bio1_nosterol_hemin	O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	6.0	
+bio1_nosterol_hemin	H2O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	8.0	
+bio1_nosterol_hemin	reactions open in a DB-forbidden direction (excl. whitelist)	0.0	0		
+bio1_nosterol_hemin	growth on inorganic ions only (no CO2, no organics)	0.0	0		
+bio1_nosterol_hemin	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6)	520.0	n_flagged=0; n_catabolised=14; top: EX_cpd00027_e0 4.0/6C; EX_cpd00158_e0 8.0/12C; EX_cpd00179_e0 8.0/12C; EX_cpd01262_e0 12.0/18C; EX_cpd01329_e0 24.0/36C
+bio1_nosterol_hemin	carbon balance at max growth, simulation medium (C_in - C_out - mu x biomass C)	0.0245	~0		"{""growth_h-1"": 0.454549, ""C_uptake"": 62.3409, ""C_secreted"": 47.704, ""C_to_biomass"": 14.6125, ""biomass_formula_less_species"": 4}"
+bio1_nosterol_hemin	carbon created by C-unbalanced reactions at max growth (pFBA, simulation medium)	-0.02448	~0		rxn06023_c0:-0.02448
+bio1_ergosterol_noheme	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0		
+bio1_ergosterol_noheme	reductant drains (NAD(P)H, quinols, FADH2, reduced Fd) + H2/formate export, no carbon, every compartment	0.0	0	48.0	
+bio1_ergosterol_noheme	electron creation: no carbon + 10 free ATP (H2/formate/acetate/ethanol/succinate/D-lactate)	0.0	0		
+bio1_ergosterol_noheme	O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	6.0	
+bio1_ergosterol_noheme	H2O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	8.0	
+bio1_ergosterol_noheme	reactions open in a DB-forbidden direction (excl. whitelist)	0.0	0		
+bio1_ergosterol_noheme	growth on inorganic ions only (no CO2, no organics)	0.0	0		
+bio1_ergosterol_noheme	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6)	520.0	n_flagged=0; n_catabolised=14; top: EX_cpd00027_e0 4.0/6C; EX_cpd00158_e0 8.0/12C; EX_cpd00179_e0 8.0/12C; EX_cpd01262_e0 12.0/18C; EX_cpd01329_e0 24.0/36C
+bio1_ergosterol_noheme	carbon balance at max growth, simulation medium (C_in - C_out - mu x biomass C)	0.0245	~0		"{""growth_h-1"": 0.454549, ""C_uptake"": 63.4209, ""C_secreted"": 47.9378, ""C_to_biomass"": 15.4586, ""biomass_formula_less_species"": 4}"
+bio1_ergosterol_noheme	carbon created by C-unbalanced reactions at max growth (pFBA, simulation medium)	-0.02448	~0		rxn06023_c0:-0.02448
+bio1_ergosterol_hemin	ATP/GTP/PPi from nothing, every compartment, H+ open/closed, O2 closed/offered (max)	0.0	0		
+bio1_ergosterol_hemin	reductant drains (NAD(P)H, quinols, FADH2, reduced Fd) + H2/formate export, no carbon, every compartment	0.0	0	48.0	
+bio1_ergosterol_hemin	electron creation: no carbon + 10 free ATP (H2/formate/acetate/ethanol/succinate/D-lactate)	0.0	0		
+bio1_ergosterol_hemin	O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	6.0	
+bio1_ergosterol_hemin	H2O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)	0.0	0	8.0	
+bio1_ergosterol_hemin	reactions open in a DB-forbidden direction (excl. whitelist)	0.0	0		
+bio1_ergosterol_hemin	growth on inorganic ions only (no CO2, no organics)	0.0	0		
+bio1_ergosterol_hemin	ATP-per-carbon scan (every C-containing e0 exchange, anaerobic, uptake 1)	0.6667	<= 0.667 (glucose 4/6)	520.0	n_flagged=0; n_catabolised=14; top: EX_cpd00027_e0 4.0/6C; EX_cpd00158_e0 8.0/12C; EX_cpd00179_e0 8.0/12C; EX_cpd01262_e0 12.0/18C; EX_cpd01329_e0 24.0/36C
+bio1_ergosterol_hemin	carbon balance at max growth, simulation medium (C_in - C_out - mu x biomass C)	0.0245	~0		"{""growth_h-1"": 0.454549, ""C_uptake"": 63.2623, ""C_secreted"": 47.7036, ""C_to_biomass"": 15.5343, ""biomass_formula_less_species"": 4}"
+bio1_ergosterol_hemin	carbon created by C-unbalanced reactions at max growth (pFBA, simulation medium)	-0.02448	~0		rxn06023_c0:-0.02448

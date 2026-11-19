@@ -1,0 +1,131 @@
+ENTRY       M00898            Pathway   Module
+NAME        Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+DEFINITION  K03146
+            K18278 K00877 K14154 -- K00949
+DIAGRAM     M00898  Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+CLASS       Pathway modules; Metabolism of cofactors and vitamins; Cofactor and vitamin metabolism
+PATHWAY     map00730  Thiamine metabolism
+            map01240  Biosynthesis of cofactors
+            map01100  Metabolic pathways
+ORTHOLOGY   K03146  THI4; cysteine-dependent adenosine diphosphate thiazole synthase [EC:2.4.2.60] [RN:R10685]
+            K18278  THI5; pyrimidine precursor biosynthesis enzyme [RN:R10686]
+            K00877  THI20; phosphomethylpyrimidine kinase [EC:2.7.4.7] [RN:R04509]
+            K14154  THI6; thiamine-phosphate diphosphorylase [EC:2.5.1.3] [RN:R10712]
+            K00949  THI80; thiamine pyrophosphokinase [EC:2.7.6.2] [RN:R00619]
+COMPLETE    sce  Saccharomyces cerevisiae (budding yeast)
+            seub  Saccharomyces eubayanus
+            spao  Saccharomyces paradoxus
+            ago  Eremothecium gossypii
+            erc  Eremothecium cymbalariae
+            kla  Kluyveromyces lactis
+            kmx  Kluyveromyces marxianus
+            lth  Lachancea thermotolerans
+            zro  Zygosaccharomyces rouxii
+            tgb  Torulaspora globosa
+            tdl  Torulaspora delbrueckii
+            kng  Huiozyma naganishii
+            zmk  Zygotorulaspora mrakii
+            slud  Saccharomycodes ludwigii
+            dha  Debaryomyces hansenii
+            pic  Scheffersomyces stipitis
+            pgu  Meyerozyma guilliermondii
+            lbg  Lodderomyces beijingensis
+            cot  Lodderomyces orthopsilosis
+            cal  Candida albicans
+            ctp  Candida tropicalis
+            cdu  Candida dubliniensis
+            caur  Candidozyma auris
+            asau  Australozyma saopauloensis
+            ppa  Komagataella phaffii
+            pkz  Pichia kudriavzevii
+            opa  Ogataea parapolymorpha
+            ncr  Neurospora crassa
+            smp  Sordaria macrospora
+            ttt  Thermothielavioides terrestris
+            mtm  Thermothelomyces thermophilus
+            tmn  Phaeoacremonium minimum
+            fgr  Fusarium graminearum
+            fpu  Fusarium pseudograminearum
+            fpoa  Fusarium poae
+            fvn  Fusarium venenatum
+            fvr  Fusarium verticillioides
+            fox  Fusarium oxysporum
+            nhe  Fusarium vanettenii
+            ffc  Fusarium falciforme
+            fkr  Fusarium keratoplasticum
+            fmu  Fusarium musae
+            tre  Trichoderma reesei QM6a
+            trr  Trichoderma reesei RUT C-30
+            tatv  Trichoderma atroviride
+            tasp  Trichoderma asperellum
+            maj  Metarhizium robertsii
+            mbrn  Metarhizium brunneum
+            pchm  Pochonia chlamydosporia
+            uvi  Ustilaginoidea virens
+            cmt  Cordyceps militaris
+            amus  Akanthomyces muscarius
+            plj  Purpureocillium lilacinum
+            ptkz  Purpureocillium takamizusanense
+            dcon  Drechmeria coniospora
+            cfj  Colletotrichum fioriniae
+            cdet  Colletotrichum destructivum
+            pfy  Pestalotiopsis fici
+            ssl  Sclerotinia sclerotiorum
+            bfu  Botrytis cinerea (gray mold)
+            glz  Glarea lozoyensis
+            afm  Aspergillus fumigatus
+            act  Aspergillus clavatus
+            nfi  Aspergillus fischeri
+            afv  Aspergillus flavus
+            aluc  Aspergillus luchuensis
+            ache  Aspergillus chevalieri
+            apuu  Aspergillus puulaauensis
+            pcs  Penicillium rubens
+            pdp  Penicillium digitatum
+            ppsf  Penicillium psychrofluorescens
+            tmf  Talaromyces marneffei
+            cim  Coccidioides immitis
+            cpw  Coccidioides posadasii
+            abe  Trichophyton benhamiae
+            tve  Trichophyton verrucosum
+            pbl  Paracoccidioides lutzii Pb01
+            aje  Histoplasma mississippiense
+            bgh  Blastomyces gilchristii
+            pte  Pyrenophora teres
+            ptrr  Pyrenophora tritici-repentis
+            adac  Alternaria dauci
+            arab  Ascochyta rabiei
+            pfj  Pseudocercospora fijiensis
+            ffu  Fulvia fulva
+            cbet  Cercospora beticola
+            bcom  Baudoinia panamericana
+            gtr  Gloeophyllum trabeum
+            wse  Wallemia mellicola
+            mgl  Malassezia globosa
+            pgr  Puccinia graminis
+            ptrc  Puccinia triticina (wheat leaf rust)
+            pstr  Puccinia striiformis f. sp. tritici (wheat yellow rust fungus)
+            mlr  Melampsora larici-populina
+REACTION    R10685  C00037 + C00003 -> C20784
+            R10711  C20784 -> C20247
+            R10686  C00018 -> C04556
+            R04509  C04556 -> C04752
+            R10712  C04752 + C20247 -> C01081
+            R02135  C01081 -> C00378
+            R00619  C00378 -> C00068
+COMPOUND    C00037  Glycine
+            C00003  NAD+
+            C20784  ADP-5-ethyl-4-methylthiazole-2-carboxylate
+            C20247  2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate
+            C00018  Pyridoxal phosphate
+            C04556  4-Amino-2-methyl-5-(phosphooxymethyl)pyrimidine
+            C04752  4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate
+            C01081  Thiamin monophosphate
+            C00378  Thiamine
+            C00068  Thiamin diphosphate
+REFERENCE   PMID:18161008
+  AUTHORS   Kowalska E, Kozik A
+  TITLE     The genes and enzymes involved in the biosynthesis of thiamin and thiamin diphosphate in yeasts.
+  JOURNAL   Cell Mol Biol Lett 13:271-82 (2008)
+            DOI:10.2478/s11658-007-0055-5
+///

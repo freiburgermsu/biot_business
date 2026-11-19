@@ -1,0 +1,49 @@
+medium	objective	acetate_uptake	condition	objective_value	CBH_e0	EG_e0	BGL_e0	LPMO_CDH_e0	CADEAC_GFCA_e0	CADEAC_SACA_e0	EX_glucan_unit_e0	EX_ca_unit_GFCA_e0	EX_ca_unit_SACA_e0	EX_cpd00029_e0	EX_cpd00027_e0	EX_cpd00007_e0	EX_cpd00011_e0	EX_cpd00801_e0	C_in	C_out	C_biomass	C_residual
+simulation(MaltExtract_aerobic)	bio1	True	blank	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.041523	0.0	-8.15207	8.539946	0.0	25.8938	8.6329	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	True	cellulose	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.041523	0.0	-8.15207	8.539946	0.0	25.9891	8.7283	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	True	GFCA	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.041523	0.0	-8.15207	8.539946	0.0	25.8938	8.6329	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	True	SACA	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.041523	0.0	-8.15207	8.539946	0.0	25.9891	8.7283	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	False	blank	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-8.145567	8.533442	0.0	25.8042	8.5434	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	False	cellulose	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-8.145567	8.533442	0.0	25.8996	8.6387	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	False	GFCA	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-8.145567	8.533442	0.0	25.8042	8.5434	17.2368	0.0241
+simulation(MaltExtract_aerobic)	bio1	False	SACA	0.612993	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-8.145567	8.533442	0.0	25.8042	8.5434	17.2368	0.0241
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	True	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	True	cellulose	506.937933	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	True	GFCA	506.937933	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	True	SACA	506.937933	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	False	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	False	cellulose	506.937933	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	False	GFCA	506.937933	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth(rxn00062_c0)	False	SACA	506.937933	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-100.0	100.0	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	True	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	True	cellulose	612.723745	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-122.901143	123.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	True	GFCA	756.723745	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	0.0	-0.945275	-158.901143	159.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	True	SACA	808.723745	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	0.0	-0.945275	-171.901143	172.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	False	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	False	cellulose	612.723745	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-122.901143	123.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	False	GFCA	612.723745	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-122.901143	123.192908	0.0				
+simulation(MaltExtract_aerobic)	ATP_nongrowth_gas_exchange_not_limiting	False	SACA	612.723745	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-122.901143	123.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	True	blank	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.022865	0.0	-9.403869	9.817825	0.0	29.9064	9.8636	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	True	cellulose	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.022865	0.0	-9.403869	9.817825	0.0	29.9064	9.8636	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	True	GFCA	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.022865	0.0	-9.403869	9.817825	0.0	29.9064	9.8636	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	True	SACA	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.022865	0.0	-9.403869	9.817825	0.0	29.9064	9.8636	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	False	blank	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-9.401387	9.815342	0.0	29.8582	9.8153	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	False	cellulose	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-9.401387	9.815342	0.0	29.8582	9.8153	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	False	GFCA	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-9.401387	9.815342	0.0	29.8582	9.8153	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	bio1	False	SACA	0.711416	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-9.401387	9.815342	0.0	29.8582	9.8153	20.0043	0.0385
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	True	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	True	cellulose	506.937933	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	True	GFCA	506.937933	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	True	SACA	506.937933	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	False	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	False	cellulose	506.937933	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	False	GFCA	506.937933	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth(rxn00062_c0)	False	SACA	506.937933	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-100.0	100.0	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	True	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	True	cellulose	612.723745	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-122.901143	123.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	True	GFCA	756.723745	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	0.0	-0.945275	-158.901143	159.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	True	SACA	808.723745	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	0.0	-0.945275	-171.901143	172.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	False	blank	312.723745	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	-0.945275	-62.901143	63.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	False	cellulose	612.723745	0.0	5.0	5.0	0.0	0.0	0.0	-10.0	0.0	0.0	0.0	-0.945275	-122.901143	123.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	False	GFCA	612.723745	0.0	5.0	5.0	0.0	10.0	0.0	0.0	-10.0	0.0	18.0	-0.945275	-122.901143	123.192908	0.0				
+SENSITIVITY:vitamins_at_gapfill_level(MaltExtract_aerobic_gapfill)	ATP_nongrowth_gas_exchange_not_limiting	False	SACA	612.723745	0.0	5.0	5.0	0.0	0.0	10.0	0.0	0.0	-10.0	24.5	-0.945275	-122.901143	123.192908	0.0				

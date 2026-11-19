@@ -1,0 +1,37 @@
+label	reaction	change	before	after	gpr_before	gpr_after	name
+ergosterol_hemin	r0822_c0	orientation	=	>	gene_7044	gene_7044	CustomReaction_c0
+ergosterol_hemin	rxf00051_c0	removed	<				rxf00051_c
+ergosterol_hemin	rxf11419_c0	added		<			rxf11419_c
+ergosterol_hemin	rxn00015_c0	added		>			putrescine:putrescine 4-aminobutyltransferase (ammonia-forming)
+ergosterol_hemin	rxn00128_c0	removed	<				S-adenosyl-L-methionine methylthioadenosine-lyase (1-aminocyclopropane-1-carboxylate-forming)
+ergosterol_hemin	rxn00306_c0	added		>			Succinate:CoA ligase (GDP-forming)
+ergosterol_hemin	rxn00508_c0	added		>			Succinate-semialdehyde:NAD+ oxidoreductase
+ergosterol_hemin	rxn00509_c0	removed	>				Succinate-semialdehyde:NADP+ oxidoreductase
+ergosterol_hemin	rxn00520_c0	removed	>				Succinate:CoA ligase (IDP-forming)
+ergosterol_hemin	rxn00738_c0	removed	<				1-aminocyclopropane-1-carboxylate aminohydrolase (isomerizing)
+ergosterol_hemin	rxn00742_c0	removed	>				L-cystathionine cysteine-lyase (deaminating; 2-oxobutanoate-forming)
+ergosterol_hemin	rxn00898_c0	added		>			2,3-Dihydroxy-3-methylbutanoate hydro-lyase
+ergosterol_hemin	rxn00903_c0	orientation	>	<			L-Valine:2-oxoglutarate aminotransferase
+ergosterol_hemin	rxn00910_c0	added		<			5-methyltetrahydrofolate:NADP+ oxidoreductase
+ergosterol_hemin	rxn01022_c0	added		>		gene_12630 or gene_19993	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase
+ergosterol_hemin	rxn01405_c0	added		<			Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-diamine-forming)
+ergosterol_hemin	rxn02061_c0	added		>		gene_14690	S-adenosylmethioninamine:spermidine 3-aminopropyltransferase
+ergosterol_hemin	rxn02185_c0	added		<			2-Acetolactate pyruvate-lyase (carboxylating)
+ergosterol_hemin	rxn02186_c0	added		>			2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)
+ergosterol_hemin	rxn03057_c0	added		=		gene_2669	5-Methylthio-5-deoxy-D-ribose-1-phosphate ketol-isomerase
+ergosterol_hemin	rxn03063_c0	orientation	<	>	gene_19443	gene_19443	S-Adenosyl-L-methionine:zymosterol C-methyltransferase_c0
+ergosterol_hemin	rxn03264_c0	added		>		gene_8428	ATP:L-selenomethione S-adenosyltransferase
+ergosterol_hemin	rxn03419_c0	orientation	=	>	gene_7248	gene_7248	formamidopyrimidine nucleoside triphosphate amidohydrolase
+ergosterol_hemin	rxn04786_c0	added		>			L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase
+ergosterol_hemin	rxn04954_c0	removed	<				5-methyltetrahydrofolate:NAD+ oxidoreductase
+ergosterol_hemin	rxn05106_c0	added		>		gene_4829	2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase
+ergosterol_hemin	rxn05145_c0	added		>			phosphate-transporting ATPase
+ergosterol_hemin	rxn05221_c0	removed	>				Na+/Proline-L symporter
+ergosterol_hemin	rxn05313_c0	removed	>				phosphate transport in/out via three Na+ symporter
+ergosterol_hemin	rxn05596_c0	removed	<				TRANS-RXNBWI-115525.ce.maizeexp.K+_K+
+ergosterol_hemin	rxn05638_c0	added		>			TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO
+ergosterol_hemin	rxn05669_c0	removed	>				TRANS-RXNBWI-115637.ce.maizeexp.VAL_VAL
+ergosterol_hemin	rxn07465_c0	added		>			L-2,4-diaminobutanoate carboxy-lyase
+ergosterol_hemin	rxn10180_c0	removed	>				TRANS-RXN-117.cp
+ergosterol_hemin	rxn10868_c0	added		<			ammonium transport out via K+ antiport
+ergosterol_hemin	rxn12049_c0	added		>		gene_14690	S-adenosylmethioninamine:cadaverine 3-aminopropyltransferase

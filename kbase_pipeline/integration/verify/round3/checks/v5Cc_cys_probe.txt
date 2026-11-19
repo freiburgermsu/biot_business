@@ -1,0 +1,47 @@
+cpd00017_c0	S-Adenosyl-L-methionine	C15H23N6O5S	max_demand=0.07627	n_rxns=16
+cpd00019_c0	S-Adenosyl-homocysteine	C14H20N6O5S	max_demand=0	n_rxns=9
+cpd00044_c0	3-phosphoadenylylsulfate	C10H12N5O13P2S	max_demand=0	n_rxns=1
+cpd00054_c0	L-Serine	C3H7NO3	max_demand=14.94	n_rxns=17
+cpd00060_c0	L-Methionine	C5H11NO2S	max_demand=0.07627	n_rxns=12
+cpd00081_c0	Sulfite	HO3S	max_demand=0	n_rxns=2
+cpd00084_c0	L-Cysteine	C3H7NO2S	max_demand=0	n_rxns=12
+cpd00135_c0	Homocysteine	C4H9NO2S	max_demand=0	n_rxns=7
+cpd00227_c0	L-Homoserine	C4H9NO3	max_demand=10.9	n_rxns=4
+cpd00239_c0	H2S	H2S	max_demand=0	n_rxns=1
+cpd00424_c0	Cystathionine	C7H14N2O4S	max_demand=0	n_rxns=1
+cpd00506_c0	gamma-Glutamylcysteine	C8H13N2O5S	max_demand=0	n_rxns=2
+cpd00738_c0	phosphoserine	C3H7NO6P	max_demand=10.7	n_rxns=2
+cpd00790_c0	O-Acetyl-L-homoserine	C6H11NO4	max_demand=9.806	n_rxns=2
+cpd00809_c0	O-Phospho-L-homoserine	C4H9NO6P	max_demand=7.543	n_rxns=2
+cpd00837_c0	S-Adenosylmethioninamine	C14H24N6O3S	max_demand=0.07627	n_rxns=4
+cpd02666_c0	(R)-4'-Phosphopantothenoyl-L-cysteine_c0	C12H19N2O9PS	max_demand=0	n_rxns=2
+cpd02701_c0	S-Adenosyl-4-methylthio-2-oxobutanoate	C15H19N5O6S	max_demand=0	n_rxns=1
+cpd03163_c0	Selenomethionine_c0	C5H11NO2Se	max_demand=0	n_rxns=1
+cpd03392_c0	Se-Adenosylselenomethionine_c0	C15H24N6O5Se	max_demand=0	n_rxns=1
+m185_c0	N-((R)-4'-phosphopantothenoyl)-L-cysteine	None	max_demand=0	n_rxns=1
+m252_c0	Hydrogen sulfide	None	max_demand=0	n_rxns=1
+s-0888_c0	L-cystathionine	None	max_demand=0	n_rxns=3
+s__DASH__0888_c0	ABSENT
+
+EX_cpd00019_e0	(0, 1000)		S-Adenosyl-homocysteine --> 
+EX_cpd00135_e0	(0, 1000)		Homocysteine --> 
+EX_cpd00239_e0	(0, 1000)		H2S --> 
+EX_cpd00268_e0	(0, 1000)		H2S2O3 --> 
+EX_cpd00424_e0	(0, 1000)		Cystathionine --> 
+r0666_c0	(-1000.0, 1000.0)	gene_1450	S-Adenosyl-L-methionine + Phosphatidylethanolamine <=> S-Adenosyl-homocysteine + H+ + phosphatidyl-N-methylethanolamines
+r910_c0	(0.0, 1000.0)	gene_10852	L-Serine + Hydrogen sulfide --> H2O + L-Cysteine
+r__DASH__0337_c0	(0.0, 1000.0)	gene_1417	H2O + L-cystathionine --> NH3 + Pyruvate + Homocysteine
+r__DASH__0338_c0	(0.0, 1000.0)	gene_10852	L-Serine + Homocysteine --> H2O + L-cystathionine
+r__DASH__0339_c0	(0.0, 1000.0)	gene_1417	H2O + L-cystathionine --> NH3 + L-Cysteine + 2-Oxobutyrate
+rxn00141_c0	(0.0, 1000.0)	gene_3940 or gene_3940	H2O + S-Adenosyl-homocysteine --> Homocysteine + Adenosine
+rxn00452_c0	(0.0, 1000.0)	gene_20942	S-Adenosyl-L-methionine + Homocysteine --> S-Adenosyl-homocysteine + L-Methionine + H+
+rxn00693_c0	(0.0, 1000.0)	gene_20942	Homocysteine + 5-Methyltetrahydrofolate --> L-Methionine + Tetrahydrofolate
+rxn00860_c0	(-1000.0, 1000.0)	gene_4207	S-Adenosyl-L-methionine + L-Histidine <=> S-Adenosyl-homocysteine + 1-Methylhistidine
+rxn00939_c0	(-1000.0, 1000.0)	gene_13094	S-Adenosyl-L-methionine + Nicotinamide <=> S-Adenosyl-homocysteine + 1-Methylnicotinamide
+rxn00953_c0	(0.0, 1000.0)	gene_10852 or gene_10852	L-Serine + Homocysteine --> H2O + Cystathionine
+rxn02287_c0	(0.0, 1000.0)		2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+rxn03052_c0	(-1000.0, 1000.0)	gene_20942	Homocysteine + 5-Methyltetrahydropteroyltri-L-glutamate <=> L-Methionine + Tetrahydropteroyltri-L-glutamate
+rxn03063_c0	(0.0, 1000.0)	gene_19443	S-Adenosyl-L-methionine + Zymosterol --> S-Adenosyl-homocysteine + H+ + Fecosterol
+rxn05970_c0	(-1000.0, 1000.0)	gene_10534	S-Adenosyl-L-methionine + Phosphatidyl-N-dimethylethanolamine <=> S-Adenosyl-homocysteine + 2.0 H+ + Lecithin
+rxn06376_c0	(-1000.0, 1000.0)	gene_10534	S-Adenosyl-L-methionine + Phosphatidyl-N-methylethanolamine <=> S-Adenosyl-homocysteine + H+ + Phosphatidyl-N-dimethylethanolamine
+rxn34008_c0	(0.0, 1000.0)	gene_10504	3.0 NADPH + 5.0 H+ + Sulfite --> 3.0 H2O + 3.0 NADP + H2S

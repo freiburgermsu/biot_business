@@ -1,0 +1,49 @@
+action	id	detail	db_id	role	ec	db_reversibility	db_is_obsolete	bounds	direction_rationale	gpr_status	gpr	gene_evidence_source	gene_evidence_confidence	non_H_imbalance	equation
+add_metabolite	cpd11620_m0	formula Fe2R4S6 (ModelSEED DB)													
+add_metabolite	cpd11621_m0	formula Fe2R4S6 (ModelSEED DB)													
+added	rxn05938_m0	none needed	rxn05938	pyruvate:ferredoxin oxidoreductase (PFOR)	1.2.7.1	?	0	(-1000, 0)	DB stores the reductive (pyruvate synthase) direction; only the oxidative direction pyruvate + CoA + 2 Fd(ox) -> acetyl-CoA + CO2 + 2 Fd(red) is allowed. Replaces obsolete rxn35453 (iNlan20).	no_gene_evidence				{}	cpd00011_m0 + cpd00022_m0 + cpd00067_m0 + 2.0 cpd11620_m0 <-- cpd00010_m0 + cpd00020_m0 + 2.0 cpd11621_m0
+add_metabolite	cpd00047_m0	formula CHO2 (copied from cpd00047_c0)													
+added	rxn00157_m0	none needed	rxn00157	pyruvate formate-lyase (PFL), hydrogenosomal	2.3.1.54	?	0	(-1000, 0)	DB stores acetyl-CoA + formate -> CoA + pyruvate; only pyruvate + CoA -> acetyl-CoA + formate is allowed. Replaces obsolete rxn34258.	no_gene_evidence				{}	cpd00022_m0 + cpd00047_m0 <-- cpd00010_m0 + cpd00020_m0
+added	rxn00157_c0	none needed	rxn00157	pyruvate formate-lyase (PFL), cytosolic copy	2.3.1.54	?	0	(-1000, 0)	Optional cytosolic copy (synthesis: 'optionally also _c0'; iNlan20 has PFL in c0 and m0). Dual localisation is background knowledge, not verified here.	no_gene_evidence				{}	cpd00022_c0 + cpd00047_c0 <-- cpd00010_c0 + cpd00020_c0
+add_metabolite	cpd11640_m0	formula H2 (ModelSEED DB)													
+added	rxn05759_m0	none needed	rxn05759	[FeFe]-hydrogenase, ferredoxin -> H2	1.12.7.2	?	0	(0, 1000)	H2-evolving direction only (DB forward).	no_gene_evidence				{}	2.0 cpd00067_m0 + 2.0 cpd11620_m0 --> 2.0 cpd11621_m0 + cpd11640_m0
+added	rxn16350_m0	H+_m0 coefficient changed by -1 to balance H with the model's formulas	rxn16350	electron-bifurcating hydrogenase NADH + 2 Fd(red) -> 2 H2	1.12.1.4	?	0	(-1000, 0)	DB stores the H2-oxidising direction; only H2 evolution is allowed.	no_gene_evidence				{}	cpd00003_m0 + 2.0 cpd11621_m0 + 2.0 cpd11640_m0 <-- cpd00004_m0 + 3.0 cpd00067_m0 + 2.0 cpd11620_m0
+added	rxn25164_m0	none needed	rxn25164	acetate:succinate CoA-transferase (ASCT)	2.8.3.18	=	0	(-1000, 1000)	Reversible (DB '=').	no_gene_evidence				{}	cpd00022_m0 + cpd00036_m0 <=> cpd00029_m0 + cpd00078_m0
+existing_reaction_updated	rxn00285_m0	old bounds (-1000.0, 1000.0); old GPR 'gene_5864'; non-H stoichiometry matches DB	rxn00285	succinyl-CoA synthetase (ADP-forming); the ATP-generating step	6.2.1.5	=	0	(-1000, 1000)	Reversible (DB '='). Preferred over rxn31087 (no EC, mixed compartment indices).	no_gene_evidence				{}	cpd00002_m0 + cpd00010_m0 + cpd00036_m0 <=> cpd00008_m0 + cpd00009_m0 + cpd00078_m0
+added	rxn00159_m0	H+_m0 coefficient changed by -1 to balance H with the model's formulas	rxn00159	malic enzyme, NAD	1.1.1.38/39	=	0	(0, 1000)	Decarboxylating direction only (iNlan20 '>').	no_gene_evidence				{}	cpd00003_m0 + cpd00130_m0 --> cpd00004_m0 + cpd00011_m0 + cpd00020_m0
+existing_reaction_updated	rxn00161_m0	old bounds (0.0, 1000.0); old GPR 'gene_5291'; non-H stoichiometry matches DB	rxn00161	malic enzyme, NADP	1.1.1.40	=	0	(0, 1000)	Decarboxylating direction only (iNlan20 '>').	no_gene_evidence				{}	cpd00006_m0 + cpd00130_m0 --> cpd00005_m0 + cpd00011_m0 + cpd00020_m0
+added	rxn00247_c0	H+_c0 coefficient changed by -1 to balance H with the model's formulas	rxn00247	PEP carboxykinase, ATP (as listed in synthesis.md)	4.1.1.49	=	0	(-1000, 1000)	Reversible (DB '='). Gene evidence supports the GTP-type enzyme instead (see rxn00305_c0).	no_gene_evidence				{}	cpd00002_c0 + cpd00032_c0 + cpd00067_c0 <=> cpd00008_c0 + cpd00011_c0 + cpd00061_c0
+added	rxn00305_c0	H+_c0 coefficient changed by -2 to balance H with the model's formulas	rxn00305	PEP carboxykinase, GTP (gene-supported; iNlan20 R_PEPCK_re)	4.1.1.32	=	0	(-1000, 1000)	Added because Caecom1 has 4 GTP-PEPCK genes (cd00819/PF00821) and 0 ATP-PEPCK genes. Energetically equivalent to rxn00247 through NDK.	no_gene_evidence				{}	cpd00032_c0 + cpd00038_c0 + cpd00067_c0 <=> cpd00011_c0 + cpd00031_c0 + cpd00061_c0
+added	rxn00248_c0	H+_c0 coefficient changed by -1 to balance H with the model's formulas	rxn00248	malate dehydrogenase, cytosolic	1.1.1.37	?	0	(-1000, 1000)	Reversible.	no_gene_evidence				{}	cpd00003_c0 + cpd00130_c0 <=> cpd00004_c0 + cpd00032_c0 + cpd00067_c0
+added	rxn00171_c0	H+_c0 coefficient changed by -1 to balance H with the model's formulas	rxn00171	acetaldehyde dehydrogenase (acylating), ADHE N-terminal domain	1.2.1.10	=	0	(-1000, 1000)	Reversible (DB '=').	no_gene_evidence				{}	cpd00003_c0 + cpd00010_c0 + cpd00071_c0 <=> cpd00004_c0 + cpd00022_c0 + cpd00067_c0
+existing_reaction_updated	rxn00543_c0	old bounds (-1000.0, 1000.0); old GPR 'gene_1740 or gene_27389'; non-H stoichiometry matches DB	rxn00543	alcohol dehydrogenase, ADHE C-terminal domain	1.1.1.1	?	0	(-1000, 1000)	Reversible.	no_gene_evidence				{}	cpd00003_c0 + cpd00363_c0 <=> cpd00004_c0 + cpd00067_c0 + cpd00071_c0
+added	rxn00500_c0	H+_c0 coefficient changed by -1 to balance H with the model's formulas	rxn00500	D-lactate dehydrogenase (NAD)	1.1.1.28	?	0	(-1000, 1000)	Reversible. D isomer supported by PRK08410 hits.	no_gene_evidence				{}	cpd00003_c0 + cpd00221_c0 <=> cpd00004_c0 + cpd00020_c0 + cpd00067_c0
+existing_reaction_updated	rxn30674_m0	old bounds (-1000.0, 1000.0); old GPR 'gene_1426'; non-H stoichiometry matches DB	rxn30674	fumarase, hydrogenosomal (already in the draft; = rxn00799)	4.2.1.2	=	0	(-1000, 1000)	Kept as in the draft (rxn00799 not added to avoid a duplicate).	no_gene_evidence				{}	cpd00001_m0 + cpd00106_m0 <=> cpd00130_m0
+added	rxn00284_m0	H+_m0 coefficient changed by -1 to balance H with the model's formulas	rxn00284	fumarate reductase PLACEHOLDER (NADH + fumarate -> NAD + succinate)	1.3.1.6	<	0	(-1000, 0)	No rhodoquinone-coupled ModelSEED ID exists (iNlan20 R-CMPL1h/2h are custom and proton-pumping). Soluble, non-electrogenic NADH:fumarate reductase used as placeholder; fumarate-reducing direction only (DB '<').	no_gene_evidence				{}	cpd00003_m0 + cpd00036_m0 <-- cpd00004_m0 + cpd00067_m0 + cpd00106_m0
+added	rxn05488_m0	none needed	rxn05488	acetate/H+ symport c0<->m0		=	0	(-1000, 1000)		no_gene_evidence					cpd00029_c0 + cpd00067_c0 <=> cpd00029_m0 + cpd00067_m0
+added	rxn05654_m0	none needed	rxn05654	succinate/H+ symport c0<->m0		=	0	(-1000, 1000)		no_gene_evidence					cpd00036_c0 + cpd00067_c0 <=> cpd00036_m0 + cpd00067_m0
+added	rxn05559_m0	none needed	rxn05559	formate/H+ symport c0<->m0		=	0	(-1000, 1000)		no_gene_evidence					cpd00047_c0 + cpd00067_c0 <=> cpd00047_m0 + cpd00067_m0
+add_metabolite	cpd11640_c0	formula H2 (copied from cpd11640_m0)													
+added	rxn08691_m0	none needed	rxn08691	H2 diffusion c0<->m0		=	0	(-1000, 1000)		no_gene_evidence					cpd11640_m0 <=> cpd11640_c0
+added	rxn29240_c0	none needed	rxn29240	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; no proton pump in the hydrogenosome)		=	0	(-1000, 1000)		no_gene_evidence					cpd00002_m0 + cpd00008_c0 <=> cpd00002_c0 + cpd00008_m0
+added	rxn09121_c0	none needed	rxn09121	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)		=	0	(-1000, 1000)		no_gene_evidence					cpd00009_c0 <=> cpd00009_m0
+added	rxn08730_m0	none needed	rxn08730	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per H2; no proton pump or ATP synthase remains in m0)		=	0	(-1000, 1000)		no_gene_evidence					cpd00067_m0 <=> cpd00067_c0
+added	rxn09739_c0	none needed	rxn09739	malate/Pi antiport c0<->m0 (only added if the draft has no malate route)		=	0	(-1000, 1000)		no_gene_evidence					cpd00009_m0 + cpd00130_c0 <=> cpd00009_c0 + cpd00130_m0
+MISSING_route_check_only_not_added	pyruvate_c0_m0_check	no existing route found	rxn05312	pyruvate c0<->m0: existence check only (the draft has H+-symport/antiport routes)		=	0	(-1000, 1000)		no_gene_evidence					
+MISSING_route_check_only_not_added	CO2_c0_m0_check	no existing route found	rxn08691	CO2 c0<->m0: existence check only (the draft has diffusion routes)		=	0	(-1000, 1000)		no_gene_evidence					
+added	rxn05319_c0	none needed	rxn05319	H2O diffusion e0<->c0 (template 'spontaneous'; the draft has none, and fermentation needs 2 H2O per glucose)		=	0	(-1000, 1000)		no_gene_evidence					cpd00001_e0 <=> cpd00001_c0
+added	rxn05559_c0	none needed	rxn05559	formate/H+ symport e0<->c0		=	0	(-1000, 1000)		no_gene_evidence					cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0
+added	rxn05488_c0	none needed	rxn05488	acetate/H+ symport e0<->c0		=	0	(-1000, 1000)		no_gene_evidence					cpd00029_e0 + cpd00067_e0 <=> cpd00029_c0 + cpd00067_c0
+added	rxn08350_c0	none needed	rxn08350	D-lactate/H+ symport e0<->c0		=	0	(-1000, 1000)		no_gene_evidence					cpd00067_e0 + cpd00221_e0 <=> cpd00067_c0 + cpd00221_c0
+add_metabolite	cpd11640_e0	formula H2 (copied from cpd11640_m0)													
+added	rxn08691_c0	none needed	rxn08691	H2 diffusion c0<->e0		=	0	(-1000, 1000)		no_gene_evidence					cpd11640_c0 <=> cpd11640_e0
+added	rxn08427_c0	none needed	rxn08427	ethanol/H+ symport e0<->c0		=	0	(-1000, 1000)		no_gene_evidence					cpd00067_e0 + cpd00363_e0 <=> cpd00067_c0 + cpd00363_c0
+added	rxn05654_c0	none needed	rxn05654	succinate/H+ symport e0<->c0		=	0	(-1000, 1000)		no_gene_evidence					cpd00036_e0 + cpd00067_e0 <=> cpd00036_c0 + cpd00067_c0
+added_exchange	EX_cpd11640_e0	secretion only by default (ub 1000); media set uptake		H2				(0, 1000)		n/a					
+exchange_exists	EX_cpd00047_e0			formate						n/a					
+exchange_exists	EX_cpd00029_e0			acetate						n/a					
+exchange_exists	EX_cpd00363_e0			ethanol						n/a					
+exchange_exists	EX_cpd00221_e0			D-lactate						n/a					
+exchange_exists	EX_cpd00036_e0			succinate						n/a					
+added	rxn05467_m0	CO2 <=> CO2		CO2 diffusion											
+added	rxn05467_c0	CO2 <=> CO2		CO2 diffusion											

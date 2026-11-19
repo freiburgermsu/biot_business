@@ -1,0 +1,4 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+pc_full_s1.json Pro=0 Lys=0 Ile=0 Phe=0 Tyr=0 Arg=0 His=0 Trp=0 Cys=3.27 Met=0 Val=0 Leu=0.267 Thr=4.45
+Phchr4_2_pc_full_final.json Pro=0 Lys=0 Ile=0 Phe=0 Tyr=0 Arg=0 His=0 Trp=0 Cys=12.4 Met=7.29 Val=10.5 Leu=8.46 Thr=15.5

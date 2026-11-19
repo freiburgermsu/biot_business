@@ -1,0 +1,273 @@
+[
+ {
+  "aerobic": true,
+  "bytes": 2143,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "31e1ab6971978e84f88c4f3fccd2592c",
+  "media_json": "integration/export/media/ATP_acetate_aerobic.media.json",
+  "n_compounds": 11,
+  "name": "ATP_acetate_aerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/ATP_acetate_aerobic.tsv",
+  "staging_tsv_md5": "fa4fb9b3aa2bcd429ab43ceac21c21ee",
+  "use": "atp_test"
+ },
+ {
+  "aerobic": false,
+  "bytes": 2148,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "ee2df76dc57aed4bf3c792bbe276b8ab",
+  "media_json": "integration/export/media/ATP_acetate_anaerobic.media.json",
+  "n_compounds": 11,
+  "name": "ATP_acetate_anaerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/ATP_acetate_anaerobic.tsv",
+  "staging_tsv_md5": "e0e9a4c315f33860bfa33de6f1b4a4e3",
+  "use": "atp_test"
+ },
+ {
+  "aerobic": true,
+  "bytes": 2133,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "8deee2b7c6d1dcdb1783f069630243ec",
+  "media_json": "integration/export/media/ATP_glc_aerobic.media.json",
+  "n_compounds": 11,
+  "name": "ATP_glc_aerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/ATP_glc_aerobic.tsv",
+  "staging_tsv_md5": "f38a10fffed0606a0f42a959ba15afde",
+  "use": "atp_test"
+ },
+ {
+  "aerobic": false,
+  "bytes": 2138,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "014ec2e1e84a6409d81b4cd9519753af",
+  "media_json": "integration/export/media/ATP_glc_anaerobic.media.json",
+  "n_compounds": 11,
+  "name": "ATP_glc_anaerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/ATP_glc_anaerobic.tsv",
+  "staging_tsv_md5": "7c9c2a178659bff8e0eeab148dc4c706",
+  "use": "atp_test"
+ },
+ {
+  "aerobic": true,
+  "bytes": 1952,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "658a404d7acc1f5e2a8173166e9eab5c",
+  "media_json": "integration/export/media/ATP_nocarbon.media.json",
+  "n_compounds": 10,
+  "name": "ATP_nocarbon",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/ATP_nocarbon.tsv",
+  "staging_tsv_md5": "52e6db8e47023367fa41926f9b234ed2",
+  "use": "atp_test"
+ },
+ {
+  "aerobic": true,
+  "bytes": 10416,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "0a47553c7de2cb86ca9dca9348297016",
+  "media_json": "integration/export/media/MaltExtract_aerobic.media.json",
+  "n_compounds": 57,
+  "name": "MaltExtract_aerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/MaltExtract_aerobic.tsv",
+  "staging_tsv_md5": "cc9b24a537ec41f53f0477d0a4351dc7",
+  "use": "simulation"
+ },
+ {
+  "aerobic": true,
+  "bytes": 10369,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "dec4f8958b3608f01e1cbd7b9cf063ce",
+  "media_json": "integration/export/media/MaltExtract_aerobic_gapfill.media.json",
+  "n_compounds": 57,
+  "name": "MaltExtract_aerobic_gapfill",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/MaltExtract_aerobic_gapfill.tsv",
+  "staging_tsv_md5": "f183dd13751b2aa903162496693a2dfe",
+  "use": "gapfill"
+ },
+ {
+  "aerobic": false,
+  "bytes": 10418,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "842b6efda6da9e3b57587524c04ae82c",
+  "media_json": "integration/export/media/MaltExtract_anaerobic.media.json",
+  "n_compounds": 57,
+  "name": "MaltExtract_anaerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/MaltExtract_anaerobic.tsv",
+  "staging_tsv_md5": "42e5e4ba4a0f14a42a39b1bcb04264ba",
+  "use": "simulation"
+ },
+ {
+  "aerobic": false,
+  "bytes": 10371,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "031ebce7bd2893453c3f0cef9ec565df",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_gapfill.media.json",
+  "n_compounds": 57,
+  "name": "MaltExtract_anaerobic_gapfill",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/MaltExtract_anaerobic_gapfill.tsv",
+  "staging_tsv_md5": "21f8315667f47ff6590a512a0316ee40",
+  "use": "gapfill"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic",
+  "bytes": 10626,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "a38244b832dffe22789cce9897231c4e",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_ergosterol.media.json",
+  "n_compounds": 58,
+  "name": "MaltExtract_anaerobic_ergosterol",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_ergosterol.tsv",
+  "staging_tsv_md5": "4601730090a6b3e316686c373c20c080",
+  "supplements": {
+   "cpd01170": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "simulation (Caecom1 C2 variant)"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic",
+  "bytes": 10813,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "ec334abca6d939dbe2fd34d5cf130a86",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_ergosterol_hemin.media.json",
+  "n_compounds": 59,
+  "name": "MaltExtract_anaerobic_ergosterol_hemin",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_ergosterol_hemin.tsv",
+  "staging_tsv_md5": "05c740cd61431b9f41794f4aff672950",
+  "supplements": {
+   "cpd00028": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   },
+   "cpd01170": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "simulation (Caecom1 C2 variant)"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic_gapfill",
+  "bytes": 10579,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "3bed499a1228c402bd87fef1879ede23",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_gapfill_ergosterol.media.json",
+  "n_compounds": 58,
+  "name": "MaltExtract_anaerobic_gapfill_ergosterol",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_gapfill_ergosterol.tsv",
+  "staging_tsv_md5": "689ee7cc7825afca1a6d023db9d4c506",
+  "supplements": {
+   "cpd01170": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "gapfill (Caecom1 C2 variant)"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic_gapfill",
+  "bytes": 10766,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "036bd7977f2d3a0b39f2e7ef45e8b58b",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_gapfill_ergosterol_hemin.media.json",
+  "n_compounds": 59,
+  "name": "MaltExtract_anaerobic_gapfill_ergosterol_hemin",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_gapfill_ergosterol_hemin.tsv",
+  "staging_tsv_md5": "f72178a570bfeb01821b1a7dab673664",
+  "supplements": {
+   "cpd00028": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   },
+   "cpd01170": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "gapfill (Caecom1 C2 variant)"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic_gapfill",
+  "bytes": 10558,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "fa40b007b71a0e634a76cf3e56dfad49",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_gapfill_hemin.media.json",
+  "n_compounds": 58,
+  "name": "MaltExtract_anaerobic_gapfill_hemin",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_gapfill_hemin.tsv",
+  "staging_tsv_md5": "9e16ed852a01ed5ab232b40b66a83362",
+  "supplements": {
+   "cpd00028": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "gapfill (Caecom1 C2 variant)"
+ },
+ {
+  "aerobic": false,
+  "base": "MaltExtract_anaerobic",
+  "bytes": 10605,
+  "ids_not_in_biochem_489_6_15": [],
+  "md5": "fac17d7755fb5f1084190d51e50f4e6b",
+  "media_json": "integration/export/media/MaltExtract_anaerobic_hemin.media.json",
+  "n_compounds": 58,
+  "name": "MaltExtract_anaerobic_hemin",
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "integration/export/media/MaltExtract_anaerobic_hemin.tsv",
+  "staging_tsv_md5": "ed320bb37d139ef13513cdf35c465742",
+  "supplements": {
+   "cpd00028": {
+    "concentration": "0.001 PLACEHOLDER",
+    "maxFlux": 1.0,
+    "minFlux": -100.0
+   }
+  },
+  "use": "simulation (Caecom1 C2 variant)"
+ }
+]

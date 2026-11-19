@@ -1,0 +1,25 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	kos
+pc_full_s2a_graft	CI	glucose_aerobic	cpd00027	True	28.5	optimal	ok	0.0	
+pc_full_s2a_graft	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+pc_full_s2a_graft	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+pc_full_s2a_graft	CI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	
+pc_full_s2a_graft	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+pc_full_s2a_graft	CI	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	
+pc_full_s2a_graft	noCI	glucose_aerobic	cpd00027	True	21.0	optimal	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	noCI	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	noCI	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn13726_m0
+pc_full_s2a_graft	AOX_CIIIko	glucose_aerobic	cpd00027	True	13.5	optimal	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	AOX_CIIIko	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	5.5	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s2a_graft	noCI_AOX_CIIIko	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0

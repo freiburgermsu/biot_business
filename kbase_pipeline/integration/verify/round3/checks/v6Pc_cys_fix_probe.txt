@@ -1,0 +1,15 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+rxn00379_c0 (0.0, 1000.0) gene_4973 ATP + Sulfate --> PPi + APS
+rxn00649_c0 (0.0, 1000.0) (gene_8796 or gene_5088) or gene_5337 H2S + O-Acetyl-L-serine --> Acetate + L-Cysteine
+as_is	full	growth=0.612993
+as_is	noCys	growth=0.612993
+as_is	noCys_noMet	growth=0.612993
+Traceback (most recent call last):
+  File "/scratch/afreiburger/biot_poplar/integration/verify5/vcode/cys_fix_probe.py", line 28, in <module>
+    swap(m, "r__DASH__0339_c0", "s-0888_c0", "cpd00424_c0"); swap(m, "r__DASH__0337_c0", "s-0888_c0", "cpd00424_c0")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/afreiburger/biot_poplar/integration/verify5/vcode/cys_fix_probe.py", line 17, in swap
+    c = r.metabolites[o]; r.add_metabolites({o: -c, n: c})
+        ~~~~~~~~~~~~~^^^
+KeyError: <Metabolite s-0888_c0 at 0x74e1fdbac530>

@@ -1,0 +1,9 @@
+stage	reaction	allowed_sign	bounds_before	bounds_after	action	db_direction	gpr	name	equation	layer
+s6	rxf00176_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming			rxf00176_c	3 NADPH + 3 O2 + 3 H+ + 4-methylzymosterol --> 4 H2O + 3 NADP + CO2 + Zymosterol	oxidant_rule
+s6	rxn00333_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		Glycolate:oxygen 2-oxidoreductase	O2 + Glycolate --> H2O2 + Glyoxalate	oxidant_rule
+s6	rxn00959_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		benzoate,NADPH:oxygen oxidoreductase (4-hydroxylating)	NADPH + O2 + H+ + Benzoate --> H2O + NADP + 4-Hydroxybenzoate	oxidant_rule
+s6	rxn02063_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		squalene,NADPH:oxygen oxidoreductase (2,3-epoxidizing)	NADPH + O2 + H+ + Supraene --> H2O + NADP + Squalene 2,3-oxide	oxidant_rule
+s6	rxn02304_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming			protoporphyrinogen-IX:oxygen oxidoreductase	3 O2 + 2 ProtoporphyrinogenIX --> 6 H2O + 2 Protoporphyrin	oxidant_rule
+s6	rxn11683_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		R07509	3 NADPH + 3 O2 + 2 H+ + 14-Demethyllanosterol --> 4 H2O + 3 NADP + 4alpha-Methylzymosterol-4-carboxylate	oxidant_rule
+s6	rxn13204_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		3-Hexaprenyl-4,5-dihydroxybenzoate hydroxylase, mitochondrial	0.5 O2 + 3-Hexaprenyl-4-hydroxybenzoate --> 3-Hexaprenyl-4,5-dihydroxybenzoate	oxidant_rule
+s6	rxn13234_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>		C-22 sterol desaturase (NAD)	NADH + O2 + 5,7,24(28)-Ergostatrienol --> 2 H2O + NAD + 5,7,22,24(28)-Ergostatetraenol	oxidant_rule

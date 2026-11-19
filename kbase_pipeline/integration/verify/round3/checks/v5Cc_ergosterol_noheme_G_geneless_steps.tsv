@@ -1,0 +1,62 @@
+target	reaction	flux	name	db_ec	kofam_genes_for_ec	genes_exist_but_geneless	eq
+spermidine	rxn00015_c0	0.5	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	2.5.1.44		False	2 Putrescine --> NH3 + Homospermidine [c0]
+spermidine	rxn00256_c0	-0.6	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydro	2.3.3.1,2.3.3.16,2.3.3.3,4.1.3.7	gene_680	True	CoA + H+ + Citrate [c0] <-- H2O + Acetyl-CoA + Oxaloacetate
+spermidine	rxn00467_c0	-0.5	L-Ornithine:2-oxo-acid aminotransferase	2.6.1.13		False	2-Oxoglutarate + Ornithine <-- L-Glutamate + L-Glutamate5-semialdehyde
+spermidine	rxn00508_c0	0.1	Succinate-semialdehyde:NAD+ oxidoreductase	1.2.1.16,1.2.1.24		False	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+spermidine	rxn00974_c0	0.6	citrate hydro-lyase (cis-aconitate-forming)	4.2.1.3,4.2.1.4		False	Citrate [c0] --> H2O + cis-Aconitate [c0]
+spermidine	rxn01204_c0	0.1	4-aminobutanoate:2-oxoglutarate aminotransferase	2.6.1.19		False	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+spermidine	rxn01388_c0	-0.6	isocitrate hydro-lyase (cis-aconitate-forming)	4.2.1.3		False	Isocitrate <-- H2O + cis-Aconitate [c0]
+spermidine	rxn01405_c0	-0.5	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	2.5.1.44,2.5.1.45		False	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+spermidine	rxn04786_c0	0.5	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	2.6.1.-,2.6.1.76		False	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+spermidine	rxn07465_c0	0.5	L-2,4-diaminobutanoate carboxy-lyase	4.1.1.86		False	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+THF(folate)	rxn00196_c0	0.5	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	1.2.1.26,1.2.1.3		False	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+THF(folate)	rxn01257_c0	0.5	chorismate:L-glutamine aminotransferase	2.6.1.85		False	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+THF(folate)	rxn01307_c0	-0.5	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	4.1.2.18,4.1.2.28		False	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde [c0]
+THF(folate)	rxn01633_c0	0.5	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	4.2.1.141,4.2.1.43		False	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+THF(folate)	rxn02200_c0	0.5	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine:4-ami	2.5.1.15	gene_10388	True	ABEE [c0] + 6-hydroxymethyl dihydropterin [c0] --> H2O + Dihydropteroate
+THF(folate)	rxn02504_c0	0.5	2-amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-d	4.1.2.25	gene_10388	True	Dihydroneopterin [c0] --> Glycolaldehyde [c0] + 6-hydroxymethyl dihydropterin [c0]
+THF(folate)	rxn02895_c0	0.5	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	6.3.4.13	gene_6229	True	ATP + Glycine + 5-Phosphoribosylamine --> ADP + Phosphate + H+ + GAR
+THF(folate)	rxn03136_c0	0.5	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	4.3.2.2		False	SAICAR --> H+ + Fumarate + AICAR
+THF(folate)	rxn03167_c0	0.5	2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydro	3.1.3.1	gene_1014 gene_55	True	3 H2O + 7,8-Dihydroneopterin 3'-triphosphate --> 3 Phosphate + 3 H+ + Dihydroneopterin [c0]
+THF(folate)	rxn03841_c0	0.5	4-amino-4-deoxychorismate pyruvate-lyase	4.1.3.38		False	ADC [c0] --> Pyruvate + H+ + ABEE [c0]
+THF(folate)	rxn05229_c0	0.5	NCAIR synthetase and NCAIR mutase			False	ATP + H2CO3 + AIR --> ADP + Phosphate + H+ + 5'-Phosphoribosyl-4-carboxy-5-aminoimidazole
+TPP(thiamine)	rxf00076_c0	0.01184835	rxf00076_c			False	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+TPP(thiamine)	rxf00235_c0	0.01184835	rxf00235_c			False	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+TPP(thiamine)	rxn00438_c0	0.01184835	ATP:thiamin-phosphate phosphotransferase	2.7.4.16		False	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+TPP(thiamine)	rxn00508_c0	0.01184835	Succinate-semialdehyde:NAD+ oxidoreductase	1.2.1.16,1.2.1.24		False	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+TPP(thiamine)	rxn01204_c0	0.01184835	4-aminobutanoate:2-oxoglutarate aminotransferase	2.6.1.19		False	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+TPP(thiamine)	rxn02895_c0	0.01184835	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	6.3.4.13	gene_6229	True	ATP + Glycine + 5-Phosphoribosylamine --> ADP + Phosphate + H+ + GAR
+TPP(thiamine)	rxn08131_c0	0.01184835	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase			False	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+FAD(riboflavin)	rxn00048_c0	0.39067641	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	2.5.1.9		False	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+FAD(riboflavin)	rxn00800_c0	0.39067641	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	4.3.2.2		False	Adenylosuccinate --> AMP + Fumarate
+FAD(riboflavin)	rxn02475_c0	0.39067641	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	3.5.4.26		False	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+FAD(riboflavin)	rxn02895_c0	0.78135281	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	6.3.4.13	gene_6229	True	ATP + Glycine + 5-Phosphoribosylamine --> ADP + Phosphate + H+ + GAR
+FAD(riboflavin)	rxn03136_c0	0.78135281	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	4.3.2.2		False	SAICAR --> H+ + Fumarate + AICAR
+FAD(riboflavin)	rxn05040_c0	0.78135281	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	4.1.99.12		False	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+FAD(riboflavin)	rxn05229_c0	0.78135281	NCAIR synthetase and NCAIR mutase			False	ATP + H2CO3 + AIR --> ADP + Phosphate + H+ + 5'-Phosphoribosyl-4-carboxy-5-aminoimidazole
+CoA(pantothenate)	rxn00256_c0	-0.00236967	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydro	2.3.3.1,2.3.3.16,2.3.3.3,4.1.3.7	gene_680	True	CoA + H+ + Citrate [c0] <-- H2O + Acetyl-CoA + Oxaloacetate
+CoA(pantothenate)	rxn00346_c0	0.01184835	L-aspartate 1-carboxy-lyase (beta-alanine-forming)	4.1.1.11,4.1.1.15	gene_1073	True	L-Aspartate + H+ --> CO2 + beta-Alanine
+CoA(pantothenate)	rxn00508_c0	0.00236967	Succinate-semialdehyde:NAD+ oxidoreductase	1.2.1.16,1.2.1.24		False	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+CoA(pantothenate)	rxn00800_c0	0.01184835	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	4.3.2.2		False	Adenylosuccinate --> AMP + Fumarate
+CoA(pantothenate)	rxn00903_c0	0.01184835	L-Valine:2-oxoglutarate aminotransferase	2.6.1.42,2.6.1.6	gene_1622	True	2-Oxoglutarate + L-Valine --> L-Glutamate + 3-Methyl-2-oxobutanoate
+CoA(pantothenate)	rxn00974_c0	0.00236967	citrate hydro-lyase (cis-aconitate-forming)	4.2.1.3,4.2.1.4		False	Citrate [c0] --> H2O + cis-Aconitate [c0]
+CoA(pantothenate)	rxn01204_c0	0.00236967	4-aminobutanoate:2-oxoglutarate aminotransferase	2.6.1.19		False	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+CoA(pantothenate)	rxn01388_c0	-0.00236967	isocitrate hydro-lyase (cis-aconitate-forming)	4.2.1.3		False	Isocitrate <-- H2O + cis-Aconitate [c0]
+CoA(pantothenate)	rxn02895_c0	0.01184835	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	6.3.4.13	gene_6229	True	ATP + Glycine + 5-Phosphoribosylamine --> ADP + Phosphate + H+ + GAR
+CoA(pantothenate)	rxn03136_c0	0.01184835	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	4.3.2.2		False	SAICAR --> H+ + Fumarate + AICAR
+CoA(pantothenate)	rxn05229_c0	0.01184835	NCAIR synthetase and NCAIR mutase			False	ATP + H2CO3 + AIR --> ADP + Phosphate + H+ + 5'-Phosphoribosyl-4-carboxy-5-aminoimidazole
+CoA(pantothenate)	rxn10003_c0	0.01184835	phosphopantothenate-cysteine ligase			False	CTP + L-Cysteine + 4-phosphopantothenate --> Phosphate + H+ + CDP + (R)-4'-Phosphopantothenoyl-L-cysteine_c0
+PLP(pyridoxal)	rxn00256_c0	-0.4	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydro	2.3.3.1,2.3.3.16,2.3.3.3,4.1.3.7	gene_680	True	CoA + H+ + Citrate [c0] <-- H2O + Acetyl-CoA + Oxaloacetate
+PLP(pyridoxal)	rxn00508_c0	0.4	Succinate-semialdehyde:NAD+ oxidoreductase	1.2.1.16,1.2.1.24		False	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+PLP(pyridoxal)	rxn00974_c0	0.4	citrate hydro-lyase (cis-aconitate-forming)	4.2.1.3,4.2.1.4		False	Citrate [c0] --> H2O + cis-Aconitate [c0]
+PLP(pyridoxal)	rxn01204_c0	0.4	4-aminobutanoate:2-oxoglutarate aminotransferase	2.6.1.19		False	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+PLP(pyridoxal)	rxn01388_c0	-0.4	isocitrate hydro-lyase (cis-aconitate-forming)	4.2.1.3		False	Isocitrate <-- H2O + cis-Aconitate [c0]
+NAD(nicotinate)	rxn00256_c0	-0.24514945	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydro	2.3.3.1,2.3.3.16,2.3.3.3,4.1.3.7	gene_680	True	CoA + H+ + Citrate [c0] <-- H2O + Acetyl-CoA + Oxaloacetate
+NAD(nicotinate)	rxn00508_c0	0.24514945	Succinate-semialdehyde:NAD+ oxidoreductase	1.2.1.16,1.2.1.24		False	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+NAD(nicotinate)	rxn00800_c0	0.49029889	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	4.3.2.2		False	Adenylosuccinate --> AMP + Fumarate
+NAD(nicotinate)	rxn00974_c0	0.24514945	citrate hydro-lyase (cis-aconitate-forming)	4.2.1.3,4.2.1.4		False	Citrate [c0] --> H2O + cis-Aconitate [c0]
+NAD(nicotinate)	rxn01204_c0	0.24514945	4-aminobutanoate:2-oxoglutarate aminotransferase	2.6.1.19		False	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+NAD(nicotinate)	rxn01388_c0	-0.24514945	isocitrate hydro-lyase (cis-aconitate-forming)	4.2.1.3		False	Isocitrate <-- H2O + cis-Aconitate [c0]
+NAD(nicotinate)	rxn02895_c0	0.49029889	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)	6.3.4.13	gene_6229	True	ATP + Glycine + 5-Phosphoribosylamine --> ADP + Phosphate + H+ + GAR
+NAD(nicotinate)	rxn03136_c0	0.49029889	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	4.3.2.2		False	SAICAR --> H+ + Fumarate + AICAR
+NAD(nicotinate)	rxn05229_c0	0.49029889	NCAIR synthetase and NCAIR mutase			False	ATP + H2CO3 + AIR --> ADP + Phosphate + H+ + 5'-Phosphoribosyl-4-carboxy-5-aminoimidazole

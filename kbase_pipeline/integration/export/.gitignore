@@ -1,0 +1,10 @@
+# large regenerable files (build_exports.py / build_payloads.py / build_expression.py rebuild them byte-identically)
+out/*.json
+!out/build_manifest.json
+!out/*.export_summary.json
+!out/*.edit_metabolic_model_params.json
+payloads/*.save_objects.json
+inputs/*.json
+inputs/superseded/
+staging/*.tsv
+__pycache__/

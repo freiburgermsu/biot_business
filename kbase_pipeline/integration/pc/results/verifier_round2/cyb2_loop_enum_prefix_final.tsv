@@ -1,0 +1,14 @@
+test	value	reaction	flux_at_1ATP	direction_used	bounds	no_carbon_ATP_if_this_direction_forbidden	gpr	db_reversibility	name	equation
+no_carbon_ATP_c0[cyb2_reversible]	750.0									
+route_member		H2Otm_c0	-1.0	reverse	(-999999.0, 999999.0)	750.0000000000002			TRANS-RXNBWI-115401.ce.maizeexp.OH_OH_m0	H2O <=> H2O
+route_member		frxn35348_m0	1.3333	forward	(0.0, 1000.0)	0.0	gene_11254 and gene_2252 and gene_3622 and gene_5436 and gene_6694 and gene_938		ubiquinol-cytochrome c oxidoreductase Complex III	2 H+ + 2 Cytochrome c3+ + Ubiquinol-6 --> 4 H+ + 2 Cytochrome c2+ + Ubiquinone-6
+route_member		r__DASH__1379_m0	-1.3333	reverse	(-1000.0, 1000.0)	0.0	gene_8144		CustomReaction_m0	L-Lactate <=> L-Lactate
+route_member		rxf10424_m0	1.3333	forward	(0.0, 1000.0)	0.0	gene_5568 and gene_8085		rxf10424_m [m0]	Pyruvate + H+ --> Pyruvate + H+
+route_member		rxn00062_c0	1.0	forward	(0.0, 1000.0)	750.0000000000005	(gene_259 or gene_8197) or (gene_2204 or gene_7783 or gene_4137) or (gene_2204 or gene_9363 or gene_3443 or gene_1388)	>	ATP phosphohydrolase_c0	H2O + ATP --> ADP + Phosphate + H+
+route_member		rxn00145_m0	-1.3333	reverse	(-1000.0, 1000.0)	0.0	gene_7290 or gene_7290	?	CustomReaction_m0	2.0 Cytochrome c3+ + L-Lactate <=> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+
+route_member		rxn00499_c0	1.3333	forward	(-1000.0, 1000.0)	0.0	gene_10045	?	(S)-Lactate:NAD+ oxidoreductase_c0	NAD + L-Lactate <=> NADH + Pyruvate + H+
+route_member		rxn08173_m0	1.0	forward	(0.0, 1000.0)	0.0	(gene_1505 and gene_3270 and gene_3713 and gene_4834 and gene_5033 and gene_818 and gene_8653 and gene_9868) or (gene_3270 and gene_4834 and gene_8653 and gene_9868) or (gene_3270 and gene_4834 and gene_9868) or gene_8653	=	F(1)-ATPase	ADP + Phosphate + 4 H+ --> H2O + ATP + 3 H+
+route_member		rxn09121_c0	1.0	forward	(-1000.0, 1000.0)	0.0	gene_3900 or gene_8036	=	phosphate transport cytosol/mito	Phosphate <=> Phosphate
+route_member		rxn09524_m0	1.3333	forward	(0.0, 1000.0)	0.0	gene_7573	>	NADH dehydrogenase, cytosolic/mitochondrial	NADH + H+ + Ubiquinone-6 --> NAD + Ubiquinol-6
+route_member		rxn09780_c0	1.0	forward	(-1000.0, 1000.0)	0.0	gene_5612	=	ADP/ATP transporter, mitochondrial_c0	ATP + ADP + H+ <=> ATP + ADP + H+
+no_carbon_ATP_c0[cyb2_forward_only]	0.0									

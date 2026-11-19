@@ -1,0 +1,4 @@
+model	exchange	uptake	reduced_cost	name
+s7_simulation_medium	EX_cpd00065_e0	0.031287	-38.2659	L-Tryptophan
+s7_simulation_medium	EX_cpd00218_e0	0.00075163	-38.2659	Niacin
+s7_gapfill_medium	EX_cpd00051_e0	0.0955273	-14.8945	L-Arginine

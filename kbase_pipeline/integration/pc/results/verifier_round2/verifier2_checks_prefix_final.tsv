@@ -1,0 +1,42 @@
+check	value	reaction	bounds	gpr	db_direction	equation	route_at_1	detail	whitelisted
+growth_simulation_medium(pFBA)	0.4151829956938451								
+named_reaction	-0.002033	rxn02250_c0	(-1000.0, 1000.0)	gene_9159	>	H2O + O2 + 1,3-Propanediamine <=> NH3 + H2O2 + 3-Aminopropanal			
+named_reaction	-0.002033	rxn22781_c0	(-1000.0, 1000.0)	gene_4199	>	H2O + NAD + 3-Aminopropanal <=> NADH + 2.0 H+ + beta-Alanine			
+named_reaction	-0.002033	rxn01405_c0	(-1000.0, 0.0)		=	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]			
+named_reaction	0.002033	rxn00015_c0	(0.0, 1000.0)		=	2 Putrescine --> NH3 + Homospermidine [c0]			
+named_reaction	absent	rxn01406_c0							
+named_reaction	absent	rxn01022_c0							
+named_reaction	0.0	rxn00127_c0	(0.0, 1000.0)	gene_4789	>	S-Adenosyl-L-methionine + H+ --> CO2 + S-Adenosylmethioninamine			
+named_reaction	0.004066	rxn00470_c0	(0.0, 1000.0)	gene_9388	>	Ornithine + H+ --> CO2 + Putrescine			
+named_reaction	0.009412	rxn01437_c0	(0.0, 1000.0)			H2O + N-Formylkynurenine --> Formate + H+ + L-Kynurenine			
+named_reaction	0.046654	rxn03147_c0	(0.0, 1000.0)		>	ATP + L-Aspartate + 5'-Phosphoribosyl-4-carboxy-5-aminoimidazole --> ADP + Phosphate + H+ + SAICAR			
+named_reaction	0.004024	rxn00912_c0	(0.0, 1000.0)		=	H2O + 3-Methyl-2-oxobutanoate + 5-10-Methylenetetrahydrofolate --> Tetrahydrofolate + 2-Dehydropantoate			
+named_reaction	0.006097	rxn02200_c0	(0.0, 1000.0)		=	ABEE + 6-hydroxymethyl dihydropterin --> H2O + Dihydropteroate			
+named_reaction	0.006097	rxn02504_c0	(0.0, 1000.0)		=	Dihydroneopterin --> Glycolaldehyde + 6-hydroxymethyl dihydropterin			
+named_reaction	2.185338	rxn00145_m0	(-1000.0, 1000.0)	gene_7290 or gene_7290		2.0 Cytochrome c3+ + L-Lactate <=> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+			
+named_reaction	absent	rxf10424_m0							
+named_reaction	-0.109609	rxn30417_c0	(-1000.0, 1000.0)	gene_5969	>	H+ + 2-isopropyl-3-oxosuccinate <=> CO2 + 4MOP			
+named_reaction	-0.002033	rxn00921_c0	(-1000.0, 0.0)		>	H+ + 4-Hydroxybenzoate <-- CO2 + Phenol [c0]			
+named_reaction	0.006014	rxn07337_c0	(0.0, 1000.0)		<	NADP + 5,7,24(28)-Ergostatrienol --> NADPH + 2 H+ + 5,7,22,24(28)-Ergostatetraenol			
+named_reaction	2.684835	rxn00781_c0	(-1000.0, 1000.0)	gene_11795	<	NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate			
+named_reaction	0.0	rxn31087_m0	(-1000.0, 1000.0)	gene_5775		ADP + Phosphate + Succinyl-CoA <=> ATP + CoA + Succinate			
+named_reaction	0.018042	rxn03063_c0	(-1000.0, 1000.0)	gene_9185	<	S-Adenosyl-L-methionine + Zymosterol <=> S-Adenosyl-homocysteine + H+ + Fecosterol			
+named_reaction	0.0	rxn00953_c0	(-1000.0, 0.0)	gene_3731	=	L-Serine + Homocysteine <-- H2O + Cystathionine			
+named_reaction	0.0	r910_c0	(-1000.0, 0.0)	gene_3731		L-Serine + Hydrogen sulfide <-- H2O + L-Cysteine			
+named_reaction	0.0	rxn02200_m0	(-1000.0, 0.0)	gene_10040	=	ABEE + 6-hydroxymethyl dihydropterin <-- H2O + Dihydropteroate			
+named_reaction	0.0	rxn09566_c0	(-1000.0, 0.0)	gene_8343	<	2.0 H2O + 0.5 O2 + NH3 + Pyridoxal <-- 2.0 H2O2 + PM			
+named_reaction	-0.035998	r0589_c0	(-1000.0, 1000.0)	gene_9510		O2 + Glycerol <=> H2O2 + D-Glyceraldehyde			
+named_reaction	0.0	rxn00250_m0	(0.0, 1000.0)	gene_3662	=	ATP + Pyruvate + H2CO3 --> ADP + Phosphate + Oxaloacetate + H+			
+named_reaction	0.057258	rxn11274_c0	(-1000.0, 1000.0)	gene_3662	=	H2O + ATP + CO2 + Pyruvate <=> ADP + Phosphate + Oxaloacetate + 2.0 H+			
+named_reaction	0.0	r__DASH__0407_x0	(-1000.0, 0.0)	gene_448 or gene_4172		7.0 H2O + 7.0 NAD + NADPH + 7.0 O2 + 7.0 CoA + (2E)-Hexadecenoyl-CoA <-- 7.0 NADH + NADP + 8.0 Acetyl-CoA + 7.0 H2O2 + 6.0 H+			
+named_reaction	0.0	rxn09471_x0	(-1000.0, 0.0)	gene_448		6.0 H2O + 6.0 NAD + 5.0 O2 + 6.0 CoA + Tetradecenoyl-CoA <-- 6.0 NADH + 7.0 Acetyl-CoA + 5.0 H2O2 + 6.0 H+			
+max_denovo_spermidine(uptake closed)	0.8090193						rxn00015_c0:0.809 rxn00470_c0:0.809 rxn01405_c0:-0.809 rxn02250_c0:-0.809 rxn22781_c0:-0.809		
+growth_with_all_oxidant_forming_directions_forbidden	0.0							26 directions had to be closed	
+anti_DB_flux_at_growth_optimum	2.684835	rxn00781_c0		gene_11795	<	NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate			True
+anti_DB_flux_at_growth_optimum	-0.002033	rxn00921_c0			>	H+ + 4-Hydroxybenzoate <-- CO2 + Phenol [c0]			False
+anti_DB_flux_at_growth_optimum	-0.002033	rxn02250_c0		gene_9159	>	H2O + O2 + 1,3-Propanediamine <=> NH3 + H2O2 + 3-Aminopropanal			False
+anti_DB_flux_at_growth_optimum	0.018042	rxn03063_c0		gene_9185	<	S-Adenosyl-L-methionine + Zymosterol <=> S-Adenosyl-homocysteine + H+ + Fecosterol			True
+anti_DB_flux_at_growth_optimum	0.006014	rxn07337_c0			<	NADP + 5,7,24(28)-Ergostatrienol --> NADPH + 2 H+ + 5,7,22,24(28)-Ergostatetraenol			False
+anti_DB_flux_at_growth_optimum	-0.002033	rxn22781_c0		gene_4199	>	H2O + NAD + 3-Aminopropanal <=> NADH + 2.0 H+ + beta-Alanine			False
+anti_DB_flux_at_growth_optimum	-0.109609	rxn30417_c0		gene_5969	>	H+ + 2-isopropyl-3-oxosuccinate <=> CO2 + 4MOP			False
+no_carbon_ATP_with_extra_pyruvate_uniport_c0_m0	1000.0								

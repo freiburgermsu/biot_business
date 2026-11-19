@@ -1,0 +1,171 @@
+label	reaction	change	before	after	gpr_before	gpr_after	name
+Phchr4_2	r0205_c0	orientation	=	<	gene_3172	gene_3172	CustomReaction_c0
+Phchr4_2	r0589_c0	orientation	=	>	gene_9510	gene_9510	CustomReaction_c0
+Phchr4_2	r0613_c0	orientation	=	>	gene_7033	gene_7033	CustomReaction_c0
+Phchr4_2	r0822_c0	orientation	=	>	gene_3973	gene_3973	CustomReaction_c0
+Phchr4_2	r1022_c0	orientation	=	>	gene_5995 or gene_6747	gene_5995 or gene_6747	CustomReaction_c0
+Phchr4_2	r1408_e0	gpr	=	=	gene_2262 or gene_2265 or gene_2262	gene_2262 or gene_2265	CustomReaction_e0
+Phchr4_2	r910_c0	orientation	<	>	gene_3731	gene_3731	CustomReaction_c0
+Phchr4_2	r__DASH__0407_x0	orientation	<	>	gene_448 or gene_4172	gene_448 or gene_4172	CustomReaction_x0
+Phchr4_2	r__DASH__0408_x0	orientation	<	>	gene_448	gene_448	CustomReaction_x0
+Phchr4_2	r__DASH__0409_x0	orientation	<	>	gene_448 or gene_4172	gene_448 or gene_4172	CustomReaction_x0
+Phchr4_2	r__DASH__0410_x0	orientation	<	>	gene_448	gene_448	CustomReaction_x0
+Phchr4_2	r__DASH__0411_x0	orientation	<	>	gene_448 or gene_4172	gene_448 or gene_4172	CustomReaction_x0
+Phchr4_2	r__DASH__0412_x0	orientation	<	>	gene_448 or gene_4172	gene_448 or gene_4172	CustomReaction_x0
+Phchr4_2	r__DASH__0413_x0	orientation	<	>	gene_448	gene_448	CustomReaction_x0
+Phchr4_2	r__DASH__0592_x0	orientation	=	>	gene_7624	gene_7624	CustomReaction_x0
+Phchr4_2	rxf10424_m0	added		>		gene_5568 and gene_8085	rxf10424_m [m0]
+Phchr4_2	rxn00015_c0	removed	>				putrescine:putrescine 4-aminobutyltransferase (ammonia-forming)
+Phchr4_2	rxn00077_c0	orientation+gpr	>	=		gene_4439 or gene_7206	ATP:NAD+ 2'-phosphotransferase
+Phchr4_2	rxn00078_c0	added		=		gene_7206	ATP:NADH 2'-phosphotransferase [c0]
+Phchr4_2	rxn00126_c0	gpr	>	>	gene_4868 or gene_1559 or gene_1559	gene_1559 or gene_4868	ATP:L-methionine S-adenosyltransferase_c0
+Phchr4_2	rxn00140_c0	orientation	=	>	gene_9269	gene_9269	adenosine 3',5'-phosphate 5'-nucleotidohydrolase_c0
+Phchr4_2	rxn00141_c0	gpr	>	>	gene_11343 or gene_11343 or gene_11343	gene_11343	S-Adenosyl-L-homocysteine hydrolase_c0
+Phchr4_2	rxn00145_m0	orientation+gpr	=	>	gene_7290 or gene_7290	gene_7290	CustomReaction_m0
+Phchr4_2	rxn00213_c0	gpr	=	=	gene_5082 or gene_5082	gene_5082	UTP:alpha-D-glucose-1-phosphate uridylyltransferase_c0
+Phchr4_2	rxn00239_c0	added		=		gene_3671	ATP:GMP phosphotransferase [c0]
+Phchr4_2	rxn00263_c0	orientation	=	>	gene_6442	gene_6442	D-Aspartate:oxygen oxidoreductase (deaminating)_c0
+Phchr4_2	rxn00361_c0	gpr	=	=	gene_4828 or gene_4828	gene_4828	ATP:adenylylsulfate 3'-phosphotransferase_c0
+Phchr4_2	rxn00379_c0	orientation	=	<	gene_4973	gene_4973	ATP:sulfate adenylyltransferase_c0
+Phchr4_2	rxn00383_c0	orientation	=	>	gene_4897	gene_4897	Sulfite:oxygen oxidoreductase_c0
+Phchr4_2	rxn00414_m0	orientation	=	>	gene_2833 or gene_7251	gene_2833 or gene_7251	CustomReaction_m0
+Phchr4_2	rxn00429_c0	orientation	=	>	gene_4203	gene_4203	Formaldehyde:NAD+ oxidoreductase_c0
+Phchr4_2	rxn00432_c0	orientation	=	>	gene_9510	gene_9510	Methanol:oxygen oxidereductase_c0
+Phchr4_2	rxn00459_c0	gpr	=	=	gene_6486 or gene_6486	gene_6486	2-phospho-D-glycerate hydro-lyase (phosphoenolpyruvate-forming)_c0
+Phchr4_2	rxn00470_m0	orientation	=	>	gene_9388	gene_9388	CustomReaction_m0
+Phchr4_2	rxn00503_c0	orientation	=	>	gene_1254	gene_1254	(S)-1-pyrroline-5-carboxylate:NAD+ oxidoreductase_c0
+Phchr4_2	rxn00506_m0	orientation	=	>	gene_4199	gene_4199	CustomReaction_m0
+Phchr4_2	rxn00521_c0	removed	>				L-tyrosine phenol-lyase (deaminating; pyruvate-forming)
+Phchr4_2	rxn00541_c0	gpr	=	=	gene_5943 or gene_5943	gene_5943	L-threonine acetaldehyde-lyase (glycine-forming)_c0
+Phchr4_2	rxn00558_c0	gpr	=	=	gene_10208 or gene_10208 or gene_10208	gene_10208	D-glucose-6-phosphate aldose-ketose-isomerase_c0
+Phchr4_2	rxn00575_e0	gpr	>	>	gene_7649 or gene_7649	gene_7649	sucrose glucohydrolase_e0
+Phchr4_2	rxn00592_c0	orientation	=	>	gene_8786	gene_8786	2,3-dihydroxybenzoate carboxy-lyase_c0
+Phchr4_2	rxn00653_c0	added		<		gene_779 or gene_1718 or gene_4199 or gene_4755 or gene_4757 or gene_12291	3-aminopropanal:NAD+ oxidoreductase [c0]
+Phchr4_2	rxn00684_c0	removed	=		gene_5574		5,6,7,8-tetrahydrofolate:NAD+ oxidoreductase [c0]
+Phchr4_2	rxn00690_c0	orientation	=	>	gene_1816	gene_1816	Formate:tetrahydrofolate ligase (ADP-forming)_c0
+Phchr4_2	rxn00693_c0	orientation	=	>	gene_13	gene_13	5-Methyltetrahydrofolate:L-homocysteine S-methyltransferase_c0
+Phchr4_2	rxn00737_m0	orientation	=	>	gene_1280 or gene_5192	gene_1280 or gene_5192	CustomReaction_m0
+Phchr4_2	rxn00777_c0	gpr	=	=	gene_7611 or gene_7611	gene_7611	D-ribose-5-phosphate aldose-ketose-isomerase_c0
+Phchr4_2	rxn00800_c0	gpr	=	=	gene_10658 or gene_10658 or gene_10658	gene_10658	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)_c0
+Phchr4_2	rxn00834_c0	added		=		gene_75	IMP:NAD+ oxidoreductase [c0]
+Phchr4_2	rxn00836_c0	gpr	>	>	gene_3752 or gene_3752	gene_3752	IMP:diphosphate phospho-D-ribosyltransferase_c0
+Phchr4_2	rxn00858_c0	added		>		gene_2533 or gene_6118 or gene_7425	Agmatine amidinohydrolase [c0]
+Phchr4_2	rxn00912_c0	orientation+gpr	>	=		gene_7112	5,10-Methylenetetrahydrofolate:3-methyl-2-oxobutanoate hydroxymethyltransferase
+Phchr4_2	rxn00916_c0	added		>		gene_6741	Xanthosine-5'-phosphate:ammonia ligase (AMP-forming) [c0]
+Phchr4_2	rxn00920_c0	orientation	=	>	gene_9269	gene_9269	Guanosine 3',5'-cyclic phosphate 5'-nucleotidohydrolase_c0
+Phchr4_2	rxn00921_c0	removed	<				4-hydroxybenzoate carboxy-lyase (phenol-forming)
+Phchr4_2	rxn00953_c0	orientation	<	>	gene_3731	gene_3731	L-Serine hydro-lyase (adding homocysteine)_c0
+Phchr4_2	rxn00970_c0	added		<			R01308
+Phchr4_2	rxn00973_m0	gpr	=	=	gene_6059 or gene_6059	gene_6059	CustomReaction_m0
+Phchr4_2	rxn01003_c0	orientation	=	>	gene_1706	gene_1706	phenylpyruvate carboxy-lyase (phenylacetaldehyde-forming)_c0
+Phchr4_2	rxn01019_m0	orientation	=	>	gene_2799	gene_2799	CustomReaction_m0
+Phchr4_2	rxn01022_c0	added		>		gene_82 or gene_8348	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase [c0]
+Phchr4_2	rxn01069_c0	gpr	>	>	gene_10024 or gene_10024	gene_10024	O-phospho-L-homoserine phosphate-lyase (adding water;L-threonine-forming)_c0
+Phchr4_2	rxn01107_e0	orientation	=	>	gene_11013	gene_11013	D-Glucono-1,5-lactone lactonohydrolase_e0
+Phchr4_2	rxn01265_c0	gpr	=	=	gene_11629 or gene_11629 or gene_11629	gene_11629	Nicotinate D-ribonucleotide:diphosphate phosphoribosyltransferase_c0
+Phchr4_2	rxn01358_c0	orientation	=	<	gene_9750	gene_9750	inosine:phosphate alpha-D-ribosyltransferase_c0
+Phchr4_2	rxn01405_c0	removed	<				Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-diamine-forming)
+Phchr4_2	rxn01406_c0	added		>		gene_10427 or gene_10444	S-adenosylmethioninamine:putrescine 3-aminopropyltransferase [c0]
+Phchr4_2	rxn01437_c0	gpr	>	>		gene_7073 or gene_7074	N-Formyl-L-kynurenine amidohydrolase
+Phchr4_2	rxn01438_c0	added		>		gene_1856	L-Kynurenine,NADPH:oxygen oxidoreductase (3-hydroxylating) [c0]
+Phchr4_2	rxn01548_c0	orientation	=	<	gene_9750	gene_9750	guanosine:phosphate alpha-D-ribosyltransferase_c0
+Phchr4_2	rxn01548_m0	orientation	=	<	gene_9750	gene_9750	CustomReaction_m0
+Phchr4_2	rxn01601_c0	removed	=		gene_5574		dihydrofolate:NAD+ oxidoreductase [c0]
+Phchr4_2	rxn01611_c0	added		>			trans-cinnamate,NADPH:oxygen oxidoreductase (4-hydroxylating)
+Phchr4_2	rxn01637_m0	gpr	=	=	gene_948 or gene_948	gene_948	CustomReaction_m0
+Phchr4_2	rxn01649_c0	orientation	=	<	gene_9750	gene_9750	Xanthosine:orthophosphate ribosyltransferase_c0
+Phchr4_2	rxn01669_c0	orientation	=	>	gene_2628 or gene_2630	gene_2628 or gene_2630	Nicotinamide-D-ribonucleotide amidohydrolase [c0]
+Phchr4_2	rxn01783_c0	gpr	=	=	gene_5211 or gene_5211	gene_5211	Sphinganine-1-phosphate pamlmitaldehyde-lyase_c0
+Phchr4_2	rxn01825_c0	orientation	=	<	gene_9467	gene_9467	Homogentisate:oxygen 1,2-oxidoreductase (decyclizing)_c0
+Phchr4_2	rxn01930_c0	added		>		gene_2025	3-Hydroxy-L-kynurenine hydrolase [c0]
+Phchr4_2	rxn01977_c0	gpr	=	=	gene_10208 or gene_10208 or gene_10208 or gene_10208	gene_10208	alpha-D-Glucose 6-phosphate ketol-isomerase_c0
+Phchr4_2	rxn02004_c0	gpr	>	>	gene_9571 or gene_9007 or gene_9007	gene_9007 or gene_9571	Trehalose-6-phosphate phosphohydrolase_c0
+Phchr4_2	rxn02155_c0	gpr	=	=	gene_7095 or gene_9437	gene_7095	ATP:nicotinamide-nucleotide adenylyltransferase [c0]
+Phchr4_2	rxn02174_c0	orientation	=	>	gene_11013	gene_11013	D-Galactono-1,4-lactone hydroxyacylhydrolase_c0
+Phchr4_2	rxn02200_c0	gpr	>	>		gene_10040	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase
+Phchr4_2	rxn02200_m0	orientation	<	>	gene_10040	gene_10040	CustomReaction_m0
+Phchr4_2	rxn02201_c0	added		>		gene_10040	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine-diphosphate:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase [c0]
+Phchr4_2	rxn02201_m0	orientation	=	>	gene_10040	gene_10040	CustomReaction_m0
+Phchr4_2	rxn02250_c0	orientation	=	>	gene_9159	gene_9159	primary-amine oxidase
+Phchr4_2	rxn02288_c0	orientation	=	>	gene_754	gene_754	Uroporphyrinogen-III carboxy-lyase_c0
+Phchr4_2	rxn02288_m0	orientation	=	>	gene_754	gene_754	CustomReaction_m0
+Phchr4_2	rxn02302_c0	orientation	=	>	gene_8915	gene_8915	O-Acetyl-L-homoserine succinate-lyase (adding cysteine)_c0
+Phchr4_2	rxn02303_c0	orientation	=	>	gene_8709	gene_8709	Coproporphyrinogen:oxygen oxidoreductase(decarboxylating)_c0
+Phchr4_2	rxn02322_c0	gpr	=	=	gene_4931 or gene_4931	gene_4931	ATP:(R)-5-phosphomevalonate phosphotransferase_c0
+Phchr4_2	rxn02356_c0	orientation	=	>	gene_1915	gene_1915	trans-4-Hydroxy-L-proline:NAD+ 5-oxidoreductase_c0
+Phchr4_2	rxn02358_c0	orientation	=	>	gene_1915	gene_1915	trans-4-Hydroxy-L-proline:NADP+ 5-oxidoreductase_c0
+Phchr4_2	rxn02380_c0	gpr	=	=	gene_10208 or gene_10208	gene_10208	beta-D-Glucose 6-phosphate ketol-isomerase_c0
+Phchr4_2	rxn02503_c0	added		=		gene_10040	ATP:2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine 6'-pyrophosphotransferase [c0]
+Phchr4_2	rxn02504_c0	orientation+gpr	>	=		gene_10040	2-amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-dihydropteridine glycolaldehyde-lyase
+Phchr4_2	rxn02748_c0	orientation	=	>	gene_1706	gene_1706	(3S)-3-Methyl-2-oxopentanoate carboxy-lyase_c0
+Phchr4_2	rxn02889_c0	orientation	=	>	gene_984	gene_984	3-Methylcrotonoyl-CoA:carbon-dioxide ligase (ADP-forming)_c0
+Phchr4_2	rxn03003_c0	orientation	=	>	gene_441	gene_441	2-Amino-3-carboxymuconate semialdehyde carboxy-lyase_c0
+Phchr4_2	rxn03063_c0	orientation	=	>	gene_9185	gene_9185	S-Adenosyl-L-methionine:zymosterol C-methyltransferase_c0
+Phchr4_2	rxn03080_c0	orientation	=	>	gene_2142	gene_2142	5-amino-6-(D-ribitylamino)uracil butanedionetransferase_c0
+Phchr4_2	rxn03108_c0	orientation	=	<	gene_2660	gene_2660	ATP:4-amino-2-methyl-5-phosphomethylpyrimidine phosphotransferase_c0
+Phchr4_2	rxn03136_c0	gpr	=	=	gene_10658 or gene_10658	gene_10658	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole AMP-lyase_c0
+Phchr4_2	rxn03147_c0	gpr	>	>		gene_3852	1-(5-Phosphoribosyl)-5-amino-4-carboxyimidazole:L-aspartate ligase (ADP-forming)
+Phchr4_2	rxn03384_c0	orientation	=	>	gene_754	gene_754	Uroporphyrinogen I carboxy-lyase_c0
+Phchr4_2	rxn03390_m0	orientation	=	>	gene_2447 or gene_3575	gene_2447 or gene_3575	CustomReaction_m0
+Phchr4_2	rxn03437_m0	orientation	=	>	gene_8075	gene_8075	CustomReaction_m0
+Phchr4_2	rxn03458_c0	gpr	=	=	gene_5211 or gene_5211	gene_5211	sphingosine-1-phosphate palmitaldehyde-lyase (phosphoethanolamine-forming)_c0
+Phchr4_2	rxn04140_c0	orientation	=	>	gene_9159	gene_9159	methylamine:oxygen oxidoreductase (deaminating) (copper-containing)
+Phchr4_2	rxn04571_c0	orientation	=	>	gene_9159	gene_9159	primary-amine oxidase
+Phchr4_2	rxn05030_c0	orientation	=	>	gene_6879	gene_6879	di-trans,poly-cis-decaprenyl-diphosphate:isopentenyl-diphosphate undecaprenylcistransferase
+Phchr4_2	rxn05091_c0	orientation	=	>	gene_4824	gene_4824	1,2-dihydroxy-5-(methylthio)pent-1-en-3-one:oxygen oxidoreductase (formate- and CO-forming)_c0
+Phchr4_2	rxn05104_c0	added		>			S-methyl-5-thio-D-ribulose-1-phosphate hydro-lyase
+Phchr4_2	rxn05106_c0	added		>		gene_9028	2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase [c0]
+Phchr4_2	rxn05108_c0	added		=		gene_618 or gene_1558	R07396 [c0]
+Phchr4_2	rxn05114_c0	added		>		gene_137	5-amino-1-(5-phospho-D-ribosyl)imidazole:carbon-dioxide ligase (ADP-forming) [c0]
+Phchr4_2	rxn05115_c0	added		=		gene_137	5-carboxyamino-1-(5-phospho-D-ribosyl)imidazole carboxymutase [c0]
+Phchr4_2	rxn05231_c0	gpr	>	>	gene_8416 or gene_8416	gene_8416	2'-Deoxyadenosine 5'-diphosphate:oxidized-thioredoxin 2'-oxidoreductase_c0
+Phchr4_2	rxn05233_c0	gpr	>	>	gene_8416 or gene_8416	gene_8416	2'-Deoxyguanosine 5'-diphosphate:oxidized-thioredoxin 2'-oxidoreductase_c0
+Phchr4_2	rxn05255_c0	removed	>				folate transport via proton simport
+Phchr4_2	rxn07337_c0	removed	>				R07506
+Phchr4_2	rxn07653_c0	orientation	=	>	gene_425	gene_425	(9Z,11E,15Z)-(13S)-hydroperoxyoctadeca-9,11,15-trienoate 12,13-hydro-lyase [(9Z,15Z)-(13S)-12,13-epoxyoctadeca-9,11,15-trienoate-forming]_c0
+Phchr4_2	rxn09420_c0	orientation	=	>	gene_6806	gene_6806	fatty acid synthase (n-C8:0), lumped reaction_c0
+Phchr4_2	rxn09421_c0	orientation	=	>	gene_6806	gene_6806	fatty acyl-CoA synthase (n-C8:0CoA), lumped reaction_c0
+Phchr4_2	rxn09423_c0	orientation	=	>	gene_9449	gene_9449	fatty acid synthase (n-C26:0)_c0
+Phchr4_2	rxn09424_c0	orientation	=	>	gene_9449	gene_9449	fatty acid synthase (n-C24:0), lumped reaction_c0
+Phchr4_2	rxn09427_c0	orientation	=	>	gene_6806	gene_6806	fatty-acyl-CoA synthase (n-C18:0CoA)_c0
+Phchr4_2	rxn09429_c0	orientation	=	>	gene_6806	gene_6806	fatty acid synthase (n-C18:0)_c0
+Phchr4_2	rxn09435_c0	orientation	=	>	gene_6806	gene_6806	fatty-acyl-CoA synthase (n-C14:0CoA)_c0
+Phchr4_2	rxn09437_c0	orientation	=	>	gene_6806	gene_6806	fatty acid synthase (n-C14:0)_c0
+Phchr4_2	rxn09438_c0	orientation	=	>	gene_6806	gene_6806	fatty-acyl-CoA synthase (n-C12:0CoA)_c0
+Phchr4_2	rxn09440_c0	orientation	=	>	gene_6806	gene_6806	fatty acid synthase (n-C12:0)_c0
+Phchr4_2	rxn09441_c0	orientation	=	>	gene_6806	gene_6806	fatty acyl-CoA synthase (n-C10:0CoA)_c0
+Phchr4_2	rxn09443_c0	orientation	=	>	gene_6806	gene_6806	fatty acid synthase (n-C10:0)_c0
+Phchr4_2	rxn09471_x0	orientation	<	>	gene_448	gene_448	CustomReaction_x0
+Phchr4_2	rxn09472_x0	orientation	<	>	gene_448 or gene_4172	gene_448 or gene_4172	CustomReaction_x0
+Phchr4_2	rxn09531_c0	orientation	=	>	gene_5916	gene_5916	CustomReaction_c0
+Phchr4_2	rxn09559_c0	orientation	=	>	gene_9269	gene_9269	3',5'-cyclic-nucleotide phosphodiesterase 2_c0
+Phchr4_2	rxn09878_c0	orientation	=	>	gene_10580	gene_10580	Polyamine oxidase_c0
+Phchr4_2	rxn11274_c0	orientation	=	>	gene_3662	gene_3662	CustomReaction_c0
+Phchr4_2	rxn12897_c0	orientation	=	>	gene_2982	gene_2982	urea carboxylase_c0
+Phchr4_2	rxn13171_c0	gpr	>	>	gene_1856 or gene_1856	gene_1856	Kynurenine 3-monooxygenase_c0
+Phchr4_2	rxn13209_c0	orientation	=	>	gene_1706	gene_1706	RXN-7692.c_c0
+Phchr4_2	rxn13234_c0	added		>			C-22 sterol desaturase (NAD)
+Phchr4_2	rxn13659_c0	orientation	=	>	gene_2121	gene_2121	acyl-CoA dehydrogenase (isovaleryl-CoA)_c0
+Phchr4_2	rxn14012_c0	orientation	=	>	gene_6879	gene_6879	(E)-nonaprenyl-diphosphate:isopentenyl-diphosphate nonaprenyltranstransferase
+Phchr4_2	rxn14120_c0	removed	=		gene_5574		5,6,7,8-tetrahydrofolate:NAD+ oxidoreductase [c0]
+Phchr4_2	rxn15113_c0	orientation	<	=	gene_3780	gene_3780	CustomReaction_c0
+Phchr4_2	rxn15669_c0	orientation	=	>	gene_7032	gene_7032	CustomReaction_c0
+Phchr4_2	rxn19316_c0	orientation	=	>	gene_9355	gene_9355	CustomReaction_c0
+Phchr4_2	rxn19316_m0	gpr	>	>	gene_9355 or gene_9355	gene_9355	CustomReaction_m0
+Phchr4_2	rxn20627_m0	orientation	=	>	gene_8881	gene_8881	CustomReaction_m0
+Phchr4_2	rxn22781_c0	orientation	=	>	gene_4199	gene_4199	CustomReaction_c0
+Phchr4_2	rxn24344_c0	orientation	=	>	gene_7753	gene_7753	CustomReaction_c0
+Phchr4_2	rxn26129_c0	gpr	>	>	gene_10529 or gene_10529	gene_10529	CustomReaction_c0
+Phchr4_2	rxn30339_m0	gpr	=	=	gene_7558 or gene_7558	gene_7558	CustomReaction_m0
+Phchr4_2	rxn30417_c0	orientation	=	>	gene_5969	gene_5969	CustomReaction_c0
+Phchr4_2	rxn30430_c0	gpr	=	=	gene_8416 or gene_8416	gene_8416	CustomReaction_c0
+Phchr4_2	rxn30431_c0	gpr	=	=	gene_8416 or gene_8416	gene_8416	CustomReaction_c0
+Phchr4_2	rxn32380_c0	orientation+gpr	=	>	gene_3752 or gene_3752	gene_3752	CustomReaction_c0
+Phchr4_2	rxn32381_c0	orientation	=	>	gene_8951	gene_8951	CustomReaction_c0
+Phchr4_2	rxn32907_c0	orientation	=	>	gene_8915	gene_8915	CustomReaction_c0
+Phchr4_2	rxn33164_m0	orientation	=	>	gene_1706	gene_1706	CustomReaction_m0
+Phchr4_2	rxn33365_c0	gpr	=	=	gene_3752 or gene_3752	gene_3752	CustomReaction_c0
+Phchr4_2	rxn33374_c0	orientation	=	>	gene_1162	gene_1162	CustomReaction_c0
+Phchr4_2	rxn34008_c0	orientation	=	>	gene_3617 or gene_995	gene_3617 or gene_995	CustomReaction_c0
+Phchr4_2	rxn38902_c0	orientation	>	closed	gene_6035 or gene_4223 or gene_6357	gene_6035 or gene_4223 or gene_6357	CustomReaction_c0
+Phchr4_2	rxn38903_c0	orientation	>	closed	gene_6035 or gene_4223 or gene_6357	gene_6035 or gene_4223 or gene_6357	CustomReaction_c0

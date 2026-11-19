@@ -1,0 +1,39 @@
+DIFF_JSON pc_full_meta.json
+DIFF_COLS s1_audit_log.tsv ['route']
+DIFF_ROWS s1_direction_layers.tsv 186 187
+DIFF_ROWS s1_direction_log.tsv 1196 1197
+DIFF_COLS s6_atp_per_carbon_scan_post.tsv ['C_balance', 'unknown_formula_secreted']
+DIFF_COLS s6_bisection_log.tsv ['items']
+DIFF_COLS s6_direction_layers_gapfilled.tsv ['equation', 'name', 'reaction']
+DIFF_COLS s6_gapfill_rounds.tsv ['seconds']
+DIFF_COLS s6_gapfilled_reactions.tsv ['bounds', 'charge_imbalance_db', 'db_reversibility', 'direction', 'ec', 'element_imbalance_db', 'equation', 'equation_names', 'evidence_class', 'name', 'reaction', 'seed_id']
+DIFF_COLS s6_growth_limiting_exchanges.tsv ['exchange', 'name', 'reduced_cost', 'uptake']
+DIFF_ROWS s6_nutrient_requirements_simulation_medium.tsv 25 24
+DIFF_COLS s7_V1_vitamin_cases.tsv ['growth_simulation_medium_uptake_closed', 'max_denovo_final']
+DIFF_COLS s7_atp_per_carbon_scan_post.tsv ['unknown_formula_secreted']
+DIFF_COLS s7_gapfill_pool_direction_restrictions.tsv ['candidate_restriction']
+DIFF_COLS s7_gapfill_rounds.tsv ['seconds']
+DIFF_ROWS s7_growth_limiting_exchanges.tsv 3 4
+DIFF_COLS s7_nutrient_requirements_simulation_medium.tsv ['essential', 'growth_full', 'growth_without', 'name', 'omitted']
+DIFF_JSON s8_0_audit_summary.json
+DIFF_COLS s8_3_atp_per_carbon_scan.tsv ['unknown_formula_secreted']
+DIFF_COLS s8_o2_open_simulation_medium_audit.tsv ['detail', 'growth']
+DIFF_JSON s9_E1_coverage.json
+DIFF_COLS s9_eflux_shared_fva_agreement.tsv ['frac_high_blocked', 'frac_low_required', 'median_score_by_class', 'n_blocked', 'n_de_direction_agree', 'n_de_flux_changed', 'n_de_reactions', 'n_de_up', 'n_high', 'n_must_be_at_cap', 'n_required', 'n_scored_internal', 'n_variable', 'objective', 'onoff_concordance_determined', 'share_direction_agree_of_changed', 'share_direction_agree_of_de', 'spearman_absmax', 'spearman_absmin']
+DIFF_COLS s9_eflux_shared_pfba_agreement.tsv ['BGL_e0', 'CADEAC_GFCA_e0', 'CADEAC_SACA_e0', 'CBH_e0', 'EG_e0', 'EX_ca_unit_GFCA_e0', 'EX_ca_unit_SACA_e0', 'EX_cpd00007_e0', 'EX_cpd00011_e0', 'EX_cpd00027_e0', 'EX_cpd00029_e0', 'EX_glucan_unit_e0', 'at_cap_extracellular', 'frac_high_active', 'frac_low_inactive', 'n_active_all', 'n_at_cap', 'n_de_direction_agree', 'n_de_flux_changed', 'n_de_reactions', 'n_de_up', 'n_high', 'n_scored_active', 'n_scored_internal', 'objective', 'onoff_concordance', 'share_direction_agree_of_changed', 'share_direction_agree_of_de', 'spearman_active', 'spearman_all', 'sum_abs_flux']
+DIFF_COLS s9_gimme.tsv ['inconsistency_score', 'n_active', 'n_penalised', 'n_penalised_active', 'n_required_penalised', 'n_scored_active', 'n_scored_internal', 'objective_flux', 'objective_max', 'required_penalised', 'sum_abs_flux']
+DIFF_COLS s9_pfba_scenarios.tsv ['C_biomass', 'C_in', 'C_out', 'C_residual', 'EX_cpd00007_e0', 'EX_cpd00011_e0', 'EX_cpd00029_e0', 'objective_value']
+DIFF_JSON s9_shared_normaliser.json
+DIFF_COLS stage_table.tsv ['db_direction_violations(open, non-whitelisted)', 'n_genes', 'n_model_changes', 'n_open_internal', 'n_reactions_internal']
+tables: 115 identical, 27 differ
+MODEL_DIFF Phchr4_2_pc_full_final.json only_A ['rxn00910_c0', 'rxn00970_c0', 'rxn01611_c0'] only_B ['rxn00952_c0', 'rxn00959_c0', 'rxn01039_c0', 'rxn04954_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_SAME pc_full_s0.json
+MODEL_DIFF pc_full_s1.json only_A [] only_B ['rxn00952_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s2.json only_A [] only_B ['rxn00952_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s3.json only_A [] only_B ['rxn00952_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s4.json only_A [] only_B ['rxn00952_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s5.json only_A [] only_B ['rxn00952_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s6.json only_A ['rxn00910_c0', 'rxn00970_c0', 'rxn01611_c0'] only_B ['rxn00952_c0', 'rxn00959_c0', 'rxn01039_c0', 'rxn04954_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s7.json only_A ['rxn00910_c0', 'rxn00970_c0', 'rxn01611_c0'] only_B ['rxn00952_c0', 'rxn00959_c0', 'rxn01039_c0', 'rxn04954_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s8.json only_A ['rxn00910_c0', 'rxn00970_c0', 'rxn01611_c0'] only_B ['rxn00952_c0', 'rxn00959_c0', 'rxn01039_c0', 'rxn04954_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s9.json only_A ['rxn00910_c0', 'rxn00970_c0', 'rxn01611_c0'] only_B ['rxn00952_c0', 'rxn00959_c0', 'rxn01039_c0', 'rxn04954_c0'] changed 4 ['r910_c0', 'r__DASH__0337_c0', 'r__DASH__0339_c0', 'rxn00379_c0'] mets_same True genes_same False

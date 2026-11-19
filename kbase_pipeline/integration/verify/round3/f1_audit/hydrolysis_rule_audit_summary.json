@@ -1,0 +1,45 @@
+{
+ "Caecom1": {
+  "effect": {
+   "etc_redox_cytc_reducing": 1,
+   "released_by_guard": 5,
+   "unchanged(hydrolysis rule kept)": 124
+  },
+  "orientation_changed": [
+   "D__DASH__DASH__DASH__LACDcm_c0",
+   "r910_c0",
+   "r__DASH__0338_c0",
+   "rxn00474_c0",
+   "rxn00953_c0",
+   "rxn02200_m0"
+  ],
+  "round2_hydrolysis_rule_reactions": 129,
+  "rows": 130
+ },
+ "Phchr4_2": {
+  "effect": {
+   "etc_redox_O2_consuming": 9,
+   "etc_redox_cytc_reducing": 1,
+   "released_by_guard": 6,
+   "unchanged(hydrolysis rule kept)": 149
+  },
+  "orientation_changed": [
+   "r910_c0",
+   "r__DASH__0407_x0",
+   "r__DASH__0408_x0",
+   "r__DASH__0409_x0",
+   "r__DASH__0410_x0",
+   "r__DASH__0411_x0",
+   "r__DASH__0412_x0",
+   "r__DASH__0413_x0",
+   "rxn00145_m0",
+   "rxn00953_c0",
+   "rxn02200_m0",
+   "rxn09471_x0",
+   "rxn09472_x0",
+   "rxn15113_c0"
+  ],
+  "round2_hydrolysis_rule_reactions": 155,
+  "rows": 165
+ }
+}

@@ -1,0 +1,11 @@
+round2_fixture_stage	full_gene_stage	glc_aer_CI(30)|round2	glc_aer_noCI(22)|round2	glc_aer_AOX_CIIIko(12)|round2	glc_aer_noCI_AOX_CIIIko(4)|round2	glc_anaer_CI(2)|round2	noC_max_any_variant(0)|round2	ac_aer_CI(8.25)|round2	ac_aer_noCI(5.25)|round2	glc_aer_CI(30)|full	glc_aer_noCI(22)|full	glc_aer_AOX_CIIIko(12)|full	glc_aer_noCI_AOX_CIIIko(4)|full	glc_anaer_CI(2)|full	noC_max_any_variant(0)|full	ac_aer_CI(8.25)|full	ac_aer_noCI(5.25)|full
+a0	s2a_graft	32.0	26.0	16.0	11.0	2.416667	0.0	0.0	0.0	28.5	21.0	13.5	5.5	2.0	0.0	0.0	0.0
+a1	s2	31.0	25.0	16.0	11.0	2.416667	0.0	0.0	0.0	28.5	21.0	13.5	5.5	2.0	0.0	0.0	0.0
+b	s3	30.0	22.0	13.5	8.0	2.0	0.0	0.0	0.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0
+c	s3	30.0	22.0	13.5	8.0	2.0	0.0	8.0	5.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0
+d	s6	30.0	22.0	13.5	8.0	2.0	0.0	8.0	5.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0
+f	s7	30.0	22.0	13.5	8.0	2.0	0.0	8.0	5.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0
+a2	s2_diag_round2_a2	30.0	22.0	13.5	8.0	2.0	0.0	0.0	0.0	28.5	21.0	13.5	5.5	2.0	0.0	0.0	0.0
+a2	s8_diag_round2_a2	30.0	22.0	13.5	8.0	2.0	0.0	0.0	0.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0
+f	s8_diag_cyb2_closed	30.0	22.0	13.5	8.0	2.0	0.0	8.0	5.0	30.0	22.0	12.0	4.0	2.0	0.0	8.0	5.0
+f	s8_diag_mpc_kofam_cyb2_forward	30.0	22.0	13.5	8.0	2.0	0.0	8.0	5.0	30.0	22.0	13.5	5.5	2.0	0.0	8.0	5.0

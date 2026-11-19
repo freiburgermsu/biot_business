@@ -1,0 +1,152 @@
+gene	role	include	evidence	piromyces_agreement	kofam_assigned	kofam_ratio_best	pfam_architecture_ok	pfam_set	weak_support	reaction
+gene_10504	PFOR	True	piromyces_table_only(current_gpr_unsupported); KOfam_assigned(K03737); Pfam_architecture(PF01855+PF01558)	current_gpr_unsupported	K03737	2.989	True	PF00037;PF00258;PF01558;PF01855;PF10371;PF12838;PF13237;PF13484;PF17147	0	rxn05938_m0
+gene_50	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.203	True	PF01228;PF02901	0	rxn00157_m0
+gene_85	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.209	True	PF01228;PF02901	0	rxn00157_m0
+gene_935	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_2851	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_m0
+gene_2852	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_m0
+gene_2853	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_m0
+gene_2854	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_m0
+gene_2855	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_m0
+gene_3984	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_3985	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_3986	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_3987	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_6123	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.205	True	PF01228;PF02901	0	rxn00157_m0
+gene_8587	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_m0
+gene_9086	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.152	True	PF01228;PF02901	0	rxn00157_m0
+gene_9433	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.893	True	PF01228;PF02901	0	rxn00157_m0
+gene_10492	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.306)	new_candidate		0.306	False	PF02901	0	rxn00157_m0
+gene_10493	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.727)	new_candidate		0.727	False	PF02901	0	rxn00157_m0
+gene_10494	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.141	True	PF01228;PF02901	0	rxn00157_m0
+gene_10495	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.136	True	PF01228;PF02901	0	rxn00157_m0
+gene_10498	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.129	True	PF01228;PF02901	0	rxn00157_m0
+gene_10500	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.137	True	PF01228;PF02901	0	rxn00157_m0
+gene_10501	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.12	True	PF01228;PF02901	0	rxn00157_m0
+gene_10681	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.13	True	PF01228;PF02901	0	rxn00157_m0
+gene_11804	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.214	True	PF01228;PF02901	0	rxn00157_m0
+gene_11805	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.214	True	PF01228;PF02901	0	rxn00157_m0
+gene_20066	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.233	True	PF01228;PF02901	0	rxn00157_m0
+gene_20067	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.474	True	PF01228;PF02901	0	rxn00157_m0
+gene_20068	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.141	True	PF01228;PF02901	0	rxn00157_m0
+gene_20069	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.143	True	PF01228;PF02901	0	rxn00157_m0
+gene_20518	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	1.556	True	PF01228;PF02901	0	rxn00157_m0
+gene_20637	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.869	True	PF01228;PF02901	0	rxn00157_m0
+gene_22594	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.461)	new_candidate		0.461	False	PF02901	0	rxn00157_m0
+gene_22595	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.529); Pfam_architecture(PF02901+PF01228)	new_candidate		0.529	True	PF01228;PF02901	0	rxn00157_m0
+gene_22596	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.462)	new_candidate		0.462	False	PF01228	0	rxn00157_m0
+gene_24325	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.879	True	PF01228;PF02901	0	rxn00157_m0
+gene_24326	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.395	True	PF01228;PF02901	0	rxn00157_m0
+gene_24327	PFL	True	piromyces_anchored(new_candidate); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	new_candidate	K00656	3.203	True	PF01228;PF02901	0	rxn00157_m0
+gene_29039	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.33)	new_candidate		0.33	False	PF01228	0	rxn00157_m0
+gene_2307	PFL_AE	True	piromyces_anchored(confirmed); KOfam_subthreshold(K04069:0.643)	confirmed		0.643	False	PF13353;PF13394	0	rxn00157_m0
+gene_3538	PFL_AE	True	piromyces_anchored(confirmed); KOfam_assigned(K04069); Pfam_architecture(PF04055)	confirmed	K04069	1.738	True	PF04055;PF13353;PF13394	0	rxn00157_m0
+gene_5038	PFL_AE	True	piromyces_anchored(confirmed); KOfam_assigned(K04069); Pfam_architecture(PF04055)	confirmed	K04069	1.819	True	PF04055;PF13353;PF13394	0	rxn00157_m0
+gene_50	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.203	True	PF01228;PF02901	0	rxn00157_c0
+gene_85	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.209	True	PF01228;PF02901	0	rxn00157_c0
+gene_935	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_2851	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_c0
+gene_2852	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_c0
+gene_2853	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_c0
+gene_2854	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_c0
+gene_2855	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.218	True	PF01228;PF02901	0	rxn00157_c0
+gene_3984	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_3985	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_3986	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_3987	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_6123	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.205	True	PF01228;PF02901	0	rxn00157_c0
+gene_8587	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.216	True	PF01228;PF02901	0	rxn00157_c0
+gene_9086	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.152	True	PF01228;PF02901	0	rxn00157_c0
+gene_9433	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.893	True	PF01228;PF02901	0	rxn00157_c0
+gene_10492	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.306)	new_candidate		0.306	False	PF02901	0	rxn00157_c0
+gene_10493	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.727)	new_candidate		0.727	False	PF02901	0	rxn00157_c0
+gene_10494	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.141	True	PF01228;PF02901	0	rxn00157_c0
+gene_10495	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.136	True	PF01228;PF02901	0	rxn00157_c0
+gene_10498	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.129	True	PF01228;PF02901	0	rxn00157_c0
+gene_10500	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.137	True	PF01228;PF02901	0	rxn00157_c0
+gene_10501	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.12	True	PF01228;PF02901	0	rxn00157_c0
+gene_10681	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.13	True	PF01228;PF02901	0	rxn00157_c0
+gene_11804	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.214	True	PF01228;PF02901	0	rxn00157_c0
+gene_11805	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.214	True	PF01228;PF02901	0	rxn00157_c0
+gene_20066	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.233	True	PF01228;PF02901	0	rxn00157_c0
+gene_20067	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.474	True	PF01228;PF02901	0	rxn00157_c0
+gene_20068	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.141	True	PF01228;PF02901	0	rxn00157_c0
+gene_20069	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	4.143	True	PF01228;PF02901	0	rxn00157_c0
+gene_20518	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	1.556	True	PF01228;PF02901	0	rxn00157_c0
+gene_20637	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.869	True	PF01228;PF02901	0	rxn00157_c0
+gene_22594	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.461)	new_candidate		0.461	False	PF02901	0	rxn00157_c0
+gene_22595	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.529); Pfam_architecture(PF02901+PF01228)	new_candidate		0.529	True	PF01228;PF02901	0	rxn00157_c0
+gene_22596	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.462)	new_candidate		0.462	False	PF01228	0	rxn00157_c0
+gene_24325	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.879	True	PF01228;PF02901	0	rxn00157_c0
+gene_24326	PFL	True	piromyces_anchored(confirmed); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	confirmed	K00656	3.395	True	PF01228;PF02901	0	rxn00157_c0
+gene_24327	PFL	True	piromyces_anchored(new_candidate); KOfam_assigned(K00656); Pfam_architecture(PF02901+PF01228)	new_candidate	K00656	3.203	True	PF01228;PF02901	0	rxn00157_c0
+gene_29039	PFL	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00656:0.33)	new_candidate		0.33	False	PF01228	0	rxn00157_c0
+gene_2307	PFL_AE	True	piromyces_anchored(confirmed); KOfam_subthreshold(K04069:0.643)	confirmed		0.643	False	PF13353;PF13394	0	rxn00157_c0
+gene_3538	PFL_AE	True	piromyces_anchored(confirmed); KOfam_assigned(K04069); Pfam_architecture(PF04055)	confirmed	K04069	1.738	True	PF04055;PF13353;PF13394	0	rxn00157_c0
+gene_5038	PFL_AE	True	piromyces_anchored(confirmed); KOfam_assigned(K04069); Pfam_architecture(PF04055)	confirmed	K04069	1.819	True	PF04055;PF13353;PF13394	0	rxn00157_c0
+gene_7959	HYD_FeFe	False	piromyces_table_only(new_candidate_weak); KOfam_subthreshold(K00532:0.209,K00533:0.353,K18332:0.286); Pfam_architecture(PF02906+PF02256)	new_candidate_weak		0.353	True	PF02256;PF02906	1	rxn05759_m0
+gene_12921	HYD_FeFe	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00532:0.64,K00533:0.749,K18332:0.947); Pfam_architecture(PF02906+PF02256)	confirmed		0.947	True	PF00037;PF00111;PF02256;PF02906;PF10588;PF12838;PF13183;PF13187;PF13510	0	rxn05759_m0
+gene_7959	HYD_FeFe	False	piromyces_table_only(new_candidate_weak); KOfam_subthreshold(K00532:0.209,K00533:0.353,K18332:0.286); Pfam_architecture(PF02906+PF02256)	new_candidate_weak		0.353	True	PF02256;PF02906	1	rxn16350_m0
+gene_12921	HYD_FeFe	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00532:0.64,K00533:0.749,K18332:0.947); Pfam_architecture(PF02906+PF02256)	confirmed		0.947	True	PF00037;PF00111;PF02256;PF02906;PF10588;PF12838;PF13183;PF13187;PF13510	0	rxn16350_m0
+gene_15205	HYD_BIFURC_NuoF	True	piromyces_anchored(confirmed); KOfam_subthreshold(K03942:0.939,K18331:0.452); Pfam_architecture(PF01512)	confirmed		0.939	True	PF01512;PF10531;PF10589	0	rxn16350_m0
+gene_7306	HYD_BIFURC_NuoE	True	piromyces_anchored(confirmed); KOfam_assigned(K03943); Pfam_architecture(PF01257)	confirmed	K03943	1.055	True	PF01257	0	rxn16350_m0
+gene_6719	ASCT	True	piromyces_anchored(confirmed); KOfam_subthreshold(K01067:0.292,K18118:0.895); Pfam_architecture(PF02550+PF13336)	confirmed		0.895	True	PF02550;PF13336	0	rxn25164_m0
+gene_3139	SCS_alpha	True	piromyces_anchored(confirmed); KOfam_assigned(K01899); Pfam_architecture(PF02629+PF00549)	confirmed	K01899	1.066	True	PF00549;PF02629;PF13380;PF13607	0	rxn00285_m0
+gene_6874	SCS_alpha	True	piromyces_anchored(confirmed); KOfam_assigned(K01899); Pfam_architecture(PF02629+PF00549)	confirmed	K01899	1.059	True	PF00549;PF02629;PF13380;PF13607	0	rxn00285_m0
+gene_5864	SCS_beta	True	piromyces_anchored(confirmed); KOfam_assigned(K01900); Pfam_architecture(PF08442+PF00549)	confirmed	K01900	1.213	True	PF00549;PF08442	0	rxn00285_m0
+gene_5291	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00027,K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00027;K00029	2.594	True	PF00390;PF03949	0	rxn00159_m0
+gene_6307	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00027,K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00027;K00029	2.595	True	PF00390;PF03949	0	rxn00159_m0
+gene_12257	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00029	1.441	True	PF00390;PF03949	0	rxn00159_m0
+gene_5291	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00027,K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00027;K00029	2.594	True	PF00390;PF03949	0	rxn00161_m0
+gene_6307	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00027,K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00027;K00029	2.595	True	PF00390;PF03949	0	rxn00161_m0
+gene_12257	ME	True	piromyces_anchored(confirmed); KOfam_assigned(K00029); Pfam_architecture(PF00390+PF03949)	confirmed	K00029	1.441	True	PF00390;PF03949	0	rxn00161_m0
+gene_8579	MDH	True	piromyces_anchored(confirmed); KOfam_assigned(K00026); Pfam_architecture(PF00056+PF02866)	confirmed	K00026	1.084	True	PF00056;PF02866	0	rxn00248_c0
+gene_9746	MDH	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00024:0.113,K00025:0.028,K00026:0.555); Pfam_architecture(PF00056+PF02866)	confirmed		0.555	True	PF00056;PF02866	0	rxn00248_c0
+gene_11949	MDH	True	piromyces_anchored(confirmed); KOfam_assigned(K00026); Pfam_architecture(PF00056+PF02866)	confirmed	K00026	1.13	True	PF00056;PF02866	0	rxn00248_c0
+gene_8579	MDH	True	piromyces_anchored(new_candidate); KOfam_assigned(K00026); Pfam_architecture(PF00056+PF02866)	new_candidate	K00026	1.084	True	PF00056;PF02866	0	rxn00248_m0
+gene_9746	MDH	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00024:0.113,K00025:0.028,K00026:0.555); Pfam_architecture(PF00056+PF02866)	new_candidate		0.555	True	PF00056;PF02866	0	rxn00248_m0
+gene_11949	MDH	True	piromyces_anchored(confirmed); KOfam_assigned(K00026); Pfam_architecture(PF00056+PF02866)	confirmed	K00026	1.13	True	PF00056;PF02866	0	rxn00248_m0
+gene_561	PEPCK_GTP	True	piromyces_anchored(confirmed); KOfam_assigned(K01596); Pfam_architecture(PF00821)	confirmed	K01596	3.065	True	PF00821;PF17297	0	rxn00305_c0
+gene_1599	PEPCK_GTP	True	piromyces_anchored(confirmed); KOfam_assigned(K01596); Pfam_architecture(PF00821)	confirmed	K01596	3.086	True	PF00821;PF17297	0	rxn00305_c0
+gene_6820	PEPCK_GTP	True	piromyces_anchored(confirmed); KOfam_assigned(K01596); Pfam_architecture(PF00821)	confirmed	K01596	3.117	True	PF00821;PF17297	0	rxn00305_c0
+gene_11494	PEPCK_GTP	True	piromyces_anchored(confirmed); KOfam_assigned(K01596); Pfam_architecture(PF00821)	confirmed	K01596	3.089	True	PF00821;PF17297	0	rxn00305_c0
+gene_1740	ADHE	True	piromyces_table_only(current_gpr_unsupported); KOfam_assigned(K04072); Pfam_architecture(PF00171+PF00465)	current_gpr_unsupported	K04072	1.882	True	PF00171;PF00465;PF13685	0	rxn00171_c0
+gene_27389	ADHE	True	piromyces_table_only(current_gpr_unsupported); KOfam_assigned(K04072); Pfam_architecture(PF00171+PF00465)	current_gpr_unsupported	K04072	1.882	True	PF00171;PF00465;PF13685	0	rxn00171_c0
+gene_1740	ADH_other	True	piromyces_anchored(confirmed); KOfam_assigned(K04072)	confirmed	K04072	1.882	False	PF00171;PF00465;PF13685	0	rxn00543_c0
+gene_1779	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.509,K13954:0.348)	new_candidate		0.509	False	PF00465	0	rxn00543_c0
+gene_2281	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00001:0.367,K00121:0.153,K13951:0.053,K13952:0.064,K13953:0.934)	new_candidate		0.934	False	PF00107;PF08240	0	rxn00543_c0
+gene_4066	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00001:0.31,K00121:0.259,K13951:0.078,K13952:0.069,K13953:0.518)	new_candidate		0.518	False	PF00107;PF08240	0	rxn00543_c0
+gene_5496	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00001:0.331,K00121:0.239,K13951:0.066,K13952:0.075,K13953:0.401)	new_candidate		0.401	False	PF00107;PF08240	0	rxn00543_c0
+gene_6565	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.151,K13954:0.332)	new_candidate		0.332	False	PF00465	0	rxn00543_c0
+gene_6571	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.154,K13954:0.334)	new_candidate		0.334	False	PF00465	0	rxn00543_c0
+gene_6574	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.135,K13954:0.304)	new_candidate		0.304	False	PF00465	0	rxn00543_c0
+gene_7627	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.026,K13954:0.078)	new_candidate		0.078	False	PF00465	0	rxn00543_c0
+gene_8396	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.14,K13954:0.336)	new_candidate		0.336	False	PF00465	0	rxn00543_c0
+gene_8397	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.149,K13954:0.33)	new_candidate		0.33	False	PF00465	0	rxn00543_c0
+gene_8398	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.162,K13954:0.352)	new_candidate		0.352	False	PF00465	0	rxn00543_c0
+gene_8399	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K13954:0.07)	new_candidate		0.07	False	PF00465	0	rxn00543_c0
+gene_8400	ADH_other	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K04072:0.139,K13954:0.322)	new_candidate		0.322	False	PF00465	0	rxn00543_c0
+gene_22874	ADH_other	False	piromyces_table_only(new_candidate_weak); KOfam_subthreshold(K00001:0.06,K04072:0.17,K13954:0.345)	new_candidate_weak		0.345	False	PF00465	1	rxn00543_c0
+gene_27389	ADH_other	True	piromyces_anchored(confirmed); KOfam_assigned(K04072)	confirmed	K04072	1.882	False	PF00171;PF00465;PF13685	0	rxn00543_c0
+gene_6051	DLDH_NAD	False	piromyces_table_only(confirmed_weak); KOfam_subthreshold(K03778:0.469); Pfam_architecture(PF00389+PF02826)	confirmed_weak		0.469	True	PF00389;PF02826	1	rxn00500_c0
+gene_6893	DLDH_NAD	True	piromyces_anchored(confirmed); KOfam_assigned(K03778); Pfam_architecture(PF00389+PF02826)	confirmed	K03778	1.406	True	PF00389;PF02826	0	rxn00500_c0
+gene_6987	DLDH_NAD	False	piromyces_table_only(confirmed_weak); KOfam_subthreshold(K03778:0.584); Pfam_architecture(PF00389+PF02826)	confirmed_weak		0.584	True	PF00389;PF02826	1	rxn00500_c0
+gene_7143	DLDH_NAD	False	piromyces_table_only(confirmed_weak); KOfam_subthreshold(K03778:0.635); Pfam_architecture(PF00389+PF02826)	confirmed_weak		0.635	True	PF00389;PF02826	1	rxn00500_c0
+gene_1426	FUM	True	piromyces_anchored(confirmed); KOfam_assigned(K01679); Pfam_architecture(PF00206+PF10415)	confirmed	K01679	1.452	True	PF00206;PF10415	0	rxn30674_m0
+gene_1426	FUM	True	piromyces_anchored(confirmed); KOfam_assigned(K01679); Pfam_architecture(PF00206+PF10415)	confirmed	K01679	1.452	True	PF00206;PF10415	0	rxn30674_c0
+gene_8444	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.548); Pfam_architecture(PF01326+PF00391)	new_candidate		0.548	True	PF00391;PF01326	0	rxn00147_c0
+gene_8804	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.433); Pfam_architecture(PF01326+PF00391)	new_candidate		0.433	True	PF00391;PF01326	0	rxn00147_c0
+gene_12803	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.535); Pfam_architecture(PF01326+PF00391)	new_candidate		0.535	True	PF00391;PF01326	0	rxn00147_c0
+gene_14758	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.338); Pfam_architecture(PF01326+PF00391)	new_candidate		0.338	True	PF00391;PF01326	0	rxn00147_c0
+gene_15484	PPS	True	piromyces_anchored(confirmed); KOfam_subthreshold(K01007:0.553); Pfam_architecture(PF01326+PF00391)	confirmed		0.553	True	PF00391;PF01326	0	rxn00147_c0
+gene_8444	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.548); Pfam_architecture(PF01326+PF00391)	new_candidate		0.548	True	PF00391;PF01326	0	rxn00147_m0
+gene_8804	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.433); Pfam_architecture(PF01326+PF00391)	new_candidate		0.433	True	PF00391;PF01326	0	rxn00147_m0
+gene_12803	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.535); Pfam_architecture(PF01326+PF00391)	new_candidate		0.535	True	PF00391;PF01326	0	rxn00147_m0
+gene_14758	PPS	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K01007:0.338); Pfam_architecture(PF01326+PF00391)	new_candidate		0.338	True	PF00391;PF01326	0	rxn00147_m0
+gene_15484	PPS	True	piromyces_anchored(confirmed); KOfam_subthreshold(K01007:0.553); Pfam_architecture(PF01326+PF00391)	confirmed		0.553	True	PF00391;PF01326	0	rxn00147_m0
+gene_2680	FRD_FeS	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00235:0.693,K00245:0.724); Pfam_architecture(PF13085)	confirmed		0.724	True	PF00111;PF13085;PF13534	0	rxn00284_m0
+gene_3204	FRD_other(PF05328)	False	piromyces_anchored(new_candidate); not a catalytic FRD subunit (e.g. CybS membrane anchor) - not in the soluble placeholder GPR	new_candidate			False	PF05328	0	rxn00284_m0
+gene_6751	FRD_flavo	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00234:0.694,K00244:0.633,K18561:0.184); Pfam_architecture(PF00890)	confirmed		0.694	True	PF00890;PF02910;PF07992	0	rxn00284_m0
+gene_7807	FRD_flavo	True	piromyces_anchored(confirmed); KOfam_subthreshold(K00234:0.077,K00244:0.204,K18561:0.846); Pfam_architecture(PF00890)	confirmed		0.846	True	PF00173;PF00890;PF01266;PF01494;PF12831;PF13450	0	rxn00284_m0
+gene_9175	FRD_flavo	True	piromyces_anchored(new_candidate); KOfam_subthreshold(K00234:0.259,K00244:0.573,K18561:0.159); Pfam_architecture(PF00890)	new_candidate		0.573	True	PF00890;PF02910	0	rxn00284_m0
+gene_10964	FRD_flavo	False	piromyces_table_only(confirmed_weak); KOfam_subthreshold(K00234:0.068,K00244:0.198,K18561:0.72); Pfam_architecture(PF00890)	confirmed_weak		0.72	True	PF00890	1	rxn00284_m0

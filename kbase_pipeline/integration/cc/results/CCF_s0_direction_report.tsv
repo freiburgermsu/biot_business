@@ -1,0 +1,2 @@
+ref	n_reactions	stored_direction_counts	n_reversible('='/'<=>')	n_forward('>')	n_reverse('<')	n_unknown	frac_reversible	flag
+	830	{'<=>': 57, '=': 773}	830	0	0	0	1.0	ALL_REVERSIBLE

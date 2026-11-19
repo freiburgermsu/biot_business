@@ -1,0 +1,3 @@
+model	exchange	uptake	reduced_cost	name
+s7_simulation_medium	EX_cpd00084_e0	0.0236967	-35.0414	L-Cysteine
+s7_gapfill_medium	EX_cpd00084_e0	0.0236967	-35.0414	L-Cysteine

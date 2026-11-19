@@ -1,0 +1,5 @@
+reaction	flux	kbase_direction	equation
+rxn00062_c0	1.0	=	cpd00001_c0 + cpd00002_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+rxn01353_c0	-0.5	=	cpd00002_c0 + cpd00295_c0 <=> cpd00008_c0 + cpd00241_c0
+rxn38902_c0	-0.5	=	cpd00001_c0 + cpd00241_c0 <=> cpd00008_c0 + cpd00009_c0 + cpd00067_c0
+rxn38903_c0	-0.5	=	cpd00001_c0 + cpd00002_c0 <=> cpd00009_c0 + cpd00067_c0 + cpd00295_c0

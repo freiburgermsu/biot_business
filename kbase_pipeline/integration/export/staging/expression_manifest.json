@@ -1,0 +1,41 @@
+{
+ "bytes": 545063,
+ "columns": [
+  "blank",
+  "SACA",
+  "GFCA",
+  "cellulose"
+ ],
+ "curated_model_genes": 828,
+ "curated_model_genes_unmeasured": [
+  "gene_4502"
+ ],
+ "exported_fbamodel_genes": 818,
+ "exported_fbamodel_genes_unmeasured": [
+  "gene_4502"
+ ],
+ "first_header_cell(ignored)": "gene-id",
+ "genome_features_not_in_matrix": 445,
+ "import_params": {
+  "data_scale": "1.0",
+  "data_type": "log2_level",
+  "fill_missing_values": 0,
+  "genome_ref": "276551/7/1",
+  "matrix_name": "Phchr4_2_expression_log2tpmlike",
+  "staging_file_subdir_path": "Phchr4_2_expression_log2tpmlike.tsv"
+ },
+ "linear_matrix_columns_equal": true,
+ "linear_matrix_rows_equal": true,
+ "max": 15.382292,
+ "max_abs_diff_vs_log2(linear_tpmlike+1)": 7.351785683340495e-06,
+ "md5": "023cec1bc567fda2965c4f46458813c3",
+ "min": 0.0,
+ "n_bad_rows": 0,
+ "n_missing_values": 0,
+ "n_rows": 11811,
+ "n_rows_not_genome_feature_ids": 0,
+ "rows_not_genome_feature_ids_276551_7_1": [],
+ "source_md5": "023cec1bc567fda2965c4f46458813c3",
+ "staging_file": "integration/export/staging/Phchr4_2_expression_log2tpmlike.tsv",
+ "value_definition": "log2(TPM-like + 1); TPM-like = DESeq2 GLM-fitted group means (replicate weights 5:4:5:5) / transcript length, one global scaling over all 4 conditions (expression/README section 1); conditions blank, SACA, GFCA, cellulose"
+}

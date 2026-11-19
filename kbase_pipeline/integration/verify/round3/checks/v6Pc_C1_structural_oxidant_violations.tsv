@@ -1,0 +1,2 @@
+reaction	bounds	net_ox_eq_fwd	net_O2_fwd	oxidant_forming_direction_open	O2_producing_noncatalase_open	gpr	eq
+rxn09566_c0	(-1000.0, 0.0)	2.0	-0.5	False	True	gene_8343	2.0 H2O + 0.5 O2 + NH3 + Pyridoxal <-- 2.0 H2O2 + PM

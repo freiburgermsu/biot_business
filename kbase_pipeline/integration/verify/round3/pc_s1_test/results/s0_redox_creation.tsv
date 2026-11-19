@@ -1,0 +1,97 @@
+test	aerobic	CO2_uptake_open	max_flux_no_carbon	pass	route
+drain cpd00004_c0 -> cpd00003_c0	True	True	1000.0	False	r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00004_c0 -> cpd00003_c0	True	False	1000.0	False	r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00004_c0 -> cpd00003_c0	False	True	1000.0	False	r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00004_c0 -> cpd00003_c0	False	False	1000.0	False	r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True	
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True	
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True	
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True	
+drain cpd00004_m0 -> cpd00003_m0	True	True	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00004_m0 -> cpd00003_m0	True	False	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00004_m0 -> cpd00003_m0	False	True	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00004_m0 -> cpd00003_m0	False	False	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0590_c0:-0.5 r0879_c0:-0.5 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00004_p0 -> cpd00003_p0	True	True	0.0	True	
+drain cpd00004_p0 -> cpd00003_p0	True	False	0.0	True	
+drain cpd00004_p0 -> cpd00003_p0	False	True	0.0	True	
+drain cpd00004_p0 -> cpd00003_p0	False	False	0.0	True	
+drain cpd00004_r0 -> cpd00003_r0	True	True	0.0	True	
+drain cpd00004_r0 -> cpd00003_r0	True	False	0.0	True	
+drain cpd00004_r0 -> cpd00003_r0	False	True	0.0	True	
+drain cpd00004_r0 -> cpd00003_r0	False	False	0.0	True	
+drain cpd00004_x0 -> cpd00003_x0	True	True	0.0	True	
+drain cpd00004_x0 -> cpd00003_x0	True	False	0.0	True	
+drain cpd00004_x0 -> cpd00003_x0	False	True	0.0	True	
+drain cpd00004_x0 -> cpd00003_x0	False	False	0.0	True	
+drain cpd00004_z0 -> cpd00003_z0	True	True	0.0	True	
+drain cpd00004_z0 -> cpd00003_z0	True	False	0.0	True	
+drain cpd00004_z0 -> cpd00003_z0	False	True	0.0	True	
+drain cpd00004_z0 -> cpd00003_z0	False	False	0.0	True	
+drain cpd00005_c0 -> cpd00006_c0	True	True	1000.0	False	r0588_c0:-0.5 r0879_c0:-0.5 rxn00536_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00005_c0 -> cpd00006_c0	True	False	1000.0	False	r0588_c0:-0.5 r0879_c0:-0.5 rxn00536_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00005_c0 -> cpd00006_c0	False	True	1000.0	False	r0588_c0:-0.5 r0879_c0:-0.5 rxn00536_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00005_c0 -> cpd00006_c0	False	False	1000.0	False	r0588_c0:-0.5 r0879_c0:-0.5 rxn00536_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True	
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True	
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True	
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True	
+drain cpd00005_m0 -> cpd00006_m0	True	True	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0588_c0:-0.5 r0879_c0:-0.5 rxn00083_m0:-1.0 rxn00543_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00005_m0 -> cpd00006_m0	True	False	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0588_c0:-0.5 r0879_c0:-0.5 rxn00083_m0:-1.0 rxn00543_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00005_m0 -> cpd00006_m0	False	True	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0588_c0:-0.5 r0879_c0:-0.5 rxn00083_m0:-1.0 rxn00543_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00005_m0 -> cpd00006_m0	False	False	1000.0	False	nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0588_c0:-0.5 r0879_c0:-0.5 rxn00083_m0:-1.0 rxn00543_c0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn33889_m0:-0.25
+drain cpd00005_p0 -> cpd00006_p0	True	True	0.0	True	
+drain cpd00005_p0 -> cpd00006_p0	True	False	0.0	True	
+drain cpd00005_p0 -> cpd00006_p0	False	True	0.0	True	
+drain cpd00005_p0 -> cpd00006_p0	False	False	0.0	True	
+drain cpd00005_r0 -> cpd00006_r0	True	True	0.0	True	
+drain cpd00005_r0 -> cpd00006_r0	True	False	0.0	True	
+drain cpd00005_r0 -> cpd00006_r0	False	True	0.0	True	
+drain cpd00005_r0 -> cpd00006_r0	False	False	0.0	True	
+drain cpd00005_x0 -> cpd00006_x0	True	True	0.0	True	
+drain cpd00005_x0 -> cpd00006_x0	True	False	0.0	True	
+drain cpd00005_x0 -> cpd00006_x0	False	True	0.0	True	
+drain cpd00005_x0 -> cpd00006_x0	False	False	0.0	True	
+drain cpd00005_z0 -> cpd00006_z0	True	True	0.0	True	
+drain cpd00005_z0 -> cpd00006_z0	True	False	0.0	True	
+drain cpd00005_z0 -> cpd00006_z0	False	True	0.0	True	
+drain cpd00005_z0 -> cpd00006_z0	False	False	0.0	True	
+drain cpd00982_c0 -> cpd00015_c0	True	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.7 r0116_m0:-0.1 r0588_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.05 r__DASH__0471_m0:-0.6 r__DASH__1002_m0:-0.6 rxn00543_c0:1.0 rxn02866_c0:1.0 rxn12212_m0:0.6 rxn12918_c0:0.5 rxn13659_c0:1.0 rxn26776_c0:-0.5
+drain cpd00982_c0 -> cpd00015_c0	True	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.7 r0116_m0:-0.1 r0588_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.05 r__DASH__0471_m0:-0.6 r__DASH__1002_m0:-0.6 rxn00543_c0:1.0 rxn02866_c0:1.0 rxn12212_m0:0.6 rxn12918_c0:0.5 rxn13659_c0:1.0 rxn26776_c0:-0.5
+drain cpd00982_c0 -> cpd00015_c0	False	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.7 r0116_m0:-0.1 r0588_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.05 r__DASH__0471_m0:-0.6 r__DASH__1002_m0:-0.6 rxn00543_c0:1.0 rxn02866_c0:1.0 rxn12212_m0:0.6 rxn12918_c0:0.5 rxn13659_c0:1.0 rxn26776_c0:-0.5
+drain cpd00982_c0 -> cpd00015_c0	False	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.7 r0116_m0:-0.1 r0588_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.05 r__DASH__0471_m0:-0.6 r__DASH__1002_m0:-0.6 rxn00543_c0:1.0 rxn02866_c0:1.0 rxn12212_m0:0.6 rxn12918_c0:0.5 rxn13659_c0:1.0 rxn26776_c0:-0.5
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True	
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True	
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True	
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True	
+drain cpd00982_m0 -> cpd00015_m0	True	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.526 r0120_m0:0.789 r0588_c0:-0.289 r0589_c0:-0.211 r0826_m0:0.211 r0879_c0:-0.5 r__DASH__0471_m0:-0.737 r__DASH__1002_m0:-0.737 rxn00543_c0:0.789 rxn00765_c0:-0.211 rxn12212_m0:-0.263 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00982_m0 -> cpd00015_m0	True	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.526 r0120_m0:0.789 r0588_c0:-0.289 r0589_c0:-0.211 r0826_m0:0.211 r0879_c0:-0.5 r__DASH__0471_m0:-0.737 r__DASH__1002_m0:-0.737 rxn00543_c0:0.789 rxn00765_c0:-0.211 rxn12212_m0:-0.263 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00982_m0 -> cpd00015_m0	False	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.526 r0120_m0:0.789 r0588_c0:-0.289 r0589_c0:-0.211 r0826_m0:0.211 r0879_c0:-0.5 r__DASH__0471_m0:-0.737 r__DASH__1002_m0:-0.737 rxn00543_c0:0.789 rxn00765_c0:-0.211 rxn12212_m0:-0.263 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00982_m0 -> cpd00015_m0	False	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.526 r0120_m0:0.789 r0588_c0:-0.289 r0589_c0:-0.211 r0826_m0:0.211 r0879_c0:-0.5 r__DASH__0471_m0:-0.737 r__DASH__1002_m0:-0.737 rxn00543_c0:0.789 rxn00765_c0:-0.211 rxn12212_m0:-0.263 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd00982_z0 -> cpd00015_z0	True	True	0.0	True	
+drain cpd00982_z0 -> cpd00015_z0	True	False	0.0	True	
+drain cpd00982_z0 -> cpd00015_z0	False	True	0.0	True	
+drain cpd00982_z0 -> cpd00015_z0	False	False	0.0	True	
+drain cpd11665_c0 -> cpd11669_c0	True	True	0.0	True	
+drain cpd11665_c0 -> cpd11669_c0	True	False	0.0	True	
+drain cpd11665_c0 -> cpd11669_c0	False	True	0.0	True	
+drain cpd11665_c0 -> cpd11669_c0	False	False	0.0	True	
+drain cpd11665_m0 -> cpd11669_m0	True	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.35 r0116_m0:-0.05 r0120_m0:1.0 r0590_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.025 r__DASH__0471_m0:-0.3 r__DASH__1002_m0:-0.3 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12212_m0:0.3 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd11665_m0 -> cpd11669_m0	True	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.35 r0116_m0:-0.05 r0120_m0:1.0 r0590_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.025 r__DASH__0471_m0:-0.3 r__DASH__1002_m0:-0.3 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12212_m0:0.3 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd11665_m0 -> cpd11669_m0	False	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.35 r0116_m0:-0.05 r0120_m0:1.0 r0590_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.025 r__DASH__0471_m0:-0.3 r__DASH__1002_m0:-0.3 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12212_m0:0.3 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd11665_m0 -> cpd11669_m0	False	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.35 r0116_m0:-0.05 r0120_m0:1.0 r0590_c0:-0.5 r0879_c0:-0.5 r__DASH__0470_m0:0.025 r__DASH__0471_m0:-0.3 r__DASH__1002_m0:-0.3 rxn00543_c0:0.5 rxn00762_c0:0.5 rxn12212_m0:0.3 rxn12918_c0:0.5 rxn26776_c0:-0.5
+drain cpd11665_z0 -> cpd11669_z0	True	True	0.0	True	
+drain cpd11665_z0 -> cpd11669_z0	True	False	0.0	True	
+drain cpd11665_z0 -> cpd11669_z0	False	True	0.0	True	
+drain cpd11665_z0 -> cpd11669_z0	False	False	0.0	True	
+drain cpd15291_m0 -> cpd15290_m0	True	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn09417_m0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15291_m0 -> cpd15290_m0	True	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn09417_m0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15291_m0 -> cpd15290_m0	False	True	1000.0	False	q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn09417_m0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15291_m0 -> cpd15290_m0	False	False	1000.0	False	q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn09417_m0:1.0 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15561_c0 -> cpd15560_c0	True	True	1000.0	False	RTRANS45RXN2T4526345L2R91CCO45_h196682a2_m0:1.0 q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15561_c0 -> cpd15560_c0	True	False	1000.0	False	RTRANS45RXN2T4526345L2R91CCO45_h196682a2_m0:1.0 q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15561_c0 -> cpd15560_c0	False	True	1000.0	False	RTRANS45RXN2T4526345L2R91CCO45_h196682a2_m0:1.0 q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+drain cpd15561_c0 -> cpd15560_c0	False	False	1000.0	False	RTRANS45RXN2T4526345L2R91CCO45_h196682a2_m0:1.0 q__DASH__cyto__DASH__c_m0:0.455 r0120_m0:0.909 r0588_c0:-0.409 r0589_c0:-0.091 r0826_m0:0.091 r0879_c0:-0.5 r__DASH__0471_m0:-0.545 rxn00543_c0:0.909 rxn00765_c0:-0.091 rxn06109_m0:-0.455 rxn12918_c0:0.5 rxn26776_c0:-0.5 rxn38995_m0:-0.545
+export formate (cpd00047)	True	True	0.0	True	
+export formate (cpd00047)	True	False	0.0	True	
+export formate (cpd00047)	False	True	0.0	True	
+export formate (cpd00047)	False	False	0.0	True	

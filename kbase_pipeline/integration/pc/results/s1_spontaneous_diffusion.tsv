@@ -1,0 +1,5 @@
+reaction	species	action	template_type	bounds	equation	existing
+rxn05468_c0	O2	added	spontaneous	(0, 1000)	O2 --> O2	
+rxn05467_c0	CO2	added	spontaneous	(-1000, 1000)	CO2 <=> CO2	
+rxn05319_c0	H2O	not added (existing transport)				RTRANS45RXN2T4521845L2R91CCO45_h1f0f95c1_e0
+rxn05466_c0	NH3	not added (existing transport)				tr__DASH__nh3_e0

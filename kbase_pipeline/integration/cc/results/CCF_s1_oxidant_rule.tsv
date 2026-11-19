@@ -1,0 +1,13 @@
+stage	reaction	allowed_sign	bounds_before	bounds_after	action	db_direction	gpr	name	equation
+s1	r0613_c0	1	(-1000.0, 1000.0)	(0.0, 1000.0)	restricted_oxidant_consuming		gene_1118	CustomReaction_c0	O2 + 4.0 L-Cysteine --> 2.0 H2O + 2.0 L-Cystine
+s1	r1087_c0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming		gene_5155	CustomReaction_c0	NADPH + O2 + H+ + 3-Hydroxybenzoate --> H2O + NADP + 3,4-dihydroxybenzoate
+s1	r__DASH__0590_c0	1	(-1000.0, 1000.0)	(0.0, 1000.0)	restricted_oxidant_consuming		gene_9957	CustomReaction_c0	H2O2 + trdrd --> 2.0 H2O + YLR043C disulphide
+s1	r__DASH__0591_m0	1	(-1000.0, 1000.0)	(0.0, 1000.0)	restricted_oxidant_consuming		gene_9957 or gene_1665	CustomReaction_m0	H2O2 + trdrd --> 2.0 H2O + YLR043C disulphide
+s1	r__DASH__0592_x0	1	(-1000.0, 1000.0)	(0.0, 1000.0)	restricted_oxidant_consuming		gene_9957 or gene_13504	CustomReaction_x0	H2O2 + trdrd --> 2.0 H2O + YLR043C disulphide
+s1	rxn00205_c0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming	>	gene_13317	glutathione:hydrogen-peroxide oxidoreductase	H2O2 + 2 GSH --> 2 H2O + Oxidized glutathione
+s1	rxn00959_m0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming	>	gene_5155	CustomReaction_m0	NADPH + O2 + H+ + Benzoate --> H2O + NADP + 4-Hydroxybenzoate
+s1	rxn01360_c0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming	>	gene_2837	(S)-dihydroorotate:fumarate oxidoreductase	O2 + S-Dihydroorotate --> H2O2 + Orotate
+s1	rxn01401_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>	gene_4399	spermidine:(acceptor) oxidoreductase_c0	H2O + O2 + Spermidine --> H2O2 + 4-Aminobutanal + 1,3-Propanediamine
+s1	rxn02303_c0	1	(0.0, 1000.0)	(0.0, 1000.0)	already_oxidant_consuming	>	gene_202	Coproporphyrinogen:oxygen oxidoreductase(decarboxylating)_c0	O2 + 2.0 H+ + CoproporphyrinogenIII --> 2.0 H2O + 2.0 CO2 + ProtoporphyrinogenIX
+s1	rxn09296_c0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming		gene_5051	hydrogen peroxide reductase (thioredoxin)_c0	H2O2 + trdrd --> 2.0 H2O + trdox
+s1	rxn13311_m0	1	(0, 1000)	(0, 1000)	already_oxidant_consuming	>	gene_7522	CustomReaction_m0	NADH + O2 + hemeO --> H2O + NAD + hemeA

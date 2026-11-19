@@ -1,0 +1,601 @@
+ENTRY       M00912            Pathway   Module
+NAME        NAD biosynthesis, tryptophan => quinolinate => NAD
+DEFINITION  (K00453,K00463) (K01432,K14263,K07130) K00486 K01556 K00452 K00767 (K00969,K06210) (K01916,K01950)
+DIAGRAM     M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+CLASS       Pathway modules; Metabolism of cofactors and vitamins; Cofactor and vitamin metabolism
+PATHWAY     map00380  Tryptophan metabolism
+            map00760  Nicotinate and nicotinamide metabolism
+            map01240  Biosynthesis of cofactors
+            map01100  Metabolic pathways
+ORTHOLOGY   K00453  tryptophan 2,3-dioxygenase [EC:1.13.11.11] [RN:R00678]
+            K00463  indoleamine 2,3-dioxygenase [EC:1.13.11.52] [RN:R00678]
+            K01432,K14263,K07130  kynurenine formamidase [EC:3.5.1.9] [RN:R01959]
+            K00486  kynurenine 3-monooxygenase [EC:1.14.13.9] [RN:R01960]
+            K01556  kynureninase [EC:3.7.1.3] [RN:R02668]
+            K00452  3-hydroxyanthranilate 3,4-dioxygenase [EC:1.13.11.6] [RN:R02665]
+            K00767  nicotinate-nucleotide pyrophosphorylase (carboxylating) [EC:2.4.2.19] [RN:R03348]
+            K00969,K06210  nicotinate-nucleotide adenylyltransferase [EC:2.7.7.18] [RN:R03005]
+            K01916  NAD+ synthase [EC:6.3.1.5] [RN:R00189]
+            K01950  NAD+ synthase (glutamine-hydrolysing) [EC:6.3.5.1] [RN:R00257]
+COMPLETE    hsa  Homo sapiens (human)
+            ptr  Pan troglodytes (chimpanzee)
+            pps  Pan paniscus (bonobo)
+            ggo  Gorilla gorilla gorilla (western lowland gorilla)
+            pon  Pongo abelii (Sumatran orangutan)
+            ppyg  Pongo pygmaeus (Bornean orangutan)
+            nle  Nomascus leucogenys (northern white-cheeked gibbon)
+            hmh  Hylobates moloch (silvery gibbon)
+            ssyn  Symphalangus syndactylus (siamang)
+            mcc  Macaca mulatta (rhesus monkey)
+            mcf  Macaca fascicularis (crab-eating macaque)
+            mthb  Macaca thibetana thibetana (Pere David's macaque)
+            mni  Macaca nemestrina (pig-tailed macaque)
+            csab  Chlorocebus sabaeus (green monkey)
+            caty  Cercocebus atys (sooty mangabey)
+            panu  Papio anubis (olive baboon)
+            tge  Theropithecus gelada (gelada)
+            mleu  Mandrillus leucophaeus (drill)
+            rro  Rhinopithecus roxellana (golden snub-nosed monkey)
+            rbb  Rhinopithecus bieti (black snub-nosed monkey)
+            tfn  Trachypithecus francoisi (Francois's langur)
+            pteh  Piliocolobus tephrosceles (Ugandan red Colobus)
+            cang  Colobus angolensis palliatus (Angola colobus)
+            cjc  Callithrix jacchus (white-tufted-ear marmoset)
+            sbq  Saimiri boliviensis boliviensis (Bolivian squirrel monkey)
+            cimi  Cebus imitator (Panamanian white-faced capuchin)
+            anan  Aotus nancymaae (Ma's night monkey)
+            csyr  Carlito syrichta (Philippine tarsier)
+            mmur  Microcebus murinus (gray mouse lemur)
+            lcat  Lemur catta (Ring-tailed lemur)
+            eruf  Eulemur rufifrons (Bennett's brown lemur)
+            pcoq  Propithecus coquereli (Coquerel's sifaka)
+            oga  Otolemur garnettii (small-eared galago)
+            mmu  Mus musculus (house mouse)
+            mcal  Mus caroli (Ryukyu mouse)
+            mpah  Mus pahari (shrew mouse)
+            rno  Rattus norvegicus (rat)
+            mcoc  Mastomys coucha (southern multimammate mouse)
+            anu  Arvicanthis niloticus (African grass rat)
+            asyl  Apodemus sylvaticus (European woodmouse)
+            mun  Meriones unguiculatus (Mongolian gerbil)
+            cge  Cricetulus griseus (Chinese hamster)
+            maua  Mesocricetus auratus (golden hamster)
+            prob  Phodopus roborovskii (desert hamster)
+            pleu  Peromyscus leucopus (white-footed mouse)
+            pmav  Peromyscus maniculatus bairdii (prairie deer mouse)
+            morg  Microtus oregoni (creeping vole)
+            mfot  Alexandromys fortis (reed vole)
+            aamp  Arvicola amphibius (Eurasian water vole)
+            cnl  Chionomys nivalis (European snow vole)
+            ngi  Nannospalax galili (Upper Galilee mountains blind mole rat)
+            hgl  Heterocephalus glaber (naked mole-rat)
+            cpoc  Cavia porcellus (domestic guinea pig)
+            ccan  Castor canadensis (American beaver)
+            dord  Dipodomys ordii (Ord's kangaroo rat)
+            dsp  Dipodomys spectabilis (banner-tailed kangaroo rat)
+            dmer  Dipodomys merriami (Merriam's kangaroo rat)
+            plop  Perognathus longimembris pacificus (Pacific pocket mouse)
+            ncar  Sciurus carolinensis (gray squirrel)
+            svul  Sciurus vulgaris (Eurasian red squirrel)
+            mmma  Marmota marmota marmota (Alpine marmot)
+            iti  Ictidomys tridecemlineatus (thirteen-lined ground squirrel)
+            scil  Spermophilus citellus (European ground squirrel)
+            opi  Ochotona princeps (American pika)
+            ocz  Ochotona curzoniae (black-lipped pika)
+            tup  Tupaia belangeri chinensis (Chinese tree shrew)
+            gvr  Galeopterus variegatus (Sunda flying lemur)
+            cfa  Canis lupus familiaris (dog)
+            clud  Canis lupus dingo (dingo)
+            vvp  Vulpes vulpes (red fox)
+            vlg  Vulpes lagopus (Arctic fox)
+            npo  Nyctereutes procyonoides (raccoon dog)
+            aml  Ailuropoda melanoleuca (giant panda)
+            umr  Ursus maritimus (polar bear)
+            uah  Ursus arctos (brown bear)
+            uar  Ursus americanus (American black bear)
+            elk  Enhydra lutris kenyoni (northern sea otter)
+            llv  Lutra lutra (Eurasian river otter)
+            mpuf  Mustela putorius furo (domestic ferret)
+            mnp  Mustela nigripes (black-footed ferret)
+            mlk  Mustela lutreola (European mink)
+            nvs  Neogale vison (American mink)
+            mmaq  Martes martes (European pine marten)
+            oro  Odobenus rosmarus divergens (Pacific walrus)
+            eju  Eumetopias jubatus (Steller sea lion)
+            zca  Zalophus californianus (California sea lion)
+            mlx  Mirounga leonina (Southern elephant seal)
+            mano  Mirounga angustirostris (Northern elephant seal)
+            nsu  Neomonachus schauinslandi (Hawaiian monk seal)
+            lww  Leptonychotes weddellii (Weddell seal)
+            fca  Felis catus (domestic cat)
+            pyu  Herpailurus yagouaroundi (jaguarundi)
+            pbg  Prionailurus bengalensis (leopard cat)
+            pviv  Prionailurus viverrinus (fishing cat)
+            lruf  Lynx rufus (bobcat)
+            lgf  Leopardus geoffroyi (Geoffroy's cat)
+            aju  Acinonyx jubatus (cheetah)
+            ppad  Panthera pardus (leopard)
+            puc  Panthera uncia (snow leopard)
+            plez  Panthera leo (lion)
+            hhv  Hyaena hyaena (striped hyena)
+            ccru  Crocuta crocuta (spotted hyena)
+            bta  Bos taurus (cow)
+            biu  Bos indicus (zebu cattle)
+            bbub  Bubalus bubalis (water buffalo)
+            bke  Bubalus kerabau (carabao)
+            bbis  Bison bison bison (American bison)
+            chx  Capra hircus (goat)
+            oas  Ovis aries (sheep)
+            ocan  Ovis canadensis (bighorn sheep)
+            btax  Budorcas taxicolor (takin)
+            csum  Capricornis sumatraensis (Sumatran serow)
+            oda  Oryx dammah (scimitar-horned oryx)
+            ccad  Cervus canadensis (wapiti)
+            mree  Muntiacus reevesi (Reeves' muntjac)
+            ovr  Odocoileus virginianus (white-tailed deer)
+            mbez  Moschus berezovskii (Chinese forest musk deer)
+            ssc  Sus scrofa (pig)
+            cfr  Camelus ferus (Wild Bactrian camel)
+            cbai  Camelus bactrianus (Bactrian camel)
+            cdk  Camelus dromedarius (Arabian camel)
+            vpc  Vicugna pacos (alpaca)
+            bacu  Balaenoptera acutorostrata scammoni (minke whale)
+            bmus  Balaenoptera musculus (blue whale)
+            lve  Lipotes vexillifer (Yangtze River dolphin)
+            oor  Orcinus orca (killer whale)
+            lalb  Lagenorhynchus albirostris (white-beaked dolphin)
+            gmf  Globicephala melas (long-finned pilot whale)
+            ddp  Delphinus delphis (saddleback dolphin)
+            scoo  Stenella coeruleoalba (striped dolphin)
+            pcrs  Pseudorca crassidens (false killer whale)
+            dle  Delphinapterus leucas (beluga whale)
+            pcad  Physeter macrocephalus (sperm whale)
+            psiu  Phocoena sinus (vaquita)
+            pphc  Phocoena phocoena (harbor porpoise)
+            nasi  Neophocaena asiaeorientalis asiaeorientalis (Yangtze finless porpoise)
+            hamp  Hyperoodon ampullatus (northern bottlenose whale)
+            ecb  Equus caballus (horse)
+            epz  Equus przewalskii (Przewalski's horse)
+            eai  Equus asinus (ass)
+            mmyo  Myotis myotis (greater mouse-eared bat)
+            mdt  Myotis daubentonii (Daubenton's bat)
+            myum  Myotis yumanensis (Yuma myotis)
+            pkl  Pipistrellus kuhlii (Kuhl's pipistrelle)
+            efus  Eptesicus fuscus (big brown bat)
+            mna  Miniopterus natalensis (Natal long-fingered bat)
+            dro  Desmodus rotundus (common vampire bat)
+            shon  Sturnira hondurensis
+            pdic  Phyllostomus discolor (pale spear-nosed bat)
+            phas  Phyllostomus hastatus (greater spear-nosed bat)
+            mmf  Molossus molossus (Pallas's mastiff bat)
+            ppam  Pteronotus mesoamericanus (Parnell's mustached bat)
+            hai  Hipposideros armiger (great roundleaf bat)
+            rfq  Rhinolophus ferrumequinum (greater horseshoe bat)
+            rhii  Rhinolophus hipposideros (lesser horseshoe bat)
+            pale  Pteropus alecto (black flying fox)
+            pgig  Pteropus vampyrus (Indian flying fox)
+            pvp  Pteropus vampyrus (large flying fox)
+            ray  Rousettus aegyptiacus (Egyptian rousette)
+            mjv  Manis javanica (Malayan pangolin)
+            tod  Talpa occidentalis (Iberian mole)
+            sara  Sorex araneus (European shrew)
+            sfum  Sorex fumeus (smoky shrew)
+            setr  Suncus etruscus (white-toothed pygmy shrew)
+            lav  Loxodonta africana (African savanna elephant)
+            tmu  Trichechus manatus latirostris (Florida manatee)
+            etf  Echinops telfairi (small Madagascar hedgehog)
+            dnm  Dasypus novemcinctus (nine-banded armadillo)
+            mdo  Monodelphis domestica (gray short-tailed opossum)
+            gas  Gracilinanus agilis (agile gracile opossum)
+            shr  Sarcophilus harrisii (Tasmanian devil)
+            afz  Antechinus flavipes (yellow-footed antechinus)
+            pcw  Phascolarctos cinereus (koala)
+            tvp  Trichosurus vulpecula (common brushtail)
+            pbrv  Petaurus breviceps papuanus (sugar glider)
+            mlao  Macrotis lagotis (bilby)
+            oaa  Ornithorhynchus anatinus (platypus)
+            tacu  Tachyglossus aculeatus (Australian echidna)
+            gga  Gallus gallus (chicken)
+            mgp  Meleagris gallopavo (turkey)
+            cjo  Coturnix japonica (Japanese quail)
+            cata  Cygnus atratus (black swan)
+            tgu  Taeniopygia guttata (zebra finch)
+            lsr  Lonchura striata (white-rumped munia)
+            vmc  Vidua macroura (Pin-tailed whydah)
+            vcha  Vidua chalybeata (village indigobird)
+            aib  Anomalospiza imberbis (cuckoo-finch)
+            otc  Onychostruthus taczanowskii (white-rumped snowfinch)
+            atrc  Agelaius tricolor (tricolored blackbird)
+            oma  Oenanthe melanoleuca (Eastern black-eared wheatear)
+            acoe  Aphelocoma coerulescens (scrub jay)
+            etl  Empidonax traillii (willow flycatcher)
+            lcai  Lichenostomus cassidix (helmeted honeyeater)
+            hrt  Hirundo rustica (Barn swallow)
+            sati  Sylvia atricapilla (blackcap)
+            cfai  Chamaea fasciata (wrentit)
+            ccic  Cinclus cinclus (white-throated dipper)
+            agen  Astur gentilis (Northern goshawk)
+            hhar  Harpia harpyja (harpy eagle)
+            bbut  Buteo buteo (common buzzard)
+            cbor  Calonectris borealis (Cory's shearwater)
+            cboy  Ciconia boyciana (Oriental stork)
+            mame  Mycteria americana (wood stork)
+            cnic  Caloenas nicobarica (Nicobar pigeon)
+            crid  Chroicocephalus ridibundus (black-headed gull)
+            arow  Apteryx rowi (Okarito brown kiwi)
+            asn  Alligator sinensis (Chinese alligator)
+            amj  Alligator mississippiensis (American alligator)
+            ciz  Carettochelys insculpta (pitted-shelled turtle)
+            cmy  Chelonia mydas (green sea turtle)
+            ccay  Caretta caretta (Loggerhead turtle)
+            lkp  Lepidochelys kempii (Atlantic ridley)
+            nds  Natator depressus (flatback sea turtle)
+            dcc  Dermochelys coriacea (leatherback sea turtle)
+            cpic  Chrysemys picta (western painted turtle)
+            cabi  Chelonoidis abingdonii (Abingdon island giant tortoise)
+            mrv  Mauremys reevesii (Reeves's turtle)
+            emq  Emydura macquarii macquarii (eastern short-necked turtle)
+            acs  Anolis carolinensis (green anole)
+            asao  Anolis sagrei ordinatus (Brown anole)
+            pvt  Pogona vitticeps (central bearded dragon)
+            sund  Sceloporus undulatus (fence lizard)
+            pbi  Python bivittatus (Burmese python)
+            pmur  Protobothrops mucrosquamatus (Taiwan habu)
+            ctig  Crotalus tigris (Tiger rattlesnake)
+            pgut  Pantherophis guttatus (corn snake)
+            pcae  Pituophis catenifer annectens (San Diego gophersnake)
+            apri  Ahaetulla prasina (Asian vine snake)
+            ptex  Pseudonaja textilis (eastern brown snake)
+            nss  Notechis scutatus (mainland tiger snake)
+            vko  Varanus komodoensis (Komodo dragon)
+            pmua  Podarcis muralis (common wall lizard)
+            praf  Podarcis raffonei (Aeolian wall lizard)
+            zvi  Zootoca vivipara (common lizard)
+            hcg  Hemicordylus capensis (graceful crag lizard)
+            gja  Gekko japonicus (Schlegel's Japanese gecko)
+            stow  Sphaerodactylus townsendi (Townsend's least gecko)
+            emc  Eublepharis macularius (Leopard gecko)
+            xla  Xenopus laevis (African clawed frog)
+            xtr  Xenopus tropicalis (tropical clawed frog)
+            rtem  Rana temporaria (common frog)
+            acat  Aquarana catesbeiana (American bullfrog)
+            pads  Pyxicephalus adspersus (African bullfrog)
+            bbuf  Bufo bufo (common toad)
+            dtc  Dendrobates tinctorius (dyeing poison frog)
+            muo  Microcaecilia unicolor
+            gsh  Geotrypetes seraphini (Gaboon caecilian)
+            char  Clupea harengus (Atlantic herring)
+            spil  Sardina pilchardus (sardine)
+            asad  Alosa sapidissima (American shad)
+            tru  Takifugu rubripes (torafugu)
+            tfs  Takifugu flavidus (sansaifugu)
+            tng  Tetraodon nigroviridis (spotted green pufferfish)
+            tben  Trematomus bernacchii (emerald rockcod)
+            cgob  Cottoperca gobio
+            pgeo  Pseudochaenichthys georgianus (South Georgia icefish)
+            gacu  Gymnodraco acuticeps
+            emac  Eleginops maclovinus (Patagonian blennie)
+            ely  Epinephelus lanceolatus (giant grouper)
+            efo  Epinephelus fuscoguttatus (brown-marbled grouper)
+            sluc  Sander lucioperca (pikeperch)
+            svit  Sander vitreus (walleye)
+            ecra  Etheostoma cragini (Arkansas darter)
+            esp  Etheostoma spectabile (orangethroat darter)
+            pflv  Perca flavescens (yellow perch)
+            pflt  Perca fluviatilis (European perch)
+            gat  Gasterosteus aculeatus (three-spined stickleback)
+            ppug  Pungitius pungitius (ninespine stickleback)
+            afb  Anoplopoma fimbria (sablefish)
+            pswi  Pseudoliparis swirei (Mariana hadal snailfish)
+            cana  Clinocottus analis (woolly sculpin)
+            cve  Cebidichthys violaceus (monkeyface prickleback)
+            amir  Anarhichas minor (spotted wolffish)
+            msam  Micropterus salmoides (largemouth bass)
+            schu  Siniperca chuatsi (mandarin fish)
+            earm  Enoplosus armatus (old wife)
+            cud  Cheilinus undulatus (humphead wrasse)
+            spul  Semicossyphus pulcher (California sheephead)
+            lmix  Labrus mixtus (cuckoo wrasse)
+            htc  Halichoeres trimaculatus (threespot wrasse)
+            alat  Acanthopagrus latus (yellowfin seabream)
+            astr  Antennarius striatus (striated frogfish)
+            pklu  Pempheris klunzingeri
+            lco  Larimichthys crocea (large yellow croaker)
+            ammm  Ammodytes marinus (lesser sand-eel)
+            mze  Maylandia zebra (zebra mbuna)
+            onl  Oreochromis niloticus (Nile tilapia)
+            oau  Oreochromis aureus (blue tilapia)
+            ola  Oryzias latipes (Japanese medaka)
+            oml  Oryzias melastigma (Indian medaka)
+            csai  Cololabis saira (Pacific saury)
+            xma  Xiphophorus maculatus (southern platyfish)
+            xco  Xiphophorus couchianus (Monterrey platyfish)
+            xhe  Xiphophorus hellerii (green swordtail)
+            pret  Poecilia reticulata (guppy)
+            pfor  Poecilia formosa (Amazon molly)
+            plai  Poecilia latipinna (sailfin molly)
+            pmei  Poecilia mexicana (shortfin molly)
+            gaf  Gambusia affinis (western mosquitofish)
+            pprl  Poeciliopsis prolifica (blackstripe livebearer)
+            cvg  Cyprinodon variegatus (sheepshead minnow)
+            ctul  Cyprinodon tularosa (White Sands pupfish)
+            gmu  Girardinichthys multiradiatus (darkedged splitfin)
+            nfu  Nothobranchius furzeri (turquoise killifish)
+            kmr  Kryptolebias marmoratus (mangrove rivulus)
+            alim  Austrofundulus limnaeus (annual killifish)
+            nwh  Nematolebias whitei (Rio pearlfish)
+            ltu  Leuresthes tenuis (California grunion)
+            tbt  Telmatherina bonti
+            mcep  Mugil cephalus (flathead mullet)
+            aoce  Amphiprion ocellaris (clown anemonefish)
+            eja  Embiotoca jacksoni (black perch)
+            bfre  Brachyistius frenatus (kelp perch)
+            lcf  Lates calcarifer (barramundi perch)
+            csem  Cynoglossus semilaevis (tongue sole)
+            pov  Paralichthys olivaceus (Japanese flounder)
+            ssen  Solea senegalensis (Senegalese sole)
+            ssoe  Solea solea (common sole)
+            hhip  Hippoglossus hippoglossus (Atlantic halibut)
+            hsp  Hippoglossus stenolepis (Pacific halibut)
+            pplt  Pleuronectes platessa (European plaice)
+            smau  Scophthalmus maximus (turbot)
+            sdu  Seriola dumerili (greater amberjack)
+            slal  Seriola lalandi dorsalis (Yellowtail amberjack)
+            xgl  Xiphias gladius (swordfish)
+            hcq  Hippocampus comes (tiger tail seahorse)
+            sscv  Syngnathus scovelli (Gulf pipefish)
+            sbia  Syngnathoides biaculeatus (alligator pipefish)
+            pee  Phycodurus eques (leafy seadragon)
+            ptao  Phyllopteryx taeniolatus (common seadragon)
+            bpec  Boleophthalmus pectinirostris (great blue-spotted mudskipper)
+            eny  Eucyclogobius newberryi (tidewater goby)
+            malb  Monopterus albus (swamp eel)
+            bspl  Betta splendens (Siamese fighting fish)
+            sjo  Scomber japonicus (chub mackerel)
+            ssco  Scomber scombrus (Atlantic mackerel)
+            tty  Thunnus thynnus (Atlantic bluefin tuna)
+            zfa  Zeus faber (John dory)
+            sasa  Salmo salar (Atlantic salmon)
+            stru  Salmo trutta (river trout)
+            otw  Oncorhynchus tshawytscha (Chinook salmon)
+            omy  Oncorhynchus mykiss (rainbow trout)
+            ogo  Oncorhynchus gorbuscha (pink salmon)
+            oki  Oncorhynchus kisutch (coho salmon)
+            oke  Oncorhynchus keta (chum salmon)
+            omm  Oncorhynchus masou masou (cherry salmon)
+            ocla  Oncorhynchus clarkii lewisi (westslope cutthroat trout)
+            salp  Salvelinus sp. IW2-2015 (Arctic char)
+            snh  Salvelinus namaycush (lake trout)
+            sfon  Salvelinus fontinalis (brook trout)
+            cclu  Coregonus clupeaformis (lake whitefish)
+            els  Esox lucius (northern pike)
+            oep  Osmerus eperlanus (European smelt)
+            sfm  Scleropages formosus (Asian bonytongue)
+            pki  Paramormyrops kingsleyae
+            aang  Anguilla anguilla (European eel)
+            arot  Anguilla rostrata (American eel)
+            ccog  Conger conger (European conger)
+            loc  Lepisosteus oculatus (spotted gar)
+            pspa  Polyodon spathula (Mississippi paddlefish)
+            arut  Acipenser ruthenus (sterlet)
+            psex  Polypterus senegalus (gray bichir)
+            lcm  Latimeria chalumnae (coelacanth)
+            leri  Leucoraja erinaceus (little skate)
+            haka  Hemitrygon akajei (red stingray)
+            pmrn  Petromyzon marinus (sea lamprey)
+            lrj  Lethenteron reissneri (Far Eastern brook lamprey)
+            bfo  Branchiostoma floridae (Florida lancelet)
+            bbel  Branchiostoma belcheri (Belcher's lancelet)
+            sclv  Styela clava (leathery sea squirt)
+            clep  Clavelina lepadiformis (light-bulb sea squirt)
+            spu  Strongylocentrotus purpuratus (purple sea urchin)
+            lpic  Lytechinus pictus (painted urchin)
+            lvg  Lytechinus variegatus (green sea urchin)
+            aplc  Acanthaster planci (crown-of-thorns starfish)
+            arun  Luidia clathrata (European starfish)
+            aamu  Asterias amurensis (Northern Pacific seastar)
+            afil  Amphiura filiformis
+            sko  Saccoglossus kowalevskii (acorn worm)
+            bcoo  Bradysia coprophila
+            dalb  Dermacentor albipictus (winter tick)
+            rsan  Rhipicephalus sanguineus (brown dog tick)
+            rmp  Rhipicephalus microplus (southern cattle tick)
+            vde  Varroa destructor (honeybee mite)
+            vja  Varroa jacobsoni
+            goe  Galendromus occidentalis (western predatory mite)
+            cscu  Centruroides sculpturatus (bark scorpion)
+            cvs  Centruroides vittatus (striped bark scorpion)
+            lpol  Limulus polyphemus (Atlantic horseshoe crab)
+            hro  Helobdella robusta
+            lgi  Lottia gigantea (owl limpet)
+            pvul  Patella vulgata (common limpet)
+            pcan  Pomacea canaliculata (golden apple snail)
+            lsax  Littorina saxatilis
+            barl  Babylonia areolata (ivory shell)
+            bgt  Biomphalaria glabrata (bloodfluke planorb)
+            gae  Gigantopelta aegis (peltospirid snail)
+            hrf  Haliotis rufescens (red abalone)
+            hrj  Haliotis rubra (blacklip abalone)
+            hasi  Haliotis asinina (tropical abalone)
+            hcra  Haliotis cracherodii (black abalone)
+            cvn  Crassostrea virginica (eastern oyster)
+            oed  Ostrea edulis (European flat oyster)
+            myi  Mizuhopecten yessoensis (Yesso scallop)
+            airr  Argopecten irradians (bay scallop)
+            yba  Ylistrum balloti (Ballot's saucer scallop)
+            mmer  Mercenaria mercenaria (northern quahog)
+            rphi  Ruditapes philippinarum (Manila clam)
+            dpol  Dreissena polymorpha (zebra mussel)
+            maea  Mya arenaria (softshell)
+            ljp  Liolophura japonica (common chiton)
+            lak  Lingula anatina
+            llon  Lineus longissimus (bootlace worm)
+            nve  Nematostella vectensis (starlet sea anemone)
+            epa  Exaiptasia diaphana (Aiptasia)
+            aten  Actinia tenebrosa (Australian red waratah sea anemone)
+            adf  Acropora digitifera (stony coral)
+            amil  Acropora millepora
+            amua  Acropora muricata (staghorn coral)
+            mcaz  Montipora capricornis (leaf plate montipora)
+            mfoo  Montipora foliosa
+            pdam  Pocillopora damicornis (lace coral)
+            spis  Stylophora pistillata (Smooth Cauliflower Coral)
+            opg  Oculina patagonica
+            xen  Xenia sp. Carnegie-2017 (soft corals)
+            hsy  Hydractinia symbiolongicarpus
+            res  Rhopilema esculentum
+            aqu  Amphimedon queenslandica (sponge)
+            sce  Saccharomyces cerevisiae (budding yeast)
+            seub  Saccharomyces eubayanus
+            spao  Saccharomyces paradoxus
+            ago  Eremothecium gossypii
+            erc  Eremothecium cymbalariae
+            lth  Lachancea thermotolerans
+            vpo  Vanderwaltozyma polyspora
+            zro  Zygosaccharomyces rouxii
+            tpf  Tetrapisispora phaffii
+            tgb  Torulaspora globosa
+            tdl  Torulaspora delbrueckii
+            zmk  Zygotorulaspora mrakii
+            dha  Debaryomyces hansenii
+            pic  Scheffersomyces stipitis
+            pgu  Meyerozyma guilliermondii
+            spaa  Spathaspora passalidarum
+            lbg  Lodderomyces beijingensis
+            cot  Lodderomyces orthopsilosis
+            cal  Candida albicans
+            ctp  Candida tropicalis
+            cdu  Candida dubliniensis
+            cten  Yamadazyma tenuis
+            clu  Clavispora lusitaniae ATCC 42720
+            clus  Clavispora lusitaniae CBS 6936
+            caur  Candidozyma auris
+            asau  Australozyma saopauloensis
+            pkz  Pichia kudriavzevii
+            bbrx  Brettanomyces bruxellensis
+            opa  Ogataea parapolymorpha
+            mgr  Pyricularia oryzae
+            ppei  Pyricularia pennisetigena
+            pgri  Pyricularia grisea
+            tmn  Phaeoacremonium minimum
+            fgr  Fusarium graminearum
+            fpu  Fusarium pseudograminearum
+            fvr  Fusarium verticillioides
+            fox  Fusarium oxysporum
+            nhe  Fusarium vanettenii
+            ffc  Fusarium falciforme
+            tre  Trichoderma reesei QM6a
+            trr  Trichoderma reesei RUT C-30
+            cmt  Cordyceps militaris
+            amus  Akanthomyces muscarius
+            plj  Purpureocillium lilacinum
+            vda  Verticillium dahliae
+            chig  Colletotrichum higginsianum
+            cdet  Colletotrichum destructivum
+            pfy  Pestalotiopsis fici
+            ssl  Sclerotinia sclerotiorum
+            bfu  Botrytis cinerea (gray mold)
+            psco  Mollisia scopiformis
+            pte  Pyrenophora teres
+            bze  Bipolaris zeicola
+            bsc  Bipolaris sorokiniana
+            bor  Bipolaris oryzae
+            aalt  Alternaria alternata
+            ztr  Zymoseptoria tritici
+            pfj  Pseudocercospora fijiensis
+            bcom  Baudoinia panamericana
+            mves  Malassezia vespertilionis
+            pstr  Puccinia striiformis f. sp. tritici (wheat yellow rust fungus)
+            mlr  Melampsora larici-populina
+            sre  Salpingoeca rosetta
+            tact  Thalassomonas actiniarum
+            tvd  Thalassomonas viridans
+            bstl  Burkholderia stabilis
+            msd  Myxococcus stipitatus
+            mfb  Myxococcus fulvus
+            mlan  Myxococcus landrumensis
+            mfae  Myxococcus faecalis
+            age  Archangium gephyra
+            avm  Archangium violaceum
+            bdq  Bdellovibrio sp. qaytius
+            ctm  Chloracidobacterium thermophilum
+            cvl  Chloracidobacterium validum
+            chlo  Chloracidobacterium sp. MS 40/45
+            hsw  Hymenobacter swuensis
+            hym  Hymenobacter sp. APR13
+            hyp  Hymenobacter psoromatis
+            hyz  Hymenobacter sp. PAMC 26628
+            hnv  Hymenobacter nivis
+            htb  Hymenobacter tibetensis
+            hyk  Hymenobacter yonginensis
+            hcw  Hymenobacter canadensis
+            lvn  Lacinutrix venerupis
+            laci  Lacinutrix sp. Bg11-31
+            nom  Nonlabens sp. MIC269
+            nsd  Nonlabens tegetincola
+            nob  Nonlabens sp. MB-3u-79
+            noj  Nonlabens ponticola
+            pom  Polaribacter sp. MED152
+            pob  Polaribacter vadi
+            prn  Polaribacter reichenbachii
+            pola  Polaribacter sp. BM10
+            poa  Polaribacter sp. ALD11
+            phal  Polaribacter haliotis
+            plit  Polaribacter litorisediminis
+            ppec  Polaribacter pectinis
+            pbat  Polaribacter batillariae
+            pcea  Polaribacter cellanae
+            pun  Polaribacter sejongensis
+            phg  Polaribacter huanghezhanensis
+            polq  Polaribacter sp. Q13
+            myr  Myroides sp. A21
+            mpw  Myroides profundi
+            mod  Myroides odoratimimus
+            tdi  Tenacibaculum dicentrarchi
+            ten  Tenacibaculum todarodis
+            tje  Tenacibaculum jejuense
+            foh  Formosa sp. Hel3_A1_48
+            seon  Seonamhaeicola sp. S2-3
+            oll  Olleya sp. Bg11-27
+            oaq  Olleya aquimaris
+            aue  Pukyongia salina
+            psyn  Psychroserpens sp. NJDZ02
+            mesq  Mesoflavibacter sp. HG96
+            kut  Kutzneria sp. CA-103260
+            nhy  Natronosporangium hydrolyticum
+            lept  Leptolyngbya sp. 7M
+REACTION    R00678  C00078 -> C02700
+            R01959  C02700 -> C00328
+            R01960  C00328 -> C03227
+            R02668  C03227 -> C00632
+            R02665  C00632 -> C04409
+            R04293  C04409 -> C03722
+            R03348  C03722 -> C01185
+            R03005  C01185 -> C00857
+            R00189,R00257  C00857 -> C00003
+COMPOUND    C00078  L-Tryptophan
+            C02700  L-Formylkynurenine
+            C00328  L-Kynurenine
+            C03227  3-Hydroxy-L-kynurenine
+            C00632  3-Hydroxyanthranilate
+            C04409  2-Amino-3-carboxymuconate semialdehyde
+            C03722  Quinolinate
+            C01185  Nicotinate D-ribonucleotide
+            C00857  Deamino-NAD+
+            C00003  NAD+
+REFERENCE   PMID:12062417
+  AUTHORS   Panozzo C, Nawara M, Suski C, Kucharczyka R, Skoneczny M, Becam AM, Rytka J, Herbert CJ
+  TITLE     Aerobic and anaerobic NAD+ metabolism in Saccharomyces cerevisiae.
+  JOURNAL   FEBS Lett 517:97-102 (2002)
+            DOI:10.1016/s0014-5793(02)02585-1
+REFERENCE   PMID:18205391
+  AUTHORS   Wogulis M, Chew ER, Donohoue PD, Wilson DK
+  TITLE     Identification of formyl kynurenine formamidase and kynurenine aminotransferase from Saccharomyces cerevisiae using crystallographic, bioinformatic and biochemical evidence.
+  JOURNAL   Biochemistry 47:1608-21 (2008)
+            DOI:10.1021/bi701172v
+REFERENCE   PMID:14700627
+  AUTHORS   Kurnasov O, Goral V, Colabroy K, Gerdes S, Anantha S, Osterman A, Begley TP
+  TITLE     NAD biosynthesis: identification of the tryptophan to quinolinate pathway in bacteria.
+  JOURNAL   Chem Biol 10:1195-204 (2003)
+            DOI:10.1016/j.chembiol.2003.11.011
+///

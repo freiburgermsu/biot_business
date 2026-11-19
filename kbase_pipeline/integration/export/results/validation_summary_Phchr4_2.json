@@ -1,0 +1,25 @@
+[
+ {
+  "PASS": true,
+  "atp": {
+   "CI_glucose_aerobic": 30.0,
+   "n": 24,
+   "non_identical": 0,
+   "not_equal_chain_s9": 0
+  },
+  "growth_or_scenarios": {
+   "growth_simulation_blank": 0.612993,
+   "n": 48,
+   "non_identical": 0,
+   "not_equal_chain_s9": 0
+  },
+  "jsonschema_errors": 0,
+  "kbase_media": {
+   "n": 7,
+   "not_equal": 0
+  },
+  "name": "Phchr4_2_pc_full_final",
+  "roundtrip_PASS": true,
+  "typespec_PASS": true
+ }
+]

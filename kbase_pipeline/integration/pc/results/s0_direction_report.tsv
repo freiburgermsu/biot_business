@@ -1,0 +1,2 @@
+ref	n_reactions	stored_direction_counts	n_reversible('='/'<=>')	n_forward('>')	n_reverse('<')	n_unknown	frac_reversible	flag
+trackA_v2_full/Phchr4_2_full/1 (trackA_v2/results/full/Phchr4_2_full.fbamodel.json)	1195	"{""<=>"": 71, ""="": 1124}"	1195	0	0	0	1.0	ALL_REVERSIBLE

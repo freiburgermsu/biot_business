@@ -1,0 +1,11 @@
+quantity	curated	roundtrip	chain_s8	identical	equals_chain_s8
+ATP_glucose_anaerobic	4.0	4.0	4.0	True	True
+ATP_glucose_O2_offered	4.0	4.0	4.0	True	True
+ATP_no_carbon_anaerobic	0.0	0.0	0.0	True	True
+ATP_no_carbon_aerobic	0.0	0.0	0.0	True	True
+ATP_acetate_anaerobic	0.0	0.0	0.0	True	True
+max_ATP_from_nothing_any_compartment	0.0	0.0	0.0	True	True
+max_GTP_from_nothing_any_compartment	0.0	0.0	0.0	True	True
+max_PPi_from_nothing_any_compartment	0.0	0.0	0.0	True	True
+max_reduced_product_no_carbon_10ATP	0.0	0.0	0.0	True	True
+ATP_per_glucose_anaerobic (s10 as built)	4.0	4.0	4.0	True	True

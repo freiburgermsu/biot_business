@@ -1,0 +1,15 @@
+DIFF_JSON pc_full_meta.json
+DIFF_COLS s6_gapfill_rounds.tsv ['seconds']
+DIFF_COLS s7_gapfill_rounds.tsv ['seconds']
+tables: 140 identical, 3 differ
+MODEL_SAME Phchr4_2_pc_full_final.json
+MODEL_SAME pc_full_s0.json
+MODEL_SAME pc_full_s1.json
+MODEL_SAME pc_full_s2.json
+MODEL_SAME pc_full_s3.json
+MODEL_SAME pc_full_s4.json
+MODEL_SAME pc_full_s5.json
+MODEL_SAME pc_full_s6.json
+MODEL_SAME pc_full_s7.json
+MODEL_SAME pc_full_s8.json
+MODEL_SAME pc_full_s9.json

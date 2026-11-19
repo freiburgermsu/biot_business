@@ -1,0 +1,12 @@
+# P4: reciprocal best hits Phchr4_2 <-> S288c, from existing BLAST+ 2.2.29 tables (subjects restricted to S288c systematic names). rbh_gene non-empty = RBH.
+blast_table	query	query_desc	best_pc_gene	bits	second_pc_gene	second_bits	best_s288c_hit_of_that_gene	back_bits	rbh_gene	hsp	n_files
+trackA_vs_FungalTemplate_25992_104_6	YOR100C	CRC1 carnitine/acetylcarnitine carrier	gene_5649	258.0	gene_5253	134.0	YOR100C	258.0	gene_5649	q891-1186 s21-325 pid 46.98 e 4e-76	1
+trackA_vs_FungalTemplate_25992_104_6	YPR058W	YMC1 (control)	gene_5253	249.0	gene_7184	166.0	YPR058W	249.0	gene_5253	q2-295 s23-306 pid 45.97 e 7e-80	1
+trackA_vs_FungalTemplate_25992_104_6	YBR104W	YMC2 (control)	gene_5253	231.0	gene_7184	154.0	YPR058W	249.0		q2-295 s32-326 pid 42.76 e 3e-72	1
+trackA_vs_FungalTemplate_25992_104_6	gene_5649	Phchr4_2 gene (forward best S288c hit)	gene_5649	258.0			YOR100C	258.0	gene_5649		1
+trackA_vs_FungalTemplate_25992_104_6	gene_3243	Phchr4_2 gene (forward best S288c hit)	gene_3243	139.0			YPR058W	139.0			1
+trackB_vs_CG_169876_257_2	YOR100C	CRC1 carnitine/acetylcarnitine carrier	gene_5649	258.0	gene_5253	134.0	YOR100C	258.0	gene_5649	q891-1186 s21-325 pid 46.98 e 3e-76	123
+trackB_vs_CG_169876_257_2	YPR058W	YMC1 (control)	gene_5253	249.0	gene_7184	166.0	YPR058W	249.0	gene_5253	q2-295 s23-306 pid 45.97 e 5e-80	123
+trackB_vs_CG_169876_257_2	YBR104W	YMC2 (control)	gene_5253	231.0	gene_7184	154.0	YPR058W	249.0		q2-295 s32-326 pid 42.76 e 2e-72	123
+trackB_vs_CG_169876_257_2	gene_5649	Phchr4_2 gene (forward best S288c hit)	gene_5649	258.0			YOR100C	258.0	gene_5649		123
+trackB_vs_CG_169876_257_2	gene_3243	Phchr4_2 gene (forward best S288c hit)	gene_3243	139.0			YPR058W	139.0			123

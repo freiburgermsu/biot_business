@@ -1,0 +1,5 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+CI ids ['frxn13726_m0']
+as_model CI 30.0 noCI 22.0 AOX+CIII-KO 13.5 noCI+AOX+CIII-KO 5.5 growth 0.612993
+rxn00499_c0_removed CI 30.0 noCI 22.0 AOX+CIII-KO 12.0 noCI+AOX+CIII-KO 4.0 growth 0.612993

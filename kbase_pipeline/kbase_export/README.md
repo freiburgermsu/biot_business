@@ -224,3 +224,21 @@ Re-ran `run_all.sh`: the 4 FBAModel exports, all sidecars and all result TSVs we
 - `selftest.py`: the edit-route simulation of the gapfilled + extracellular P. chrysosporium case now uses
   `Phch4_2_pc_final` (round 2) instead of the legacy `Phch4_2_gapfilled_B_malt_minimal`, which nothing regenerates. With
   the legacy model absent the check FAILED ("input missing") and stopped `run_all.sh`.
+
+### Integration export round (2026-11-19): full-gene final models for narrative 276551
+New options; their defaults leave every earlier export byte-identical, and `selftest.py` passes 22/22:
+- `source_ref` may be a **local FBAModel file**. Use `--source-label` for the Track A v2 full drafts.
+- `--zero-biomass remove` leaves a (0,0) biomass out of the export.
+- `--template-ref 12998/5/7` pins `template_ref` and `template_refs`.
+- `--keep-biomass ID [--rename-biomass bio1]` keeps a single biomass, so each Caecom1 C2 variant gets its own object whose objective is fba_tools' default `bio1`. The removed biomasses are listed in `<stem>.biomass_selection.tsv`.
+- `--gpr-layout as_curated` makes rebuilt proteins keep logically redundant AND clauses, so every curated gene appears. Example: the P2 F1Fo GPR of `rxn08173_m0`. Logic and min/max expression scores are unchanged.
+- The model actually exported is written to `<stem>.curated_input.json` for validation.
+- A renamed biomass carries its new `name` into the export.
+
+The drivers, the validation (round trip, typespec, chain-native ATP matrix and growth, KBase Media semantics), the Media and expression staging files and the `save_objects` payloads are in `../integration/export/`. Start from `SAVE_PLAN.md` there. Nothing was saved to KBase.
+
+## Offline validation (2026-11-19, `integration/run_full.sh`)
+`validate_export.typespec_check(..., genome_info=None)` takes an optional cached `get_object_info3` record for `genome_ref`.
+- **Behaviour.** If `genome_info` is given, the live read-only call is skipped. `integration/export/validate_exports.py` passes the record cached by `kbase_readonly_checks.py` (`checks/kbase_readonly_checks.json`), so the export validation also runs on poplar, where there is no token. The `genome_ref_type` / `genome_ref_name` values are unchanged.
+- **Default.** Without `genome_info`, the behaviour is as before.
+

@@ -1,0 +1,129 @@
+scenario	biomass	fraction_of_max_growth	product	pFBA_at_max	FVA_min	FVA_max
+blank	bio1_nosterol_noheme	1.0	H2	27.35329	27.35329	31.55834
+blank	bio1_nosterol_noheme	1.0	formate	1.01921	0.0	1.01921
+blank	bio1_nosterol_noheme	1.0	acetate	14.76415	14.76415	16.00818
+blank	bio1_nosterol_noheme	1.0	ethanol	0.0	0.0	0.53708
+blank	bio1_nosterol_noheme	1.0	D-lactate	0.0	0.0	0.50961
+blank	bio1_nosterol_noheme	1.0	L-lactate	0.0	0.0	0.0
+blank	bio1_nosterol_noheme	1.0	succinate	1.07416	0.0	1.07416
+blank	bio1_nosterol_noheme	1.0	CO2	12.26224	12.26224	15.45551
+blank	bio1_nosterol_noheme	0.9	H2	27.35329	12.8303	32.32731
+blank	bio1_nosterol_noheme	0.9	formate	1.01921	0.0	4.84333
+blank	bio1_nosterol_noheme	0.9	acetate	14.76415	11.32351	17.02707
+blank	bio1_nosterol_noheme	0.9	ethanol	0.0	0.0	2.44817
+blank	bio1_nosterol_noheme	0.9	D-lactate	0.0	0.0	2.42167
+blank	bio1_nosterol_noheme	0.9	L-lactate	0.0	0.0	0.0
+blank	bio1_nosterol_noheme	0.9	succinate	1.07416	0.0	4.89634
+blank	bio1_nosterol_noheme	0.9	CO2	12.26224	1.21318	15.87355
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	H2	10.48832	0.0	71.55834
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	formate	0.08746	0.0	25.94625
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	acetate	10.2382	9.14356	42.67485
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	ethanol	0.0	0.0	20.53708
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	D-lactate	0.0	0.0	20.50961
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	succinate	9.97252	0.0	20.64773
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	1.0	CO2	0.0	-18.25273	35.45551
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	H2	10.48832	0.0	72.32731
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	formate	0.08746	0.0	27.31286
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	acetate	10.2382	7.98161	43.69374
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	ethanol	0.0	0.0	22.44817
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	D-lactate	0.0	0.0	22.42167
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	succinate	9.97252	0.0	21.22562
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_noheme	0.9	CO2	0.0	-18.40955	35.87355
+blank	bio1_nosterol_hemin	1.0	H2	27.36219	27.36219	31.55834
+blank	bio1_nosterol_hemin	1.0	formate	1.01699	0.0	1.01699
+blank	bio1_nosterol_hemin	1.0	acetate	14.76638	14.76638	16.00781
+blank	bio1_nosterol_hemin	1.0	ethanol	0.0	0.0	0.53596
+blank	bio1_nosterol_hemin	1.0	D-lactate	0.0	0.0	0.50849
+blank	bio1_nosterol_hemin	1.0	L-lactate	0.0	0.0	0.0
+blank	bio1_nosterol_hemin	1.0	succinate	1.07193	0.0	1.07193
+blank	bio1_nosterol_hemin	1.0	CO2	12.26892	12.26892	15.45551
+blank	bio1_nosterol_hemin	0.9	H2	27.36219	12.83832	32.32731
+blank	bio1_nosterol_hemin	0.9	formate	1.01699	0.0	4.84133
+blank	bio1_nosterol_hemin	0.9	acetate	14.76638	11.32551	17.02674
+blank	bio1_nosterol_hemin	0.9	ethanol	0.0	0.0	2.44717
+blank	bio1_nosterol_hemin	0.9	D-lactate	0.0	0.0	2.42066
+blank	bio1_nosterol_hemin	0.9	L-lactate	0.0	0.0	0.0
+blank	bio1_nosterol_hemin	0.9	succinate	1.07193	0.0	4.89434
+blank	bio1_nosterol_hemin	0.9	CO2	12.26892	1.21919	15.87355
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	H2	10.48906	0.0	71.55834
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	formate	0.08746	0.0	25.94551
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	acetate	10.23894	9.1444	42.67447
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	ethanol	0.0	0.0	20.53596
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	D-lactate	0.0	0.0	20.50849
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	succinate	9.97326	0.0	20.64748
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	1.0	CO2	0.0	-18.25273	35.45551
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	H2	10.48906	0.0	72.32731
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	formate	0.08746	0.0	27.31219
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	acetate	10.23894	7.98236	43.6934
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	ethanol	0.0	0.0	22.44717
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	D-lactate	0.0	0.0	22.42066
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	succinate	9.97326	0.0	21.22539
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_nosterol_hemin	0.9	CO2	0.0	-18.40955	35.87355
+blank	bio1_ergosterol_noheme	1.0	H2	28.16225	28.16225	31.65593
+blank	bio1_ergosterol_noheme	1.0	formate	0.77197	0.0	0.77197
+blank	bio1_ergosterol_noheme	1.0	acetate	15.04037	15.04037	16.11491
+blank	bio1_ergosterol_noheme	1.0	ethanol	0.0	0.0	0.47294
+blank	bio1_ergosterol_noheme	1.0	D-lactate	0.0	0.0	0.38599
+blank	bio1_ergosterol_noheme	1.0	L-lactate	0.0	0.0	0.0
+blank	bio1_ergosterol_noheme	1.0	succinate	0.94588	0.0	0.94588
+blank	bio1_ergosterol_noheme	1.0	CO2	12.70395	12.70395	15.4331
+blank	bio1_ergosterol_noheme	0.9	H2	28.16225	13.5584	32.41514
+blank	bio1_ergosterol_noheme	0.9	formate	0.77197	0.0	4.62081
+blank	bio1_ergosterol_noheme	0.9	acetate	15.04037	11.5721	17.12312
+blank	bio1_ergosterol_noheme	0.9	ethanol	0.0	0.0	2.39044
+blank	bio1_ergosterol_noheme	0.9	D-lactate	0.0	0.0	2.3104
+blank	bio1_ergosterol_noheme	0.9	L-lactate	0.0	0.0	0.0
+blank	bio1_ergosterol_noheme	0.9	succinate	0.94588	0.0	4.78088
+blank	bio1_ergosterol_noheme	0.9	CO2	12.70395	1.61075	15.85337
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	H2	10.76159	0.0	71.65593
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	formate	0.0	0.0	25.88384
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	acetate	10.42043	9.28025	42.78158
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	ethanol	0.0	0.0	20.47294
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	D-lactate	0.0	0.0	20.38599
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	succinate	10.0322	0.0	20.64612
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	1.0	CO2	0.0	-18.41774	35.4331
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	H2	10.76159	0.0	72.41514
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	formate	0.0	0.0	27.25668
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	acetate	10.42043	8.10463	43.78979
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	ethanol	0.0	0.0	22.39044
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	D-lactate	0.0	0.0	22.3104
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	succinate	10.0322	0.0	21.22417
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_noheme	0.9	CO2	0.0	-18.55805	35.85337
+blank	bio1_ergosterol_hemin	1.0	H2	27.36325	27.36325	31.55812
+blank	bio1_ergosterol_hemin	1.0	formate	1.01669	0.0	1.01669
+blank	bio1_ergosterol_hemin	1.0	acetate	14.76657	14.76657	16.00761
+blank	bio1_ergosterol_hemin	1.0	ethanol	0.0	0.0	0.5358
+blank	bio1_ergosterol_hemin	1.0	D-lactate	0.0	0.0	0.50835
+blank	bio1_ergosterol_hemin	1.0	L-lactate	0.0	0.0	0.0
+blank	bio1_ergosterol_hemin	1.0	succinate	1.07159	0.0	1.07159
+blank	bio1_ergosterol_hemin	1.0	CO2	12.2698	12.2698	15.45541
+blank	bio1_ergosterol_hemin	0.9	H2	27.36325	12.83937	32.32709
+blank	bio1_ergosterol_hemin	0.9	formate	1.01669	0.0	4.84103
+blank	bio1_ergosterol_hemin	0.9	acetate	14.76657	11.3257	17.02654
+blank	bio1_ergosterol_hemin	0.9	ethanol	0.0	0.0	2.447
+blank	bio1_ergosterol_hemin	0.9	D-lactate	0.0	0.0	2.42052
+blank	bio1_ergosterol_hemin	0.9	L-lactate	0.0	0.0	0.0
+blank	bio1_ergosterol_hemin	0.9	succinate	1.07159	0.0	4.894
+blank	bio1_ergosterol_hemin	0.9	CO2	12.2698	1.22007	15.87345
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	H2	10.48905	0.0	71.55812
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	formate	0.0875	0.0	25.94536
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	acetate	10.23895	9.14443	42.67428
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	ethanol	0.0	0.0	20.5358
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	D-lactate	0.0	0.0	20.50835
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	succinate	9.97329	0.0	20.64741
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	1.0	CO2	0.0	-18.25263	35.45541
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	H2	10.48905	0.0	72.32709
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	formate	0.0875	0.0	27.31204
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	acetate	10.23895	7.9824	43.69321
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	ethanol	0.0	0.0	22.447
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	D-lactate	0.0	0.0	22.42052
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	L-lactate	0.0	0.0	0.0
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	succinate	9.97329	0.0	21.22532
++cellulose (glucan_unit uptake <= 10 glc-eq/gDW/h, PLACEHOLDER)	bio1_ergosterol_hemin	0.9	CO2	0.0	-18.40945	35.87345

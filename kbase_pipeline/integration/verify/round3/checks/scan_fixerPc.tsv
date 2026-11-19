@@ -1,0 +1,10 @@
+reaction	ec	rank1_kofam_genes	gene_carrying_copy	flux_at_optimum	name
+rxn00290_c0	2.8.3.5	gene_1961(K01027,1.698) gene_1962(K01027,1.81)		-0.03249692	succinyl-CoA:acetoacetate CoA-transferase
+rxn00991_c0	4.1.3.4	gene_10121(K01640,3.881)		-0.03249692	(S)-3-hydroxy-3-methylglutaryl-CoA acetoacetate-lyase (acety
+rxn01454_c0	2.3.3.10,4.1.3.5	gene_3385(K01641,2.408)		-0.15993318	acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hy
+rxn01607_c0	2.7.1.36	gene_9477(K00869,2.576)		0.1924301	ATP:(R)-mevalonate 5-phosphotransferase
+rxn02304_c0	1.3.3.4	gene_8881(K00231,2.54)		0.00101553	protoporphyrinogen-IX:oxygen oxidoreductase
+rxn03894_c0	2.5.1.39	gene_1004(K03179,1.491) gene_1258(K03179,1.058) gene_1261(K03179,1.219) gene_9094(K03179,1.34)		0.00203106	R05616
+rxn03913_c0	1.3.1.71	gene_3563(K00223,1.797)		-0.00600813	ergosterol:NADP+ Delta24(24(1))-oxidoreductase
+rxn04147_c0	2.5.1.21	gene_3828(K00801,3.17)		0.03004063	squalene synthase
+rxn07325_c0	1.1.1.170	gene_1290(K07748,1.009) gene_8317(K07748,1.153)		0.0240325	R07494

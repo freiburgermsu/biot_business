@@ -36,7 +36,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(HERE, "cache")
 # BIOT_MSDB_DIR (set by ../run_all.sh) points at a pinned snapshot of the ModelSEED DB TSVs; the live checkout below
 # is shared with other projects and its branch can change during a run
-MSDB_DIR = os.environ.get("BIOT_MSDB_DIR") or os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry")
+# Integration round: when BIOT_MSDB_DIR is unset the pinned snapshot in cache/ is the default (if present), never the
+# live checkout, because restore_directions' hydrolysis guard now reads the DB on every call.
+_MSDB_SNAPSHOT = os.path.join(HERE, "cache", "ModelSEEDDatabase_5389554a", "Biochemistry")
+MSDB_DIR = os.environ.get("BIOT_MSDB_DIR") or (_MSDB_SNAPSHOT if os.path.isdir(_MSDB_SNAPSHOT)
+                                               else os.path.expanduser("~/Documents/ModelSEEDDatabase/Biochemistry"))
 
 # --------------------------------------------------------------------------------------
 # constants
@@ -210,11 +214,36 @@ def load_kbase_model(name_or_id, ws=None, use_cache=True, solver=None, sort=Fals
     sort=True (round 2; default False keeps round-1 behaviour for existing callers): return
     sort_model(model), i.e. sorted ids and deterministic solver settings.
     """
-    from cobrakbase.core.kbasefba.fbamodel_builder import FBAModelBuilder
-    from cobrakbase.kbase_object_info import KBaseObjectInfo
     if solver:
         cobra.Configuration().solver = solver
     d = fetch_kbase_object(name_or_id, ws, force=not use_cache)
+    return _model_from_kbase_obj(d, sort=sort)
+
+
+def load_fbamodel_file(path, ref, name=None, sort=False, solver=None):
+    """Integration round (2026-11-13): load a KBaseFBA.FBAModel *data* dict saved as local JSON (e.g. the
+    Track A v2 emulated drafts trackA_v2/results/full/<org>_full.fbamodel.json, which are not workspace
+    objects) with exactly the same cobrakbase build, id shortening and notes as load_kbase_model.
+    ref = 'ws/obj/ver'-like label written into model.notes['kbase_ref'] (info[6]/info[0]/info[4])."""
+    if solver:
+        cobra.Configuration().solver = solver
+    with open(path) as fh:
+        data = json.load(fh)
+    data = data.get("data", data) if isinstance(data, dict) and "modelreactions" not in data else data
+    ws, obj, ver = (str(ref).split("/") + ["0", "0", "0"])[:3]
+    info = [int(obj) if obj.isdigit() else 0, name or data.get("id", os.path.basename(path)),
+            "KBaseFBA.FBAModel-15.0", "", int(ver) if ver.isdigit() else 0, "", int(ws) if ws.isdigit() else 0,
+            "", "", 0, {}]
+    m = _model_from_kbase_obj({"info": info, "data": data}, sort=sort)
+    m.notes["kbase_ref"] = str(ref)
+    m.notes["source_file"] = os.path.abspath(path)
+    return m
+
+
+def _model_from_kbase_obj(d, sort=False):
+    """Shared body of load_kbase_model / load_fbamodel_file (unchanged round-2 logic)."""
+    from cobrakbase.core.kbasefba.fbamodel_builder import FBAModelBuilder
+    from cobrakbase.kbase_object_info import KBaseObjectInfo
     data = copy.deepcopy(d["data"])
     orig_ids = [r["id"] for r in data["modelreactions"]]
     id_map = _shorten_reaction_ids(data)
@@ -409,7 +438,7 @@ def redox_form(met):
     return None
 
 
-def _etc_redox_direction(rxn):
+def _etc_redox_direction(rxn, o2_consuming=True, cytc_rule=True):
     """Physiological direction of an electron-transfer reaction linking >= 2 of the couples
     NAD(P)H/NAD(P) > ubiquinol/ubiquinone > cyt c2+/c3+ > O2/H2O: the reduced form of the
     strongest donor couple present is consumed (and O2, if present, is consumed).
@@ -433,10 +462,32 @@ def _etc_redox_direction(rxn):
         if ox_coef == 0:
             return None
         return ">" if ox_coef < 0 else "<"
+    if couples == {"cytc"} and len(reaction_compartments(rxn)) <= 2 and cytc_rule:
+        # integration round (verifier fix F5): substrate:cytochrome c oxidoreductases (flavocytochrome b2 / Cyb2
+        # L-lactate:cyt c rxn00145, D-lactate:cyt c Dld-type, sulfite oxidase, ...) reduce cytochrome c; the reverse
+        # (cyt c2+ reducing pyruvate, E0' cyt c +0.25 V vs pyruvate/lactate -0.19 V) is ~0.44 V uphill. Same logic as the
+        # Q-only branch above. Only genuine couples (both cyt c forms present, e.g. not heme lyase) and no O2/H2O2/O2-
+        # (cytochrome c peroxidase oxidises cyt c2+; left to the oxidant rule).
+        sts = {st for st, _ in forms["cytc"]}
+        if sts != {"red", "ox"} or any(base_id(m) in ("cpd00007", "cpd00025", "cpd00532") for m in rxn.metabolites):
+            return None
+        ox_coef = sum(c for st, c in forms["cytc"] if st == "ox")
+        if ox_coef == 0:
+            return None
+        return ">" if ox_coef < 0 else "<"
     if len(couples) < 2:
         return None
     if "O2" in couples and not ({"Q", "cytc"} & couples) and "NAD" not in couples:
         return None
+    if "O2" in couples and o2_consuming:
+        # integration round (verifier fix, Pc minor item 'peroxisomal beta-oxidation stuck in reverse'): when O2 takes
+        # part, the physiological direction is the O2-CONSUMING one (O2 reduction to H2O/H2O2 is far downhill), as this
+        # docstring always stated. Round 2 picked the direction that consumes the strongest donor, which for
+        # O2-consuming reactions that PRODUCE NAD(P)H (acyl-CoA oxidase lumps r-0407..r-0413_x0, rxn09471/2_x0:
+        # acyl-CoA + O2 + NAD+ -> ... + H2O2 + NADH) set the O2-forming reverse direction.
+        o2_coef = sum(c for st, c in forms["O2"])
+        if o2_coef != 0:
+            return ">" if o2_coef < 0 else "<"
     donor = max((c for c in couples if c != "O2"), key=lambda c: _COUPLE_RANK[c])
     red_coef = sum(c for st, c in forms[donor] if st == "red")
     if red_coef == 0:
@@ -794,7 +845,11 @@ def load_modelseed_reactions(db_dir=MSDB_DIR):
                             st[(p[1], p[2])] = st.get((p[1], p[2]), 0) + float(p[0])
                         except ValueError:
                             pass
-                out[row[0]] = {"rev": get("reversibility"), "obsolete": get("is_obsolete"), "stoich": st}
+                out[row[0]] = {"rev": get("reversibility"), "obsolete": get("is_obsolete"), "stoich": st,
+                               # integration round (verifier fix F1): EC numbers and name, used by the hydrolysis guard
+                               "ec": sorted({e for e in (get("ec_numbers") if "ec_numbers" in ix else "").split("|")
+                                             if re.match(r"^\d+\.", e)}),
+                               "name": get("name") if "name" in ix else ""}
     _MSDB_CACHE["rxn"] = out
     return out
 
@@ -809,8 +864,21 @@ def load_template_directions(ref="12998/5/7"):
     return out
 
 
-def _orientation_vs_db(rxn, db_stoich):
-    """+1 same orientation as ModelSEED DB, -1 reversed, 0 undetermined/mismatch."""
+def _orientation_vs_db(rxn, db_stoich, h2o_tolerant=True):
+    """+1 same orientation as ModelSEED DB, -1 reversed, 0 undetermined/mismatch.
+    h2o_tolerant (integration round, verifier fix F3; default ON): when the exact species-set match fails, retry with
+    H2O ignored on both sides as well as H+ (template/draft copies that differ from the DB only in water, e.g. rxn30701
+    HMG-CoA synthase, rxn34008 sulfite reductase; same rule as integration/cc cc_full_lib._orient_h2o_tolerant). Every
+    other species must still match exactly."""
+    o = _orientation_vs_db_exact(rxn, db_stoich, ignore=(HPLUS,))
+    if o == 0 and h2o_tolerant:
+        o = _orientation_vs_db_exact(rxn, db_stoich, ignore=(HPLUS, H2O))
+    return o
+
+
+def _orientation_vs_db_exact(rxn, db_stoich, ignore=None):
+    """The round-2 exact matcher (species sets equal after removing `ignore` base ids; default H+ only)."""
+    ignore = tuple(ignore) if ignore else (HPLUS,)
     cmps = sorted(reaction_compartments(rxn))
     # map DB compartment index -> model compartment: '0' -> c0 if present else the first
     primary = "c0" if "c0" in cmps else cmps[0]
@@ -823,7 +891,7 @@ def _orientation_vs_db(rxn, db_stoich):
     votes = []
     db_keys = set()
     for (cpd, idx), coef in db_stoich.items():
-        if cpd in (HPLUS,):
+        if cpd in ignore:
             continue
         cmp_id = idx_map.get(idx)
         if cmp_id is None:
@@ -837,7 +905,7 @@ def _orientation_vs_db(rxn, db_stoich):
         if mc is None:
             continue
         votes.append(1 if (mc > 0) == (coef > 0) else -1)
-    model_keys = {m.id for m in rxn.metabolites if base_id(m) != HPLUS}
+    model_keys = {m.id for m in rxn.metabolites if base_id(m) not in ignore}
     if not votes or model_keys != db_keys:
         return 0
     if all(v == 1 for v in votes):
@@ -1001,8 +1069,424 @@ def _orientation_vs_stoich(rxn, ref_stoich):
     return votes.pop() if len(votes) == 1 else 0
 
 
+# integration round (verifier fix F1): guard on the hydrolysis rules ------------------------------------------------
+# The round-2 'hydrolysis_rule:general_hydrolase' (H2O + one substrate -> >= 2 products => hydrolysis direction) also
+# matched water-RELEASING condensations catalysed by synthases / hydro-lyases whose ModelSEED direction is '=' (found by
+# the C. churrovis verifier: cystathionine beta-synthase rxn00953 / r-0338 / r910, EC 4.2.1.22; dihydropteroate synthase
+# rxn02200, EC 2.5.1.15) or '>' (tryptophan synthase rxn00474, EC 4.2.1.20), and set them to the hydrolysis (backwards)
+# direction. A hydrolysis-shaped equation is not evidence of direction when the enzyme is a condensing one. The guard:
+#   1. EC evidence of the reaction itself (ModelSEED DB ec_numbers of its rxn id; else the model annotation 'ec-code');
+#      only if there is none, the KOfam EC of its GPR genes (gene_ec, optional, organism-specific).
+#      If no EC is in class 3 (hydrolases) and at least one EC is a CONDENSING class - 4.2.1.- hydro-lyases (C-O bond
+#      formed with release of water: CBS, tryptophan synthase, ...) or 2.5.1.- alkyl/aryl transferases (DHPS-type
+#      condensations) - the rule is NOT applied.
+#      Other non-hydrolase ECs keep the rule: the enumeration on both full-gene drafts (hydrolysis_rule_audit.py) shows
+#      that lyases such as cystathionine gamma-lyase 4.4.1.1 or threonine synthase 4.2.3.1 really run in the
+#      water-consuming direction, and that KOfam gene ECs on custom MetaCyc reactions are often the wrong activity of a
+#      multifunctional gene (Vip1 2.7.4.24 on the PP-InsP phosphatase steps; FAS 2.3.1.86 on acyl-ACP thioesterase steps).
+#   2. no EC evidence at all: the Fungi-template direction ('>'/'<', orientation-checked) or the ModelSEED DB direction
+#      ('>'/'<', orientation-checked, H2O-tolerant) pointing the CONDENSATION way -> rule NOT applied.
+#   A class-3 EC keeps the rule (hydrolases) whatever the template/DB says (e.g. guanine deaminase rxn01225 3.5.4.3,
+#   DB '<' is wrong). A reaction the guard releases falls through to the next layers (template, MetaCyc token, DB),
+#   i.e. it is not forced into the condensation direction here.
+CONDENSING_EC_PREFIXES = ("4.2.1.", "2.5.1.")
+
+
+def load_kofam_gene_ec(gene_ko_tsv):
+    """{gene: set(full or partial EC)} from a full_annotation/pfam_kofam/results/gene_ko_<org>.tsv (assigned KOs only;
+    EC parsed from the KO definition '[EC:a.b.c.d ...]')."""
+    out = {}
+    with open(gene_ko_tsv) as fh:
+        rows = csv.DictReader((ln for ln in fh if not ln.startswith("#")), delimiter="\t")
+        for r in rows:
+            mm = re.search(r"\[EC:([^\]]+)\]", r.get("definition", "") or "")
+            if mm:
+                out.setdefault(r["gene_id"], set()).update(e for e in mm.group(1).split() if re.match(r"^\d+\.", e))
+    return out
+
+
+def reaction_ec_evidence(rxn, db=None, gene_ec=None):
+    """(sorted ECs, source) for a model reaction: ModelSEED DB ec_numbers of its rxn id, else the model annotation
+    'ec-code', else the KOfam ECs of its GPR genes (gene_ec), else ([], '')."""
+    b = rxn.id.rsplit("_", 1)[0]
+    if db and b.startswith("rxn") and b in db and db[b].get("ec"):
+        return sorted(db[b]["ec"]), "modelseed_db"
+    ann = rxn.annotation.get("ec-code") if hasattr(rxn, "annotation") else None
+    if ann:
+        ecs = sorted({e for e in ([ann] if isinstance(ann, str) else ann) if re.match(r"^\d+\.", str(e))})
+        if ecs:
+            return ecs, "model_annotation"
+    if gene_ec:
+        ecs = sorted({e for g in rxn.genes for e in gene_ec.get(g.id, ())})
+        if ecs:
+            return ecs, "kofam_gene"
+    return [], ""
+
+
+def _hydrolysis_guard(rxn, d, db, template, gene_ec):
+    """(apply: bool, evidence: str) for a hydrolysis-rule direction d ('>'/'<') proposed for rxn."""
+    ecs, src = reaction_ec_evidence(rxn, db, gene_ec)
+    if ecs:
+        if any(e.startswith("3.") for e in ecs):
+            return True, f"EC class 3 (hydrolase) [{src}: {','.join(ecs)}]"
+        if any(e.startswith(CONDENSING_EC_PREFIXES) for e in ecs):
+            return False, f"condensing enzyme (EC {','.join(ecs)} [{src}]); rule not applied"
+        return True, f"non-hydrolase, non-condensing EC {','.join(ecs)} [{src}]: rule kept"
+    cond = _flip(d)
+    b = rxn.id.rsplit("_", 1)[0]
+    if template is not None and b.startswith("rxn"):
+        tid = b + "_" + rxn.id.rsplit("_", 1)[-1][0]
+        if tid in template and template[tid][0] in (">", "<"):
+            o = _orientation_vs_template(rxn, template[tid][1])
+            if o and (template[tid][0] if o == 1 else _flip(template[tid][0])) == cond:
+                return False, f"no EC; Fungi template '{template[tid][0]}' = condensation direction; rule not applied"
+    if db and b in db and db[b]["rev"] in (">", "<"):
+        o = _orientation_vs_db(rxn, db[b]["stoich"])
+        if o and (db[b]["rev"] if o == 1 else _flip(db[b]["rev"])) == cond:
+            return False, f"no EC; ModelSEED DB '{db[b]['rev']}' = condensation direction; rule not applied"
+    return True, "no EC evidence; no template/DB evidence against hydrolysis"
+
+
+# integration round (verifier fix F2): oxidant rule, shared by the Pc and Cc chains ---------------------------------
+# (moved here from integration/cc/cc_full_lib.py, logic unchanged; cc_full_lib.oxidant_direction delegates here)
+OXIDANT_CPDS = ("cpd00007", "cpd00025", "cpd00532")     # O2, H2O2, superoxide
+
+
+def oxidant_direction(r):
+    """Allowed sign (+1 stored-forward, -1 stored-reverse) for a reaction whose chemistry involves O2, H2O2 or
+    superoxide, or None (not applicable / pure transport).
+      - catalase / SOD (no species other than O2, H2O2, O2-, H2O, H+): the O2-producing direction
+        (2 H2O2 -> O2 + 2 H2O; 2 O2- + 2 H+ -> O2 + H2O2);
+      - O2 present: the O2-consuming direction (oxidases, oxygenases, hydroxylases);
+      - H2O2 / O2- without O2: the peroxide/superoxide-consuming direction (peroxidases, peroxiredoxins).
+    Reduction of O2 or H2O2 by an organic, thiol or NAD(P)H donor has dG'0 far below -50 kJ/mol; the reverse
+    (oxidant made from water or a reduced product) is never physiological."""
+    by, cmps = {}, {}
+    for m, c in r.metabolites.items():
+        b = base_id(m)
+        by[b] = by.get(b, 0.0) + c
+        cmps.setdefault(b, set()).add(m.compartment)
+    present = [x for x in OXIDANT_CPDS if x in by]
+    if not present:
+        return None
+    if all(abs(by[x]) < 1e-12 and len(cmps[x]) > 1 for x in present):
+        return None
+    others = [b for b in by if b not in OXIDANT_CPDS + (H2O, HPLUS) and abs(by[b]) > 1e-12]
+    o2, rest = OXIDANT_CPDS[0], OXIDANT_CPDS[1:]
+    if not others:
+        if o2 in by and abs(by[o2]) > 1e-12:
+            return 1 if by[o2] > 0 else -1
+        return None
+    # integration round (Pc dry run): O2 and H2O2/O2- on OPPOSITE sides with an organic species (rxn09566 'pyridoxal
+    # oxidase' 2 H2O + 0.5 O2 + NH3 + pyridoxal <=> 2 H2O2 + pyridoxamine, DB '<'): decide by oxidising equivalents
+    # (electrons accepted on reduction to water: O2 4, H2O2 2, O2- 3). The allowed direction consumes net oxidising
+    # equivalents; the forward of rxn09566 would make 4 equivalents of H2O2 from 2 of O2 while REDUCING pyridoxal, i.e.
+    # oxidise water. For every reaction where O2 is consumed and at most 2 H2O2 per O2 are formed (all oxidases) this
+    # gives the same answer as the O2-consuming clause below.
+    eq = 4.0 * by.get(o2, 0.0) + 2.0 * by.get(rest[0], 0.0) + 3.0 * by.get(rest[1], 0.0)
+    if o2 in by and abs(by[o2]) > 1e-12 and any(x in by and abs(by[x]) > 1e-12 and by[x] * by[o2] < 0 for x in rest) \
+            and abs(eq) > 1e-9:
+        return 1 if eq < 0 else -1
+    if o2 in by and abs(by[o2]) > 1e-12:
+        return 1 if by[o2] < 0 else -1
+    for x in rest:
+        if x in by and abs(by[x]) > 1e-12:
+            return 1 if by[x] < 0 else -1
+    return None
+
+
+def hydrolysis_rule_direction(r, gene_ec=None):
+    """+1/-1 = the hydrolysis direction (stored orientation) of a reaction matched by restore_directions' hydrolysis rules
+    AND kept by _hydrolysis_guard (DB / annotation / KOfam-gene EC; DB direction when no EC), else None. Integration
+    round 2: the same rule is applied to reactions that do not pass through restore_directions - V1 additions and the
+    MSGapfill candidate pool / integrated gapfill reactions of both chains. Found after the F1-F5 rerun: the Pc s6 gapfill
+    added SAM hydrolase rxn00125 (EC 3.3.1.2, DB '?') in REVERSE (MTA + homoserine -> SAM, a sulfonium made without ATP),
+    and the Cc gapfill added rxf00051 (pyruvate + Hcy + NH4+ -> cystathionine, reverse beta-elimination) and ACC deaminase
+    rxn00738 (EC 3.5.99.7) in reverse."""
+    if r.boundary:
+        return None
+    d = _hydrolysis_direction(r) or _general_hydrolysis_direction(r)
+    if not d:
+        return None
+    ok, _ = _hydrolysis_guard(r, d, load_modelseed_reactions(), None, gene_ec)
+    if not ok:
+        return None
+    return 1 if d == ">" else -1
+
+
+def carboxylase_direction(r):
+    """+1/-1 = the ATP-consuming direction of a single-compartment ATP-dependent carboxylation (ATP + HCO3-/CO2 + X ->
+    ADP + Pi + X-COO-: biotin-dependent pyruvate carboxylase rxn00250 / rxn11274, acetyl-, propionyl-, methylcrotonyl-CoA
+    carboxylase, urea carboxylase, carbamoyl-phosphate synthetase, PurK), else None. Moved here from
+    integration/cc/cc_full_lib.py (integration round 2) and extended from HCO3- (cpd00242) to CO2 (cpd00011) as the carbon
+    donor (rxn11274 'pyruvate carboxylase' is written with CO2 + H2O). The carboxy-biotin / carboxy-phosphate step is
+    driven by ATP hydrolysis; ATP synthesis by decarboxylation is not an activity of these enzymes. Found in the Pc chain
+    after the F1-F5 fixes: cytosolic rxn11274 forward + mitochondrial rxn00250 in REVERSE (OAA + ADP + Pi -> pyruvate + ATP
+    + HCO3-) moved pyruvate into m0 through malate without the H+ cost of the carrier (glucose aerobic 31 > CFCMM 30).
+    PEPCK (no Pi) is not matched."""
+    if r.boundary or len({m.compartment for m in r.metabolites}) != 1:
+        return None
+    by = {}
+    for m, c in r.metabolites.items():
+        by[base_id(m)] = by.get(base_id(m), 0.0) + c
+    if not all(k in by for k in ("cpd00002", "cpd00008", "cpd00009")):
+        return None
+    cdon = "cpd00242" if "cpd00242" in by else ("cpd00011" if "cpd00011" in by else None)
+    if cdon is None:
+        return None
+    if by["cpd00002"] * by[cdon] <= 0 or by["cpd00002"] * by["cpd00008"] >= 0:
+        return None
+    return 1 if by["cpd00002"] < 0 else -1
+
+
+def apply_carboxylase_rule(model, stage, only_ids=None):
+    rows = []
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if only_ids is not None and r.id not in only_ids:
+            continue
+        sgn = carboxylase_direction(r)
+        if sgn is None:
+            continue
+        before = tuple(r.bounds)
+        nb = (max(r.lower_bound, 0.0), r.upper_bound) if sgn > 0 else (r.lower_bound, min(r.upper_bound, 0.0))
+        if nb != before and nb[0] >= nb[1] and before != (0, 0):
+            nb = (0.0, 1000.0) if sgn > 0 else (-1000.0, 0.0)
+        if nb != before:
+            r.bounds = nb
+            _note_append(r, "carboxylase_rule", f"{stage}: {before}->{nb}")
+        rows.append({"stage": stage, "reaction": r.id, "rule": "ATP-dependent carboxylase: ATP-consuming direction",
+                     "bounds_before": str(before), "bounds_after": str(r.bounds),
+                     "action": "restricted" if nb != before else "already_carboxylating",
+                     "equation": r.build_reaction_string(use_metabolite_names=True)[:200]})
+    return rows
+
+
+def apply_oxidant_rule(model, stage, only_ids=None, protect=(), db_direction_fn=None):
+    """Restrict every non-boundary reaction with O2/H2O2/superoxide chemistry to its oxidant_direction (a reaction an
+    earlier layer had set to the oxidant-FORMING direction only is set to the oxidant-consuming one; flagged
+    'conflict_oxidant_rule_overrides'). Returns log rows (one per applicable reaction)."""
+    rows = []
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if r.boundary or r.id.startswith("bio") or r.id in protect or (only_ids is not None and r.id not in only_ids):
+            continue
+        s_ = oxidant_direction(r)
+        if s_ is None:
+            continue
+        before = tuple(r.bounds)
+        nb = (max(r.lower_bound, 0.0), r.upper_bound) if s_ > 0 else (r.lower_bound, min(r.upper_bound, 0.0))
+        action = "already_oxidant_consuming" if nb == before else "restricted_oxidant_consuming"
+        if nb != before and nb[0] >= nb[1]:
+            nb = (0.0, 1000.0) if s_ > 0 else (-1000.0, 0.0)
+            action = "conflict_oxidant_rule_overrides(earlier layer allowed only the oxidant-forming direction)"
+        if nb != before:
+            r.bounds = nb
+            old = r.notes.get("oxidant_rule", "")
+            r.notes["oxidant_rule"] = (old + " | " if old else "") + f"{stage}: {before}->{nb}"
+        rows.append({"stage": stage, "reaction": r.id, "allowed_sign": s_, "bounds_before": str(before),
+                     "bounds_after": str(r.bounds), "action": action,
+                     "db_direction": db_direction_fn(r) if db_direction_fn else "",
+                     "gpr": r.gene_reaction_rule[:100], "name": (r.name or "")[:70],
+                     "equation": r.build_reaction_string(use_metabolite_names=True)[:200]})
+    return rows
+
+
+# integration round (verifier fixes F1/F3): ModelSEED-DB direction enforcement and direction corrections, shared by the
+# Pc and Cc chains (moved from integration/cc/cc_full_lib.py; that module now imports these tables).
+DB_DIRECTION_WHITELIST = {
+    "rxn01022": "MTAP 5'-methylthioadenosine phosphorylase: DB '<' is the reverse of methionine salvage; set to MTA "
+                "phosphorolysis by DIRECTION_CORRECTIONS (integration round 2).",
+    # integration round (Pc verifier, minor item 'anti-DB fluxes'): shared entries added with justification
+    "rxn03063": "ERG6 sterol C24-methyltransferase: DB '<' (methyl transfer back to SAH) is wrong; set to the SAM-consuming "
+                "direction by DIRECTION_CORRECTIONS.",
+    "rxn31087": "succinyl-CoA synthetase (ADP-forming, EC 6.2.1.5): DB '<' (succinyl-CoA synthesis only) is wrong for the TCA "
+                "cycle: SCS operates near equilibrium (dG'0 ~ +3 kJ/mol) and runs succinyl-CoA -> succinate + ATP in respiring "
+                "mitochondria (substrate-level phosphorylation); the DB entry rxn00285 for the same activity is '='.",
+    # base id: justification (DB direction known to be wrong / not applicable; reaction kept as the earlier
+    # layers set it). Start: round-1 findings (atp_harness README, 'ModelSEED DB reversibility is NOT applied
+    # globally'). Any addition needs a biochemical justification written here.
+    "rxn00781": "GAPDH (NAD, phosphorylating). DB '<' (gluconeogenic only) is wrong: GAPDH operates near equilibrium "
+                "(dG'0 ~ +6 kJ/mol, coupled to PGK) and runs glycolytically in every fermenting fungus; enforcing '<' blocks "
+                "glycolysis (round-1 finding).",
+    "rxn00288": "succinate dehydrogenase / fumarate reductase (FAD). DB '<' (fumarate -> succinate only). Physiologically "
+                "reversible (SDH in respiring cells, FRD in anaerobes); round-1 finding (enforcing it blocks the TCA cycle "
+                "of aerobes). In Caecom1 the reduction direction is the relevant one, so the whitelist only keeps the "
+                "oxidative direction available as in the draft.",
+    "rxn00616": "FAD-dependent glycerol-3-phosphate dehydrogenase. DB '<' (DHAP reduction by FADH2) is the reverse of the "
+                "physiological G3P oxidation (Gut2/G3PDH-shuttle); round-1 finding.",
+    "rxn01225": "guanine deaminase (EC 3.5.4.3, guanine + H2O -> xanthine + NH3). DB '<' (guanine synthesis from xanthine + "
+                "NH3) is the reverse of the only known activity of the enzyme: hydrolytic deamination in purine catabolism is "
+                "irreversible in vivo. Found in this chain as a DB-vs-hydrolysis-rule conflict (s1); kept in the deaminating "
+                "direction set by the hydrolysis rule.",
+    "rxn16350": "electron-bifurcating [FeFe]-hydrogenase NADH + 2 Fd(red) -> 2 H2 (HydABC). The DB field is '?', listed "
+                "here only for documentation: the module sets the H2-EVOLVING direction (fermentative H2 production in "
+                "anaerobic fungi), which is the reverse of the DB-written H2-oxidising orientation.",
+    # added by the adversarial verification (2026-11-13): found once db_direction resolved H2O-differing stoichiometries
+    "rxn34008": "sulfite reductase (NADPH), EC 1.8.1.2: 3 NADPH + sulfite -> H2S + 3 NADP+ + 3 H2O. DB '<' (H2S oxidation "
+                "by NADP+) is thermodynamically wrong (E0' sulfite/H2S ~ -0.12 V vs NADP+/NADPH -0.32 V: dG'0 ~ -115 kJ/mol "
+                "for the reduction). Set to the sulfite-reducing direction by DIRECTION_CORRECTIONS, not kept reversible.",
+}
+
+
+DIRECTION_CORRECTIONS = {
+    "rxn01022": ("cpd00128", "5'-methylthioadenosine phosphorylase MTAP (EC 2.4.2.28; methionine salvage KEGG M00034, the step "
+                             "that recycles the MTA of spermidine synthase): MTA + Pi -> adenine + 5-methylthioribose-1-P. DB '<' "
+                             "(MTA synthesis from adenine) is the reverse of the salvage pathway; with it the Pc gapfill disposed of "
+                             "MTA by REVERSE SAM hydrolase (MTA + homoserine -> SAM). Integration round 2."),
+    "rxn03063": ("cpd00019", "sterol 24-C-methyltransferase ERG6 (EC 2.1.1.41): SAM + zymosterol -> SAH + fecosterol. DB '<' "
+                             "(SAH + fecosterol -> SAM) is wrong: SAM-dependent methyl transfer is irreversible (dG'0 well "
+                             "below -20 kJ/mol); found by the Pc verifier (anti-DB flux in the ergosterol route). Integration round."),
+    # (gene ids cited in the justifications are the Caecom1 ones where the verifier found them; Phchr4_2 carries the same
+    # reaction ids: rxn00953_c0, r910_c0, rxn02200_m0, with its own KOfam genes in its GPRs)
+    # base id: (compound that must be PRODUCED, justification). The round-2 restore_directions hydrolysis rule
+    # ('hydrolysis_rule:general_hydrolase': H2O as a substrate -> hydrolysis direction) also fires on condensations
+    # that RELEASE water, run backwards; the DB is '=' for most of them, so the C1 DB layer does not catch them.
+    "rxn00953": ("cpd00424", "cystathionine beta-synthase (EC 4.2.1.22, KOfam K01697 gene_10852): L-Ser + L-homocysteine -> "
+                             "cystathionine + H2O (a hydro-LYASE, not a hydrolase; the cystathionine-forming step of reverse "
+                             "transsulfuration Met -> SAM -> SAH -> Hcy -> cystathionine -> Cys, with CGL r-0339 gene_1417 "
+                             "K01758). The hydrolysis rule had set it to cystathionine + H2O -> Ser + Hcy, which removed the "
+                             "model's only cysteine synthesis route."),
+    "r__DASH__0338": ("s-0888", "custom copy of cystathionine beta-synthase (r-0338, gene_10852, on the custom L-cystathionine "
+                                "s-0888 that CGL r-0339 consumes): same justification as rxn00953."),
+    "r910": ("cpd00084", "cystathionine beta-synthase / serine sulfhydrase activity (EC 4.2.1.22, gene_10852): L-Ser + H2S -> "
+                         "L-Cys + H2O (beta-replacement, water released). Hydrolysis rule had set it to cysteine "
+                         "desulfhydration. (Its H2S is the custom m252, a namespace duplicate of cpd00239; left as is.)"),
+    "rxn02200": ("cpd00683", "dihydropteroate synthase (EC 2.5.1.15, Fol1 gene_10388, KOfam K00796): 4-aminobenzoate + "
+                             "6-hydroxymethyl-7,8-dihydropterin -> 7,8-dihydropteroate + H2O (condensation; DB '='). The "
+                             "hydrolysis rule had set dihydropteroate hydrolysis."),
+    "rxn34008": ("cpd00239", "sulfite reductase (NADPH), EC 1.8.1.2: sulfite-reducing direction (see DB_DIRECTION_WHITELIST)."),
+}
+
+
+
+
+def db_direction(rxn):
+    """'>' / '<' / '=' / '' : the ModelSEED DB reversibility of rxn's base id in the MODEL orientation
+    (_orientation_vs_db, H2O-tolerant); '' when the base id is not in the DB or the orientation is undetermined."""
+    b = rxn.id.rsplit("_", 1)[0]
+    db = load_modelseed_reactions()
+    rec = db.get(b)
+    if not rec:
+        return ""
+    if rec["rev"] not in (">", "<"):
+        return "=" if rec["rev"] == "=" else ""
+    o = _orientation_vs_db(rxn, rec["stoich"])
+    if o == 0:
+        return ""
+    return rec["rev"] if o == 1 else _flip(rec["rev"])
+
+
+def correction_direction(r):
+    """+1/-1 = the direction (stored orientation) in which a DIRECTION_CORRECTIONS reaction produces its product, else None."""
+    b = r.id.rsplit("_", 1)[0]
+    if b not in DIRECTION_CORRECTIONS or r.boundary:
+        return None
+    prod = DIRECTION_CORRECTIONS[b][0]
+    c = sum(co for m, co in r.metabolites.items() if base_id(m) == prod or m.id.rsplit("_", 1)[0] == prod)
+    if abs(c) < 1e-12:
+        return None
+    return 1 if c > 0 else -1
+
+
+def _note_append(r, key, text):
+    old = r.notes.get(key, "")
+    r.notes[key] = (old + " | " if old else "") + text
+
+
+def apply_direction_corrections(model, stage, only_ids=None, db_direction_fn=None, note_key="direction_corrections"):
+    rows = []
+    dfn = db_direction_fn or db_direction
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if only_ids is not None and r.id not in only_ids:
+            continue
+        s_ = correction_direction(r)
+        if s_ is None:
+            continue
+        before = tuple(r.bounds)
+        if before == (0, 0):
+            continue
+        nb = (0.0, 1000.0) if s_ > 0 else (-1000.0, 0.0)
+        if nb != before:
+            r.bounds = nb
+            _note_append(r, note_key, f"{stage}: direction correction {before}->{nb} (verification)")
+        b = r.id.rsplit("_", 1)[0]
+        rows.append({"stage": stage, "reaction": r.id, "db_direction_model_orientation": dfn(r),
+                     "bounds_before": str(before), "bounds_after": str(r.bounds),
+                     "action": "direction_corrected" if nb != before else "already_correct",
+                     "justification": DIRECTION_CORRECTIONS[b][1], "gpr": r.gene_reaction_rule[:120],
+                     "name": (r.name or "")[:70], "equation": r.build_reaction_string(use_metabolite_names=True)[:200]})
+    return rows
+
+
+def enforce_db_directions(model, stage, whitelist=None, only_ids=None, db_direction_fn=None, protect=(),
+                          note_key="db_direction_enforcement"):
+    """Restrict every rxn-id reaction to its ModelSEED-DB direction ('>'/'<', orientation-checked, H2O-tolerant)
+    unless its base id is whitelisted (or the reaction id is in `protect`). A reaction that an earlier layer had
+    restricted to the DB-forbidden direction only is set to the DB direction (flagged 'conflict_db_overrides').
+    The DIRECTION_CORRECTIONS run afterwards. Returns log rows."""
+    whitelist = DB_DIRECTION_WHITELIST if whitelist is None else whitelist
+    dfn = db_direction_fn or db_direction
+    rows = []
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if r.boundary or r.id.startswith("bio") or (only_ids is not None and r.id not in only_ids):
+            continue
+        base = r.id.rsplit("_", 1)[0]
+        if not base.startswith("rxn"):
+            continue
+        d = dfn(r)
+        if d not in (">", "<"):
+            continue
+        forbidden_open = (r.lower_bound < 0) if d == ">" else (r.upper_bound > 0)
+        if not forbidden_open:
+            continue
+        before = tuple(r.bounds)
+        row = {"stage": stage, "reaction": r.id, "db_direction_model_orientation": d, "bounds_before": str(before),
+               "gpr": r.gene_reaction_rule[:120], "name": (r.name or "")[:70],
+               "equation": r.build_reaction_string(use_metabolite_names=True)[:200]}
+        if base in whitelist or r.id in protect:
+            row.update(action="whitelisted_kept" if base in whitelist else "protected_kept", bounds_after=str(before),
+                       justification=whitelist.get(base, "protected by the caller"))
+            rows.append(row)
+            continue
+        if d == ">":
+            nb = (max(r.lower_bound, 0.0), r.upper_bound)
+            if nb[1] <= 0:
+                nb, act = (0.0, 1000.0), "conflict_db_overrides(earlier layer allowed only the DB-forbidden direction)"
+            else:
+                act = "restricted_to_db_direction"
+        else:
+            nb = (r.lower_bound, min(r.upper_bound, 0.0))
+            if nb[0] >= 0:
+                nb, act = (-1000.0, 0.0), "conflict_db_overrides(earlier layer allowed only the DB-forbidden direction)"
+            else:
+                act = "restricted_to_db_direction"
+        r.bounds = nb
+        _note_append(r, note_key, f"{stage}: DB direction '{d}' enforced {before}->{nb}")
+        row.update(action=act, bounds_after=str(nb))
+        rows.append(row)
+    rows += [x for x in apply_direction_corrections(model, stage, only_ids=only_ids, db_direction_fn=dfn)
+             if x["action"] == "direction_corrected"]
+    return rows
+
+
+def db_violations(model, whitelist=None, db_direction_fn=None):
+    whitelist = DB_DIRECTION_WHITELIST if whitelist is None else whitelist
+    dfn = db_direction_fn or db_direction
+    out = []
+    for r in model.reactions:
+        if r.boundary or r.id.startswith("bio") or r.bounds == (0, 0):
+            continue
+        base = r.id.rsplit("_", 1)[0]
+        if not base.startswith("rxn") or base in whitelist:
+            continue
+        d = dfn(r)
+        if (d == ">" and r.lower_bound < 0) or (d == "<" and r.upper_bound > 0):
+            out.append(r.id)
+    return sorted(out)
+
+
 def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_tokens=True,
-                       hydrolysis_rule=True, pump_rule=True, etc_redox_rule=True, protect=()):
+                       hydrolysis_rule=True, pump_rule=True, etc_redox_rule=True, protect=(),
+                       hydrolysis_guard=True, gene_ec=None, etc_redox_o2_consuming=True):
     """Layered direction restoration for drafts whose KBase 'direction' field is '=' everywhere
     (255060/31/1, 255060/34/1 and their source master_fungal_template_fix 25992/245/2).
 
@@ -1015,7 +1499,13 @@ def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_t
       2. pump_rule: mitochondrial F1Fo-like (ATP/ADP/Pi in m0, H+ c0<->m0) -> ATP-synthesis
          direction; other NTP-hydrolysis-coupled transport (P/V-type H+-ATPases, ABC) ->
          NTP-consuming direction.
-      3. hydrolysis_rule: pure phospho-hydrolysis (H2O + X -> Y + Pi/PPi) -> hydrolysis direction.
+      3. hydrolysis_rule: pure phospho-hydrolysis (H2O + X -> Y + Pi/PPi) -> hydrolysis direction; general hydrolase
+         pattern (H2O + X -> >= 2 products) -> hydrolysis direction. hydrolysis_guard (default ON, integration round):
+         neither rule is applied to a reaction whose EC evidence (DB, model annotation, else KOfam ECs of its genes via
+         gene_ec) has no class-3 EC, or (no EC at all) whose template/DB direction is the condensation one
+         (_hydrolysis_guard). hydrolysis_guard=False reproduces round 2.
+         (etc_redox_o2_consuming, default ON, integration round: an O2-coupled reaction runs O2-consuming, and a
+         substrate:cyt c oxidoreductase runs cyt-c-reducing (Cyb2); False reproduces round 2.)
       4. template: Fungi NewModelTemplate 12998/5/7 '>'/'<' (orientation-checked).
       5. metacyc_tokens: custom ids with 'L2R'/'R2L' -> irreversible in stored orientation.
       6. use_db (default OFF): ModelSEED DB reversibility '>'/'<'. OFF because the current DB
@@ -1025,13 +1515,15 @@ def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_t
       otherwise left reversible.
     Returns a list of log rows.
     """
-    db = load_modelseed_reactions() if use_db else {}
+    db = load_modelseed_reactions() if (use_db or hydrolysis_guard) else {}
+    if (use_db or hydrolysis_guard) and not db:
+        raise RuntimeError(f"restore_directions: ModelSEED DB empty at {MSDB_DIR} (set BIOT_MSDB_DIR to the pinned snapshot)")
     log = []
     for r in model.reactions:
         if r.boundary or r.id in protect or r.id.startswith("bio"):
             continue
         before = r.bounds
-        rule, new, nb = None, None, None
+        rule, new, nb, guard = None, None, None, ""
         b = r.id.rsplit("_", 1)[0]
         kid = r.notes.get("kbase_id", r.id)
         if cfcmm and r.id in cfcmm:
@@ -1044,7 +1536,7 @@ def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_t
             else:
                 rule = "cfcmm:stoichiometry_differs"
         if new is None and etc_redox_rule:
-            d = _etc_redox_direction(r)
+            d = _etc_redox_direction(r, o2_consuming=etc_redox_o2_consuming, cytc_rule=etc_redox_o2_consuming)
             if d:
                 new, rule = d, "etc_redox_rule"
         if new is None and pump_rule:
@@ -1060,13 +1552,15 @@ def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_t
             if d:
                 new, rule = d, "pump_rule:adenylation(ATP->AMP+PPi)"
         if new is None and hydrolysis_rule:
-            d = _hydrolysis_direction(r)
+            d, hr = _hydrolysis_direction(r), "hydrolysis_rule"
+            if not d:
+                d, hr = _general_hydrolysis_direction(r), "hydrolysis_rule:general_hydrolase"
             if d:
-                new, rule = d, "hydrolysis_rule"
-            else:
-                d = _general_hydrolysis_direction(r)
-                if d:
-                    new, rule = d, "hydrolysis_rule:general_hydrolase"
+                ok, guard = _hydrolysis_guard(r, d, db, template, gene_ec) if hydrolysis_guard else (True, "")
+                if ok:
+                    new, rule = d, hr
+                else:
+                    guard = f"{hr} '{d}' released by guard: {guard}"
         if new is None and template is not None and b.startswith("rxn"):
             tid = b + "_" + r.id.rsplit("_", 1)[-1][0]
             if tid in template and template[tid][0] in (">", "<"):
@@ -1088,7 +1582,8 @@ def restore_directions(model, cfcmm=None, template=None, use_db=False, metacyc_t
         elif new is not None:
             _set_dir(r, new)
         log.append({"reaction": r.id, "kbase_id": kid, "rule": rule or "none(left reversible)",
-                    "direction": new or "=", "bounds_before": str(before), "bounds_after": str(r.bounds)})
+                    "direction": new or "=", "bounds_before": str(before), "bounds_after": str(r.bounds),
+                    "hydrolysis_guard": guard})
     return log
 
 

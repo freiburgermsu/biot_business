@@ -1,0 +1,468 @@
+{
+ "id": "MaltExtract_anaerobic",
+ "isAerobic": 0,
+ "isDefined": 0,
+ "isMinimal": 0,
+ "mediacompounds": [
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00001",
+   "concentration": 55500.0,
+   "id": "cpd00001",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "H2O"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00007",
+   "concentration": 0.0,
+   "id": "cpd00007",
+   "maxFlux": -0.0,
+   "minFlux": -0.0,
+   "name": "O2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00009",
+   "concentration": 0.654,
+   "id": "cpd00009",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Phosphate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00011",
+   "concentration": 0.01,
+   "id": "cpd00011",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "CO2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00013",
+   "concentration": 0.055,
+   "id": "cpd00013",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "NH3"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00023",
+   "concentration": 0.9635,
+   "id": "cpd00023",
+   "maxFlux": 0.356746,
+   "minFlux": -100.0,
+   "name": "L-Glutamate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00027",
+   "concentration": 2.553,
+   "id": "cpd00027",
+   "maxFlux": 0.945275,
+   "minFlux": -100.0,
+   "name": "D-Glucose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00030",
+   "concentration": 0.000137,
+   "id": "cpd00030",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Mn2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00033",
+   "concentration": 0.373,
+   "id": "cpd00033",
+   "maxFlux": 0.138107,
+   "minFlux": -100.0,
+   "name": "Glycine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00034",
+   "concentration": 0.000229,
+   "id": "cpd00034",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Zn2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00035",
+   "concentration": 0.449,
+   "id": "cpd00035",
+   "maxFlux": 0.166247,
+   "minFlux": -100.0,
+   "name": "L-Alanine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00039",
+   "concentration": 0.564,
+   "id": "cpd00039",
+   "maxFlux": 0.208827,
+   "minFlux": -100.0,
+   "name": "L-Lysine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00041",
+   "concentration": 0.315,
+   "id": "cpd00041",
+   "maxFlux": 0.116632,
+   "minFlux": -100.0,
+   "name": "L-Aspartate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00048",
+   "concentration": 0.14,
+   "id": "cpd00048",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Sulfate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00051",
+   "concentration": 0.258,
+   "id": "cpd00051",
+   "maxFlux": 0.0955273,
+   "minFlux": -100.0,
+   "name": "L-Arginine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00053",
+   "concentration": 0.9635,
+   "id": "cpd00053",
+   "maxFlux": 0.356746,
+   "minFlux": -100.0,
+   "name": "L-Glutamine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00054",
+   "concentration": 0.628,
+   "id": "cpd00054",
+   "maxFlux": 0.232524,
+   "minFlux": -100.0,
+   "name": "L-Serine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00058",
+   "concentration": 5.9e-05,
+   "id": "cpd00058",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Cu2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00060",
+   "concentration": 0.206,
+   "id": "cpd00060",
+   "maxFlux": 0.0762737,
+   "minFlux": -100.0,
+   "name": "L-Methionine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00063",
+   "concentration": 0.0936,
+   "id": "cpd00063",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Ca2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00065",
+   "concentration": 0.0845,
+   "id": "cpd00065",
+   "maxFlux": 0.031287,
+   "minFlux": -100.0,
+   "name": "L-Tryptophan"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00066",
+   "concentration": 0.371,
+   "id": "cpd00066",
+   "maxFlux": 0.137367,
+   "minFlux": -100.0,
+   "name": "L-Phenylalanine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00067",
+   "concentration": 0.00316228,
+   "id": "cpd00067",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "H+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00069",
+   "concentration": 0.345,
+   "id": "cpd00069",
+   "maxFlux": 0.12774,
+   "minFlux": -100.0,
+   "name": "L-Tyrosine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00076",
+   "concentration": 0.269,
+   "id": "cpd00076",
+   "maxFlux": 0.0996001,
+   "minFlux": -100.0,
+   "name": "Sucrose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00082",
+   "concentration": 0.255,
+   "id": "cpd00082",
+   "maxFlux": 0.0944165,
+   "minFlux": -100.0,
+   "name": "D-Fructose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00084",
+   "concentration": 0.064,
+   "id": "cpd00084",
+   "maxFlux": 0.0236967,
+   "minFlux": -100.0,
+   "name": "L-Cysteine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00098",
+   "concentration": 0.00144,
+   "id": "cpd00098",
+   "maxFlux": 0.000533175,
+   "minFlux": -100.0,
+   "name": "Choline"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00099",
+   "concentration": 0.86,
+   "id": "cpd00099",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Cl-"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00104",
+   "concentration": 1.02e-06,
+   "id": "cpd00104",
+   "maxFlux": 3.77666e-07,
+   "minFlux": -100.0,
+   "name": "BIOT"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00107",
+   "concentration": 0.835,
+   "id": "cpd00107",
+   "maxFlux": 0.309168,
+   "minFlux": -100.0,
+   "name": "L-Leucine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00119",
+   "concentration": 0.206,
+   "id": "cpd00119",
+   "maxFlux": 0.0762737,
+   "minFlux": -100.0,
+   "name": "L-Histidine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00121",
+   "concentration": 0.00416,
+   "id": "cpd00121",
+   "maxFlux": 0.00154028,
+   "minFlux": -100.0,
+   "name": "L-Inositol"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00129",
+   "concentration": 1.221,
+   "id": "cpd00129",
+   "maxFlux": 0.452088,
+   "minFlux": -100.0,
+   "name": "L-Proline"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00132",
+   "concentration": 0.315,
+   "id": "cpd00132",
+   "maxFlux": 0.116632,
+   "minFlux": -100.0,
+   "name": "L-Asparagine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00149",
+   "concentration": 1e-05,
+   "id": "cpd00149",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Co2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00156",
+   "concentration": 0.721,
+   "id": "cpd00156",
+   "maxFlux": 0.266958,
+   "minFlux": -100.0,
+   "name": "L-Valine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00161",
+   "concentration": 0.426,
+   "id": "cpd00161",
+   "maxFlux": 0.157731,
+   "minFlux": -100.0,
+   "name": "L-Threonine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00179",
+   "concentration": 6.989,
+   "id": "cpd00179",
+   "maxFlux": 2.58775,
+   "minFlux": -100.0,
+   "name": "Maltose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00205",
+   "concentration": 0.71,
+   "id": "cpd00205",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "K+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00218",
+   "concentration": 0.00203,
+   "id": "cpd00218",
+   "maxFlux": 0.000751629,
+   "minFlux": -100.0,
+   "name": "Niacin"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00220",
+   "concentration": 1.33e-05,
+   "id": "cpd00220",
+   "maxFlux": 4.92447e-06,
+   "minFlux": -100.0,
+   "name": "Riboflavin"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00242",
+   "concentration": 0.001,
+   "id": "cpd00242",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "H2CO3"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00254",
+   "concentration": 0.232,
+   "id": "cpd00254",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Mg"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00263",
+   "concentration": 0.000148,
+   "id": "cpd00263",
+   "maxFlux": 5.47986e-05,
+   "minFlux": -100.0,
+   "name": "Pyridoxol"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00305",
+   "concentration": 5.66e-05,
+   "id": "cpd00305",
+   "maxFlux": 2.09568e-05,
+   "minFlux": -100.0,
+   "name": "Thiamin"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00322",
+   "concentration": 0.44,
+   "id": "cpd00322",
+   "maxFlux": 0.162915,
+   "minFlux": -100.0,
+   "name": "L-Isoleucine"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00393",
+   "concentration": 5.66e-06,
+   "id": "cpd00393",
+   "maxFlux": 2.09568e-06,
+   "minFlux": -100.0,
+   "name": "Folate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00644",
+   "concentration": 0.000114,
+   "id": "cpd00644",
+   "maxFlux": 4.22097e-05,
+   "minFlux": -100.0,
+   "name": "PAN"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00971",
+   "concentration": 0.905,
+   "id": "cpd00971",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Na+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd01262",
+   "concentration": 1.368,
+   "id": "cpd01262",
+   "maxFlux": 0.506517,
+   "minFlux": -100.0,
+   "name": "Amylotriose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd01329",
+   "concentration": 0.595206,
+   "id": "cpd01329",
+   "maxFlux": 0.220381,
+   "minFlux": -100.0,
+   "name": "Maltohexaose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd01399",
+   "concentration": 0.256251,
+   "id": "cpd01399",
+   "maxFlux": 0.0948798,
+   "minFlux": -100.0,
+   "name": "Maltotetraose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd10515",
+   "concentration": 0.0003355,
+   "id": "cpd10515",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Fe+2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd10516",
+   "concentration": 0.0003355,
+   "id": "cpd10516",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Fe+3"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd11574",
+   "concentration": 6.3e-07,
+   "id": "cpd11574",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Molybdate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd15495",
+   "concentration": 0.196751,
+   "id": "cpd15495",
+   "maxFlux": 0.0728493,
+   "minFlux": -100.0,
+   "name": "Maltopentaose"
+  }
+ ],
+ "name": "MaltExtract_anaerobic",
+ "source": "biot_business kbase_pipeline/media (+ integration/export)",
+ "source_id": "MaltExtract_anaerobic",
+ "type": "custom"
+}

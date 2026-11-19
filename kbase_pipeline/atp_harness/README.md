@@ -269,3 +269,77 @@ Result:
   Reason: the shared checkout switched branches at 00:25 during a pipeline run. That halved the PFOR ferredoxin
   coefficient in the DB, and a run reading the live checkout produced different C. churrovis results (glucose ATP
   4.0 -> 3.33; gapfill-medium growth 0.0516 -> 0.0446).
+
+## Integration round (2026-11-13, `../integration/pc/pc_full.py`)
+- **New:** `load_fbamodel_file(path, ref, name=None, sort=False)` loads a KBaseFBA.FBAModel *data* JSON saved locally (the Track A v2 emulated drafts `trackA_v2/results/full/<org>_full.fbamodel.json` are not workspace objects) with the identical cobrakbase build, id shortening and notes.
+- **Refactor, no behaviour change:** the body of `load_kbase_model` moved unchanged into `_model_from_kbase_obj(d, sort)`, which both loaders call. `selftest.py` passes, and `results/selftest.tsv` is byte-identical after the rerun.
+
+## Verifier fixes (integration round 2, 2026-11-13)
+These are shared fixes made at the source, so both full-gene chains (`../integration/pc`, `../integration/cc`) get them.
+
+**F1: hydrolysis-rule guard.** `restore_directions(..., hydrolysis_guard=True, gene_ec=None)` is now the default; `hydrolysis_guard=False` reproduces round 2.
+- The problem: both hydrolysis rules (`hydrolysis_rule`, `hydrolysis_rule:general_hydrolase`) only look at the shape of the equation. They also fired on condensations that release water, catalysed by synthases or hydro-lyases, and set those to run backwards.
+- The guard (`_hydrolysis_guard`) uses the reaction's EC numbers: from the ModelSEED DB `ec_numbers` (now loaded by `load_modelseed_reactions`), else the model annotation, else the KOfam ECs of its GPR genes (`load_kofam_gene_ec(gene_ko_<org>.tsv)`).
+  - If any EC is class 3 (hydrolase), the rule stays.
+  - If there is no class-3 EC and at least one condensing EC (4.2.1.- hydro-lyase or 2.5.1.- alkyl/aryl transferase), the rule is **not** applied.
+  - Any other EC keeps the rule. The enumeration showed that lyases such as cystathionine gamma-lyase (4.4.1.1) and threonine synthase (4.2.3.1) really do consume water. It also showed that the KOfam EC on a custom MetaCyc reaction is often a different activity of a multifunctional gene (Vip1 2.7.4.24 on the PP-InsP phosphatase steps; FAS 2.3.1.86 on acyl-ACP thioesterases). A first version that released every non-class-3 EC was rejected for this reason.
+  - With no EC at all, the rule is not applied if the template or DB direction points the condensation way.
+  - A released reaction falls through to the next layers (template, MetaCyc token, DB). The guard does not force the condensation direction; the explicit `DIRECTION_CORRECTIONS` below do that.
+- Enumeration on both full-gene drafts: `hydrolysis_rule_audit.py` -> `results/hydrolysis_rule_audit_{Phchr4_2,Caecom1}.tsv` and `results/hydrolysis_rule_audit_summary.json`. Round 2 set 155 Phchr4_2 and 129 Caecom1 reactions with a hydrolysis rule. The guard releases 6 and 5 of them:
+
+| reaction | EC (source) | round 2 | now | verdict on round 2 |
+|---|---|---|---|---|
+| rxn00953_c0 cystathionine beta-synthase (Pc, Cc) | 4.2.1.22 (DB) | cystathionine hydrolysis only | left reversible; corrected to cystathionine-forming | **wrong** |
+| r910_c0 CBS / serine sulfhydrase (Pc, Cc) | 4.2.1.22 (KOfam gene) | cysteine desulfhydration only | reversible; corrected to Cys-forming | **wrong** |
+| r-0338_c0 CBS custom copy (Cc) | 4.2.1.22 (KOfam gene) | cystathionine hydrolysis only | reversible; corrected | **wrong** |
+| rxn02200_m0 dihydropteroate synthase (Pc, Cc) | 2.5.1.15 (DB) | dihydropteroate hydrolysis only | reversible; corrected to dihydropteroate-forming | **wrong** |
+| rxn00474_c0 tryptophan synthase (Cc) | 4.2.1.20 (DB) | Trp hydrolysis only | Fungi template '>' = Trp synthesis | **wrong** (round 2 Cc's DB layer had overridden it) |
+| rxn15113_c0 pseudouridine-5'-P glycosidase (Pc) | 4.2.1.70 (DB, '=') | psiMP hydrolysis only | reversible | debatable: catabolic in vivo, but the equilibrium favours psiMP (C-glycoside) formation |
+| rxn00060_c0 PBG deaminase (Pc), rxn00740_c0 (Pc) | 2.5.1.61 / 2.5.1.48 (DB) | forward | forward (Fungi template '>') | correct; orientation unchanged |
+
+All the other round-2 hydrolysis-rule reactions (149 Pc, 124 Cc) keep their direction. Each row carries its evidence class; those with no class-3 EC (35 Pc, 26 Cc) were reviewed by hand. They are glycosidases, lipases, peptidases, thioesterases, deaminases, phosphatases (including the PP-InsP phosphatase steps), and UDP-sugar glycosyl transfers written with water. In each the water-consuming direction is physiological.
+
+**F1/F3: shared direction tables.** `DB_DIRECTION_WHITELIST`, `DIRECTION_CORRECTIONS`, `correction_direction`, `apply_direction_corrections`, `db_direction`, `enforce_db_directions` and `db_violations` moved here from `integration/cc/cc_full_lib.py`, which now imports the tables. The entries and justifications are unchanged.
+- New whitelist entries, from the Pc verifier: rxn31087 (SCS, DB '<' wrong for the TCA cycle) and rxn03063 (ERG6).
+- New correction: rxn03063 runs SAM-consuming.
+
+**F3: H2O-tolerant DB orientation.** `_orientation_vs_db(rxn, st, h2o_tolerant=True)` first tries the exact species-set match (H+ ignored). If that fails, it retries with H2O ignored as well, the same rule as `cc_full_lib._orient_h2o_tolerant`. This changes the DB evidence used by `_choose_fix` and by every caller that orients against the DB.
+
+**F2: oxidant rule.** `oxidant_direction` and `apply_oxidant_rule` moved here from cc_full_lib (`cc_full_lib.oxidant_direction` delegates here).
+- Catalase and SOD are allowed only in the O2-producing direction.
+- Any other reaction with O2 is allowed only in the O2-consuming direction.
+- Reactions with H2O2 or superoxide but no O2 are allowed only in the direction that consumes it.
+- One refinement, found on the Pc draft: when O2 and H2O2 sit on opposite sides of a reaction that also has an organic species, the allowed direction is the one that consumes net oxidising equivalents (O2 4, H2O2 2, O2- 3). The case is rxn09566 'pyridoxal oxidase' (2 H2O + 0.5 O2 + NH3 + pyridoxal <=> 2 H2O2 + pyridoxamine). Its forward direction makes 4 H2O2 equivalents from 2 O2 equivalents while reducing pyridoxal, which amounts to oxidising water. For every reaction that forms at most 2 H2O2 per O2 (all oxidases) the answer is unchanged.
+
+**etc_redox_rule (Pc verifier minor item; F5).**
+- When O2 takes part, the direction is now O2-consuming, as the docstring always said. Round 2 picked the direction that consumes the strongest donor, which ran the peroxisomal acyl-CoA-oxidase lumps (r-0407..r-0413_x0, rxn09471/2_x0: acyl-CoA + O2 + NAD+ -> ... + H2O2 + NADH) only in reverse.
+- New branch: a substrate:cytochrome c oxidoreductase (only cyt c couples, both forms present, no O2/H2O2) runs cyt-c-reducing. Cyb2 L-lactate:cyt c rxn00145 has DB '?'. Its reverse, cyt c2+ reducing pyruvate, is about 0.44 V uphill (E0' cyt c +0.25 V; pyruvate/lactate -0.19 V). Together with the mitochondrial pyruvate carrier, that reverse direction was the 750-ATP loop.
+- Affected: rxn00145_m0 (Pc) and D-LACDcm_c0 (Cc, gene_5678). `etc_redox_o2_consuming=False` reproduces round 2.
+
+**Rules found while re-running both chains with the fixes above** (each is shared and logged in the chains):
+- `carboxylase_direction` / `apply_carboxylase_rule`: moved here from cc_full_lib and extended from HCO3- to CO2 as the carbon donor. Every ATP-dependent carboxylation (ATP + HCO3-/CO2 + X -> ADP + Pi + X-COO-) runs ATP-consuming.
+  - The Pc trigger: after F1-F5 the Pc s2 matrix rose to glucose CI 31 (> CFCMM 30). The route was cytosolic pyruvate carboxylase rxn11274_c0 (written with CO2) forward plus mitochondrial rxn00250_m0 in reverse (OAA + ADP + Pi -> pyruvate + ATP + HCO3-), moving pyruvate into m0 through malate with no carrier H+ cost.
+  - With the rule the matrix is 30 / 22 with the MPC.
+  - Cc: r0822_c0 (biotin-carboxylase half-reaction, gene_7044) becomes ATP-consuming.
+- `hydrolysis_rule_direction(r, gene_ec)`: the guarded hydrolysis rule as a sign function, for reactions that never pass through `restore_directions`. These are V1 additions and the MSGapfill candidate pools and integrated reactions of both chains.
+  - Pc trigger: the s6 gapfill had added SAM hydrolase rxn00125 (EC 3.3.1.2, DB '?') in reverse, making SAM from MTA + homoserine without ATP.
+  - Cc trigger: its gapfill had added rxf00051 (pyruvate + Hcy + NH4+ -> cystathionine) and ACC deaminase rxn00738 in reverse.
+- `DIRECTION_CORRECTIONS['rxn01022']` + whitelist: MTAP runs MTA phosphorolysis (methionine salvage, KEGG M00034). DB '<' is the reverse. Before this, MTA from spermidine synthase could leave only through the reverse SAM hydrolase above.
+
+**DB default.** With `BIOT_MSDB_DIR` unset, `MSDB_DIR` now defaults to the pinned snapshot `cache/ModelSEEDDatabase_5389554a/Biochemistry` when it exists, never to the live checkout. `restore_directions` raises an error if the DB it needs is empty.
+
+**Validation unchanged.**
+- `run_atp_tests.py --only validate --skip-caecom` (into a scratch results dir) reproduces the CFCMM 251530/2/2 matrix exactly: 30 / 22 / 12 / 4 / 2 / 0 / 8.25. `A_validation_cfcmm.tsv` matches the shipped one in every value column.
+- `selftest.py`: 15/15 PASS, and `results/selftest.tsv` is byte-identical.
+- Not re-run: the fitted round-1 path (`run_atp_tests.py --greedy`) on the 255060 fixtures. Its `restore_directions` call now uses the guard, so its pre-graft model would change in the reactions listed above.
+
+## Round-3 adversarial verification (2026-11-19)
+- **CFCMM validation:** `run_atp_tests.py --only validate --skip-caecom` with the current code reproduces 30/22/12/4/2/0/8.25 for both CFCMM 251530/2/2 and the S11-derived template. `A_validation_cfcmm.tsv` is byte-identical to `results/` (`../integration/verify/round3/atp_harness_validate/`).
+- **F1 enumeration:** re-running `hydrolysis_rule_audit.py` gives byte-identical `results/hydrolysis_rule_audit_*.tsv` and summary.
+- **Caveat on `selftest.py`:** it reads `results/Phch4_2_curated_grafted*.json`. Those files date from 2026-11-13 00:55, before F1, so "15/15 byte-identical" is not evidence about F1 on the 255060 fixture path. A full fixture re-run with the current code (`run_atp_tests.py --only all --skip-caecom`, written to `../integration/verify/round3/atp_harness_all/`) gives:
+  - C pre-graft: glucose anaerobic 4.0 (3.5 before F1); glucose aerobic 4.
+  - D graft: 32 / 26 / 16 / 11, with glucose anaerobic 2.625 (2.41667 before).
+  - E un-fitted (default): 31 / 25 / 16 / 11.
+
+  `results/` was not overwritten. The round-1 fixture path is not part of the full-gene deliverable.
+- **Pc-only addition (not in this module):** `integration/pc/pc_full.py` adds `PC_DB_WHITELIST["rxn00379"]` (ATP sulfurylase, sulfate-activating, gene-gated). The shared `DB_DIRECTION_WHITELIST` and `DIRECTION_CORRECTIONS` are unchanged.

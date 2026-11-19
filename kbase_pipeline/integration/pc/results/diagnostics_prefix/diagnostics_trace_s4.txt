@@ -1,0 +1,55 @@
+s3 noCI+AOX+CIIIko 5.5
+   -5.999    CO2tm_m0 CO2 <=> CO2 | 
+   -9.499    H2Otm_c0 H2O <=> H2O | 
+   5.999    O2tm_m0 O2 <=> O2 | 
+   5.999    RTRANS45RXN2T4521845L2R91CCO45_h1f0f95c1_e0 H2O --> H2O | gene_3236
+   4.999    frxn16346_m0 O2 + 2 Ubiquinol-6 --> 2 H2O + 2 Ubiquinone-6 | gene_8346
+   1.0    r__DASH__017__DASH__xxx_e0 D-Glucose <=> D-Glucose | gene_11295 or gene_5758 or gen
+   2.0    r__DASH__1379_m0 L-Lactate <=> L-Lactate | gene_8144
+   -0.0    r__DASH__1380_e0 H+ + L-Lactate <=> H+ + L-Lactate | gene_8144
+   2.0    rxn00145_m0 2.0 Cytochrome c3+ + L-Lactate <=> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+ | gene_7290 or gene_7290
+   2.0    rxn00154_m0 NAD + CoA + Pyruvate --> NADH + CO2 + Acetyl-CoA | gene_11601
+   2.0    rxn00248_m0 NAD + L-Malate <=> NADH + Oxaloacetate + H+ | gene_144
+   -2.0    rxn00499_c0 NAD + L-Lactate <=> NADH + Pyruvate + H+ | gene_10045
+   2.0    rxn00505_m0 NAD + Isocitrate <=> NADH + CO2 + 2-Oxoglutarate | (gene_406 or gene_1085) or gen
+   2.0    rxn00781_c0 NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate | gene_11795
+   -5.999    rxn05467_c0 CO2 <=> CO2 | 
+   5.999    rxn05468_c0 O2 --> O2 | 
+   2.0    rxn06109_m0 Succinate + Ubiquinone-6 <=> Fumarate + Ubiquinol-6 | gene_3819
+   2.0    rxn08094_m0 NAD + CoA + 2-Oxoglutarate <=> NADH + CO2 + Succinyl-CoA | (gene_11601 or gene_7723) or g
+   1.5    rxn08173_m0 ADP + Phosphate + 4 H+ --> H2O + ATP + 3 H+ | (gene_1505 and gene_3270 and g
+   3.499    rxn09121_c0 Phosphate <=> Phosphate | gene_3900 or gene_8036
+   7.999    rxn09523_m0 NADH + H+ + Ubiquinone-6 --> NAD + Ubiquinol-6 | gene_7573
+   3.499    rxn09780_c0 ATP + ADP + H+ <=> ATP + ADP + H+ | gene_5612
+   1.0    rxn35347_m0 O2 + 8 H+ + 4 Cytochrome c2+ --> 2 H2O + 4 H+ + 4 Cytochrome c3+ | gene_5767 and gene_6694 and ge
+s4 noCI+AOX+CIIIko 7.0
+   -3.999    CO2tm_m0 CO2 <=> CO2 | 
+   -10.998    H2Otm_c0 H2O <=> H2O | 
+   3.999    O2tm_m0 O2 <=> O2 | 
+   5.999    RTRANS45RXN2T4521845L2R91CCO45_h1f0f95c1_e0 H2O --> H2O | gene_3236
+   2.0    frxn16346_m0 O2 + 2 Ubiquinol-6 --> 2 H2O + 2 Ubiquinone-6 | gene_8346
+   1.0    r__DASH__017__DASH__xxx_e0 D-Glucose <=> D-Glucose | gene_11295 or gene_5758 or gen
+   -3.999    r__DASH__1171_m0 Carnitine + O-Acetylcarnitine <=> Carnitine + O-Acetylcarnitine | gene_5649
+   3.999    r__DASH__1379_m0 L-Lactate <=> L-Lactate | gene_8144
+   -0.0    r__DASH__1380_e0 H+ + L-Lactate <=> H+ + L-Lactate | gene_8144
+   3.999    rxn00145_m0 2.0 Cytochrome c3+ + L-Lactate <=> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+ | gene_7290 or gene_7290
+   3.999    rxn00154_m0 NAD + CoA + Pyruvate --> NADH + CO2 + Acetyl-CoA | gene_11601
+   3.999    rxn00161_c0 NADP + L-Malate --> NADPH + CO2 + Pyruvate | gene_8894
+   -2.0    rxn00184_c0 H2O + NADP + L-Glutamate <-- NADPH + NH3 + 2-Oxoglutarate + H+ | gene_12252
+   -3.999    rxn00429_c0 H2O + NAD + Formaldehyde <=> NADH + Formate + 2.0 H+ | gene_4203
+   -4.0    rxn00499_c0 NAD + L-Lactate <=> NADH + Pyruvate + H+ | gene_10045
+   -2.0    rxn00536_c0 NADP + Ethanol <=> NADPH + H+ + Acetaldehyde | gene_9020
+   -2.0 V1 rxn00692_c0 H2O + Glycine + 5-10-Methylenetetrahydrofolate <=> L-Serine + Tetrahydrofolate | gene_10047
+   2.0    rxn00765_c0 NADPH + H+ + D-Glyceraldehyde <=> NADP + Glycerol | gene_9020
+   2.0    rxn00781_c0 NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate | gene_11795
+   2.0 V1 rxn00906_c0 NAD + 5-10-Methylenetetrahydrofolate <=> NADH + 5-10-Methenyltetrahydrofolate | gene_604
+   2.0    rxn00907_c0 NADP + 5-10-Methylenetetrahydrofolate <=> NADPH + 5-10-Methenyltetrahydrofolate | gene_1816
+   2.0 V1 rxn00908_c0 NAD + Glycine + Tetrahydrofolate <=> NADH + CO2 + NH3 + 5-10-Methylenetetrahydrofolate | gene_3221 or gene_6074 or gene
+   2.0    rxn01101_c0 NAD + 3-Phosphoglycerate --> NADH + H+ + 3-Phosphonooxypyruvate | gene_7231
+   -5.999    rxn05467_c0 CO2 <=> CO2 | 
+   5.999    rxn05468_c0 O2 --> O2 | 
+   3.0    rxn08173_m0 ADP + Phosphate + 4 H+ --> H2O + ATP + 3 H+ | (gene_1505 and gene_3270 and g
+   3.0    rxn09121_c0 Phosphate <=> Phosphate | gene_3900 or gene_8036
+   3.999    rxn09523_m0 NADH + H+ + Ubiquinone-6 --> NAD + Ubiquinol-6 | gene_7573
+   3.0    rxn09780_c0 ATP + ADP + H+ <=> ATP + ADP + H+ | gene_5612
+   2.0    rxn35347_m0 O2 + 8 H+ + 4 Cytochrome c2+ --> 2 H2O + 4 H+ + 4 Cytochrome c3+ | gene_5767 and gene_6694 and ge

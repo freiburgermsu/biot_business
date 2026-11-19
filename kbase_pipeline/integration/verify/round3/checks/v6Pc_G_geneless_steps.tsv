@@ -1,0 +1,9 @@
+target	reaction	flux	name	db_ec	kofam_genes_for_ec	genes_exist_but_geneless	eq
+spermidine	rxn05104_c0	0.40450965	S-methyl-5-thio-D-ribulose-1-phosphate hydro-lyase	4.2.1.109		False	methylthioribulose-1-phosphate --> H2O + 2,3-diketo5-methylthio-1-phosphopentane
+THF(folate)	rxn00333_c0	0.0156435	Glycolate:oxygen 2-oxidoreductase	1.1.3.15		False	O2 + Glycolate --> H2O2 + Glyoxalate
+THF(folate)	rxn00979_c0	0.0156435	glycolaldehyde:NAD+ oxidoreductase	1.2.1.21		False	H2O + NAD + Glycolaldehyde --> NADH + 2 H+ + Glycolate
+FAD(riboflavin)	rxn05039_c0	0.5	R07280	3.1.3.-,3.1.3.104	gene_10699 gene_10843 gene_10888 gene_11182 gene_11457 gene_1647 gene_3073 gene_387	True	H2O + 5-Amino-6--5-phosphoribitylaminouracil --> Phosphate + 4--1-D-Ribitylamino-5-aminouracil
+CoA(pantothenate)	rxn02175_c0	0.5	ATP:pantetheine-4'-phosphate adenylyltransferase	2.7.7.3		False	ATP + Phosphopantetheine --> PPi + Dephospho-CoA
+CoA(pantothenate)	rxn12510_c0	0.5	ATP:pantothenate 4'-phosphotransferase	2.7.1.33		False	ATP + PAN --> ADP + H+ + 4-phosphopantothenate
+NAD(nicotinate)	rxn02989_c0	-0.0156435	R04293			False	H2O + Quinolinate <-- 2-Amino-3-carboxymuconate semialdehyde
+L-methionine	rxn04954_c0	-0.5	5-methyltetrahydrofolate:NAD+ oxidoreductase	1.5.1.20		False	NAD + 5-Methyltetrahydrofolate <-- NADH + H+ + 5-10-Methylenetetrahydrofolate

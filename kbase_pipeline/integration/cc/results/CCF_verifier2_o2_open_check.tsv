@@ -1,0 +1,41 @@
+biomass	test	value	detail	pass
+bio1_nosterol_noheme	structural open oxidant-forming directions	0.0		True
+bio1_nosterol_noheme	max net O2 secretion, O2 uptake open [catalase_SOD_open]	0.0		True
+bio1_nosterol_noheme	max net O2 secretion, O2 uptake open [catalase_SOD_blocked]	0.0		True
+bio1_nosterol_noheme	max O2 demand, O2 closed: cpd00007_c0	0.0		True
+bio1_nosterol_noheme	max O2 demand, O2 closed: cpd00007_e0	0.0		True
+bio1_nosterol_noheme	max O2 demand, O2 closed: cpd00007_m0	0.0		True
+bio1_nosterol_noheme	max H2O2 demand, O2 closed: cpd00025_c0	0.0		True
+bio1_nosterol_noheme	max H2O2 demand, O2 closed: cpd00025_e0	0.0		True
+bio1_nosterol_noheme	max H2O2 demand, O2 closed: cpd00025_m0	0.0		True
+bio1_nosterol_noheme	max H2O2 demand, O2 closed: cpd00025_x0	0.0		True
+bio1_nosterol_hemin	structural open oxidant-forming directions	0.0		True
+bio1_nosterol_hemin	max net O2 secretion, O2 uptake open [catalase_SOD_open]	0.0		True
+bio1_nosterol_hemin	max net O2 secretion, O2 uptake open [catalase_SOD_blocked]	0.0		True
+bio1_nosterol_hemin	max O2 demand, O2 closed: cpd00007_c0	0.0		True
+bio1_nosterol_hemin	max O2 demand, O2 closed: cpd00007_e0	0.0		True
+bio1_nosterol_hemin	max O2 demand, O2 closed: cpd00007_m0	0.0		True
+bio1_nosterol_hemin	max H2O2 demand, O2 closed: cpd00025_c0	0.0		True
+bio1_nosterol_hemin	max H2O2 demand, O2 closed: cpd00025_e0	0.0		True
+bio1_nosterol_hemin	max H2O2 demand, O2 closed: cpd00025_m0	0.0		True
+bio1_nosterol_hemin	max H2O2 demand, O2 closed: cpd00025_x0	0.0		True
+bio1_ergosterol_noheme	structural open oxidant-forming directions	0.0		True
+bio1_ergosterol_noheme	max net O2 secretion, O2 uptake open [catalase_SOD_open]	0.0		True
+bio1_ergosterol_noheme	max net O2 secretion, O2 uptake open [catalase_SOD_blocked]	0.0		True
+bio1_ergosterol_noheme	max O2 demand, O2 closed: cpd00007_c0	0.0		True
+bio1_ergosterol_noheme	max O2 demand, O2 closed: cpd00007_e0	0.0		True
+bio1_ergosterol_noheme	max O2 demand, O2 closed: cpd00007_m0	0.0		True
+bio1_ergosterol_noheme	max H2O2 demand, O2 closed: cpd00025_c0	0.0		True
+bio1_ergosterol_noheme	max H2O2 demand, O2 closed: cpd00025_e0	0.0		True
+bio1_ergosterol_noheme	max H2O2 demand, O2 closed: cpd00025_m0	0.0		True
+bio1_ergosterol_noheme	max H2O2 demand, O2 closed: cpd00025_x0	0.0		True
+bio1_ergosterol_hemin	structural open oxidant-forming directions	0.0		True
+bio1_ergosterol_hemin	max net O2 secretion, O2 uptake open [catalase_SOD_open]	0.0		True
+bio1_ergosterol_hemin	max net O2 secretion, O2 uptake open [catalase_SOD_blocked]	0.0		True
+bio1_ergosterol_hemin	max O2 demand, O2 closed: cpd00007_c0	0.0		True
+bio1_ergosterol_hemin	max O2 demand, O2 closed: cpd00007_e0	0.0		True
+bio1_ergosterol_hemin	max O2 demand, O2 closed: cpd00007_m0	0.0		True
+bio1_ergosterol_hemin	max H2O2 demand, O2 closed: cpd00025_c0	0.0		True
+bio1_ergosterol_hemin	max H2O2 demand, O2 closed: cpd00025_e0	0.0		True
+bio1_ergosterol_hemin	max H2O2 demand, O2 closed: cpd00025_m0	0.0		True
+bio1_ergosterol_hemin	max H2O2 demand, O2 closed: cpd00025_x0	0.0		True

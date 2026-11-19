@@ -15,7 +15,9 @@ add_evidence_transporters(model, rows)    -> adds a transport reaction ONLY when
 The family -> substrate map below is background knowledge (flagged in every row); the reaction
 stoichiometry is validated against the cited template / ModelSEED DB entry at run time.
 """
+import gzip
 import json
+import os
 from collections import defaultdict
 
 import pandas as pd
@@ -25,7 +27,15 @@ from common import (DOMAIN_JSON, TEMPLATE_CACHE, base_id, db_formula_charge, msd
                     msdb_reactions)
 
 INTRACELLULAR = ("c0", "m0", "x0", "r0", "v0", "g0", "n0")
-TPM_ANNO = "/home/freiburger/Documents/biot_business/P_chrysosporium/Pchry_transcriptomics_data/TPM_filtered_DESeq_cazyme_anno_08272025.csv"
+# integration round (2026-11-13): BIOT_TPM_ANNO overrides the JGI-name table path (needed on poplar, where the
+# default absolute /home path does not exist and _jgi_names() would silently return {})
+TPM_ANNO = os.environ.get("BIOT_TPM_ANNO") or \
+    "/home/freiburger/Documents/biot_business/P_chrysosporium/Pchry_transcriptomics_data/TPM_filtered_DESeq_cazyme_anno_08272025.csv"
+# integration round: BIOT_DOMAIN_SOURCE=full reads Pfam (all GA domains, not only KBase's single best Pfam per gene) and
+# COG from full_annotation/pfam_kofam/results (all 12,256 JGI genes); default 'kbase' = DomainAnnotation 255060/27/1
+DOMAIN_SOURCE = os.environ.get("BIOT_DOMAIN_SOURCE", "kbase")
+FULL_ANNOT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                              "full_annotation", "pfam_kofam", "results")
 
 # compound -> transporter family evidence and matching reaction
 # stoich keys: (cpd, compartment) ; source: 'template' (12998/5/7 id with _c) or 'msdb'
@@ -73,7 +83,27 @@ WEAK_OR_NONE = {
 }
 
 
+def _domain_hits_full(org="Phchr4_2"):
+    """{accession: {gene: best bitscore}} from the full-proteome Pfam 35 GA scan (dom_score) and rpsblast COG
+    (bitscore) of full_annotation/pfam_kofam (every JGI gene, every domain)."""
+    hits = defaultdict(dict)
+    for fn, acc_col, sc_col in ((f"pfam_domains_{org}.tsv.gz", "pfam_acc", "dom_score"),
+                                (f"cog_hits_{org}.tsv.gz", "cog", "bitscore")):
+        with gzip.open(os.path.join(FULL_ANNOT_DIR, fn), "rt") as fh:
+            rows = [ln for ln in fh if not ln.startswith("#")]
+        hdr = rows[0].rstrip("\n").split("\t")
+        ia, isc, ig = hdr.index(acc_col), hdr.index(sc_col), hdr.index("gene_id")
+        for ln in rows[1:]:
+            f = ln.rstrip("\n").split("\t")
+            a, g, v = f[ia], f[ig], float(f[isc])
+            if v > hits[a].get(g, float("-inf")):
+                hits[a][g] = v
+    return hits
+
+
 def _domain_hits():
+    if DOMAIN_SOURCE == "full":
+        return _domain_hits_full()
     d = json.load(open(DOMAIN_JSON))
     hits = defaultdict(dict)
     for _c, feats in d["data"].items():

@@ -1,0 +1,216 @@
+{
+ "A_fail": [],
+ "A_tests": 244,
+ "B_fail": [],
+ "B_tests": 60,
+ "C1_structural_violations": [
+  "rxn09566_c0"
+ ],
+ "C2": {
+  "H2O2_consumed_noncatalase": 0.0,
+  "H2O2_from_O2_consuming_oxidases": 0.037995,
+  "H2O2_from_other_sources": 0.0,
+  "catalase_O2_le_half_oxidase_H2O2": true,
+  "catalase_SOD_O2_out": 0.0189975,
+  "growth_O2_open": 0.415183,
+  "max_net_O2_secretion_O2_uptake_open": 0.0,
+  "noncatalase_O2_producers_at_optimum": []
+ },
+ "D": {
+  "anti_db_flux_at_optimum": [
+   "rxn00781_c0(2.21685062,wl=True)",
+   "rxn01022_c0(0.00203106,wl=True)",
+   "rxn03063_c0(0.01802438,wl=True)"
+  ],
+  "my_matcher_directional_but_chain_undetermined": [],
+  "open_against_db_nonwhitelisted": [
+   "rxn09417_m0"
+  ]
+ },
+ "E": {
+  "flagged": [
+   "aer:EX_cpd00020_e0:12.5:3.125",
+   "aer:EX_cpd11746_e0:20.0:-0.5634",
+   "aer:EX_cpd11791_e0:30.0:-0.8451",
+   "an:EX_cpd11746_e0:1.333333:-0.0376",
+   "an:EX_cpd11791_e0:2.0:-0.0563"
+  ],
+  "rows": 1330
+ },
+ "F": {
+  "C_biomass": 14.259962,
+  "C_in": 17.518817,
+  "C_out": 5.83965,
+  "residual": -2.580794,
+  "unbalanced_reactions_with_flux": [
+   "rxn13297_c0"
+  ],
+  "unknown_formula_items_with_flux": [
+   "ASPARAGHYD__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0",
+   "GLUTAMINESYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0",
+   "RXN__DASH__45__DASH__10058__DASH__45__DASH__L2R_c0",
+   "bio1:cpd11493_c0",
+   "bio1:cpd12370_c0",
+   "bio1:cpd17041_c0",
+   "bio1:cpd17042_c0",
+   "bio1:cpd17043_c0",
+   "frxn35348_m0",
+   "r0481_c0",
+   "r0482_c0",
+   "r__DASH__0070_c0",
+   "r__DASH__0072_c0",
+   "r__DASH__0221_c0",
+   "r__DASH__1024_c0",
+   "r__DASH__10__DASH__hm_c0",
+   "r__DASH__12__DASH__hm_c0",
+   "r__DASH__14__DASH__hm_c0",
+   "r__DASH__8__DASH__hm_c0",
+   "rxn05235_c0",
+   "rxn06023_c0",
+   "rxn13782_c0",
+   "rxn13783_c0",
+   "rxn13784_c0",
+   "rxn30430_c0",
+   "rxn30431_c0",
+   "rxn35347_m0"
+  ]
+ },
+ "G": [
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.0,
+   "max_de_novo": 0.0,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 0,
+   "route_reactions": 0,
+   "target": "L-cysteine"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 0.809019,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 1,
+   "route_reactions": 93,
+   "target": "spermidine"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 0.031287,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 2,
+   "route_reactions": 104,
+   "target": "THF(folate)"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 5.749598,
+   "max_de_novo_gene_supported_only": 5.740413,
+   "route_geneless_nontransport": 0,
+   "route_reactions": 87,
+   "target": "TPP(thiamine)"
+  },
+  {
+   "geneless_with_kofam_gene": 1,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 2.116618,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 1,
+   "route_reactions": 111,
+   "target": "FAD(riboflavin)"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 0.023697,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 2,
+   "route_reactions": 85,
+   "target": "CoA(pantothenate)"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 7.445803,
+   "max_de_novo_gene_supported_only": 7.434257,
+   "route_geneless_nontransport": 0,
+   "route_reactions": 51,
+   "target": "PLP(pyridoxal)"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 0.0,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 0,
+   "route_reactions": 0,
+   "target": "biotin"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.415183,
+   "max_de_novo": 0.031287,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 1,
+   "route_reactions": 83,
+   "target": "NAD(nicotinate)"
+  },
+  {
+   "geneless_with_kofam_gene": 0,
+   "growth_target_uptakes_closed": 0.212564,
+   "max_de_novo": 0.023697,
+   "max_de_novo_gene_supported_only": 0.0,
+   "route_geneless_nontransport": 1,
+   "route_reactions": 61,
+   "target": "L-methionine"
+  }
+ ],
+ "G_geneless_with_genes": [
+  "FAD(riboflavin):rxn05039_c0:3.1.3.-,3.1.3.104:gene_10699 gene_10843 gene_10888 gene_11182 gene_11457 gene_1647 gene_3073 gene_387"
+ ],
+ "H": {
+  "ATP_acetate_aerobic": 8.0,
+  "ATP_acetate_anaerobic": 0.0,
+  "ATP_glucose_aerobic": 30.0,
+  "ATP_glucose_anaerobic": 2.0,
+  "ATP_nocarbon_aerobic": 0.0,
+  "glucose_aerobic+ALL_free_uniports": 31.0,
+  "nocarbon_aerobic+ALL_free_uniports": 0.0,
+  "nocarbon_aerobic+Cyb2_reversible(MPC present)": 750.0,
+  "nocarbon_aerobic+Cyb2_reversible+free_pyruvate_uniport": 1000.0,
+  "nocarbon_aerobic+free_uniport_cpd00009_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00020_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00022_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00023_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00024_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00029_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00032_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00033_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00035_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00036_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00041_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00054_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00080_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00095_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00100_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00106_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00130_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00137_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00159_c0m0": 0.0,
+  "nocarbon_aerobic+free_uniport_cpd00221_c0m0": 0.0
+ },
+ "H_cytc_oxidising_open": [
+  "r963_m0",
+  "rxn35347_m0"
+ ],
+ "I_count": 65,
+ "growth_simulation_medium": 0.415183,
+ "model": "/scratch/afreiburger/biot_poplar/integration/verify5/../pc/models/Phchr4_2_pc_full_final.json",
+ "n_genes": 826,
+ "n_metabolites": 9221,
+ "n_orphan_metabolites": 7211,
+ "n_reactions": 2043,
+ "tag": "fixerPc"
+}

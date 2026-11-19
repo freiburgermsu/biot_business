@@ -263,7 +263,7 @@ def _walk_bad(x, path="", out=None):
     return out
 
 
-def typespec_check(out, source, genome_ids, template, check_genome_ref=True):
+def typespec_check(out, source, genome_ids, template, check_genome_ref=True, genome_info=None):
     from fetch_typespec import fetch_type_info
     import jsonschema
     ti = fetch_type_info("KBaseFBA.FBAModel")
@@ -318,8 +318,11 @@ def typespec_check(out, source, genome_ids, template, check_genome_ref=True):
     res["template_ref"] = out["template_ref"]
     res["template_ref_resolved"] = "/".join(str(template["info"][i]) for i in (6, 0, 4))
     if check_genome_ref:
-        api = bt._kbase_api()
-        info = api.ws_client.get_object_info3({"objects": [{"ref": out["genome_ref"]}]})["infos"][0]  # read-only
+        if genome_info is not None:      # cached read-only object_info (offline runs, e.g. run_full.sh on poplar)
+            info = genome_info
+        else:
+            api = bt._kbase_api()
+            info = api.ws_client.get_object_info3({"objects": [{"ref": out["genome_ref"]}]})["infos"][0]  # read-only
         res["genome_ref"] = out["genome_ref"]
         res["genome_ref_type"] = info[2]
         res["genome_ref_name"] = info[1]
@@ -346,7 +349,7 @@ def validate(curated_json, source_ref, exported_json, atp="default", label=None,
     os.makedirs(RESULTS, exist_ok=True)
     label = label or os.path.basename(exported_json).replace(".fbamodel.json", "").replace(".json", "")
     cur = ex.load_curated(curated_json)
-    source = ex.fetch_object(source_ref)
+    source = ex.load_source(source_ref)
     with open(exported_json) as fh:
         out = json.load(fh)
     rt = rebuild_cobra(out, source["info"])

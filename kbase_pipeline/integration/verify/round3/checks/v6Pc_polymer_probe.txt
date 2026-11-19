@@ -1,0 +1,4 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+growth as model 0.612993; glycogen rebalanced 0.612993; + glucan/mannan rebalanced 0.612993
+uptakes at their bound (rebalanced): ['EX_cpd00033_e0', 'EX_cpd00035_e0', 'EX_cpd00041_e0', 'EX_cpd00054_e0', 'EX_cpd00084_e0', 'EX_cpd00132_e0', 'EX_cpd00161_e0', 'EX_cpd00218_e0', 'EX_cpd00220_e0', 'EX_cpd00305_e0', 'EX_cpd00644_e0', 'EX_cpd01329_e0', 'EX_cpd01399_e0']
