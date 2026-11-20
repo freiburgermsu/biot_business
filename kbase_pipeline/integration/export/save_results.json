@@ -168,5 +168,23 @@
   "via": "kb_uploadmethods/import_tsv_as_expression_matrix_from_staging (EE2 job 6aff6ac14694a2f6923c886e)",
   "report_ref": "276551/48/1",
   "staging_tsv_md5": "023cec1bc567fda2965c4f46458813c3"
+ },
+ {
+  "name": "KirkDefined_aerobic",
+  "ref": "276551/49/1",
+  "type": "KBaseBiochem.Media-4.2",
+  "saved": "2026-11-20T23:10:39+0000",
+  "size": 3145,
+  "payload_md5": "b97e3fbab4a3abf32dd6750eec1f3311",
+  "version_note": "new (defined medium, Kirk et al. 1978)"
+ },
+ {
+  "name": "Phchr4_2_pc_full_final",
+  "ref": "276551/42/2",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-11-20T23:10:40+0000",
+  "size": 5360351,
+  "payload_md5": "432d2c3b8f86d78033ac15540cedfa84",
+  "version_note": "v2 (2026-11-20 user decisions D1-D3)"
  }
 ]
