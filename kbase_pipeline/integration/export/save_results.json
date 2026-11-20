@@ -158,5 +158,15 @@
   "saved": "2026-11-19T21:30:58+0000",
   "size": 2340482,
   "payload_md5": "c4340bcb315dda42b3aca120c1ea87cb"
+ },
+ {
+  "name": "Phchr4_2_expression_log2tpmlike",
+  "ref": "276551/47/1",
+  "type": "KBaseFeatureValues.ExpressionMatrix-1.0",
+  "saved": "2026-11-20T18:40:18+0000",
+  "size": 871069,
+  "via": "kb_uploadmethods/import_tsv_as_expression_matrix_from_staging (EE2 job 6aff6ac14694a2f6923c886e)",
+  "report_ref": "276551/48/1",
+  "staging_tsv_md5": "023cec1bc567fda2965c4f46458813c3"
  }
 ]
