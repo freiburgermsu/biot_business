@@ -64,6 +64,16 @@ Each medium has these files:
   - Each gapfill medium also has its `simulation_counterpart` and an `opened` block: the opened compounds, both caps, their carbon atoms, and the maximum carbon they can supply.
 - **`checks/`**: see below.
 
+## Defined medium `KirkDefined_aerobic` (v2, 2026-11-20)
+Built by `scripts/build_defined_media.py` (it does not touch the files above or `media_build_meta.json`; its own meta is `out/defined_media_build_meta.json`). Use: **simulation** and prototrophy tests (the Phchr4_2 chain v2 amino-acid pass, `integration/pc`); not a gapfill medium.
+```bash
+cd scripts; BIOT_MSDB_DIR=../../atp_harness/cache/ModelSEEDDatabase_5389554a/Biochemistry ~/Documents/py_venv/bin/python -I build_defined_media.py
+```
+- **Source.** Kirk TK, Schultz E, Connors WJ, Lorenz LF, Zeikus JG (1978) Influence of culture parameters on lignin metabolism by *Phanerochaete chrysosporium*. Arch Microbiol 117:277–285, doi:10.1007/BF00738547: a chemically defined glucose / ammonium tartrate / mineral-salts medium supports growth; "thiamine was the only vitamin required"; the nitrogen source is not critical. Salts and trace elements as transcribed (citing Kirk et al. 1978) in the HCLN recipe of PMC11921375 (2025); thiamine·HCl 1 mg/L as in PMC9077766.
+- **Composition (21 compounds).** D-glucose 28 mM; NH4+ 2.4 mM (1.2 mM ammonium tartrate; tartrate not offered); KH2PO4 1.470 mM; Mg2+ 0.215 mM; sulfate 0.220 mM; Ca2+ 0.0908 mM; Cl- 0.199 mM; Na+ 0.0172 mM; Fe2+ and Fe3+ 0.36 µM each; Mn2+ 2.96 µM; Zn2+ 0.62 µM; Cu2+ 0.040 µM; Co2+ 0.65 µM; molybdate 0.049 µM; thiamine 2.96 µM; O2, CO2, H2O, H+ (pH 4.5). Not offered: tartrate, the 2,2-dimethylsuccinate buffer, nitrilotriacetate, B, Al, every amino acid and every other vitamin.
+- **Bounds.** As `build_media.py`: inorganics, O2, CO2, H2O and H+ at -100 / +100; glucose and thiamine capped at k x conc with k = 10 glc-eq/gDW/h / 28 mM = 0.357 L/gDW/h (glucose 10, thiamine 0.00106 mmol/gDW/h). Fe3+ is offered with Fe2+ because FeSO4 autoxidises in aerated medium and the Fungi-template bio1 needs both.
+- **Checks.** The TSV is re-parsed as the KBase importer would and compared with the JSON (21/21 rows). Exported as a KBase Media object by `integration/export/build_media.py`.
+
 ## Which medium each pipeline step uses
 The rule is simple:
 - A step that **adds reactions**, or that only asks "can it grow at all?" before a gapfill, uses a **gapfill** medium.
@@ -318,3 +328,7 @@ Not done in this round, because it is out of scope and would change the simulati
   snapshot path. The revision `5389554a Fri Oct 30 16:45:50 2026 -0500` is the same, so every medium is byte-identical.
 - `probe_gapfill_media.py` is not part of `run_all.sh` (it probes only round-1 sibling models). Its two `checks/gapfill_media_probe*.tsv`
   files are kept from the earlier run as round-1 records.
+
+### v2 (2026-11-20): defined medium
+- `scripts/build_defined_media.py` (new) writes `out/KirkDefined_aerobic.{tsv,json,kbase_media.json}` and `out/defined_media_build_meta.json`. Every existing file in `out/` is unchanged.
+

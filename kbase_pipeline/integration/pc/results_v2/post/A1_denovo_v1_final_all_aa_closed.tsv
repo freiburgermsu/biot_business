@@ -1,0 +1,13 @@
+group	target	name	max_denovo
+aa_Pro	cpd00129_c0	L-proline	0.0
+aa_Lys	cpd00039_c0	L-lysine	0.0
+aa_Ile	cpd00322_c0	L-isoleucine	0.0
+aa_chorismate	cpd00216_c0	chorismate	0.0
+aa_Phe	cpd00066_c0	L-phenylalanine	0.0
+aa_Tyr	cpd00069_c0	L-tyrosine	0.0
+aa_Trp	cpd00065_c0	L-tryptophan	0.0
+aa_Arg	cpd00051_c0	L-arginine	0.0
+aa_His	cpd00119_c0	L-histidine	0.0
+aa_Glu	cpd00023_c0	L-glutamate	0.0
+aa_Met	cpd00060_c0	L-methionine	6.967738
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	0.0

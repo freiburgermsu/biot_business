@@ -16,3 +16,5 @@ integration/verify/**/*.json
 !integration/verify/**/*summary*.json
 # downloaded third-party literature/model files (re-fetch per research/sterol scripts)
 research/sterol/lit/
+# raw KEGG REST downloads (re-fetched by make_kegg_aa_table.py; not redistributed)
+integration/pc/inputs/kegg_raw_aa/

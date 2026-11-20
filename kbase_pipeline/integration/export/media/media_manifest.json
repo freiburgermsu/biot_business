@@ -76,6 +76,21 @@
  },
  {
   "aerobic": true,
+  "bytes": 3937,
+  "ids_not_in_biochem_489_6_15": [],
+  "kbase_to_cobra_bounds_equal_chain_json": true,
+  "md5": "21f7e15c859ccbab10d328bf4a94243c",
+  "media_json": "integration/export/media/KirkDefined_aerobic.media.json",
+  "n_compounds": 21,
+  "name": "KirkDefined_aerobic",
+  "same_values_as_round2_kbase_media_json": true,
+  "same_values_as_staging_tsv": true,
+  "staging_tsv": "media/out/KirkDefined_aerobic.tsv",
+  "staging_tsv_md5": "1b20ca0535adba381ca6484ae7df7dec",
+  "use": "simulation"
+ },
+ {
+  "aerobic": true,
   "bytes": 10416,
   "ids_not_in_biochem_489_6_15": [],
   "kbase_to_cobra_bounds_equal_chain_json": true,

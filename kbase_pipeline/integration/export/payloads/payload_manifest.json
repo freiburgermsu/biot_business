@@ -1,14 +1,14 @@
 [
  {
-  "data_bytes": 5333713,
+  "data_bytes": 5360351,
   "jsonschema_errors": 0,
   "kind": "FBAModel",
   "meta_bytes": 303,
   "name": "Phchr4_2_pc_full_final",
   "name_exists_in_ws_276551": false,
   "payload": "integration/export/payloads/Phchr4_2_pc_full_final.save_objects.json",
-  "payload_bytes": 5334754,
-  "payload_md5": "6210cd331e9307a7f50e13d4b992e78e",
+  "payload_bytes": 5361420,
+  "payload_md5": "432d2c3b8f86d78033ac15540cedfa84",
   "type": "KBaseFBA.FBAModel-15.0",
   "validation": "integration/export/results/Phchr4_2_pc_full_final_validation.json"
  },
@@ -126,6 +126,19 @@
   "payload": "integration/export/payloads/ATP_nocarbon.save_objects.json",
   "payload_bytes": 2115,
   "payload_md5": "2b84eea123dc413994c32bc8efe1a1bf",
+  "type": "KBaseBiochem.Media-4.2",
+  "validation": "integration/export/media/media_manifest.json"
+ },
+ {
+  "data_bytes": 3151,
+  "jsonschema_errors": 0,
+  "kind": "Media",
+  "meta_bytes": 113,
+  "name": "KirkDefined_aerobic",
+  "name_exists_in_ws_276551": false,
+  "payload": "integration/export/payloads/KirkDefined_aerobic.save_objects.json",
+  "payload_bytes": 3732,
+  "payload_md5": "b97e3fbab4a3abf32dd6750eec1f3311",
   "type": "KBaseBiochem.Media-4.2",
   "validation": "integration/export/media/media_manifest.json"
  },

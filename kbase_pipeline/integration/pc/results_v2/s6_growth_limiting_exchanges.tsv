@@ -1,0 +1,14 @@
+model	exchange	uptake	reduced_cost	name
+s6_simulation_medium	EX_cpd00220_e0	4.92e-06	-204.2128	Riboflavin
+s6_gapfill_medium	EX_cpd01329_e0	0.220381	-1.453	Maltohexaose
+s6_gapfill_medium	EX_cpd15495_e0	0.0728493	-1.2108	Maltopentaose
+s6_gapfill_medium	EX_cpd01399_e0	0.0948798	-0.9686	Maltotetraose
+s6_gapfill_medium	EX_cpd01262_e0	0.506517	-0.7265	Amylotriose
+s6_gapfill_medium	EX_cpd00065_e0	0.031287	-0.5045	L-Tryptophan
+s6_gapfill_medium	EX_cpd00076_e0	0.0996001	-0.4843	Sucrose
+s6_gapfill_medium	EX_cpd00179_e0	2.58775	-0.4843	Maltose
+s6_gapfill_medium	EX_cpd00066_e0	0.137367	-0.4197	L-Phenylalanine
+s6_gapfill_medium	EX_cpd00069_e0	0.12774	-0.4076	L-Tyrosine
+s6_gapfill_medium	EX_cpd00060_e0	0.0762737	-0.3027	L-Methionine
+s6_gapfill_medium	EX_cpd00039_e0	0.208827	-0.2987	L-Lysine
+s6_gapfill_medium	EX_cpd00107_e0	0.309168	-0.2946	L-Leucine

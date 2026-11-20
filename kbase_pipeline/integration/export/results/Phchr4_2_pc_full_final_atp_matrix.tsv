@@ -11,13 +11,13 @@ noCI	no_carbon_aerobic	0.0	0.0	0.0	optimal	optimal	True	True
 noCI	acetate_aerobic	5.0	5.0	5.0	optimal	optimal	True	True
 noCI	acetate_anaerobic	0.0	0.0	0.0	substrate_not_catabolized	substrate_not_catabolized	True	True
 noCI	no_carbon_anaerobic	0.0	0.0	0.0	optimal	optimal	True	True
-AOX_CIIIko	glucose_aerobic	13.5	13.5	13.5	optimal	optimal	True	True
+AOX_CIIIko	glucose_aerobic	12.0	12.0	12.0	optimal	optimal	True	True
 AOX_CIIIko	glucose_anaerobic	2.0	2.0	2.0	optimal	optimal	True	True
 AOX_CIIIko	no_carbon_aerobic	0.0	0.0	0.0	optimal	optimal	True	True
 AOX_CIIIko	acetate_aerobic	2.0	2.0	2.0	optimal	optimal	True	True
 AOX_CIIIko	acetate_anaerobic	0.0	0.0	0.0	substrate_not_catabolized	substrate_not_catabolized	True	True
 AOX_CIIIko	no_carbon_anaerobic	0.0	0.0	0.0	optimal	optimal	True	True
-noCI_AOX_CIIIko	glucose_aerobic	5.5	5.5	5.5	optimal	optimal	True	True
+noCI_AOX_CIIIko	glucose_aerobic	4.0	4.0	4.0	optimal	optimal	True	True
 noCI_AOX_CIIIko	glucose_anaerobic	2.0	2.0	2.0	optimal	optimal	True	True
 noCI_AOX_CIIIko	no_carbon_aerobic	0.0	0.0	0.0	optimal	optimal	True	True
 noCI_AOX_CIIIko	acetate_aerobic	0.0	0.0	0.0	substrate_not_catabolized	substrate_not_catabolized	True	True

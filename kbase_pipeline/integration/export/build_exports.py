@@ -1,7 +1,8 @@
 """Build the KBaseFBA.FBAModel data dicts for narrative 276551 from the integration-round final models.
 NO KBase write, NO job. Reads only cached / read-only KBase objects (template 12998/5/7, genome feature ids).
 
-  ~/Documents/py_venv/bin/python -I build_exports.py
+  ~/Documents/py_venv/bin/python -I build_exports.py [--org Phchr4_2|Caecom1]
+  (v2, 2026-11-20: --org rebuilds only that organism's objects and keeps the other rows of out/build_manifest.json)
 Inputs (md5 recorded in out/build_manifest.json):
   inputs/Phchr4_2_pc_full_final.json   poplar verify6/pc/models (round-3 final; = verify6b up to the source_file note)
   ../cc/models/Caecom1_cc_full_final_<variant>.json   (cc_full final; = poplar cc/results/models, md5-identical)
@@ -27,7 +28,7 @@ import export_fbamodel as ex  # noqa: E402
 
 OUT = os.path.join(HERE, "out")
 TEMPLATE_REF = "12998/5/7"
-PC_RES = os.path.join(PIPE, "integration", "pc", "results_round3")
+PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v2")   # v2 (2026-11-20); v1 = results_round3
 CC_RES = os.path.join(PIPE, "integration", "cc", "results")
 VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin"]
 
@@ -37,7 +38,10 @@ PC_LOGS = ["s1_direction_layers", "s1_audit_log", "s1_sulfur_route_fixes", "s1_s
            "s3_acetate_route_changes", "s3_quinone_changes", "s3_audit_log", "s4_V1_vitamin_reactions_added",
            "s4_direction_layers", "s4_audit_log", "s5_extracellular_reactions", "s5_audit_log",
            "s6_gapfilled_reactions", "s6_direction_layers_gapfilled", "s6_audit_log", "s7_gapfilled_reactions",
-           "s7_direction_layers_gapfilled", "s7_audit_log", "d0_prep_changes", "d0_transporters_added_and_candidates"]
+           "s7_direction_layers_gapfilled", "s7_audit_log", "d0_prep_changes", "d0_transporters_added_and_candidates",
+           # v2 decisions D1-D3
+           "s1_D1_ldh_gene_fix", "s1_D2_glycogen_unit", "s1_A1_aa_namespace_fixes", "s4_A1_aa_reactions_added",
+           "s4_A1_direction_layers"]
 CC_LOGS = ["CCF_s1_restore_directions", "CCF_s1_direction_corrections", "CCF_s1_db_direction_enforcement",
            "CCF_s1_oxidant_rule", "CCF_s1_namespace_polymer_fixes", "CCF_s1_audit_log", "CCF_s2_blocked_respiration",
            "CCF_s3_hydrogenosome_edit_log", "CCF_s3_direction_decisions", "CCF_s3_db_oxidant_enforcement",
@@ -66,9 +70,18 @@ def md5(path):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--org", choices=["Phchr4_2", "Caecom1"], default=None)
+    a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     manifest = []
+    if a.org and os.path.exists(os.path.join(OUT, "build_manifest.json")):
+        with open(os.path.join(OUT, "build_manifest.json")) as fh:
+            manifest = [r for r in json.load(fh) if r["org"] != a.org]      # other organism's rows kept unchanged
     for j in JOBS:
+        if a.org and j["org"] != a.org:
+            continue
         logs = [p for p in j["logs"] if os.path.exists(p)]
         missing = sorted(set(j["logs"]) - set(logs))
         out_json = os.path.join(OUT, j["name"] + ".fbamodel.json")
@@ -95,6 +108,8 @@ def main():
         manifest.append(row)
         print(json.dumps({k: row[k] for k in ("name", "exported_reactions", "removed_reactions", "exported_compounds",
                                               "biomasses", "n_features", "genes_not_in_genome", "export_bytes")}))
+    order = {j["name"]: i for i, j in enumerate(JOBS)}
+    manifest.sort(key=lambda r: order.get(r["name"], 99))
     with open(os.path.join(OUT, "build_manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1, sort_keys=True)
 

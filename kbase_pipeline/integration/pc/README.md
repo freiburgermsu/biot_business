@@ -1,6 +1,6 @@
 # integration/pc: P. chrysosporium (Phchr4_2) full-gene curation chain (`pc_full.py`)
 
-This chain takes the platform-verified Track A v2 full-gene draft and applies the enumerated fixes P1–P5, V1, X1 and E1 in order, plus the **verifier fixes F1–F5 of integration round 2** (section "Verifier fixes" below):
+This chain takes the platform-verified Track A v2 full-gene draft and applies the enumerated fixes P1–P5, V1, X1 and E1 in order, plus the **verifier fixes F1–F5 of integration round 2** (section "Verifier fixes" below) and, since 2026-11-20, the **v2 user decisions D1–D3** (section "Version 2"):
 - input: `trackA_v2/results/full/Phchr4_2_full.fbamodel.json` (1,195 reactions, 689 genes, every stored direction reversible);
 - after every stage it writes a stage-table row: the ATP matrix plus all-compartment energy, redox, O2/H2O2, DB-direction and oxidant-direction audits;
 - the final model and the stage models are saved on poplar.
@@ -15,6 +15,121 @@ This chain takes the platform-verified Track A v2 full-gene draft and applies th
 Every number below comes from `results/` (pulled from poplar) of that run.
 
 **Determinism.** In the two runs, all 11 stage/final model JSONs are identical apart from the model-level notes, and 139 of the 142 result tables are byte-identical. The other 3 (`s6/s7_gapfill_rounds.tsv`, `pc_full_meta.json`) differ only in timing fields. This covers s0–s9, including s9 E1.
+
+## Version 2 (2026-11-20): user decisions D1–D3
+
+`pc_full.py` v2 implements the three user decisions on the round-3 judgment calls. The code is in `v2_fixes.py` (D1, D2, the namespace part of D3), `aa_pass.py` (the A1 amino-acid pass), `make_kegg_aa_table.py` + `inputs/kegg_raw_aa/` (KEGG amino-acid modules fetched 2026-11-20) and `aa_why.py` (why the steps were missed). The new defined medium is built by `../../media/scripts/build_defined_media.py`. Results: `results_v2/` (`results_round3/` = v1, unchanged). Nothing was saved to KBase; no benchmark value is used as a target.
+
+**Runs (poplar, 2026-11-20).** Two complete s0–s9 runs of the final code with `run_pc_full.sh` (`PC_RUN_DIR`, temporary LP files in the run dir): `pc_v2c` (PYTHONHASHSEED 0, = `results_v2/`) and `pc_v2d` (4242); see "Determinism and acceptance" below. Earlier runs of this version: `pc_v2dev` (s1–s9 on the v1 s0 model) and `pc_v2a` / `pc_v2b` (s0–s9) — identical to the final runs up to the methionine step (MTHFR, see D3) and its consequences (s6 gapfill 32 -> 31, genes 831 -> 832, open gene-less 37 -> 36). The step was added after `post_v2.sh` showed that methionine on the defined medium depended on a gene-less gapfilled MTHFR although KOfam assigns K00297. The dev run's temporary LP files went to poplar `/tmp` (library default) before `TMPDIR` was set; the final runs keep them in the run directory.
+
+| | v1 (276551/42/1, `results_round3/`) | v2 (`results_v2/`) |
+|---|---|---|
+| glucose CI / noCI / AOX+CIII-KO / noCI+AOX+CIII-KO / anaerobic / no C | 30 / 22 / 13.5 / 5.5 / 2 / 0 | **30 / 22 / 12 / 4 / 2 / 0** |
+| acetate CI / noCI / AOX / noCI+AOX | 8 / 5 / 2 / 0 | 8 / 5 / 2 / 0 |
+| audits every stage s1–s9: ATP from nothing / e- creation / O2-H2O2 (O2 closed) | 0/36, 0/96, 0/30 | 0/36, 0/96, 0/30 |
+| non-whitelisted DB-direction violations | 1 (rxn09417_m0) | 1 (rxn09417_m0) |
+| growth, simulation medium MaltExtract_aerobic (h-1) | 0.612993 (Trp / niacin import) | 1.595371 (carbon: maltodextrin caps) |
+| growth, vitamin-open gapfill medium | 0.711416 | 1.609874 |
+| growth, defined medium KirkDefined_aerobic (no amino acid) | 0 | **1.199399** (thiamine closed: 1.199177) |
+| amino acids required from the simulation medium | Pro, Lys, Ile, Phe, Tyr, Arg, His, Trp | **none** (only O2 and the inorganic ions) |
+| strict carbon balance at the optimum (every species by its formula) | −3.81 of 25.96 C-mmol (14.7 % created) | **+0.0625 of 78.50** (0 % created); defined medium +0.0491 of 60.01 |
+| strict carbon-creation LP (max C out + growth·C(bio1) − C in) | 186 (simulation medium) | **0** (both media) |
+| model (final, internal reactions / genes / open gene-less) | 1,342 / 828 / 37 | 1,360 / 832 / 36 |
+| gapfill s6 / s7 | 33 / 2 | 31 / 2 |
+| exported FBAModel (reactions / features / payload md5) | 1,310 / 818 / 6210cd33… | 1,328 / 822 / 432d2c3b8f86d78033ac15540cedfa84 |
+
+### D1: rxn00499_c0 (NAD-L-LDH) loses gene_10045
+
+`v2_fixes.ldh_gene_fix` (s1, before `restore_directions`; table `s1_D1_ldh_gene_fix.tsv`) removes gene_10045 from the GPR of rxn00499_c0. gene_10045 is KOfam K00467 lactate 2-monooxygenase (EC 1.13.12.4); Phchr4_2 has no K00016 gene. With no gene left, the reaction has no evidence in this organism and is **removed**; `rxn00499` is added to `atp_safe_gapfill.PC_EXTRA_BLACKLIST`, so no gapfill re-adds it (none did). gene_10045 stays on `rxn02228_c0` (3-mercaptolactate:NAD oxidoreductase, an LDH side activity), which the decision did not cover (open issue).
+
+Effect: the AOX rows are 12 / 4 from s2 on (s2: 27 / 21 / 9 / 3, s3–s9: 30 / 22 / 12 / 4) — the CFCMM values, which were not targeted. Growth on the v1 model was unchanged by D1 alone (0.612993). No other gene-less route recreates the lactate → Cyb2 → CIV bypass: `aox_route_probe.py` on the final model shows no lactate flux under CIII-KO (`post/aox_route_probe.txt`), and `s8_diag_cyb2_closed` equals the primary row. The D-LDH rxn00500_m0 (gene_6021) is mitochondrial and acts on D-lactate; it does not reach Cyb2.
+
+### D2: one glycogen unit; bio1 at constant glycogen mass
+
+**Unit.** Every glycogen species (cpd00155 in c0, e0, v0, z0) now has the formula of **one glucosyl residue, C6H10O5**. Every glycogen reaction in the draft already treats glycogen as one glucose unit (UDP-glucose -> UDP + glycogen; glycogen + H2O -> glucose), so no carbon coefficient had to change. `v2_fixes.glycogen_unit_fix` (s1; `s1_D2_glycogen_unit.tsv`):
+
+| reaction | before (model) | after | change |
+|---|---|---|---|
+| rxn13300_c0 glycogen synthase (gene_2798) | UDP-glc -> UDP + glycogen (C +18 with C24) | same equation | element-balanced with C6H10O5 |
+| rxn13297_c0 glucan 1,4-α-glucosidase (gene_3773) | glucose -> glycogen + H2O (DB '<', DB entry MI:C:-18) | glycogen + H2O -> glucose | balanced; **hydrolysis only** (Pc whitelist + correction) |
+| r0217_c0 (gene_11698 or gene_9640) | glycogen + H2O <=> GLC_c0 (GLC: no formula) | glycogen + H2O -> GLC_c0 | GLC_c0 = C6H12O6; hydrolysis only |
+| r0206_e0 (gene_11698) | glycogen + H2O <=> GLCe_e0 | glycogen + H2O -> GLCe_e0 | GLCe_e0 = C6H12O6; hydrolysis only |
+| r0441_e0 (gene_7884) | glycogen <=> dglc-e_e0 (no H2O) | glycogen + **H2O** -> dglc-e_e0 | H2O added; dglc-e_e0 = C6H12O6; hydrolysis only |
+| EX_cpd00155_e0 | exchange | unchanged | |
+
+In v1 the optimum made glycogen by the **reverse** of r0217 (maltose -> GLC_c0 -> glycogen, without UDP-glucose). Now glycogen is made only by glycogen synthase from UDP-glucose. Charges were not changed: the Track A draft stores charge 1 on almost every species (water included), so charge balance is not informative in this model.
+
+**bio1 coefficient (mass constant).** 0.347863 mmol/gDW × 666.5777 g/mol (C24H42O21) = 231.878 mg/gDW; / 162.1406 g/mol (C6H10O5) = **1.430104 mmol glucosyl/gDW**. The glycogen carbon in bio1 rises from the 2.087 C-mmol/gDW that the network actually supplied (0.3479 glucosyl units) to 8.581 (the formula claimed 8.349 as C24; the difference is the one H2O per C24 unit, 6.27 mg). Override option (not applied): keep 0.347863 mmol of glucosyl units (56.40 mg/gDW, growth unchanged by D2); then bio1 claims 175 mg/gDW less mass.
+
+**Other polymers.** bio1 contains no other polymer: its only other carbohydrate is trehalose (C12H22O11, a defined disaccharide; rxn02004 / rxn15001 / rxn00605 are carbon-balanced). Chitin, glucans and mannan are not in bio1. `s8_D2_polymer_reactions.tsv` lists every polymer reaction with its carbon balance and flux capacity:
+- r1050_e0 (mannanase, mannan C18H32O16 -> 1 mannose) and r0442_e0 (glucoamylase, starch C12 -> 1 glucose) were reversible; their reverse creates 12 / 6 C per unit and gave a strict carbon-creation LP of 120 C-mmol/gDW/h on the defined medium (via EX_cpd11685_e0). Both are set to **hydrolysis only** (same rule as the glycogen hydrolases; Pc correction).
+- r-0007_c0 (UDP-glucose -> 1,6-β-glucan C18, +12 C) and rxn06151_c0 (chitin deacetylase, +12 C) still have a carbon-creating direction open, but carry no flux in either medium (FVA 0: the products are dead ends). Reported, not changed.
+
+**Strict carbon balance** (`s8_D2_carbon_balance_strict.tsv`; every species by its model formula = the verifier's test F and `carbon_audit` with `glycogen_as_unit=False`, which is now identical to `=True`): simulation medium C in 78.503, out 23.221, biomass 55.220, residual **+0.0625** (carbon going to formula-less species, none created); defined medium +0.0491 of 60.013. No carbon-unbalanced reaction carries flux. The strict carbon-creation LP is 0 on both media (v1: 186).
+
+### D3: amino-acid prototrophy (A1 pass)
+
+**Organism.** P. chrysosporium grows and degrades lignin on a chemically defined glucose / ammonium tartrate / mineral-salts medium; "thiamine was the only vitamin required" (Kirk TK, Schultz E, Connors WJ, Lorenz LF, Zeikus JG 1978, Arch Microbiol 117:277–285, doi:10.1007/BF00738547). It must therefore make all 20 amino acids from ammonium.
+
+**Medium.** `KirkDefined_aerobic` (`../../media/out/`, `build_defined_media.py`, `defined_media_build_meta.json`): glucose (28 mM; uptake ≤ 10, the same glucose-equivalent cap as the malt media), NH4+ as the only N source, phosphate, sulfate, K+, Mg2+, Ca2+, Cl-, Na+, Fe2+/Fe3+, Mn2+, Zn2+, Cu2+, Co2+, molybdate, thiamine (1 mg/L thiamine·HCl), O2, CO2, H2O, H+. Salts and trace elements follow the HCLN recipe that cites Kirk et al. 1978 (as transcribed in PMC11921375); tartrate, the dimethylsuccinate buffer, NTA, B and Al are not offered.
+
+**Method (s4, after the F4 vitamin pass).** `make_kegg_aa_table.py` parses M00015 (Pro), M00030 + M00433 (Lys, AAA pathway), M00570 (Ile), M00022 (shikimate -> chorismate), M00024 / M00025 / M00023 (Phe / Tyr / Trp), M00028 + M00844 + M00845 (Arg), M00026 (His) and M00010 (OAA -> 2-oxoglutarate, the carbon skeleton of Glu/Gln/Pro/Arg/Lys), plus the fungal CPS-A (K01955/K01956) and glutamate dehydrogenase lines; NAD from Trp is M00912 of the vitamin snapshot. Every KEGG REACTION line is one step (main substrate -> product = the biosynthetic direction). `aa_pass.candidates()` decides per step, in c0:
+- covered: an open c0 reaction converts the step's substrate into its product (KEGG -> ModelSEED compounds through the DB aliases and `linked_compound`; lumped template reactions count);
+- ADD_gene_supported: not in the model, a module-KO gene is assigned by KOfam and the Fungi template has the reaction (EC-consistent);
+- ADD_localisation_duplicate: present only outside c0 (m0) -> c0 copy with the module-KO genes, flagged (as F4 / decision D8);
+- ADD_spontaneous: KEGG lists no KO -> gene-less, flagged;
+- missing_no_gene / missing_not_in_template: never added.
+Directions: Fungi template, then ModelSEED DB, else reversible; then the F1–F3 layers (`s4_A1_direction_layers.tsv`: no change). The s4 audits make the same 3 fixes as in v1 (NTP-forming kinases rxn08981, rxn15108, rxn00770, from the V1 additions). Tables: `s4_A1_aa_steps_before.tsv` (75 step rows: 44 covered, 13 ADD_gene_supported, 12 ADD_localisation_duplicate, 1 ADD_spontaneous, 2 covered outside c0 only, 2 missing_no_gene = bacterial M00845 argF/argE, 1 not in template = M00433 R09720), `s4_A1_aa_reactions_added.tsv` (21 reactions: 10 gene-supported, 9 localisation duplicates, 1 spontaneous, 1 explicit), `s4_A1_aa_steps_after.tsv`, `s4_A1_aa_denovo.tsv`, `s7_/s8_A1_aa_cases_defined_medium.tsv`. Methionine is included as one manual line (map00670 MTHFR, K00297), because KEGG's methionine module M00017 is the bacterial/plant route and the fungal route was complete except for 5-methyl-THF.
+
+**Per step in v1** (`results_v2/post/A1_steps_in_v1_final.tsv`, 75 rows on the v1 final model 276551/42/1): KEGG module and RN, KOs, the KOfam genes with score/threshold and rank, the ModelSEED reactions (DB KEGG aliases), the Fungi-template copies, the v1 model reactions with bounds and orientation, whether one is open in the biosynthetic direction, the step genes found on other model reactions, and the status (present_open / present_blocked_or_closed / missing_gene_supported / missing_spontaneous / missing_no_gene). `A1_denovo_v1_final_all_aa_closed.tsv`: v1 makes none of the targets without amino acids.
+
+**Per amino acid** (max de novo with all 20 amino acids + niacin closed, defined medium; evidence class of every essential addition):
+
+| target | cause in v1 | fix (s1 / s4) | genes (KOfam score/threshold) | evidence | de novo |
+|---|---|---|---|---|---|
+| Pro | GSA -> P5C (R03314) and P5C reductase (R01251) missing | rxn02374_c0 spontaneous; rxn00931_c0 | – ; gene_1915 K00286 (2.27) | spontaneous (gene-less, flagged); KO | 10.55 |
+| Lys | homocitrate synthase, homoaconitase, 2-aminoadipate transaminase, LYS9 missing; homoaconitate hydratase, HICDH, LYS1 only in m0; LYS2 lump on a custom species | rxn00202_c0, rxn02466_c0, rxn01423_c0, rxn01663_c0; c0 copies rxn03034, rxn01419, rxn00510; namespace s-0861 -> cpd00705 in r-0650 / r-0651 | gene_9177 K01655 (2.06); gene_6059 K17450 (1.13); gene_618/gene_1558 K00838 (1.51/1.20); gene_10427/gene_10444 K24034 (SPE3-LYS9 fusion, 1.42/1.10); gene_6826 K01705, gene_943 K05824, gene_6044 K00290; gene_10117 K00143 | KO; localisation duplicate; namespace | 7.83 |
+| Ile | ALS (R08648) and DHAD (R05070) only in m0, KARI and BCAT in c0 | c0 copies rxn08043, rxn03437 | gene_1706/gene_4901 K01652/K01653; gene_4696/gene_8075 K01687 | localisation duplicate | 8.00 |
+| chorismate (-> Phe, Tyr, Trp, pABA) | chorismate synthase (R01714) missing | rxn01255_c0 | gene_4333 K01736 (4.12) | KO | 5.94 |
+| Phe | chorismate only | – | – | – | 5.77 |
+| Trp | chorismate only | – | – | – | 4.74 |
+| Tyr | chorismate; prephenate dehydrogenase (R01730) and Tyr aminotransferase (R00734) missing | rxn01269_c0, rxn00527_c0 | gene_1705 K00211 (1.67); gene_618/gene_1558 K00838 | KO | 5.94 |
+| Arg | NAGK, NAGSA reductase, OTC only in m0; ASS made a second argininosuccinate id (cpd29673) that ASL does not use | c0 copies rxn01917, rxn02465, rxn01019; rxn01434_c0 | gene_7558 K12659; gene_2799 K00611 (1.59); gene_3474 K01940 (5.17) | localisation duplicate; KO | 9.25 |
+| His | phosphoribosyl-AMP cyclohydrolase (R04037) missing | rxn02835_c0 | gene_404 K14152 HIS4 (1.26) | KO | 8.87 |
+| Glu (+ Gln, Pro, Arg, Lys skeleton) | no net cytosolic 2-oxoglutarate: aconitase only in m0; the 2-oxodicarboxylate carrier exchanges 2-OG for 2-oxoadipate only | rxn00973_c0 (c0 copy of the draft's aconitase, GPR gene_6059), flagged | gene_6059 (KOfam K17450 homoaconitase 1470/1302; K01681 aconitase below threshold; no gene is assigned K01681) | localisation duplicate, KOfam K01681 unassigned | 12.20 |
+| Met | 5,10-methylene-THF -> 5-methyl-THF (MTHFR, R07168) only in m0 (rxn31870_m0); v1's s6 gapfill added a gene-less c0 MTHFR (rxn04954) although KOfam assigns K00297 (its EC 1.5.1.54 differs from the ModelSEED EC 1.5.1.20, so the post-hoc EC match missed it) | c0 copy rxn04954 | gene_2154/gene_3800 K00297 (1.97/1.95) | localisation duplicate | 6.97 |
+| NAD from Trp | Trp | – (M00912 steps from F4; spontaneous rxn02989_c0 gapfilled at s7, as in v1) | | spontaneous (gene-less) | 2.36 |
+
+The pass adds no gene-less enzymatic step: the only gene-less steps on any amino-acid route are the two spontaneous ones (GSA -> P5C added at s4; ACMS cyclisation rxn02989 by the s7 gapfill, as in v1). With all 20 amino acids closed on the defined medium, no amino acid depends on a gapfilled reaction (closing each gapfilled reaction in turn), and the verifier's test G finds methionine gene-supported (7.33 with every gene-less reaction blocked). No gapfill on the defined medium was needed. The s6 gapfill changed against v1 (33 -> 31): rxn00959 (benzoate 4-monooxygenase) and rxn01039 (cinnamate -> benzoate) are gone, because 4-hydroxybenzoate for ubiquinone now comes from chorismate through the gene-less E2 gapfill rxn00966 (chorismate pyruvate-lyase, flux 0.0078 at the simulation optimum); rxn04954 (MTHFR) is gone because A1 adds it with genes. Thiamine: the model makes thiamine de novo (growth without it 1.199177), whereas Kirk et al. 1978 report that P. chrysosporium requires it (open issue).
+
+**Why the annotations and the pipeline missed these steps** (one row per uncovered v1 step, 36 rows / 27 distinct KEGG steps; `results_v2/A1_why_not_captured.tsv`, `aa_why.py`: master template 25992/245/2 GPRs, template genomes 104/5 and 104/6, the Track A BLAST+ 2.2.29 table and BBH pairs, v1 s0/s1 models and logs):
+- **(a) strict mutual-best propagation — the main cause (11 of the added steps, incl. MTHFR).** Track A gives a Phchr4_2 gene only the reactions that the master template links to its *mutual-best* template protein. For every missing gene-supported step the KOfam gene does have a mutual-best partner, but the template links that partner to no reaction (chorismate synthase gene_4333 -> AO090003000081; prephenate DH gene_1705 -> AO090011000595; LYS9 gene_10427 -> AO090003001086), to a different reaction (homoaconitase gene_6059 -> CTRG_00642 = aconitase rxn00973_m0; 2-aminoadipate / Tyr transaminase gene_618 -> ATEG_09275 = Phe transaminase rxn00493 only; P5C reductase gene_1915 -> YALI0B14399g = pyrroline-2-carboxylate reductase r-0936; HIS4 gene_404 -> PAS_chr1-4_0160 = three other HIS4 reactions; ASS gene_3474 -> CTRG_01005 = rxn29991; MTHFR gene_3800 -> Pc15g00480 = the m0 copy rxn31870, gene_2154 -> YALI0B14465g = no reaction), or only to a z0 custom reaction (homocitrate synthase gene_9177 -> PAS_chr1-4_0421 = R-r424_z0, which post-processing drops because only ids containing 'rxn' are re-added). The template proteins that *are* on the step reaction reach 85–99 % of the gene's best score, below the 100 % rule.
+- **(h) compartment (8 added steps + aconitase).** The partner is linked only to the m0 copy (NAGK / NAGSA reductase PICST_55623, OTC ATEG_05492, LYS1 ATEG_04713, HICDH CTRG_00945, homoaconitate hydratase PICST_88705, ALS YALI0C00253g, DHAD ATEG_04415), so the draft has those steps only in m0, while the next steps are in c0. Same for aconitase.
+- **(c) custom species / ids (3 cases).** r-0650 / r-0651 (LYS2) use the custom 's-0861' L-2-aminoadipate (fixed by a namespace bridge, as the round-3 cysteine fix); rxn29991 (ASS) makes cpd29673, a second ModelSEED id for argininosuccinate that ASL rxn00802 (cpd02152) does not consume; r-0936 is linked to the P5C reductase genes but uses Δ1-pyrroline-2-carboxylate (cpd02651).
+- **(g) gene-less template reaction (1 step).** The spontaneous GSA -> P5C reaction rxn02374 has no gene in the master template, so `keep_nogene_rxn = 0` drops it.
+- **(b) untranslatable template genes (104/5 not in 104/6).** Present for 1–4 template proteins of most steps (K. lactis KLLA0… ids) but never decisive: every step also has translatable template proteins. Only the LYS2 sub-steps rxn06802 / rxn06675 have no translatable template gene; the lumped r-0650 / r-0651 cover them.
+- **(d) direction layers.** Not a cause of any auxotrophy. s1 closes two c0 reactions that match a step: LYS2 adenylation rxn02224_c0 (Fungi-template direction '<'; the lumped LYS2 reactions r-0650 / r-0651 make it irrelevant) and the L-amino-acid oxidase RXN2T-450 (Tyr + O2 -> HPP + NH3 + H2O2, kept O2-consuming by the MetaCyc 'L2R' token, correctly: its reverse would make Tyr from HPP and H2O2). The v1 s0 'routes' to Trp/Phe/Arg (verifier) were reversed reactions of other pathways, correctly forbidden by s1.
+- **(e) gapfill media (all steps).** Both gapfill media supply all 20 amino acids; the import-only growth ceilings are 0.43 (Gly) to 3.56 (Pro) h-1, above the gapfill target 0.1 h-1, so neither gapfill had a reason to add biosynthesis (no amino-acid step among the v1 s6/s7 gapfilled reactions).
+- **(f) F4 scope (all steps).** The F4 KEGG snapshot of 2026-11-13 holds only the vitamin, spermidine and purine modules.
+
+### Determinism and acceptance (final runs `pc_v2c` / `pc_v2d`)
+- **Determinism.** PYTHONHASHSEED 0 vs 4242: all 11 stage/final model JSONs are byte-identical (md5; final model e692364f5eb9c248eadd481315cecb7b), 157 of 159 result tables are byte-identical, the other 2 (`pc_full_meta.json`, `s7_gapfill_rounds.tsv`) differ only in timing (`results_v2/post/determinism_seed0_vs_seed4242.txt`, `models_md5_seed*.txt`). The export (`build_exports.py` + `build_payloads.py`) rebuilt twice gives the same payload md5.
+- **Chain audits, every stage s1–s9** (`stage_table.tsv`): ATP from nothing in all 9 compartments, aerobic/anaerobic, H+ open and closed 0/36; electron creation 0/96; O2/H2O2 creation with O2 closed 0/30; open oxidant-forming directions 0; non-whitelisted DB-direction violations (H2O-tolerant) 1 (rxn09417_m0, CFCMM SDH, as v1).
+- **s8** (`s8_0_audit_summary.json`, `s8_o2_open_simulation_medium_audit.tsv`, `s8_3_atp_per_carbon_scan.tsv`, `s8_D2_carbon_balance_strict.tsv`): O2 open on the simulation medium: no net O2 secretion (catalase open or blocked), no reaction in an oxidant-forming direction at the optimum, catalase O2 = half of the oxidase H2O2; per-exchange ATP per carbon 976 rows, 0 violations, 0 flags > 5.5, 0 negative C balances; joint co-feeding ATP / carbon excess 0 / 0; no-carbon growth 0; NADH P/O 3.0; strict carbon balance and creation LP as in D2.
+- **Verifier's independent checker** (`../verify/round3/indep_verify.py`, `results_v2/post/indep/`, run by `diagnostics/v2/post_v2.sh` on `pc_v2c`): A energy/redox creation 244 tests, 0 fail; B O2/H2O2/O2- creation with O2 closed 60 tests, 0 fail; C no non-catalase O2 producer at the optimum, max net O2 secretion 0, catalase O2 0.0730 = half of the oxidase H2O2 0.1461 (C1 structural: rxn09566_c0, as v1); D anti-DB fluxes at the optimum only whitelisted ones plus the Pc-only rxn00379_c0, and open against the shared whitelist rxn00379_c0, rxn09417_m0 and now **rxn13297_c0** (Pc-only D2 entry), matcher disagreements 0; E 1,330 rows, the same 5 flags as v1; F residual +0.0625 (simulation) / +0.0491 (defined medium), no carbon-unbalanced reaction with flux; H matrix 30 / 2 / 0, acetate 8 / 0, and the latent Cyb2 loop probe "no carbon + Cyb2 reversible" is now **0** (v1: 750; it needed rxn00499_c0); I 66 one-directional H2O-consuming non-hydrolases (v1 65; new: rxn00202_c0 homocitrate synthase, a Claisen condensation with thioester hydrolysis, correct direction).
+- `aox_route_probe.py`: CIII-KO glucose ATP 12, no lactate flux (MPC + PDH only). `aa_stage_probe.py` on the defined medium: s3 makes none of Pro, Lys, Ile, Phe, Tyr, Arg, His, Trp, Met, Val, Leu; s4 and the final model make all of them.
+- **CFCMM validation and self-tests** (`atp_harness`, unchanged code): `run_atp_tests.py --only validate --skip-caecom` reproduces 30 / 22 / 12 / 4 / 2 / 0 / 8.25 (`A_validation_cfcmm.tsv` byte-identical); `selftest.py` 15/15 PASS, `results/selftest.tsv` unchanged (`diagnostics/v2/atp_harness_validate/`).
+- **s9** (`s9_*`): growth now separates the conditions on the simulation medium (blank 1.5954, cellulose 2.7952, GFCA 3.3711, SACA 3.5790 with acetate uptake; 2.7952 for all three without it); non-growth ATP, gas not limiting, 314.08 / 614.08 / 758.08 / 810.08 (v1 312.7 / 612.7 / 756.7 / 808.7). GIMME inconsistency blank 53.3 / SACA 124.8 / GFCA 47.6 / cellulose 43.6 (v1 16.4 / 13.1 / 2.8 / 1.6): the objective ≥ 0.9·max now forces the new biosynthesis flux through low-expressed reactions. E-Flux at vmax 10,000 no longer reaches a cap (0.74 / 0.47 / 0.59 / 0.70).
+
+### Open issues (v2)
+1. **Growth rates are high**: 1.60 h-1 on malt extract and 1.20 h-1 on the defined medium (yield ≈ 0.67 gDW per g glucose), now carbon-limited. bio1's components sum to ≈ 0.93 g/gDW of formula mass (with the 231.9 mg glycogen kept by D2); the biomass mass closure and the GAM are not curated.
+2. **Thiamine**: the model makes thiamine de novo (defined medium without thiamine 1.199177), but Kirk et al. 1978 report that P. chrysosporium requires it.
+3. **Pc-only DB-direction whitelist**: rxn13297_c0 joins rxn00379_c0 (open against the shared whitelist in the verifier's test D).
+4. **gene_10045** remains on rxn02228_c0 (3-mercaptolactate:NAD oxidoreductase, an LDH side activity), not covered by D1.
+5. **Localisation**: 9 A1 c0 copies of m0 enzymes plus the c0 aconitase (all flagged `localisation_duplicate`); the in vivo routes (mitochondrial Lys/Arg/Ile steps with carriers) are not modelled.
+6. **Aconitase gene evidence is weak**: no Phchr4_2 gene is assigned K01681; rxn00973 (m0 and the new c0 copy) uses gene_6059, KOfam K17450 (homoaconitase).
+7. **Polymers outside bio1**: r-0007_c0 (1,6-β-glucan) and rxn06151_c0 (chitin deacetylase) keep a carbon-creating direction open but carry no flux; the aflatoxin custom reactions r1070 / r1076 / r1079 have C-imbalances of 1–2 with open directions and no flux (strict creation LP 0).
+8. The other round-3 items stay open: rxn09566_c0, rxn01360_c0 (O2/H2O2 DHODH form), gapfilled gene-less reactions with rank-1 KOfam genes on sterol / heme / Q routes, now plus rxn00966 (chorismate lyase, gene-less), 7,210 orphan metabolites.
 
 ## Full-pipeline rerun (`../run_full.sh`, 2026-11-19)
 `results_round3/` and the repo export now come from `run_full.sh` (poplar `full_run3`; `full_run4` with PYTHONHASHSEED 4242 is byte-identical apart from timing; see `../RESULTS_FULL.md` section 1).
@@ -230,6 +345,24 @@ bash run_pc_full.sh pull                                   # results/ back (mode
 # P4 evidence, run once on poplar: python -I crc1_rbh.py --out inputs/crc1_rbh_evidence.tsv
 # KEGG module table (already made; offline):  python -I make_kegg_module_table.py
 ```
+
+**v2 (2026-11-20).** The chain reads `../../media/out/KirkDefined_aerobic.json` (gitignored like every media JSON): on a fresh checkout run `../../media/scripts/build_defined_media.py` before `sync` (command in the media README). `aa_why.py` is run by `post_v2.sh`, not by `run_full.sh`. `run` also builds the amino-acid KEGG tables (`make_kegg_aa_table.py`, offline from `inputs/kegg_raw_aa/`), puts temporary LP files under the run directory (`TMPDIR`), and takes `PC_RUN_DIR=<dir>` (default `$REMOTE/pc`); PYTHONHASHSEED is inherited:
+```bash
+ssh poplar 'cd /scratch/afreiburger/biot_poplar/integration; PC_RUN_DIR=$PWD/pc_v2c PYTHONHASHSEED=0 setsid bash code/kbase_pipeline/integration/pc/run_pc_full.sh run < /dev/null'   # ~23 min
+ssh poplar 'bash /scratch/afreiburger/biot_poplar/integration/code/kbase_pipeline/integration/pc/diagnostics/v2/post_v2.sh /scratch/afreiburger/biot_poplar/integration/pc_v2c'
+#   post_v2.sh: posthoc.py, aa_why.py (Track A data in poplar trackA_v2/, v1 models of full_run3), the round-3 verifier's
+#   indep_verify.py (simulation medium: tests A-I; defined medium: F, G), aox_route_probe, aa_stage_probe, c_unbalanced_scan
+python -I diagnostics/v2/compare_runs.py <resultsA> <resultsB> <modelsA> <modelsB>        # determinism
+```
+
+| v2 file | content |
+|---|---|
+| `v2_fixes.py` | D1 `ldh_gene_fix`; D2 `glycogen_unit_fix`, `polymer_scan`, `strict_carbon_balance`, `strict_carbon_creation`; D3 `AA_NAMESPACE` + `namespace_fixes` |
+| `aa_pass.py` | A1: `steps`, `step_table`, `coverage`, `candidates`, `EXTRA_ADDITIONS` (c0 aconitase), `denovo`, `aa_cases` |
+| `make_kegg_aa_table.py`, `inputs/kegg_raw_aa/`, `inputs/kegg_modules_aa_2026-11-20.tsv`, `inputs/kegg_module_reactions_aa_2026-11-20.tsv` | KEGG amino-acid modules fetched 2026-11-20 (+ manual CPS-A, GDH, MTHFR lines) |
+| `aa_why.py` | why the steps were missed (Track A BLAST/BBH, master template GPRs, 104/5 vs 104/6, v1 s0/s1) |
+| `diagnostics/v2/` | probes used to design v2 (`aa_step_audit.py`, `aa_candidate_probe.py`, `route_probe.py`, `whatif.py`, `v2_whatif_all.py`, `db_lookup.py`), `post_v2.sh`, `compare_runs.py`, `summarize_v2.py` + `summary_final.txt`, the CFCMM validation / self-test rerun, export logs |
+| `results_v2/` | every chain table of the final run; `A1_why_not_captured*.tsv/json`; `post/` (verifier outputs, determinism, probes, `A1_steps_in_v1_final.tsv`) |
 
 **What `run` sets up.** It freezes the code into `integration/pc/code_frozen/`, so a concurrent re-sync cannot change a running job. It then sets:
 

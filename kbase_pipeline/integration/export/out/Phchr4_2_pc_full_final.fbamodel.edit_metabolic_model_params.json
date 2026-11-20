@@ -15,6 +15,7 @@
   "reaction rxn00122_c0: template reaction rxn00122_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00124_c0: template reaction rxn00124_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00190_c0: template reaction rxn00190_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00202_c0: template reaction rxn00202_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00224_c0: template reaction rxn00224_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00239_c0: template reaction rxn00239_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00290_c0: template reaction rxn00290_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
@@ -22,6 +23,8 @@
   "reaction rxn00346_c0: template reaction rxn00346_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00437_c0: template reaction rxn00437_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00495_c0: template reaction rxn00495_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00510_c0: template reaction rxn00510_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00527_c0: template reaction rxn00527_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00653_c0: template reaction rxn00653_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00654_c0: template reaction rxn00654_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00674_c0: template reaction rxn00674_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
@@ -33,18 +36,25 @@
   "reaction rxn00908_c0: template reaction rxn00908_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00912_c0: template reaction rxn00912_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00916_c0: template reaction rxn00916_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00931_c0: template reaction rxn00931_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00938_c0: template reaction rxn00938_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00952_c0: template reaction rxn00952_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
-  "reaction rxn00959_c0: template reaction rxn00959_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00966_c0: template reaction rxn00966_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn00973_c0: template reaction rxn00973_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00979_c0: template reaction rxn00979_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn00991_c0: template reaction rxn00991_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01019_c0: template reaction rxn01019_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01022_c0: template reaction rxn01022_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
-  "reaction rxn01039_c0: template reaction rxn01039_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01249_c0: template reaction rxn01249_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01251_c0: template reaction rxn01251_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01255_c0: template reaction rxn01255_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01257_c0: template reaction rxn01257_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01269_c0: template reaction rxn01269_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01396_c0: template reaction rxn01396_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01406_c0: template reaction rxn01406_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01419_c0: template reaction rxn01419_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01423_c0: template reaction rxn01423_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01434_c0: template reaction rxn01434_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01437_c0: template reaction rxn01437_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01438_c0: template reaction rxn01438_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01454_c0: template reaction rxn01454_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
@@ -55,10 +65,12 @@
   "reaction rxn01613_c0: template reaction rxn01613_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01647_c0: template reaction rxn01647_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01653_c0: template reaction rxn01653_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01663_c0: template reaction rxn01663_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01669_c0: template reaction rxn01669_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01726_c0: template reaction rxn01726_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01726_m0: not in the template but 'rxn01726' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00010_c0, cpd00022_c0, cpd00266_c0, cpd01682_c0); stoichiometry rows zero the ones absent from the curated reaction",
   "reaction rxn01807_c0: template reaction rxn01807_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn01917_c0: template reaction rxn01917_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01927_c0: template reaction rxn01927_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn01930_c0: template reaction rxn01930_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02063_c0: template reaction rxn02063_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
@@ -73,16 +85,22 @@
   "reaction rxn02304_c0: template reaction rxn02304_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02305_c0: template reaction rxn02305_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02341_c0: template reaction rxn02341_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02374_c0: template reaction rxn02374_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02402_c0: template reaction rxn02402_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02465_c0: template reaction rxn02465_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02466_c0: template reaction rxn02466_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02484_c0: template reaction rxn02484_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02503_c0: template reaction rxn02503_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02504_c0: template reaction rxn02504_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn02835_c0: template reaction rxn02835_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn02989_c0: template reaction rxn02989_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03004_c0: template reaction rxn03004_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03034_c0: template reaction rxn03034_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03075_c0: template reaction rxn03075_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03147_c0: template reaction rxn03147_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03167_c0: template reaction rxn03167_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03224_c0: template reaction rxn03224_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn03437_c0: template reaction rxn03437_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03445_c0: template reaction rxn03445_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03796_c0: template reaction rxn03796_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn03894_c0: template reaction rxn03894_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
@@ -111,6 +129,7 @@
   "reaction rxn06864_c0: template reaction rxn06864_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn07292_c0: template reaction rxn07292_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn07325_c0: template reaction rxn07325_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
+  "reaction rxn08043_c0: template reaction rxn08043_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction",
   "reaction rxn08173_m0: fba_tools creates modelcompound(s) cpd00067_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
   "reaction rxn08173_m0: not in the template but 'rxn08173' matches fba_tools' unanchored /rxn\\d+/, so fba_tools pre-loads the BIOCHEMISTRY reagents (cpd00001_c0, cpd00002_c0, cpd00008_c0, cpd00009_c0, cpd00067_c0, cpd00067_p0); stoichiometry rows zero the ones absent from the curated reaction",
   "reaction rxn08473_c0: fba_tools creates modelcompound(s) cpd00067_p0, cpd10515_p0 while pre-loading biochemistry reagents; the zero rows remove them from the reaction, but the compound records persist (edit_metabolic_model cannot delete compounds) -> prefer the full FBAModel save",
@@ -136,6 +155,11 @@
   "reaction rxn13784_c0: template reaction rxn13784_c reagents are loaded first; stoichiometry rows overwrite them and zero the ones absent from the curated reaction"
  ],
  "biomass_compounds_to_change": [
+  {
+   "biomass_coefficient": "-1.4301037292198797",
+   "biomass_compound_id": "cpd00155_c0",
+   "biomass_id": "bio1"
+  },
   {
    "biomass_coefficient": "-0.00489685351114816",
    "biomass_compound_id": "cpd15290_m0",
@@ -255,7 +279,50 @@
    "add_compound_name": "cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq)"
   }
  ],
- "compounds_to_change": [],
+ "compounds_to_change": [
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H12O6",
+   "compound_id": "M-GLC_c0",
+   "compound_name": "alpha-D-glucose"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H12O6",
+   "compound_id": "M-GLCe_e0",
+   "compound_name": "alpha-D-glucose"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H10O5",
+   "compound_id": "cpd00155_c0",
+   "compound_name": "Glycogen"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H10O5",
+   "compound_id": "cpd00155_e0",
+   "compound_name": "Glycogen"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H10O5",
+   "compound_id": "cpd00155_v0",
+   "compound_name": "Glycogen"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H10O5",
+   "compound_id": "cpd00155_z0",
+   "compound_name": "Glycogen"
+  },
+  {
+   "compound_charge": "1.0",
+   "compound_formula": "C6H12O6",
+   "compound_id": "M-dglc-e_e0",
+   "compound_name": "D-glucose"
+  }
+ ],
  "edit_compound_stoichiometry": [
   {
    "stoich_coefficient": "-1.0",
@@ -848,6 +915,11 @@
    "stoich_reaction_id": "R-r0134_m0"
   },
   {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00001_e0",
+   "stoich_reaction_id": "R-r0441_e0"
+  },
+  {
    "stoich_coefficient": "2.0",
    "stoich_compound_id": "cpd00067_m0",
    "stoich_reaction_id": "R-r0460_m0"
@@ -901,6 +973,26 @@
    "stoich_coefficient": "1.0",
    "stoich_compound_id": "cpd15291_m0",
    "stoich_reaction_id": "r-0571_m0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "M-s-0861_c0",
+   "stoich_reaction_id": "r-0650_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00705_c0",
+   "stoich_reaction_id": "r-0650_c0"
+  },
+  {
+   "stoich_coefficient": "0",
+   "stoich_compound_id": "M-s-0861_c0",
+   "stoich_reaction_id": "r-0651_c0"
+  },
+  {
+   "stoich_coefficient": "-1.0",
+   "stoich_compound_id": "cpd00705_c0",
+   "stoich_reaction_id": "r-0651_c0"
   },
   {
    "stoich_coefficient": "0",
@@ -1281,6 +1373,13 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_9177",
+   "add_reaction_id": "rxn00202",
+   "add_reaction_name": "acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hydrolysing, carboxymethyl forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": ">",
    "add_reaction_gpr": "",
    "add_reaction_id": "rxn00224",
@@ -1327,6 +1426,20 @@
    "add_reaction_gpr": "gene_7247",
    "add_reaction_id": "rxn00495",
    "add_reaction_name": "L-phenylalanine ammonia-lyase (trans-cinnamate-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_6044",
+   "add_reaction_id": "rxn00510",
+   "add_reaction_name": "N6-(L-1,3-Dicarboxypropyl)-L-lysine:NAD+ oxidoreductase (L-lysine-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1558 or gene_618",
+   "add_reaction_id": "rxn00527",
+   "add_reaction_name": "L-tyrosine:2-oxoglutarate aminotransferase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1407,6 +1520,13 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1915",
+   "add_reaction_id": "rxn00931",
+   "add_reaction_name": "L-Proline:NADP+ 5-oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": ">",
    "add_reaction_gpr": "gene_10375 or gene_10989 or gene_3726 or gene_466 or gene_5512 or gene_6495 or gene_6728 or gene_9912",
    "add_reaction_id": "rxn00938",
@@ -1421,10 +1541,17 @@
    "reaction_compartment_id": "c0"
   },
   {
-   "add_reaction_direction": ">",
+   "add_reaction_direction": "<",
    "add_reaction_gpr": "",
-   "add_reaction_id": "rxn00959",
-   "add_reaction_name": "benzoate,NADPH:oxygen oxidoreductase (4-hydroxylating)",
+   "add_reaction_id": "rxn00966",
+   "add_reaction_name": "chorismate pyruvate-lyase (4-hydroxybenzoate-forming)",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_6059",
+   "add_reaction_id": "rxn00973",
+   "add_reaction_name": "citrate hydroxymutase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1443,16 +1570,16 @@
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "gene_82 or gene_8348",
-   "add_reaction_id": "rxn01022",
-   "add_reaction_name": "S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase [c0]",
+   "add_reaction_gpr": "gene_2799",
+   "add_reaction_id": "rxn01019",
+   "add_reaction_name": "Carbamoyl-phosphate:L-ornithine carbamoyltransferase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
-   "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
-   "add_reaction_id": "rxn01039",
-   "add_reaction_name": "R01426",
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_82 or gene_8348",
+   "add_reaction_id": "rxn01022",
+   "add_reaction_name": "S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1470,10 +1597,24 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_4333",
+   "add_reaction_id": "rxn01255",
+   "add_reaction_name": "5-O-(1-Carboxyvinyl)-3-phosphoshikimate phosphate-lyase (chorismate-forming) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": "=",
    "add_reaction_gpr": "gene_5801",
    "add_reaction_id": "rxn01257",
    "add_reaction_name": "chorismate:L-glutamine aminotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_1705",
+   "add_reaction_id": "rxn01269",
+   "add_reaction_name": "Prephenate:NADP+ oxidoreductase(decarboxylating) [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1488,6 +1629,27 @@
    "add_reaction_gpr": "gene_10427 or gene_10444",
    "add_reaction_id": "rxn01406",
    "add_reaction_name": "S-adenosylmethioninamine:putrescine 3-aminopropyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_943",
+   "add_reaction_id": "rxn01419",
+   "add_reaction_name": "(1R,2S)-1-hydroxybutane-1,2,4-tricarboxylate:NAD+ oxidoreductase (decarboxylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1558 or gene_618",
+   "add_reaction_id": "rxn01423",
+   "add_reaction_name": "L-2-aminoadipate:2-oxoglutarate aminotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_3474",
+   "add_reaction_id": "rxn01434",
+   "add_reaction_name": "L-Citrulline:L-aspartate ligase (AMP-forming) [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1561,6 +1723,13 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_10427 or gene_10444",
+   "add_reaction_id": "rxn01663",
+   "add_reaction_name": "N6-(L-1,3-Dicarboxypropyl)-L-lysine:NADP+ oxidoreductase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": ">",
    "add_reaction_gpr": "gene_2628 or gene_2630",
    "add_reaction_id": "rxn01669",
@@ -1586,6 +1755,13 @@
    "add_reaction_gpr": "gene_3296",
    "add_reaction_id": "rxn01807",
    "add_reaction_name": "ATP:pyridoxal 5'-phosphotransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_7558",
+   "add_reaction_id": "rxn01917",
+   "add_reaction_name": "ATP:N-acetyl-L-glutamate 5-phosphotransferase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1687,10 +1863,31 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "",
+   "add_reaction_id": "rxn02374",
+   "add_reaction_name": "R03314 [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": "<",
    "add_reaction_gpr": "gene_440",
    "add_reaction_id": "rxn02402",
    "add_reaction_name": "Nicotinate-nucleotide:pyrophosphate phosphoribosyltransferase (carboxylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "<",
+   "add_reaction_gpr": "gene_7558",
+   "add_reaction_id": "rxn02465",
+   "add_reaction_name": "N-acetyl-L-glutamate-5-semialdehyde:NADP+ 5-oxidoreductase (phosphrylating) [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_6059",
+   "add_reaction_id": "rxn02466",
+   "add_reaction_name": "2-Hydroxybutane-1,2,4-tricarboxylate hydro-lyase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1715,6 +1912,13 @@
    "reaction_compartment_id": "c0"
   },
   {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_404",
+   "add_reaction_id": "rxn02835",
+   "add_reaction_name": "1-(5-phospho-D-ribosyl)-AMP 1,6-hydrolase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
    "add_reaction_direction": "<",
    "add_reaction_gpr": "",
    "add_reaction_id": "rxn02989",
@@ -1726,6 +1930,13 @@
    "add_reaction_gpr": "gene_5448",
    "add_reaction_id": "rxn03004",
    "add_reaction_name": "10-Formyltetrahydrofolate:5'-phosphoribosylglycinamide formyltransferase [c0]",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_6826",
+   "add_reaction_id": "rxn03034",
+   "add_reaction_name": "Homoisocitrate hydro-lyase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1754,6 +1965,13 @@
    "add_reaction_gpr": "",
    "add_reaction_id": "rxn03224",
    "add_reaction_name": "S-adenosyl-L-methionine:3-hexaprenyl-4,5-dihydroxylate O-methyltransferase",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": ">",
+   "add_reaction_gpr": "gene_4696 or gene_8075",
+   "add_reaction_id": "rxn03437",
+   "add_reaction_name": "(R)-2,3-Dihydroxy-3-methylpentanoate hydro-lyase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1806,10 +2024,10 @@
    "reaction_compartment_id": "c0"
   },
   {
-   "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_2154 or gene_3800",
    "add_reaction_id": "rxn04954",
-   "add_reaction_name": "5-methyltetrahydrofolate:NAD+ oxidoreductase",
+   "add_reaction_name": "5-methyltetrahydrofolate:NAD+ oxidoreductase [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -1950,6 +2168,13 @@
    "add_reaction_gpr": "",
    "add_reaction_id": "rxn07325",
    "add_reaction_name": "R07494",
+   "reaction_compartment_id": "c0"
+  },
+  {
+   "add_reaction_direction": "=",
+   "add_reaction_gpr": "gene_1706 or gene_4901",
+   "add_reaction_id": "rxn08043",
+   "add_reaction_name": "pyruvate:2-oxobutanoate acetaldehydetransferase (decarboxylating) [c0]",
    "reaction_compartment_id": "c0"
   },
   {
@@ -2452,7 +2677,15 @@
   },
   {
    "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0206_e0"
+  },
+  {
+   "change_reaction_direction": ">",
    "change_reaction_id": "R-r0211_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0217_c0"
   },
   {
    "change_reaction_direction": ">",
@@ -2483,10 +2716,6 @@
    "change_reaction_id": "R-r0264_c0"
   },
   {
-   "change_reaction_direction": "<",
-   "change_reaction_id": "R-r0275_c0"
-  },
-  {
    "change_reaction_direction": ">",
    "change_reaction_id": "R-r0323_c0"
   },
@@ -2505,6 +2734,14 @@
   {
    "change_reaction_direction": ">",
    "change_reaction_id": "R-r0440_c0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0441_e0"
+  },
+  {
+   "change_reaction_direction": ">",
+   "change_reaction_id": "R-r0442_e0"
   },
   {
    "change_reaction_direction": ">",
@@ -2648,6 +2885,10 @@
   },
   {
    "change_reaction_direction": ">",
+   "change_reaction_id": "R-r1050_e0"
+  },
+  {
+   "change_reaction_direction": ">",
    "change_reaction_id": "R-r1053_c0"
   },
   {
@@ -2737,6 +2978,10 @@
   {
    "change_reaction_direction": ">",
    "change_reaction_id": "R-tr-cu_c0"
+  },
+  {
+   "change_reaction_direction": "<",
+   "change_reaction_id": "R-tr-fum/succ_m0"
   },
   {
    "change_reaction_direction": ">",
@@ -4264,7 +4509,7 @@
    "change_reaction_id": "rxn13209_c0"
   },
   {
-   "change_reaction_direction": "<",
+   "change_reaction_direction": ">",
    "change_reaction_id": "rxn13297_c0"
   },
   {
@@ -4452,5 +4697,5 @@
    "change_reaction_id": "rxn38995_m0"
   }
  ],
- "reactions_to_remove": "R-1-46-10-46-2-46-2-45-RXN-45-L2R-91-CCO-45-MIT-93_c0,R-ATPS3m_m0,R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-CYTOCHROME-45-C-45-OXIDASE-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0,R-RXN-45-2043-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0,R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-262-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-263-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-264-45-L2R-91-CCO-45-MIT-93_m0,R-f-atpase_m0,R-nadh-q-cyto_m0,R-nadh-q-mito_m0,R-q-cyto-c_m0,R-r0116_m0,R-r0117_m0,R-r0119_m0,R-r0120_m0,R-r0122_m0,R-r0128_m0,R-r0826_m0,R-r247_m0,R-r253_c0,R-r281_m0,r-0246_m0,r-0470_m0,r-0471_m0,rxn05941_c0,rxn06942_m0,rxn13083_m0,rxn13146_c0,rxn33889_m0,rxn38902_c0,rxn38903_c0"
+ "reactions_to_remove": "R-1-46-10-46-2-46-2-45-RXN-45-L2R-91-CCO-45-MIT-93_c0,R-ATPS3m_m0,R-ATPSYN-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-CYTOCHROME-45-C-45-OXIDASE-45-RXN-45-L2R-91-CCO-45-MIT-93_m0,R-NADH-45-DEHYDROG-45-A-45-RXN-45-NADH-47-UBIQUINONE-45-9-47-PROTON-47--47-NAD-47-CPD-45-9957-47-PROTON-46-46-46--45-L2R-91-CCO-45-MIT-93_m0,R-RXN-45-2043-45-L2R-91-CCO-45-EXTRACELLULAR-93_e0,R-TRANS-45-RXN2T-45-225-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-262-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-263-45-L2R-91-CCO-45-MIT-93_m0,R-TRANS-45-RXN2T-45-264-45-L2R-91-CCO-45-MIT-93_m0,R-f-atpase_m0,R-nadh-q-cyto_m0,R-nadh-q-mito_m0,R-q-cyto-c_m0,R-r0116_m0,R-r0117_m0,R-r0119_m0,R-r0120_m0,R-r0122_m0,R-r0128_m0,R-r0826_m0,R-r247_m0,R-r253_c0,R-r281_m0,r-0246_m0,r-0470_m0,r-0471_m0,rxn00499_c0,rxn05941_c0,rxn06942_m0,rxn13083_m0,rxn13146_c0,rxn33889_m0,rxn38902_c0,rxn38903_c0"
 }

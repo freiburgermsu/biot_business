@@ -1,0 +1,16 @@
+model	omitted	name	growth_full	growth_without	essential
+s7_KirkDefined_aerobic	cpd00027	D-Glucose	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00013	NH3	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00009	Phosphate	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00205	K+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00254	Mg	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00048	Sulfate	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00063	Ca2+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00099	Cl-	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd10515	Fe+2	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd10516	Fe+3	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00030	Mn2+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00034	Zn2+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00058	Cu2+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00149	Co2+	1.199399	0.0	True
+s7_KirkDefined_aerobic	cpd00007	O2	1.199399	0.0	True

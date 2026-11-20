@@ -1,0 +1,180 @@
+{
+ "id": "KirkDefined_aerobic",
+ "isAerobic": 1,
+ "isDefined": 0,
+ "isMinimal": 0,
+ "mediacompounds": [
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00001",
+   "concentration": 55500.0,
+   "id": "cpd00001",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "H2O"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00007",
+   "concentration": 0.25,
+   "id": "cpd00007",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "O2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00009",
+   "concentration": 1.46966,
+   "id": "cpd00009",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Phosphate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00011",
+   "concentration": 0.01,
+   "id": "cpd00011",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "CO2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00013",
+   "concentration": 2.4,
+   "id": "cpd00013",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "NH3"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00027",
+   "concentration": 28.0,
+   "id": "cpd00027",
+   "maxFlux": 10.0,
+   "minFlux": -100.0,
+   "name": "D-Glucose"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00030",
+   "concentration": 0.00295823,
+   "id": "cpd00030",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Mn2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00034",
+   "concentration": 0.00061931,
+   "id": "cpd00034",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Zn2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00048",
+   "concentration": 0.219659,
+   "id": "cpd00048",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Sulfate"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00058",
+   "concentration": 4.00497e-05,
+   "id": "cpd00058",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Cu2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00063",
+   "concentration": 0.0908452,
+   "id": "cpd00063",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Ca2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00067",
+   "concentration": 0.0316228,
+   "id": "cpd00067",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "H+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00099",
+   "concentration": 0.198802,
+   "id": "cpd00099",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Cl-"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00149",
+   "concentration": 0.000645161,
+   "id": "cpd00149",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Co2+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00205",
+   "concentration": 1.46966,
+   "id": "cpd00205",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "K+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00254",
+   "concentration": 0.215036,
+   "id": "cpd00254",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Mg"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00305",
+   "concentration": 0.00296498,
+   "id": "cpd00305",
+   "maxFlux": 0.00105892,
+   "minFlux": -100.0,
+   "name": "Thiamin"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd00971",
+   "concentration": 0.0172087,
+   "id": "cpd00971",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Na+"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd10515",
+   "concentration": 0.000359699,
+   "id": "cpd10515",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Fe+2"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd10516",
+   "concentration": 0.000359699,
+   "id": "cpd10516",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Fe+3"
+  },
+  {
+   "compound_ref": "489/6/15/compounds/id/cpd11574",
+   "concentration": 4.85625e-05,
+   "id": "cpd11574",
+   "maxFlux": 100.0,
+   "minFlux": -100.0,
+   "name": "Molybdate"
+  }
+ ],
+ "name": "KirkDefined_aerobic",
+ "source": "biot_business kbase_pipeline/media (+ integration/export)",
+ "source_id": "KirkDefined_aerobic",
+ "type": "custom"
+}

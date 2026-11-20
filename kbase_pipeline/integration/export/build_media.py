@@ -30,7 +30,9 @@ BIOCHEM_REF = "489/6/15"
 STANDARD = {"MaltExtract_aerobic": "simulation", "MaltExtract_anaerobic": "simulation",
             "MaltExtract_aerobic_gapfill": "gapfill", "MaltExtract_anaerobic_gapfill": "gapfill",
             "ATP_glc_aerobic": "atp_test", "ATP_glc_anaerobic": "atp_test", "ATP_nocarbon": "atp_test",
-            "ATP_acetate_aerobic": "atp_test", "ATP_acetate_anaerobic": "atp_test"}
+            "ATP_acetate_aerobic": "atp_test", "ATP_acetate_anaerobic": "atp_test",
+            # v2 (2026-11-20): amino-acid-free defined medium (media/scripts/build_defined_media.py, Kirk et al. 1978)
+            "KirkDefined_aerobic": "simulation"}
 SUPPLEMENTS = {"ergosterol": ("cpd01170", "Ergosterol", "C28H44O"), "hemin": ("cpd00028", "Heme", "C34H30FeN4O4")}
 SUPP_MEDIA = {}
 for base in ("MaltExtract_anaerobic", "MaltExtract_anaerobic_gapfill"):

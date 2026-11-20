@@ -1,0 +1,2 @@
+reaction	db_reversibility	orientation_vs_db	model_imbalance	bounds_before	bounds_after	gpr	equation
+rxn38995_m0	>	1	"{""C"": -20.0, ""H"": -32.0}"	(-1000.0, 1000.0)	(0.0, 1000.0)	gene_9373	Succinate + Ubiquinone-6 --> Fumarate + QH2

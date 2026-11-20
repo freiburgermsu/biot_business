@@ -1,0 +1,91 @@
+## stage table
+|stage|glc_aer_CI|glc_aer_noCI|glc_aer_AOX_CIIIko|glc_aer_noCI_AOX_CIIIko|glc_anaer_CI|noC_max_any_variant|ac_aer_CI|ac_aer_noCI|n_reactions_internal|n_genes|n_open_geneless|atp_from_nothing_fail|redox_creation_fail|O2_H2O2_creation_fail|db_direction_violations|oxidant_forming_open_directions|
+|s0|1000.0|1000.0|1000.0|1000.0|1000.0|1000.0|0.0|0.0|1196|689|0|12/36|36/96|6/30|223|81|
+|s1|2.0|2.0|2.0|2.0|2.0|0.0|0.0|0.0|1198|691|2|0/36|0/96|0/30|0|0|
+|s2a_graft|27.0|21.0|9.0|3.0|2.0|0.0|0.0|0.0|1210|709|5|0/36|0/96|0/30|1|0|
+|s2|27.0|21.0|9.0|3.0|2.0|0.0|0.0|0.0|1210|709|5|0/36|0/96|0/30|1|0|
+|s2_diag_cyb2_closed|27.0|21.0|9.0|3.0|2.0|0.0|0.0|0.0|1210|709|5|0/36|0/96|0/30|1|0|
+|s2_diag_round2_a2|27.0|21.0|9.0|3.0|2.0|0.0|0.0|0.0|1210|709|5|0/36|0/96|0/30|1|0|
+|s3|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1214|714|5|0/36|0/96|0/30|1|0|
+|s4|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1308|780|6|0/36|0/96|0/30|1|0|
+|s5|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1322|812|6|0/36|0/96|0/30|1|0|
+|s6|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1358|832|34|0/36|0/96|0/30|1|0|
+|s7|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s8|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s8_diag_cyb2_closed|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s8_diag_mpc_kofam_cyb2_forward|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s8_diag_mpc_kofam_cyb2_reversible|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s8_diag_round2_a2|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+|s9|30.0|22.0|12.0|4.0|2.0|0.0|8.0|5.0|1360|832|36|0/36|0/96|0/30|1|0|
+
+## s6: n_added 31 classes {'E0_no_evidence': 6, 'E1_same_reaction_gene_linked_in_draft': 1, 'E2_template_role_linked': 24} growth_sim 0.0005028198174067194 growth_gf 1.6098743093976866 C_res_sim 0.0
+   gapfilled: ['rxf00176_c0(E0_)', 'rxf10325_m0(E0_)', 'rxf10913_m0(E0_)', 'rxn00224_c0(E2_)', 'rxn00290_c0(E2_)', 'rxn00333_c0(E2_)', 'rxn00966_c0(E2_)', 'rxn00979_c0(E2_)', 'rxn00991_c0(E2_)', 'rxn01454_c0(E2_)', 'rxn01607_c0(E2_)', 'rxn02063_c0(E2_)', 'rxn02175_c0(E2_)', 'rxn02304_c0(E2_)', 'rxn03224_c0(E1_)', 'rxn03894_c0(E2_)', 'rxn03911_c0(E2_)', 'rxn03913_c0(E2_)', 'rxn04147_c0(E2_)', 'rxn04680_c0(E0_)', 'rxn05104_c0(E2_)', 'rxn05514_c0(E2_)', 'rxn05645_c0(E2_)', 'rxn07325_c0(E2_)', 'rxn11683_c0(E2_)', 'rxn12510_c0(E2_)', 'rxn13204_c0(E0_)', 'rxn13234_c0(E0_)', 'rxn13782_c0(E2_)', 'rxn13783_c0(E2_)', 'rxn13784_c0(E2_)']
+
+## s7: n_added 2 classes {'E2_template_role_linked': 2} growth_sim 1.5953711365466674 growth_gf 1.6098743093977077 C_res_sim 0.0625
+   gapfilled: ['rxn02989_c0(E2_)', 'rxn05039_c0(E2_)']
+
+## s7 defined medium: {'A1_aa_cases_defined_medium': {'NAD_from_Trp': '2.362205: de novo needs 1 gapfilled reaction(s) (gene-less in the model GPR)', 'aa_Arg': '9.246231: de novo via A1 additions (s4) + draft reactions', 'aa_Glu': '12.20339: de novo via A1 additions (s4) + draft reactions', 'aa_His': '8.869565: de novo via A1 additions (s4) + draft reactions', 'aa_Ile': '8.0: de novo via A1 additions (s4) + draft reactions', 'aa_Lys': '7.826087: de novo via A1 additions (s4) + draft reactions', 'aa_Met': '6.967742: de novo via A1 additions (s4) + draft reactions', 'aa_Phe': '5.769231: de novo via A1 additions (s4) + draft reactions', 'aa_Pro': '10.549451: de novo via A1 additions (s4) + draft reactions', 'aa_Trp': '4.740741: de novo via A1 additions (s4) + draft reactions', 'aa_Tyr': '5.940594: de novo via A1 additions (s4) + draft reactions', 'aa_chorismate': '5.940594: de novo via A1 additions (s4) + draft reactions'}, 'growth_KirkDefined_aerobic_thiamine_closed': 1.199177, 'growth_KirkDefined_aerobic_thiamine_offered': 1.199399}
+s8 A1_aa_cases_defined_medium {"NAD_from_Trp": "2.362205: de novo needs 1 gapfilled reaction(s) (gene-less in the model GPR)", "aa_Arg": "9.246231: de novo via A1 additions (s4) + draft reactions", "aa_Glu": "12.20339: de novo via A1 additions (s4) + draft reactions", "aa_His": "8.869565: de novo via A1 additions (s4) + draft reactions", "aa_Ile": "8.0: de novo via A1 additions (s4) + draft reactions", "aa_Lys": "7.826087: de novo via A1 additions (s4) + draft reactions", "aa_Met": "6.967742: de novo via A1 additions (s4) + draft reactions", "aa_Phe": "5.769231: de novo via A1 additions (s4) + draft reactions", "aa_Pro": "
+s8 C_residual_gapfill_medium 0.0871
+s8 C_residual_simulation_medium 0.0625
+s8 D1_gene_10045_reactions ["rxn02228_c0"]
+s8 D1_rxn00499_present []
+s8 D2_bio1_glycogen_coefficient 1.4301037292198797
+s8 D2_glycogen_species ["cpd00155_c0:C6H10O5", "cpd00155_e0:C6H10O5", "cpd00155_v0:C6H10O5", "cpd00155_z0:C6H10O5"]
+s8 D2_polymer_reactions_with_open_C_creating_direction ["r__DASH__0007_c0", "rxn06151_c0"]
+s8 D2_strict_carbon[KirkDefined_aerobic] {"C_biomass": 41.514204, "C_created_pct_of_uptake": 0.0, "C_in": 60.012707, "C_out": 18.449399, "C_residual_strict": 0.049104, "growth": 1.199399, "strict_carbon_creation_LP_max": 0.0}
+s8 D2_strict_carbon[MaltExtract_aerobic] {"C_biomass": 55.219772, "C_created_pct_of_uptake": 0.0, "C_in": 78.503233, "C_out": 23.22092, "C_residual_strict": 0.06254, "growth": 1.595371, "strict_carbon_creation_LP_max": -0.0}
+s8 atp_from_nothing_compartments ["c0", "e0", "g0", "m0", "n0", "r0", "v0", "x0", "z0"]
+s8 atp_from_nothing_fail []
+s8 db_direction_violations ["rxn09417_m0"]
+s8 growth_KirkDefined_aerobic_thiamine_closed 1.199177
+s8 growth_KirkDefined_aerobic_thiamine_offered 1.199399
+s8 growth_gapfill_medium 1.6098743093977497
+s8 growth_simulation_medium 1.5953711365464491
+s8 growth_without_carbon 0.0
+s8 o2_h2o2_fail []
+s8 o2_open_simulation_medium [{"pass": true, "test": "structural_open_oxidant_forming_directions", "value": 0}, {"pass": true, "test": "max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_open]", "value": 0.0}, {"pass": true, "test": "max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_blocked]", "value": 0.0}, {"pass": true, "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_b0", "value": 0.0}, {"pass": true, "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_c0", "value": 0.0}, {"pass": true, "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_e0", "va
+s8 po_NADH_m0_final 3.0
+s8 po_e_used 1.5
+s8 redox_creation_fail []
+
+## s8 strict carbon
+{'medium': 'MaltExtract_aerobic', 'growth': '1.595371', 'C_in': '78.503233', 'C_out': '23.22092', 'C_biomass': '55.219772', 'C_residual_strict': '0.06254', 'C_created_pct_of_uptake': '0.0', 'unbalanced_reactions_with_flux': '', 'carbon_audit_residual(glycogen_as_unit=False)': '0.0625', 'carbon_audit_residual(glycogen_as_unit=True)': '0.0625', 'strict_carbon_creation_LP_max': '-0.0', 'strict_carbon_creation_LP_growth': '0.0'}
+{'medium': 'KirkDefined_aerobic', 'growth': '1.199399', 'C_in': '60.012707', 'C_out': '18.449399', 'C_biomass': '41.514204', 'C_residual_strict': '0.049104', 'C_created_pct_of_uptake': '0.0', 'unbalanced_reactions_with_flux': '', 'carbon_audit_residual(glycogen_as_unit=False)': '0.0491', 'carbon_audit_residual(glycogen_as_unit=True)': '0.0491', 'strict_carbon_creation_LP_max': '0.0', 'strict_carbon_creation_LP_growth': '0.0'}
+
+## s8 polymer reactions with open C-creating direction
+{'reaction': 'r__DASH__0007_c0', 'C_products_minus_substrates': '12.0', 'C_creating_direction_open': 'fwd', 'bounds': '(-1000.0, 1000.0)', 'FVA_min[MaltExtract_aerobic]': '0.0', 'FVA_max[MaltExtract_aerobic]': '0.0', 'FVA_min[KirkDefined_aerobic]': '0.0', 'FVA_max[KirkDefined_aerobic]': '0.0'}
+{'reaction': 'rxn06151_c0', 'C_products_minus_substrates': '12.0', 'C_creating_direction_open': 'fwd', 'bounds': '(0.0, 1000.0)', 'FVA_min[MaltExtract_aerobic]': '0.0', 'FVA_max[MaltExtract_aerobic]': '0.0', 'FVA_min[KirkDefined_aerobic]': '0.0', 'FVA_max[KirkDefined_aerobic]': '0.0'}
+
+## A1 cases (s8, defined medium)
+aa_Pro 10.549451 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn00931_c0;rxn00973_c0;rxn02374_c0 | gf:  rxn02374_c0[EC null]:no KOfam gene
+aa_Lys 7.826087 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn00202_c0;rxn00510_c0;rxn00973_c0;rxn01419_c0;rxn01423_c0;rxn01663_c0;rxn02466_c0;rxn03034_c0 | gf:  
+aa_Ile 8.0 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn03437_c0;rxn08043_c0 | gf:  
+aa_chorismate 5.940594 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn01255_c0 | gf:  
+aa_Phe 5.769231 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn01255_c0 | gf:  
+aa_Tyr 5.940594 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn00527_c0;rxn01255_c0;rxn01269_c0 | gf:  
+aa_Trp 4.740741 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn01255_c0 | gf:  
+aa_Arg 9.246231 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn00973_c0;rxn01019_c0;rxn01434_c0 | gf:  
+aa_His 8.869565 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn02835_c0 | gf:  
+aa_Glu 12.20339 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn00973_c0 | gf:  
+aa_Met 6.967742 | de novo via A1 additions (s4) + draft reactions | A1 essential: rxn04954_c0 | gf:  
+NAD_from_Trp 2.362205 | de novo needs 1 gapfilled reaction(s) (gene-less in the model GPR) | A1 essential: rxn01255_c0 | gf: rxn02989_c0(s7) rxn02989_c0[EC null]:no KOfam gene
+
+## nutrient requirements: simulation medium (s7)
+['O2', 'K+', 'Mg', 'Ca2+', 'Phosphate', 'Sulfate', 'Cl-', 'Fe+2', 'Fe+3', 'Mn2+', 'Zn2+', 'Cu2+', 'Co2+']
+## nutrient requirements: defined medium (s8)
+[('D-Glucose', '0.0'), ('NH3', '0.0'), ('Phosphate', '0.0'), ('K+', '0.0'), ('Mg', '0.0'), ('Sulfate', '0.0'), ('Ca2+', '0.0'), ('Cl-', '0.0'), ('Fe+2', '0.0'), ('Fe+3', '0.0'), ('Mn2+', '0.0'), ('Zn2+', '0.0'), ('Cu2+', '0.0'), ('Co2+', '0.0'), ('O2', '0.0')]
+## growth-limiting (s7 sim / gapfill) [('s7_simulation_medium', 'Maltohexaose', '-1.4397'), ('s7_simulation_medium', 'Maltopentaose', '-1.1998'), ('s7_simulation_medium', 'Maltotetraose', '-0.9598'), ('s7_simulation_medium', 'Riboflavin', '-0.7599'), ('s7_simulation_medium', 'Amylotriose', '-0.7199'), ('s7_simulation_medium', 'L-Tryptophan', '-0.4999'), ('s7_simulation_medium', 'Sucrose', '-0.4799'), ('s7_simulation_medium', 'Maltose', '-0.4799')]
+## growth-limiting (s8 defined) [('Thiamin', '0.00105892', '-0.4197'), ('D-Glucose', '10.0', '-0.2398')]
+
+## vitamin cases (s7)
+folate 3.287477437619031 | de novo needs 2 gapfilled reaction(s) that are gene-less in the model GPR (s6: 2, s7: 0); 0 of them have post-hoc KOfam-
+thiamine 5.774483658716463 | de novo via draft reactions (genes already propagated)
+riboflavin 3.2607031875479655 | de novo needs 1 gapfilled reaction(s) that are gene-less in the model GPR (s6: 0, s7: 1); 0 of them have post-hoc KOfam-
+pantothenate_CoA 6.125615657142609 | de novo via gene-supported reactions added in s4 (propagation gap closed; genes in the model GPRs)
+pyridoxal 7.4780954500001116 | de novo via draft reactions (genes already propagated)
+biotin 0.0 | uptake only (no de novo route in the final model)
+nicotinate_NAD 2.487938953447639 | de novo needs 1 gapfilled reaction(s) that are gene-less in the model GPR (s6: 0, s7: 1); 0 of them have post-hoc KOfam-
+polyamine_spermidine(bio1 precursor) 5.931874385095346 | de novo needs 1 gapfilled reaction(s) that are gene-less in the model GPR (s6: 1, s7: 0); 0 of them have post-hoc KOfam-
+
+## s9 scenarios (blank bio1)

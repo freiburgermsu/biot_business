@@ -1,9 +1,15 @@
 kind	kbase_id	cobra_id	before	after	note
+compound_formula_changed	M-GLC_c0	GLC_c0	null	C6H12O6	
+compound_formula_changed	M-GLCe_e0	GLCe_e0	null	C6H12O6	
 compound_added	ca_unit_GFCA_e0	ca_unit_GFCA_e0		C9.6H13.6O6.8 charge 0	compound_ref cpd00000; non-integer formula passed through as a string
 compound_added	ca_unit_SACA_e0	ca_unit_SACA_e0		C10.9H14.9O7.45 charge 0	compound_ref cpd00000; non-integer formula passed through as a string
 compound_added	cpd00030_e0	cpd00030_e0		Mn charge 2	compound_ref cpd00030
 compound_added	cpd00034_e0	cpd00034_e0		Zn charge 2	compound_ref cpd00034
 compound_added	cpd00149_e0	cpd00149_e0		Co charge 2	compound_ref cpd00149
+compound_formula_changed	cpd00155_c0	cpd00155_c0	C24H42O21	C6H10O5	
+compound_formula_changed	cpd00155_e0	cpd00155_e0	C24H42O21	C6H10O5	
+compound_formula_changed	cpd00155_v0	cpd00155_v0	C24H42O21	C6H10O5	
+compound_formula_changed	cpd00155_z0	cpd00155_z0	C24H42O21	C6H10O5	
 compound_added	cpd00333_c0	cpd00333_c0		C9H7O2 charge -1	compound_ref cpd00333
 compound_added	cpd00401_c0	cpd00401_c0		C28H36N7O17P3S charge -4	compound_ref cpd00401
 compound_added	cpd00422_c0	cpd00422_c0		C30H38N7O17P3S charge -4	compound_ref cpd00422
@@ -13,6 +19,7 @@ compound_added	cpd04390_c0	cpd04390_c0		C30H39N7O18P3S charge -3	compound_ref cp
 compound_added	cpd11310_c0	cpd11310_c0		C9H12N3O9P charge -2	compound_ref cpd11310
 compound_added	cpd11574_e0	cpd11574_e0		MoO4 charge -2	compound_ref cpd11574
 compound_added	cpd15495_e0	cpd15495_e0		C30H52O26 charge 0	compound_ref cpd15495
+compound_formula_changed	M-dglc-e_e0	dglc-e_e0	null	C6H12O6	
 compound_added	glucan_unit_e0	glucan_unit_e0		C6H10O5 charge 0	compound_ref cpd00000
 direction_changed	R-ADENINE-45-DEAMINASE-45-RXN-45-L2R_c0	ADENINE__DASH__45__DASH__DEAMINASE__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-ADENODEAMIN-45-RXN-45-L2R_c0	ADENODEAMIN__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -128,14 +135,16 @@ direction_changed	R-RXN-45-9615-45-L2R-91-CCO-45-MIT-93_m0	RXN__DASH__45__DASH__
 direction_changed	R-RXN-45-9644-45-L2R_c0	RXN__DASH__45__DASH__9644__DASH__45__DASH__L2R_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-RXN-45-9673-45-L2R_c0	RXN__DASH__45__DASH__9673__DASH__45__DASH__L2R_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-UREASE-45-RXN-45-L2R_c0	UREASE__DASH__45__DASH__RXN__DASH__45__DASH__L2R_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
-biomass_changed	bio1	bio1	74 compounds	74 compounds	cpd15290_m0:0->-0.00489685351114816;cpd15560_c0:-0.00489685351114816->0
+biomass_changed	bio1	bio1	74 compounds	74 compounds	cpd00155_c0:-0.347863247863248->-1.4301037292198797;cpd15290_m0:0->-0.00489685351114816;cpd15560_c0:-0.00489685351114816->0
 reaction_added	frxn13726_m0	frxn13726_m0		> 1 cpd00004_m0 + 5 cpd00067_m0 + 1 cpd15290_m0 <=> 1 cpd00003_m0 + 4 cpd00067_c0 + 1 cpd15291_m0	reaction_ref rxn00000_m; GPR '(gene_1065 and gene_11300 and gene_11791 and gene_147 and gene_2403 and gene_4747 and gene_495 and gene_511 and gene_513 and gene_5197 and gene_5509 and gene_5556 and gene_5618 and gene_5683 and gene_5920 and gene_6268 and gene_645 and gene_7599 and gene_7693 and gene_806 and gene_8096 and gene_8762 and gene_8901 and gene_922 and gene_9484 and gene_9673)'; CFCMM 251530/2/2 (CoreFungalModelTemplate_V5)
 reaction_added	frxn16346_m0	frxn16346_m0		> 1 cpd00007_m0 + 2 cpd15291_m0 <=> 2 cpd00001_m0 + 2 cpd15290_m0	reaction_ref rxn00000_m; GPR 'gene_8346'; 251530/107/1 frxn16346_m0 stoichiometry (atp_harness), irreversible
 reaction_added	frxn35348_m0	frxn35348_m0		> 2 cpd00067_m0 + 2 cpd00109_m0 + 1 cpd15291_m0 <=> 4 cpd00067_c0 + 2 cpd00110_m0 + 1 cpd15290_m0	reaction_ref rxn00000_m; GPR '(gene_11254 and gene_2252 and gene_3622 and gene_5436 and gene_6694 and gene_938)'; CFCMM 251530/2/2 (CoreFungalModelTemplate_V5)
 stoichiometry_changed	R-r0134_m0	r0134_m0		cpd00067_m0:0->-3	s2_m0_H_rebalance:rebalanced
 direction_changed	R-r0197_c0	r0197_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0205_c0	r0205_c0	= (1000000.0,1000000.0)	< (1000000,1000000)	s1_direction_layers:restricted_oxidant_consuming
+direction_changed	R-r0206_e0	r0206_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (extracellular glycogen glucosidase (custom, gene_11698): hydrolysis direction only (v2 decision D2)); s1_D2_glycogen_unit:
 direction_changed	R-r0211_c0	r0211_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+direction_changed	R-r0217_c0	r0217_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (glycogen glucosidase (custom template reaction, gene_11698 or gene_9640): hydrolysis direction only (v2 decision D2)); s1_D2_glycogen_unit:
 direction_changed	R-r0232_e0	r0232_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0239_e0	r0239_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0241_e0	r0241_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -143,12 +152,14 @@ direction_changed	R-r0247_c0	r0247_c0	= (1000000.0,1000000.0)	> (1000000,1000000
 direction_changed	R-r0248_c0	r0248_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0261_c0	r0261_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	R-r0264_c0	r0264_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
-direction_changed	R-r0275_c0	r0275_c0	= (1000000.0,1000000.0)	< (1000000,1000000)	s1_audit_log:forbid_forward (custom-id reaction without ModelSEED direction); s2_m0_H_rebalance:listed_only(multi-compartment)
 direction_changed	R-r0323_c0	r0323_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0326_e0	r0326_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0379_c0	r0379_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0430_c0	r0430_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0440_c0	r0440_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+direction_changed	R-r0441_e0	r0441_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (extracellular glycogen glucosidase (custom, gene_7884; written without H2O): hydrolysis direction only (v2 decision D2)); s1_D2_glycogen_unit:
+stoichiometry_changed	R-r0441_e0	r0441_e0		cpd00001_e0:0->-1	s1_direction_layers:direction_corrected (extracellular glycogen glucosidase (custom, gene_7884; written without H2O): hydrolysis direction only (v2 decision D2)); s1_D2_glycogen_unit:
+direction_changed	R-r0442_e0	r0442_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (extracellular glucoamylase (gene_7884): hydrolysis direction only (starch + H2O -> glucose); the reverse polymerises free glucose and creates 6 C per unit (v2 D2))
 direction_changed	R-r0450_c0	r0450_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r0451_e0	r0451_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 stoichiometry_changed	R-r0460_m0	r0460_m0		cpd00067_m0:0->2	s2_m0_H_rebalance:rebalanced
@@ -185,6 +196,7 @@ direction_changed	R-r0868_c0	r0868_c0	= (1000000.0,1000000.0)	> (1000000,1000000
 direction_changed	R-r1018_x0	r1018_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r1020_x0	r1020_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r1022_c0	r1022_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_oxidant_consuming
+direction_changed	R-r1050_e0	r1050_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (extracellular mannanase (gene_9133): hydrolysis direction only (mannan + H2O -> mannose); the reverse polymerises free mannose and creates 12 C per unit (v2 D2))
 direction_changed	R-r1053_c0	r1053_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	R-r1076_c0	r1076_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	R-r1077_c0	r1077_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
@@ -235,8 +247,10 @@ direction_changed	r-0412_x0	r__DASH__0412_x0	= (1000000.0,1000000.0)	> (1000000,
 direction_changed	r-0413_x0	r__DASH__0413_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 stoichiometry_changed	r-0571_m0	r__DASH__0571_m0		cpd11665_m0:1->0;cpd15291_m0:0->1	s2_graft_log:quinone
 direction_changed	r-0592_x0	r__DASH__0592_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_oxidant_consuming
-direction_changed	r-0650_c0	r__DASH__0650_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
-direction_changed	r-0651_c0	r__DASH__0651_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+direction_changed	r-0650_c0	r__DASH__0650_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_A1_aa_namespace_fixes:species_replaced (L-2-aminoadipate (custom s-0861 'L-2-aminoadipate(2-)', no formula, in 2 reactions) = ModelSEED cpd00705 (KEGG C00956). r-0650/r-0651 are the lumped L-2-aminoadipate reductase (LYS2, gene_10117 KOfam K00143) of the fungal lysine route (KEGG M00030 R03098-R0
+stoichiometry_changed	r-0650_c0	r__DASH__0650_c0		M-s-0861_c0:-1->0;cpd00705_c0:0->-1	s1_A1_aa_namespace_fixes:species_replaced (L-2-aminoadipate (custom s-0861 'L-2-aminoadipate(2-)', no formula, in 2 reactions) = ModelSEED cpd00705 (KEGG C00956). r-0650/r-0651 are the lumped L-2-aminoadipate reductase (LYS2, gene_10117 KOfam K00143) of the fungal lysine route (KEGG M00030 R03098-R0
+direction_changed	r-0651_c0	r__DASH__0651_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_A1_aa_namespace_fixes:species_replaced (as r-0650 (NADPH form of the same lumped L-2-aminoadipate reductase, gene_10117))
+stoichiometry_changed	r-0651_c0	r__DASH__0651_c0		M-s-0861_c0:-1->0;cpd00705_c0:0->-1	s1_A1_aa_namespace_fixes:species_replaced (as r-0650 (NADPH form of the same lumped L-2-aminoadipate reductase, gene_10117))
 direction_changed	r-0704_c0	r__DASH__0704_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	r-0826_c0	r__DASH__0826_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	r-0944_m0	r__DASH__0944_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
@@ -310,6 +324,7 @@ direction_changed	rxn00189_c0	rxn00189_c0	= (1000000.0,1000000.0)	> (1000000,100
 reaction_added	rxn00190_c0	rxn00190_c0		> 1 cpd00001_c0 + 1 cpd00002_c0 + 1 cpd00053_c0 + 1 cpd00638_c0 <=> 1 cpd00003_c0 + 1 cpd00012_c0 + 1 cpd00018_c0 + 1 cpd00023_c0 + 2 cpd00067_c0	reaction_ref rxn00190_c; GPR 'gene_3976'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn00192_c0	rxn00192_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00194_c0	rxn00194_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn00202_c0	rxn00202_c0		< 1 cpd00010_c0 + 1 cpd00067_c0 + 1 cpd00919_c0 <=> 1 cpd00001_c0 + 1 cpd00022_c0 + 1 cpd00024_c0	reaction_ref rxn00202_c; GPR 'gene_9177'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn00205_c0	rxn00205_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	rxn00208_c0	rxn00208_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	rxn00209_c0	rxn00209_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
@@ -362,6 +377,8 @@ direction_changed	rxn00506_c0	rxn00506_c0	= (1000000.0,1000000.0)	> (1000000,100
 direction_changed	rxn00506_m0	rxn00506_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 direction_changed	rxn00508_c0	rxn00508_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00509_c0	rxn00509_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn00510_c0	rxn00510_c0		= 1 cpd00001_c0 + 1 cpd00003_c0 + 1 cpd00351_c0 <=> 1 cpd00004_c0 + 1 cpd00024_c0 + 1 cpd00039_c0 + 1 cpd00067_c0	reaction_ref rxn00510_c; GPR 'gene_6044'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
+reaction_added	rxn00527_c0	rxn00527_c0		= 1 cpd00024_c0 + 1 cpd00069_c0 <=> 1 cpd00023_c0 + 1 cpd00868_c0	reaction_ref rxn00527_c; GPR 'gene_1558 or gene_618'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn00545_c0	rxn00545_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00549_c0	rxn00549_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00550_c0	rxn00550_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -419,23 +436,25 @@ reaction_added	rxn00916_c0	rxn00916_c0		> 1 cpd00002_c0 + 1 cpd00013_c0 + 1 cpd0
 direction_changed	rxn00917_c0	rxn00917_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00920_c0	rxn00920_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 direction_changed	rxn00927_c0	rxn00927_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn00931_c0	rxn00931_c0		= 1 cpd00006_c0 + 1 cpd00129_c0 <=> 1 cpd00005_c0 + 2 cpd00067_c0 + 1 cpd02431_c0	reaction_ref rxn00931_c; GPR 'gene_1915'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 reaction_added	rxn00938_c0	rxn00938_c0		> 1 cpd00001_c0 + 1 cpd00133_c0 <=> 1 cpd00013_c0 + 1 cpd00218_c0	reaction_ref rxn00938_c; GPR 'gene_10375 or gene_10989 or gene_3726 or gene_466 or gene_5512 or gene_6495 or gene_6728 or gene_9912'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn00947_c0	rxn00947_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn00947_x0	rxn00947_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn00952_c0	rxn00952_c0		> 1 cpd00239_c0 + 1 cpd00790_c0 <=> 1 cpd00029_c0 + 1 cpd00135_c0	reaction_ref rxn00952_c; GPR 'gene_2824 or gene_7816'; pc_full s1: gene-supported sulfur-route addition (round-3 verifier)
 direction_changed	rxn00953_c0	rxn00953_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (cystathionine beta-synthase (EC 4.2.1.22, KOfam K01697 gene_10852): L-Ser + L-homocysteine -> cystathionine + H2O (a hydro-LYASE, not a hydrolase; the cystathionine-forming step of reverse transsulfuration Met -> SAM -> SAH -> Hcy -> cystathionine -> Cys, wit
-reaction_added	rxn00959_c0	rxn00959_c0		> 1 cpd00005_c0 + 1 cpd00007_c0 + 1 cpd00067_c0 + 1 cpd00153_c0 <=> 1 cpd00001_c0 + 1 cpd00006_c0 + 1 cpd00136_c0	reaction_ref rxn00959_c; GPR ''; 
 direction_changed	rxn00959_m0	rxn00959_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
+reaction_added	rxn00966_c0	rxn00966_c0		< 1 cpd00020_c0 + 1 cpd00136_c0 <=> 1 cpd00216_c0	reaction_ref rxn00966_c; GPR ''; 
+reaction_added	rxn00973_c0	rxn00973_c0		> 1 cpd00137_c0 <=> 1 cpd00260_c0	reaction_ref rxn00973_c; GPR 'gene_6059'; pc_full s4 (v2 A1 amino-acid pass: ADD_explicit(aa_pass.EXTRA_ADDITIONS))
 reaction_added	rxn00979_c0	rxn00979_c0		> 1 cpd00001_c0 + 1 cpd00003_c0 + 1 cpd00229_c0 <=> 1 cpd00004_c0 + 2 cpd00067_c0 + 1 cpd00139_c0	reaction_ref rxn00979_c; GPR ''; 
 direction_changed	rxn00988_c0	rxn00988_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn00991_c0	rxn00991_c0		< 1 cpd00292_c0 <=> 1 cpd00022_c0 + 1 cpd00142_c0	reaction_ref rxn00991_c; GPR ''; 
 direction_changed	rxn01000_c0	rxn01000_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn01003_c0	rxn01003_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 direction_changed	rxn01018_c0	rxn01018_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn01019_c0	rxn01019_c0		> 1 cpd00064_c0 + 1 cpd00146_c0 <=> 1 cpd00009_c0 + 1 cpd00067_c0 + 1 cpd00274_c0	reaction_ref rxn01019_c; GPR 'gene_2799'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 direction_changed	rxn01019_m0	rxn01019_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction; s2_m0_H_rebalance:rebalanced
 stoichiometry_changed	rxn01019_m0	rxn01019_m0		cpd00067_m0:1->2	s1_direction_layers:restricted_to_db_direction; s2_m0_H_rebalance:rebalanced
 reaction_added	rxn01022_c0	rxn01022_c0		> 1 cpd00009_c0 + 1 cpd00147_c0 <=> 1 cpd00128_c0 + 1 cpd02574_c0	reaction_ref rxn01022_c; GPR 'gene_82 or gene_8348'; pc_full s4 (V1 gene-supported propagation gap)
-reaction_added	rxn01039_c0	rxn01039_c0		< 1 cpd00004_c0 + 1 cpd00029_c0 + 2 cpd00067_c0 + 1 cpd00153_c0 <=> 2 cpd00001_c0 + 1 cpd00003_c0 + 1 cpd00333_c0	reaction_ref rxn01039_c; GPR ''; 
 direction_changed	rxn01069_c0	rxn01069_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_gpr_dedupe:
 direction_changed	rxn01101_c0	rxn01101_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn01107_e0	rxn01107_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
@@ -452,8 +471,10 @@ stoichiometry_changed	rxn01244_m0	rxn01244_m0		cpd00067_m0:0->-1	s2_m0_H_rebalan
 reaction_added	rxn01249_c0	rxn01249_c0		= 1 cpd00006_c0 + 1 cpd00263_c0 <=> 1 cpd00005_c0 + 1 cpd00067_c0 + 1 cpd00215_c0	reaction_ref rxn01249_c; GPR 'gene_11465 or gene_11798 or gene_4502 or gene_4518 or gene_4519 or gene_9095'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn01251_c0	rxn01251_c0		> 1 cpd00001_c0 + 1 cpd00007_c0 + 1 cpd00419_c0 <=> 1 cpd00013_c0 + 1 cpd00025_c0 + 1 cpd00215_c0	reaction_ref rxn01251_c; GPR 'gene_12107 or gene_12109 or gene_8343'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn01252_c0	rxn01252_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
+reaction_added	rxn01255_c0	rxn01255_c0		> 1 cpd00932_c0 <=> 1 cpd00009_c0 + 1 cpd00216_c0	reaction_ref rxn01255_c; GPR 'gene_4333'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn01256_c0	rxn01256_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn01257_c0	rxn01257_c0		= 1 cpd00053_c0 + 1 cpd00216_c0 <=> 1 cpd00023_c0 + 1 cpd08210_c0	reaction_ref rxn01257_c; GPR 'gene_5801'; pc_full s4 (V1 gene-supported propagation gap)
+reaction_added	rxn01269_c0	rxn01269_c0		> 1 cpd00006_c0 + 1 cpd00219_c0 <=> 1 cpd00005_c0 + 1 cpd00011_c0 + 1 cpd00868_c0	reaction_ref rxn01269_c; GPR 'gene_1705'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn01274_c0	rxn01274_c0	<=> (1000000,1000000)	> (1000000,1000000)	
 direction_changed	rxn01275_c0	rxn01275_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn01286_c0	rxn01286_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -464,6 +485,9 @@ direction_changed	rxn01360_c0	rxn01360_c0	<=> (1000000,1000000)	> (1000000,10000
 direction_changed	rxn01362_c0	rxn01362_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn01396_c0	rxn01396_c0		= 1 cpd00002_c0 + 1 cpd00263_c0 <=> 1 cpd00008_c0 + 1 cpd00067_c0 + 1 cpd00478_c0	reaction_ref rxn01396_c; GPR 'gene_3296'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn01406_c0	rxn01406_c0		> 1 cpd00118_c0 + 1 cpd00837_c0 <=> 1 cpd00067_c0 + 1 cpd00147_c0 + 1 cpd00264_c0	reaction_ref rxn01406_c; GPR 'gene_10427 or gene_10444'; pc_full s4 (V1 gene-supported propagation gap)
+reaction_added	rxn01419_c0	rxn01419_c0		= 1 cpd00003_c0 + 1 cpd03372_c0 <=> 1 cpd00004_c0 + 1 cpd00011_c0 + 1 cpd00269_c0	reaction_ref rxn01419_c; GPR 'gene_943'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
+reaction_added	rxn01423_c0	rxn01423_c0		= 1 cpd00024_c0 + 1 cpd00705_c0 <=> 1 cpd00023_c0 + 1 cpd00269_c0	reaction_ref rxn01423_c; GPR 'gene_1558 or gene_618'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
+reaction_added	rxn01434_c0	rxn01434_c0		= 1 cpd00002_c0 + 1 cpd00041_c0 + 1 cpd00274_c0 <=> 1 cpd00012_c0 + 1 cpd00018_c0 + 2 cpd00067_c0 + 1 cpd02152_c0	reaction_ref rxn01434_c; GPR 'gene_3474'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 reaction_added	rxn01437_c0	rxn01437_c0		> 1 cpd00001_c0 + 1 cpd01749_c0 <=> 1 cpd00047_c0 + 1 cpd00067_c0 + 1 cpd00275_c0	reaction_ref rxn01437_c; GPR 'gene_7073 or gene_7074'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn01438_c0	rxn01438_c0		> 1 cpd00005_c0 + 1 cpd00007_c0 + 1 cpd00067_c0 + 1 cpd00275_c0 <=> 1 cpd00001_c0 + 1 cpd00006_c0 + 1 cpd02065_c0	reaction_ref rxn01438_c; GPR 'gene_1856'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn01445_c0	rxn01445_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -491,6 +515,7 @@ direction_changed	rxn01618_c0	rxn01618_c0	= (1000000.0,1000000.0)	> (1000000,100
 reaction_added	rxn01647_c0	rxn01647_c0		= 1 cpd00009_c0 + 1 cpd03471_c0 <=> 1 cpd00067_c0 + 1 cpd00218_c0 + 1 cpd00475_c0	reaction_ref rxn01647_c; GPR 'gene_9750'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn01649_c0	rxn01649_c0	= (1000000.0,1000000.0)	< (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 reaction_added	rxn01653_c0	rxn01653_c0		> 1 cpd00002_c0 + 1 cpd02197_c0 <=> 1 cpd00008_c0 + 1 cpd00009_c0 + 1 cpd00347_c0	reaction_ref rxn01653_c; GPR 'gene_9213'; pc_full s4 (V1 gene-supported propagation gap)
+reaction_added	rxn01663_c0	rxn01663_c0		= 1 cpd00001_c0 + 1 cpd00006_c0 + 1 cpd00351_c0 <=> 1 cpd00005_c0 + 1 cpd00023_c0 + 1 cpd00067_c0 + 1 cpd02522_c0	reaction_ref rxn01663_c; GPR 'gene_10427 or gene_10444'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 reaction_added	rxn01669_c0	rxn01669_c0		> 1 cpd00001_c0 + 1 cpd00355_c0 <=> 1 cpd00013_c0 + 1 cpd00873_c0	reaction_ref rxn01669_c; GPR 'gene_2628 or gene_2630'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn01670_c0	rxn01670_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn01677_c0	rxn01677_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -504,6 +529,7 @@ direction_changed	rxn01825_c0	rxn01825_c0	= (1000000.0,1000000.0)	< (1000000,100
 direction_changed	rxn01833_c0	rxn01833_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	rxn01842_x0	rxn01842_x0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn01851_c0	rxn01851_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn01917_c0	rxn01917_c0		= 1 cpd00002_c0 + 1 cpd00477_c0 <=> 1 cpd00008_c0 + 1 cpd02552_c0	reaction_ref rxn01917_c; GPR 'gene_7558'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 stoichiometry_changed	rxn01917_m0	rxn01917_m0		cpd00067_m0:0->-1	s2_m0_H_rebalance:rebalanced
 reaction_added	rxn01927_c0	rxn01927_c0		> 1 cpd00007_c0 + 1 cpd00483_c0 <=> 1 cpd00067_c0 + 1 cpd02692_c0	reaction_ref rxn01927_c; GPR 'gene_7519'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn01930_c0	rxn01930_c0		> 1 cpd00001_c0 + 1 cpd02065_c0 <=> 1 cpd00035_c0 + 1 cpd00067_c0 + 1 cpd00483_c0	reaction_ref rxn01930_c; GPR 'gene_2025'; pc_full s4 (V1 gene-supported propagation gap)
@@ -542,10 +568,13 @@ reaction_added	rxn02305_c0	rxn02305_c0		= 1 cpd02654_c0 + 1 cpd02894_c0 <=> 1 cp
 reaction_added	rxn02341_c0	rxn02341_c0		> 1 cpd00067_c0 + 1 cpd02666_c0 <=> 1 cpd00011_c0 + 1 cpd00834_c0	reaction_ref rxn02341_c; GPR 'gene_4835'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn02356_c0	rxn02356_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 direction_changed	rxn02358_c0	rxn02358_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
+reaction_added	rxn02374_c0	rxn02374_c0		> 1 cpd00858_c0 <=> 1 cpd00001_c0 + 1 cpd00067_c0 + 1 cpd02431_c0	reaction_ref rxn02374_c; GPR ''; pc_full s4 (v2 A1 amino-acid pass: ADD_spontaneous)
 direction_changed	rxn02400_c0	rxn02400_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn02402_c0	rxn02402_c0		< 1 cpd00011_c0 + 1 cpd00012_c0 + 1 cpd00873_c0 <=> 1 cpd00067_c0 + 1 cpd00103_c0 + 1 cpd02333_c0	reaction_ref rxn02402_c; GPR 'gene_440'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn02435_c0	rxn02435_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn02449_c0	rxn02449_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn02465_c0	rxn02465_c0		< 1 cpd00006_c0 + 1 cpd00009_c0 + 1 cpd00918_c0 <=> 1 cpd00005_c0 + 1 cpd00067_c0 + 1 cpd02552_c0	reaction_ref rxn02465_c; GPR 'gene_7558'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
+reaction_added	rxn02466_c0	rxn02466_c0		= 1 cpd00919_c0 <=> 1 cpd00001_c0 + 1 cpd02483_c0	reaction_ref rxn02466_c; GPR 'gene_6059'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn02473_c0	rxn02473_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 reaction_added	rxn02484_c0	rxn02484_c0		= 1 cpd00002_c0 + 1 cpd00939_c0 <=> 1 cpd00008_c0 + 1 cpd00067_c0 + 1 cpd02775_c0	reaction_ref rxn02484_c; GPR 'gene_2660'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn02503_c0	rxn02503_c0		= 1 cpd00002_c0 + 1 cpd00954_c0 <=> 1 cpd00018_c0 + 1 cpd00067_c0 + 1 cpd02920_c0	reaction_ref rxn02503_c; GPR 'gene_10040'; pc_full s4 (V1 gene-supported localisation duplicate of rxn02503_m0)
@@ -556,6 +585,7 @@ direction_changed	rxn02507_c0	rxn02507_c0	= (1000000.0,1000000.0)	> (1000000,100
 direction_changed	rxn02596_e0	rxn02596_e0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn02748_c0	rxn02748_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 direction_changed	rxn02834_c0	rxn02834_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+reaction_added	rxn02835_c0	rxn02835_c0		= 1 cpd00001_c0 + 1 cpd01777_c0 <=> 1 cpd02979_c0	reaction_ref rxn02835_c; GPR 'gene_404'; pc_full s4 (v2 A1 amino-acid pass: ADD_gene_supported)
 direction_changed	rxn02866_c0	rxn02866_c0	= (1000000.0,1000000.0)	< (1000000,1000000)	
 direction_changed	rxn02889_c0	rxn02889_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted
 direction_changed	rxn02895_c0	rxn02895_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -563,6 +593,7 @@ direction_changed	rxn02938_c0	rxn02938_c0	= (1000000.0,1000000.0)	> (1000000,100
 reaction_added	rxn02989_c0	rxn02989_c0		< 1 cpd00001_c0 + 1 cpd02333_c0 <=> 1 cpd02692_c0	reaction_ref rxn02989_c; GPR ''; 
 direction_changed	rxn03003_c0	rxn03003_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 reaction_added	rxn03004_c0	rxn03004_c0		= 1 cpd00201_c0 + 1 cpd02394_c0 <=> 1 cpd00067_c0 + 1 cpd00087_c0 + 1 cpd02678_c0	reaction_ref rxn03004_c; GPR 'gene_5448'; pc_full s4 (V1 gene-supported propagation gap)
+reaction_added	rxn03034_c0	rxn03034_c0		= 1 cpd03372_c0 <=> 1 cpd00001_c0 + 1 cpd02483_c0	reaction_ref rxn03034_c; GPR 'gene_6826'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 direction_changed	rxn03063_c0	rxn03063_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:direction_corrected (sterol 24-C-methyltransferase ERG6 (EC 2.1.1.41): SAM + zymosterol -> SAH + fecosterol. DB '<' (SAH + fecosterol -> SAM) is wrong: SAM-dependent methyl transfer is irreversible (dG'0 well below -20 kJ/mol); found by the Pc verifier (anti-DB flux in the ergost; s1_direction_layers:whitelisted_kept (ERG6 sterol C24-methyltransferase: DB '<' (methyl transfer back to SAH) is wrong; set to the SAM-consuming direction by DIRECTION_CORRECTIONS.)
 reaction_added	rxn03075_c0	rxn03075_c0		= 1 cpd00002_c0 + 1 cpd02636_c0 <=> 1 cpd00008_c0 + 1 cpd00067_c0 + 1 cpd02654_c0	reaction_ref rxn03075_c; GPR 'gene_4771'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn03080_c0	rxn03080_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
@@ -576,6 +607,7 @@ direction_changed	rxn03384_c0	rxn03384_c0	= (1000000.0,1000000.0)	> (1000000,100
 direction_changed	rxn03390_m0	rxn03390_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction; s1_direction_layers:already_oxidant_consuming
 direction_changed	rxn03392_m0	rxn03392_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
 direction_changed	rxn03419_c0	rxn03419_c0	<=> (1000000,1000000)	> (1000000,1000000)	
+reaction_added	rxn03437_c0	rxn03437_c0		> 1 cpd02535_c0 <=> 1 cpd00001_c0 + 1 cpd00508_c0	reaction_ref rxn03437_c; GPR 'gene_4696 or gene_8075'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 direction_changed	rxn03437_m0	rxn03437_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 reaction_added	rxn03445_c0	rxn03445_c0		= 1 cpd00024_c0 + 1 cpd03607_c0 <=> 1 cpd00023_c0 + 1 cpd03606_c0	reaction_ref rxn03445_c; GPR 'gene_1928'; pc_full s4 (V1 gene-supported propagation gap)
 direction_changed	rxn03446_c0	rxn03446_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -595,7 +627,7 @@ direction_changed	rxn04382_c0	rxn04382_c0	= (1000000.0,1000000.0)	> (1000000,100
 direction_changed	rxn04453_c0	rxn04453_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 direction_changed	rxn04571_c0	rxn04571_c0	<=> (1000000,1000000)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction; s1_direction_layers:already_oxidant_consuming
 reaction_added	rxn04680_c0	rxn04680_c0		> 1 cpd00067_c0 + 1 cpd03151_c0 <=> 1 cpd00011_c0 + 1 cpd03439_c0	reaction_ref rxn04680_c; GPR ''; 
-reaction_added	rxn04954_c0	rxn04954_c0		< 1 cpd00003_c0 + 1 cpd00345_c0 <=> 1 cpd00004_c0 + 1 cpd00067_c0 + 1 cpd00125_c0	reaction_ref rxn04954_c; GPR ''; 
+reaction_added	rxn04954_c0	rxn04954_c0		= 1 cpd00003_c0 + 1 cpd00345_c0 <=> 1 cpd00004_c0 + 1 cpd00067_c0 + 1 cpd00125_c0	reaction_ref rxn04954_c; GPR 'gene_2154 or gene_3800'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 direction_changed	rxn05028_c0	rxn05028_c0	<=> (1000000,1000000)	> (1000000,1000000)	
 direction_changed	rxn05030_c0	rxn05030_c0	<=> (1000000,1000000)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 reaction_added	rxn05039_c0	rxn05039_c0		> 1 cpd00001_c0 + 1 cpd02720_c0 <=> 1 cpd00009_c0 + 1 cpd02882_c0	reaction_ref rxn05039_c; GPR ''; 
@@ -661,6 +693,7 @@ direction_changed	rxn06937_c0	rxn06937_c0	<=> (1000000,1000000)	> (1000000,10000
 reaction_added	rxn07292_c0	rxn07292_c0		= 1 cpd00084_c0 + 1 cpd14547_c0 <=> 1 cpd00035_c0 + 1 cpd14548_c0	reaction_ref rxn07292_c; GPR 'gene_2104'; pc_full s4 (V1 gene-supported propagation gap)
 reaction_added	rxn07325_c0	rxn07325_c0		> 1 cpd00006_c0 + 1 cpd14544_c0 <=> 1 cpd00005_c0 + 1 cpd00011_c0 + 1 cpd14552_c0	reaction_ref rxn07325_c; GPR ''; 
 direction_changed	rxn07653_c0	rxn07653_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
+reaction_added	rxn08043_c0	rxn08043_c0		= 1 cpd00020_c0 + 1 cpd00067_c0 + 1 cpd00094_c0 <=> 1 cpd00011_c0 + 1 cpd00498_c0	reaction_ref rxn08043_c; GPR 'gene_1706 or gene_4901'; pc_full s4 (v2 A1 amino-acid pass: ADD_localisation_duplicate)
 stoichiometry_changed	rxn08066_m0	rxn08066_m0		cpd00067_m0:1->0	s2_m0_H_rebalance:rebalanced
 reaction_added	rxn08173_m0	rxn08173_m0		> 1 cpd00008_m0 + 1 cpd00009_m0 + 4 cpd00067_c0 <=> 1 cpd00001_m0 + 1 cpd00002_m0 + 3 cpd00067_m0	reaction_ref rxn00000_m; GPR '(gene_3270 and gene_4834 and gene_9868) or gene_8653'; CFCMM 251530/2/2 (CoreFungalModelTemplate_V5)
 direction_changed	rxn08448_c0	rxn08448_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
@@ -737,8 +770,8 @@ direction_changed	rxn13182_c0	rxn13182_c0	= (1000000.0,1000000.0)	> (1000000,100
 reaction_added	rxn13204_c0	rxn13204_c0		> 0.5 cpd00007_c0 + 1 cpd09429_c0 <=> 1 cpd03092_c0	reaction_ref rxn13204_c; GPR ''; 
 direction_changed	rxn13209_c0	rxn13209_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
 reaction_added	rxn13234_c0	rxn13234_c0		> 1 cpd00004_c0 + 1 cpd00007_c0 + 1 cpd14515_c0 <=> 2 cpd00001_c0 + 1 cpd00003_c0 + 1 cpd03223_c0	reaction_ref rxn13234_c; GPR ''; 
-direction_changed	rxn13297_c0	rxn13297_c0	= (1000000.0,1000000.0)	< (1000000,1000000)	s1_direction_layers:restricted_to_db_direction
-direction_changed	rxn13300_c0	rxn13300_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+direction_changed	rxn13297_c0	rxn13297_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:whitelisted_kept (glucan 1,4-alpha-glucosidase (vacuolar, gene_3773): hydrolysis direction. ModelSEED DB '<' (glucose -> glycogen + H2O) belongs to its mass-imbalanced entry (status MI:C:-18, glycogen as C24): free glucose is not polymerised without UDP-glucose (v2 decision D2).); s1_direction_layers:direction_corrected (glucan 1,4-alpha-glucosidase (vacuolar, gene_3773): hydrolysis direction. ModelSEED DB '<' (glucose -> glycogen + H2O) belongs to its mass-imbalanced entry (status MI:C:-18, glycogen as C24): free glucose is not polymerised without UDP-glucose (v2 decision D2; s1_D2_glycogen_unit:
+direction_changed	rxn13300_c0	rxn13300_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_D2_glycogen_unit:
 direction_changed	rxn13311_m0	rxn13311_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming; s2_m0_H_rebalance:rebalanced
 stoichiometry_changed	rxn13311_m0	rxn13311_m0		cpd00067_m0:0->1	s1_direction_layers:already_oxidant_consuming; s2_m0_H_rebalance:rebalanced
 direction_changed	rxn13341_c0	rxn13341_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_direction_layers:already_oxidant_consuming
@@ -795,5 +828,6 @@ direction_changed	rxn37323_x0	rxn37323_x0	= (1000000.0,1000000.0)	> (1000000,100
 direction_changed	rxn38995_m0	rxn38995_m0	= (1000000.0,1000000.0)	> (1000000,1000000)	s1_unbalanced_db_direction:; s2_graft_log:quinone
 stoichiometry_changed	rxn38995_m0	rxn38995_m0		cpd11665_m0:1->0;cpd15291_m0:0->1	s1_unbalanced_db_direction:; s2_graft_log:quinone
 direction_changed	R-tr-cu_c0	tr__DASH__cu_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
+direction_changed	R-tr-fum/succ_m0	tr__DASH__fum_succ_m0	= (1000000.0,1000000.0)	< (1000000,1000000)	s1_audit_log:forbid_forward (custom-id reaction without ModelSEED direction)
 direction_changed	R-tr-k_c0	tr__DASH__k_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	
 template_ref_pinned			NewKBaseModelTemplates/Fungi ['NewKBaseModelTemplates/Fungi']	12998/5/7	resolved with get_object_info3 (read-only)

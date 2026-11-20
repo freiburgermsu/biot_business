@@ -6,6 +6,8 @@ Phanerochaete chrysosporium (Phchr4_2) and Caecomyces churrovis (Caecom1) were s
 - **The ATP matrices are un-fitted.** No step targets a benchmark value. `greedy_overyield_fix` is never called.
 - **CFCMM values appear only as labels** in the column headers of the stage table, e.g. `glc_aer_CI(30)`. No step uses them as targets.
 
+> **Phchr4_2 version 2 (2026-11-20).** The Phchr4_2 numbers in this file are v1 (saved in KBase as 276551/42/1). The user's decisions on the round-3 items are implemented in v2: D1 (gene_10045 dropped, rxn00499_c0 removed: AOX rows 12 / 4), D2 (glycogen = one glucosyl unit C6H10O5 everywhere, bio1 1.430104 mmol/gDW at constant mass: strict carbon creation 0) and D3 (A1 amino-acid pass: prototrophic for all 20 amino acids on the defined medium `KirkDefined_aerobic`). See `pc/README.md`, section "Version 2"; results in `pc/results_v2/`; the new FBAModel payload (object `Phchr4_2_pc_full_final`, to become version 2) and the `KirkDefined_aerobic` Media payload in `export/payloads/`. Section 5 decisions D3 and D9 and section 6 open issues O1–O3 are resolved there for Phchr4_2; Caecom1 is unchanged.
+
 ## 0. Numbers first
 
 | quantity | Phchr4_2 (aerobic white rot) | Caecom1 (anaerobic, hydrogenosomes) |

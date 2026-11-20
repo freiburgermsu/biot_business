@@ -11,7 +11,8 @@ EVERY stage -> results/stage_table.tsv; stage models -> models/pc_full_<stage>.j
       then m0 H+ bookkeeping (round-2 a1) + audits.  Diagnostic rows (not carried forward): round-2 a2 constraints,
       Cyb2 rxn00145_m0 closed, CI core-7 GPR
   s3  quinone (one Q6 pool in m0) + acetate routes (P5) + acetyl-carnitine carrier gene (P4) + audits
-  s4  V1 vitamin-biosynthesis reactions with full-proteome KOfam gene support (propagation gaps) + audits
+  s4  V1 vitamin-biosynthesis reactions with full-proteome KOfam gene support (propagation gaps), then (v2) the A1
+      amino-acid pass (aa_pass.py: KEGG amino-acid modules, same rule as V1/F4) + audits
   s5  X1 mechanism-split extracellular reactions (full_annotation/dbcan gpr_recommended; AA9 oxidative) + audits
   s6  ATP-safe MSGapfill ONCE on MaltExtract_aerobic_gapfill (vitamin-open) + audits
   s7  ATP-safe MSGapfill of the remainder on the SIMULATION medium MaltExtract_aerobic (V1) + audits
@@ -22,6 +23,15 @@ EVERY stage -> results/stage_table.tsv; stage models -> models/pc_full_<stage>.j
   python -I pc_full.py [--from-stage s3] [--to-stage s9] [--ds SACA=2.45,GFCA=1.8] [--skip-fva]
 Environment (set by run_pc_full.sh): BIOT_MSDB_DIR (pinned ModelSEED snapshot), BIOT_TPM_ANNO, GRB_LICENSE_FILE.
 No benchmark value is used as a target anywhere; greedy_overyield_fix is never called.
+
+Version 2 (2026-11-20, user decisions D1-D3; v2_fixes.py, aa_pass.py):
+  D1  s1: gene_10045 (KOfam K00467 lactate 2-monooxygenase) dropped from rxn00499_c0 (NAD-L-LDH); the gene-less reaction
+      is removed and blacklisted for gapfill
+  D2  s1: glycogen = one glucosyl residue C6H10O5 in every compartment; glycogen reactions element-balanced (H2O added to
+      r0441_e0); glycogen and oligomer-polymer hydrolases hydrolysis-only; bio1 glycogen rescaled at constant mass
+      (0.347863 mmol C24H42O21 = 231.88 mg/gDW = 1.430104 mmol C6H10O5); s8: strict carbon balance
+  D3  s1: amino-acid route namespace bridge (custom L-2-aminoadipate s-0861 -> cpd00705); s4: A1 amino-acid pass;
+      s7/s8: prototrophy on the amino-acid-free defined medium KirkDefined_aerobic (media/scripts/build_defined_media.py)
 """
 import argparse
 import collections
@@ -46,12 +56,14 @@ import cobra  # noqa: E402
 cobra.Configuration().processes = int(os.environ.get("BIOT_PROCESSES", "4"))   # FVA workers (poplar is shared)
 
 import pc_steps as ps  # noqa: E402
-from common import apply_media_json, bt, load_media_json, msdb_reactions, write_tsv  # noqa: E402
+from common import apply_media_json, bt, load_media_json, msdb_compounds, msdb_reactions, write_tsv  # noqa: E402
 import atp_safe_gapfill as asg  # noqa: E402
 import carbon_audit as ca  # noqa: E402
 import extracellular as xc  # noqa: E402
 import media_connect as mc  # noqa: E402
 import evidence as ev  # noqa: E402
+import aa_pass as aa  # noqa: E402
+import v2_fixes as v2  # noqa: E402
 
 for _n in ("cobra", "modelseedpy", "cobrakbase", "optlang", "gurobipy", "biot_model_tools", "atp_safe_gapfill",
            "extracellular_gapfill_pc"):
@@ -154,6 +166,8 @@ def _make_gapfiller_det(model, *a, **k):
 
 
 asg.make_gapfiller = _make_gapfiller_det
+asg.PC_EXTRA_BLACKLIST.update(v2.LDH_GAPFILL_BLACKLIST)      # v2 D1: the gene-less NAD-L-LDH is not re-added by gapfill
+DEFINED_MEDIUM = "KirkDefined_aerobic"                      # v2 D3: amino-acid-free defined medium (prototrophy tests)
 
 # ATP-safe acceptance on a GAPPY base. Round 2 capped every ATP check at its pre-gapfill value (the fixture base already
 # respired: glucose aerobic 30). The full-gene draft has no gene-less transporters (keep_nogene_rxn=0), e.g. no
@@ -464,6 +478,18 @@ PC_DB_WHITELIST["rxn00379"] = (
     "by pyrophosphatase and APS kinase (MET14, K00860 gene_4828). Enforcing '<' (round-2 F3) removed the only sulfate -> sulfide "
     "entry. Set to the APS-forming direction by PC_CORRECTIONS when the reaction has a GPR.")
 PC_CORRECTIONS = {"rxn00379": ("cpd00193", "ATP sulfurylase MET3: APS-forming (sulfate-activating) direction; see PC_DB_WHITELIST.")}
+# v2 D2: glycogen hydrolases hydrolysis-only (product = the glucose species); rxn13297's DB entry ('<', glucose ->
+# glycogen) is mass-imbalanced (MI:C:-18) and would polymerise free glucose without UDP-glucose
+PC_DB_WHITELIST["rxn13297"] = v2.GLYCOGEN_HYDROLASES["rxn13297"][1]
+PC_CORRECTIONS.update({k: v for k, v in v2.GLYCOGEN_HYDROLASES.items()})
+# v2 D2 (polymers outside bio1): extracellular hydrolases whose polymer is written as an oligomer (mannan C18H32O16,
+# starch C12) giving ONE monosaccharide; run backwards they polymerise a free sugar without activation and create 12 / 6 C
+# per unit (strict carbon-creation LP 120 C-mmol/gDW/h on the defined medium through r1050_e0 + EX_cpd11685_e0)
+PC_CORRECTIONS.update({
+    "r1050": ("cpd00138", "extracellular mannanase (gene_9133): hydrolysis direction only (mannan + H2O -> mannose); the "
+                          "reverse polymerises free mannose and creates 12 C per unit (v2 D2)"),
+    "r0442": ("dglc-e", "extracellular glucoamylase (gene_7884): hydrolysis direction only (starch + H2O -> glucose); the "
+                        "reverse polymerises free glucose and creates 6 C per unit (v2 D2)")})
 # custom draft species that split the cysteine route from the ModelSEED species (round-3 verifier). The Track A draft's
 # CGL r-0339 / CBL r-0337 consume the custom 'L-cystathionine' s-0888, which nothing in the Phchr4_2 draft makes (the Cc
 # draft has the custom CBS copy r-0338 that does; Pc has only CBS rxn00953 -> cpd00424), and CBS serine-sulfhydrase r910
@@ -622,6 +648,12 @@ def stage_s1(m):
     cf = bt.load_kbase_model(ps.CFCMM_REF, sort=True)
     sf = sulfur_route_fixes(m)                       # round-3 verifier: cysteine-route namespace + MET17
     wtsv(sf, "s1_sulfur_route_fixes.tsv")
+    d1 = v2.ldh_gene_fix(m)                          # v2 D1: gene_10045 off rxn00499_c0 (removed when gene-less)
+    wtsv(d1, "s1_D1_ldh_gene_fix.tsv")
+    d2, d2_summ = v2.glycogen_unit_fix(m)            # v2 D2: glycogen = one glucosyl unit; bio1 rescaled at constant mass
+    wtsv(d2, "s1_D2_glycogen_unit.tsv")
+    a1ns = v2.namespace_fixes(m, v2.AA_NAMESPACE, "aa_namespace", "v2 A1")   # v2 D3: amino-acid route namespace
+    wtsv(a1ns, "s1_A1_aa_namespace_fixes.tsv")
     tpl = bt.load_template_directions()
     rlog = bt.restore_directions(m, cfcmm=bt.cfcmm_directions(cf), template=tpl, gene_ec=gene_ec_map())
     wtsv(rlog, "s1_direction_log.tsv")
@@ -643,6 +675,7 @@ def stage_s1(m):
     prot = {x["reaction"] for x in rlog if x["rule"].startswith(("cfcmm_", "etc_redox", "pump_rule", "hydrolysis_rule"))}
     prot |= set(dl_changed)
     prot |= {x["reaction"] for x in sf if x["action"] == "added"}
+    prot |= {x["id"] for x in d2 if x["item"] == "reaction"} & {r.id for r in m.reactions}
     protect_add(m, prot)
     fixes = full_audit(m, "s1")
     rules = collections.Counter(x["rule"].split(":")[0].split("(")[0] for x in rlog)
@@ -653,8 +686,13 @@ def stage_s1(m):
                 (x["layer"], str(x["action"]).split("(")[0]) for x in dl).items())},
             "gpr_dedupe": [x["reaction"] for x in dd],
             "sulfur_route_fixes(round3)": [f'{x["reaction"]}:{x["action"]}' for x in sf],
+            "v2_D1_ldh": [f'{x["reaction"]}:{x["action"]}' for x in d1], "v2_D2_glycogen": d2_summ,
+            "v2_D2_glycogen_reactions": [f'{x["id"]}:{x.get("note", "")}' for x in d2 if x["item"] == "reaction"],
+            "v2_A1_namespace": [f'{x["reaction"]}:{x["action"]}' for x in a1ns],
             "audit_fixes": fixes, "class_pool_bridges_one_way": len(cp), "n_changes": sum(
-        1 for x in rlog if x["bounds_before"] != x["bounds_after"]) + len(dl_changed) + len(fixes) + len(cp)}
+        1 for x in rlog if x["bounds_before"] != x["bounds_after"]) + len(dl_changed) + len(fixes) + len(cp)
+        + sum(1 for x in d1 if x["action"].startswith("gene_removed")) + len(d2)
+        + sum(1 for x in a1ns if x["action"] == "species_replaced")}
 
 
 SPONTANEOUS_DIFFUSION = {"rxn05468_c": "O2", "rxn05467_c": "CO2", "rxn05319_c": "H2O", "rxn05466_c": "NH3"}
@@ -1067,17 +1105,79 @@ def stage_s4(m):
         a["bounds"] = str(m.reactions.get_by_id(a["reaction"]).bounds)
     wtsv(cands, "s4_V1_vitamin_candidates.tsv")
     wtsv(added, "s4_V1_vitamin_reactions_added.tsv")
+    a1 = aa_pass_s4(m, tpl, tpl_dirs, db)             # v2 D3: the A1 amino-acid pass (after V1, before the s4 audits)
     # protect only additions with an evidence-based direction; reversible ones stay open to the audit fix rule
-    fixes = full_audit(m, "s4", extra_protect=[a["reaction"] for a in added if not a["direction_rule"].startswith("reversible")])
+    fixes = full_audit(m, "s4", extra_protect=[a["reaction"] for a in added + a1["added"]
+                                               if not a["direction_rule"].startswith("reversible")])
     post = vitamin_denovo(m, tag="s4_after")
     wtsv(pre + post, "s4_V1_vitamin_denovo.tsv")
+    a1_after = aa.candidates(m, msdb_reactions(), msdb_compounds(), [r.id for r in tpl.reactions])
+    wtsv(a1_after, "s4_A1_aa_steps_after.tsv")
+    dn_after = [dict(x, stage="s4_after_audits", medium=nm) for nm in ("MaltExtract_aerobic", DEFINED_MEDIUM)
+                for x in aa.denovo(m, load_media_json(nm), apply_media_json)]
+    wtsv(a1["denovo_before"] + dn_after, "s4_A1_aa_denovo.tsv")
     kos_used = sorted({k.split("(")[0] for c in cands for k in c["kos"].split(";") if k})
     notes(m)["stages"].append("s4")
     notes(m)["v1_added"] = [a["reaction"] for a in added]
+    notes(m)["a1_added"] = [a["reaction"] for a in a1["added"]]
     summ = collections.Counter((c["vitamin"], c["decision"]) for c in cands)
     return {"n_added": len(added), "added_by_vitamin": dict(collections.Counter(a["vitamin"] for a in added)),
             "candidate_counts": {f"{k[0]}|{k[1]}": v for k, v in sorted(summ.items())}, "kos_used": kos_used,
-            "audit_fixes": fixes, "n_changes": len(added) + len(fixes)}
+            "A1_n_added": len(a1["added"]), "A1_added": [f'{a["reaction"]}:{a["decision"]}:{a["bounds"]}' for a in a1["added"]],
+            "A1_decisions": a1["decision_counts"],
+            "A1_denovo_after": {f'{x["medium"]}|{x["group"]}': x["max_denovo"] for x in dn_after},
+            "audit_fixes": fixes, "n_changes": len(added) + len(a1["added"]) + len(fixes)}
+
+
+def aa_pass_s4(m, tpl, tpl_dirs, db):
+    """v2 D3, the A1 amino-acid pass (same rule as V1/F4): aa_pass.candidates() on the current model (KEGG amino-acid
+    modules, inputs/kegg_modules_aa_2026-11-20.tsv); every ADD_* step gets the Fungi-template c0 copy with the assigned
+    module-KO genes (ADD_spontaneous: gene-less, flagged), plus aa_pass.EXTRA_ADDITIONS (justified individually).
+    Direction: Fungi template, then ModelSEED DB, else reversible (_template_bounds); then the F1-F3 direction layers."""
+    tpl_ids = [r.id for r in tpl.reactions]
+    sim_md, def_md = load_media_json("MaltExtract_aerobic"), load_media_json(DEFINED_MEDIUM)
+    before = [dict(x, stage="s4_before_A1", medium=nm) for nm, md in (("MaltExtract_aerobic", sim_md), (DEFINED_MEDIUM, def_md))
+              for x in aa.denovo(m, md, apply_media_json)]
+    cands = aa.candidates(m, msdb_reactions(), msdb_compounds(), tpl_ids)
+    wtsv(cands, "s4_A1_aa_steps_before.tsv")
+    todo = []
+    for c in cands:
+        if c["decision"].startswith("ADD"):
+            for t in c["template_c_picked"].split(";"):
+                if t:
+                    todo.append((t, c["group"], c["decision"], c["genes"], f'{c["module"]}:{c["rn"]}:{c["kos"]}',
+                                 c["gene_kos"], c["step"]))
+    for t, (grp, gpr, why) in sorted(aa.EXTRA_ADDITIONS.items()):
+        todo.append((t, grp, "ADD_explicit(aa_pass.EXTRA_ADDITIONS)", gpr, "", "", why))
+    added, done = [], set()
+    for t, grp, dec, gpr, step, gk, why in todo:
+        rid = t + "0"
+        if rid in m.reactions or rid in done:
+            continue
+        done.add(rid)
+        r = tpl.reactions.get_by_id(t).to_reaction(m, "0")
+        m.add_reactions([r])
+        r = m.reactions.get_by_id(rid)
+        r.gene_reaction_rule = gpr
+        r.bounds, rule = _template_bounds(m, r, tpl_dirs, db)
+        r.notes.update({"added_by": f"pc_full s4 (v2 A1 amino-acid pass: {dec})", "kegg_step": step,
+                        "evidence": (f"KOfam {gk}" if gk else "") + (f"; {why}" if dec.startswith("ADD_explicit") else ""),
+                        "direction_rule": rule})
+        if dec == "ADD_spontaneous":
+            r.notes["geneless_flag"] = "spontaneous (KEGG module REACTION line without KO); gene-less by design"
+        if "localisation" in dec or "localisation_duplicate" in why:
+            r.notes["localisation_duplicate"] = ("c0 copy of a reaction the draft has only outside the cytosol; the in vivo "
+                                                 "location of the activity is not resolved here")
+        added.append({"group": grp, "reaction": rid, "name": r.name, "decision": dec, "genes": gpr, "gene_kos": gk,
+                      "kegg_step": step, "step": why[:300], "bounds_template_db": str(r.bounds), "direction_rule": rule,
+                      "equation": r.build_reaction_string(True)[:250]})
+    dl, _ = direction_layers(m, "s4_A1", only_ids={a["reaction"] for a in added})
+    wtsv(dl, "s4_A1_direction_layers.tsv")
+    for a in added:
+        a["bounds"] = str(m.reactions.get_by_id(a["reaction"]).bounds)
+    wtsv(added, "s4_A1_aa_reactions_added.tsv")
+    return {"added": added, "denovo_before": before,
+            "decision_counts": dict(collections.Counter(c["decision"].split("(")[0] for c in cands))}
 
 
 def stage_s5(m, ds):
@@ -1255,12 +1355,35 @@ def vitamin_cases(m):
     return rows
 
 
+def defined_medium_checks(m, tag):
+    """v2 D3: growth on the amino-acid-free defined medium (thiamine offered / closed), its essential components and
+    growth-limiting uptakes, and the per-amino-acid case table (A1 additions and gapfilled reactions essential for each
+    target, all amino acids + niacin closed)."""
+    import run_pipeline as rp
+    md = load_media_json(DEFINED_MEDIUM)
+    out_ = {}
+    for lab, extra in (("thiamine_offered", {}), ("thiamine_closed", {"EX_cpd00305_e0": (0.0, 1000.0)})):
+        with m:
+            apply_media_json(m, md, extra=extra)
+            m.objective = "bio1"
+            g = m.slim_optimize(error_value=float("nan"))
+        out_[f"growth_{DEFINED_MEDIUM}_{lab}"] = None if g != g else round(float(g), 6)
+    wtsv(rp.prototrophy_checks(m, md, f"{tag}_{DEFINED_MEDIUM}"), f"{tag}_nutrient_requirements_defined_medium.tsv")
+    wtsv(rp.limitation_table(m, md, f"{tag}_{DEFINED_MEDIUM}"), f"{tag}_growth_limiting_exchanges_defined_medium.tsv")
+    cases = aa.aa_cases(m, md, apply_media_json, notes(m).get("a1_added", []), notes(m).get("gapfilled", {}),
+                        msdb_reactions(), ev.ec_genes())
+    wtsv(cases, f"{tag}_A1_aa_cases_defined_medium.tsv")
+    out_["A1_aa_cases_defined_medium"] = {r["target_group"]: f'{r["max_denovo_all_aa_closed"]}: {r["case"]}' for r in cases}
+    return out_
+
+
 def stage_s7(m, min_growth):
     info = _gapfill(m, "MaltExtract_aerobic", "s7", min_growth, prep=False)
     info["audit_fixes"] = full_audit(m, "s7")
     vc = vitamin_cases(m)
     wtsv(vc, "s7_V1_vitamin_cases.tsv")
     info["vitamin_cases"] = {r["vitamin"]: r["case"] for r in vc}
+    info.update(defined_medium_checks(m, "s7"))       # v2 D3: prototrophy on the amino-acid-free defined medium
     notes(m)["stages"].append("s7")
     info["n_changes"] = info["n_added"] + len(info["audit_fixes"])
     return info
@@ -1347,6 +1470,61 @@ def o2_open_audit(m, md_name="MaltExtract_aerobic"):
     return rows
 
 
+def v2_acceptance(m):
+    """v2 s8 tables: D2 strict carbon balance (every species by its model formula; = the verifier's test F convention and
+    carbon_audit glycogen_as_unit=False) at the pFBA growth optimum and the strict carbon-creation LP, on the simulation
+    and the defined medium; the polymer-reaction scan with flux capacity; D1 check (rxn00499 absent, where gene_10045 is
+    still used)."""
+    rows, out_ = [], {}
+    for nm in ("MaltExtract_aerobic", DEFINED_MEDIUM):
+        md = load_media_json(nm)
+        with m:
+            apply_media_json(m, md)
+            m.objective = "bio1"
+            g = m.slim_optimize(error_value=float("nan"))
+            fl = cobra.flux_analysis.pfba(m).fluxes if (g == g and g > 1e-9) else None
+        row = {"medium": nm, "growth": None if g != g else round(float(g), 6)}
+        if fl is not None:
+            row.update(v2.strict_carbon_balance(m, fl))
+            for flag in (False, True):
+                cr = ca.carbon_residual(m, fl, "bio1", glycogen_as_unit=flag)
+                row[f"carbon_audit_residual(glycogen_as_unit={flag})"] = cr["C_residual"]
+        lp, mu = v2.strict_carbon_creation(m, md, apply_media_json)
+        row["strict_carbon_creation_LP_max"] = round(lp, 6)
+        row["strict_carbon_creation_LP_growth"] = round(mu, 6)
+        rows.append(row)
+        out_[f"D2_strict_carbon[{nm}]"] = {k: row.get(k) for k in ("growth", "C_in", "C_out", "C_biomass",
+                                                                  "C_residual_strict", "C_created_pct_of_uptake",
+                                                                  "strict_carbon_creation_LP_max")}
+    wtsv(rows, "s8_D2_carbon_balance_strict.tsv")
+    md = load_media_json("MaltExtract_aerobic")
+    with m:
+        apply_media_json(m, md)
+        m.objective = "bio1"
+        fl = cobra.flux_analysis.pfba(m).fluxes
+    pol = v2.polymer_scan(m, fl)
+    cre = [x["reaction"] for x in pol if x["C_creating_direction_open"]]
+    if cre:
+        for nm in ("MaltExtract_aerobic", DEFINED_MEDIUM):
+            with m:
+                apply_media_json(m, load_media_json(nm))
+                fv = cobra.flux_analysis.flux_variability_analysis(m, cre, fraction_of_optimum=0.0)
+            for x in pol:
+                if x["reaction"] in cre:
+                    x[f"FVA_min[{nm}]"], x[f"FVA_max[{nm}]"] = round(float(fv.loc[x["reaction"], "minimum"]), 6), \
+                        round(float(fv.loc[x["reaction"], "maximum"]), 6)
+    wtsv(pol, "s8_D2_polymer_reactions.tsv")
+    gly = sorted(f"{x.id}:{x.formula}" for x in m.metabolites if x.id.rsplit("_", 1)[0] == v2.GLYCOGEN)
+    out_["D2_glycogen_species"] = gly
+    out_["D2_bio1_glycogen_coefficient"] = -m.reactions.bio1.metabolites[m.metabolites.get_by_id(f"{v2.GLYCOGEN}_c0")]
+    out_["D2_polymer_reactions_with_open_C_creating_direction"] = cre
+    out_["D1_rxn00499_present"] = sorted(r.id for r in m.reactions if r.id.startswith("rxn00499_"))
+    out_["D1_gene_10045_reactions"] = sorted(r.id for r in m.genes.get_by_id("gene_10045").reactions) \
+        if "gene_10045" in m.genes else []
+    out_.update(defined_medium_checks(m, "s8"))
+    return out_
+
+
 def stage_s8(m):
     po = bt.nadh_po(m, "m0")
     if po == po:
@@ -1361,6 +1539,7 @@ def stage_s8(m):
     wtsv(o2o, "s8_o2_open_simulation_medium_audit.tsv")
     summ["o2_open_simulation_medium"] = [{k: x.get(k) for k in ("test", "value", "pass")} for x in o2o]
     summ["db_direction_violations"] = bt.db_violations(m, whitelist=PC_DB_WHITELIST)
+    summ.update(v2_acceptance(m))
     summ["diagnostics_final_model"] = diagnostics_s2(m, DIAG_ROWS, pre="s8")
     with open(out("s8_0_audit_summary.json"), "w") as fh:
         json.dump(summ, fh, indent=1, default=str, sort_keys=True)
@@ -1497,7 +1676,7 @@ def main():
                   "s1": "restore_directions (CFCMM, ETC-redox, pump, hydrolysis, Fungi template, MetaCyc tokens) + all-compartment audits",
                   "s2": "+ m0 H+ bookkeeping (round-2 a1) + audits",
                   "s3": "+ one Q6 pool in m0, acetate routes, P4 carrier GPR",
-                  "s4": "+ V1 gene-supported vitamin reactions (KOfam)",
+                  "s4": "+ V1 gene-supported vitamin reactions (KOfam) + v2 A1 amino-acid pass",
                   "s5": "+ X1 extracellular mechanism reactions (DS PLACEHOLDERS)",
                   "s6": "+ ATP-safe gapfill on MaltExtract_aerobic_gapfill",
                   "s7": "+ ATP-safe gapfill remainder on MaltExtract_aerobic (simulation medium)",

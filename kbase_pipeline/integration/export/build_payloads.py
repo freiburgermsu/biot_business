@@ -1,6 +1,7 @@
 """Workspace.save_objects payload files for narrative 276551 (ws id 276551). NOTHING IS SAVED HERE.
 
-  ~/Documents/py_venv/bin/python -I build_payloads.py
+  ~/Documents/py_venv/bin/python -I build_payloads.py [--only NAME[,NAME...]]
+  (v2, 2026-11-20: --only rewrites only the named payloads; the other rows of payloads/payload_manifest.json are kept)
 Run after build_exports.py, build_media.py, validate_exports.py (both orgs) and kbase_readonly_checks.py.
 One payload per object: payloads/<name>.save_objects.json =
   {"id": 276551, "objects": [{"type": <versioned type>, "name": <name>, "data": <dict>, "meta": {...},
@@ -20,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PIPE = os.path.dirname(os.path.dirname(HERE))
 CACHE = os.path.join(PIPE, "kbase_export", "cache")
 WS_ID = 276551
-GIT_HEAD = "db19980 (+ uncommitted working tree of branch media-profile-id-fixes)"
+GIT_HEAD = "8d47abc (+ uncommitted v2 working tree of branch media-profile-id-fixes)"
 NAME_RE = re.compile(r"^[A-Za-z0-9_.|\-]+$")
 
 
@@ -35,6 +36,10 @@ def schema(t):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="", help="comma-separated object names; default: every object")
+    only = {x for x in ap.parse_args().only.split(",") if x}
     os.makedirs(os.path.join(HERE, "payloads"), exist_ok=True)
     with open(os.path.join(HERE, "checks", "kbase_readonly_checks.json")) as fh:
         ro = json.load(fh)
@@ -54,7 +59,7 @@ def main():
                     "removed_zero_bound_reactions": str(j["removed_reactions"]),
                     "local_validation": "PASS" if val["PASS"] else "FAIL",
                     "biomass_objective": "bio1" + (f" (= C2 variant {variant})" if variant else "")}
-            desc = (f"{j['name']}: integration-round final model ({'pc_full round 3' if j['org'] == 'Phchr4_2' else 'cc_full final, C2 variant ' + variant}) "
+            desc = (f"{j['name']}: integration-round final model ({'pc_full v2 (decisions D1-D3, 2026-11-20)' if j['org'] == 'Phchr4_2' else 'cc_full final, C2 variant ' + variant}) "
                     "exported by kbase_pipeline/kbase_export/export_fbamodel.py from the cobra model onto the Track A v2 "
                     "full-gene draft record; curated directions, (0,0) reactions removed (sidecar), template pinned to "
                     "12998/5/7. Validated locally by round trip (cobrakbase) with identical ATP matrix and growth.")
@@ -79,6 +84,13 @@ def main():
                                          "script_ver": GIT_HEAD, "input_ws_objects": ["489/6/15"]}],
                          "validation": "integration/export/media/media_manifest.json"})
     manifest = []
+    order = {o["name"]: i for i, o in enumerate(objs)}
+    if only:
+        objs = [o for o in objs if o["name"] in only]
+        missing = only - {o["name"] for o in objs}
+        assert not missing, f"unknown object names {sorted(missing)}"
+        with open(os.path.join(HERE, "payloads", "payload_manifest.json")) as fh:
+            manifest = [r for r in json.load(fh) if r["name"] not in only]
     for o in objs:
         sch = fm_schema if o["kind"] == "FBAModel" else md_schema
         errs = list(jsonschema.Draft4Validator(sch).iter_errors(o["data"]))
@@ -99,6 +111,7 @@ def main():
                          "validation": o["validation"]})
         print(manifest[-1]["name"], manifest[-1]["type"], manifest[-1]["payload_bytes"], "schema_errors",
               len(errs), "exists" if o["name"] in existing else "new")
+    manifest.sort(key=lambda r: order.get(r["name"], len(order)))
     with open(os.path.join(HERE, "payloads", "payload_manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1, sort_keys=True)
 

@@ -1,0 +1,7 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+Set parameter Threads to value 8
+Read parameters from file gurobi.env
+pc_full_s3.json Pro=0 Lys=0 Ile=0 Phe=0 Tyr=0 Arg=0 His=0 Trp=0 Cys=11.9 Met=0 Val=0 Leu=0 Thr=13.7
+pc_full_s4.json Pro=10.5 Lys=7.83 Ile=8 Phe=5.77 Tyr=5.94 Arg=9.25 His=8.87 Trp=4.74 Cys=11.9 Met=6.97 Val=10 Leu=7.91 Thr=15
+Phchr4_2_pc_full_final.json Pro=10.5 Lys=7.83 Ile=8 Phe=5.77 Tyr=5.94 Arg=9.25 His=8.87 Trp=4.74 Cys=11.9 Met=6.97 Val=10 Leu=7.91 Thr=15

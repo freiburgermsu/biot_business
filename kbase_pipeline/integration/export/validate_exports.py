@@ -47,7 +47,7 @@ from export_fbamodel import bt, cobra  # noqa: E402
 OUT = os.path.join(HERE, "out")
 MEDIA = os.path.join(HERE, "media")
 RES = os.path.join(HERE, "results")
-PC_RES = os.path.join(PIPE, "integration", "pc", "results_round3")
+PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v2")   # v2 (2026-11-20); v1 = results_round3
 CC_RES = os.path.join(PIPE, "integration", "cc", "results")
 TOL = 1e-6
 
@@ -190,6 +190,18 @@ def validate_pc(job):
         chain = ref9.get((next(k for k, v in ps.G_MEDIA.items() if v == mname), "bio1", "True", "blank"))
         kb_rows.append({"media_object": mname, "test": "growth bio1 (SK_/DM_ at model bounds, as the chain)",
                         "roundtrip_on_kbase_media": round(g, 6), "chain": chain, "equal": same(g, chain)})
+    # v2: the amino-acid-free defined medium: round trip on the KBase Media dict vs the curated model on the chain JSON
+    if os.path.exists(os.path.join(MEDIA, "KirkDefined_aerobic.media.json")):
+        b = kbase_media_bounds("KirkDefined_aerobic")
+        md = {c: {"ex_lb": lb, "ex_ub": ub} for c, (lb, ub) in b.items()}
+        with rt:
+            ps._set(rt, md, "blank", True, "bio1")
+            g = rt.slim_optimize(error_value=float("nan"))
+        with cur:
+            ps._set(cur, load_media_json("KirkDefined_aerobic"), "blank", True, "bio1")
+            gc = cur.slim_optimize(error_value=float("nan"))
+        kb_rows.append({"media_object": "KirkDefined_aerobic", "test": "growth bio1, amino-acid-free defined medium (v2)",
+                        "roundtrip_on_kbase_media": round(g, 6), "chain": round(gc, 6), "equal": same(g, gc)})
     mx = {(r["variant"], r["condition"]): r["roundtrip"] for r in atp_rows if r["variant"] == "CI"}
     for mname, cond in (("ATP_glc_aerobic", "glucose_aerobic"), ("ATP_glc_anaerobic", "glucose_anaerobic"),
                         ("ATP_nocarbon", "no_carbon_aerobic"), ("ATP_acetate_aerobic", "acetate_aerobic"),

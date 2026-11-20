@@ -1,0 +1,39 @@
+reaction	in_bio1	polymer_species	C_products_minus_substrates	C_creating_direction_open	bounds	gpr	flux_at_optimum	equation	FVA_min[MaltExtract_aerobic]	FVA_max[MaltExtract_aerobic]	FVA_min[KirkDefined_aerobic]	FVA_max[KirkDefined_aerobic]
+CADEAC_GFCA_e0	False	ca_unit_GFCA_e0(cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide)),C9.6H13.6O6.8);glucan_unit_e0(cellulose anhydroglucose unit (pseudo-compoun	0.0		(0.0, 1000.0)	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_702	0.0	cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide)) + 1.8 H2O --> 1.8 Acetate + 1.8 H+ + cellulose anhydroglucose unit (pseudo-compound, 1 glc-				
+CADEAC_SACA_e0	False	ca_unit_SACA_e0(cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide)),C10.9H14.9O7.45);glucan_unit_e0(cellulose anhydroglucose unit (pseudo-comp	0.0		(0.0, 1000.0)	gene_2190 or gene_4994 or gene_4996 or gene_6514 or gene_702	0.0	cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide)) + 2.45 H2O --> 2.45 Acetate + 2.45 H+ + cellulose anhydroglucose unit (pseudo-compound, 1 				
+CBH_e0	False	glucan_unit_e0(cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq),C6H10O5)	0		(0.0, 1000.0)	gene_258 or gene_260 or gene_2103 or gene_3334 or gene_3732 	0.0	H2O + 2 cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq) --> CELB				
+EG_e0	False	glucan_unit_e0(cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq),C6H10O5)	0		(0.0, 1000.0)	gene_4671 or gene_5841 or gene_7427 or gene_8718 or gene_933	0.0	H2O + 2 cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq) --> CELB				
+FKS1_c0	False	cpd11791_c0(1,3-beta-Glucan,C6H10O52)	unknown formula		(-1000.0, 1000.0)	gene_5873	0.0	UDP-glucose <=> UDP + 1,3-beta-Glucan				
+LPMO_CDH_e0	False	glucan_unit_e0(cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq),C6H10O5)	0		(0.0, 1000.0)	(gene_117 or gene_555 or gene_2922 or gene_2924 or gene_2927	0.0	O2 + CELB + 2 cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq) --> H2O + 2 Cellobiose-1,5-lactone				
+RXN2T__DASH__45__DASH__54__DASH__45__DASH__L2R_c0	False	cpd11791_c0(1,3-beta-Glucan,C6H10O52)	-12.0		(0.0, 1000.0)	gene_8759	0.0	H2O + 3.0 UDP-glucose --> 3.0 UDP + 3.0 H+ + 1,3-beta-Glucan				
+RXN__DASH__45__DASH__2043__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__EXTRACELLULAR__DASH__93_e0	False	cpd11746_e0(Cellulose,C6H10O52);cpd26683_e0(Cellodextrins,C24H40O19R2)	unknown formula		(0.0, 0.0)	gene_2924 or gene_11470 or gene_9334 or gene_8886 or gene_49	0.0	H2O + Cellulose --> Cellodextrins				
+bio1	True	cpd00155_c0(Glycogen,C6H10O5);cpd00794_c0(TRHL,C12H22O11)	unknown formula		(0.0, 1000.0)		1.59537114	60.029641491222 ATP + 0.00489685351114816 NAD + 0.00489685351114816 NADP + 0.00489685351114816 CoA + 0.00489685351114816 FAD + 0.00489685351114816 Pyridoxal phosphate + 0.00489685351114816 S-Adenosyl-				
+r0189_c0	False	MANNAN_c0(mannans,None)	unknown formula		(-1000.0, 1000.0)	gene_12179	0.0	mannans + H2O <=> D-Mannose				
+r0202_e0	False	cpd11746_e0(Cellulose,C6H10O52)	unknown formula		(-1000.0, 1000.0)	gene_11048	0.0	6.0 Cellulose <=> 2.0 D-glucose + 2.0 CELB				
+r0206_e0	False	cpd00155_e0(Glycogen,C6H10O5)	0.0		(0.0, 1000.0)	gene_11698	0.0	H2O + Glycogen --> alpha-D-glucose				
+r0207_e0	False	STARe_e0(starch,None)	unknown formula		(-1000.0, 1000.0)	gene_11698	0.0	starch + H2O <=> alpha-D-glucose				
+r0214_c0	False	cpd11791_c0(1,3-beta-Glucan,C6H10O52)	0.0		(-1000.0, 1000.0)	gene_6414	0.0	H2O + 1,3-beta-Glucan <=> alpha-D-glucose				
+r0216_c0	False	STAR_c0(starch,None)	unknown formula		(-1000.0, 1000.0)	gene_11698 or gene_9640	0.0	starch + H2O <=> alpha-D-glucose				
+r0217_c0	False	cpd00155_c0(Glycogen,C6H10O5)	0.0		(0.0, 1000.0)	gene_11698 or gene_9640	0.0	H2O + Glycogen --> alpha-D-glucose				
+r0220_e0	False	cpd28353_e0(Xylans,None)	unknown formula		(-1000.0, 1000.0)	gene_7431	0.0	H2O + Xylans <=> Xylose				
+r0430_c0	False	cpd11657_c0(Starch,C12H20O102);cpd11735_c0(Amylose,C6H10O52)	unknown formula		(0.0, 1000.0)	gene_3773	0.0	H2O + Starch --> alpha-D-glucose + Amylose				
+r0441_e0	False	cpd00155_e0(Glycogen,C6H10O5)	0.0		(0.0, 1000.0)	gene_7884	0.0	H2O + Glycogen --> D-glucose				
+r0442_e0	False	cpd11657_e0(Starch,C12H20O102)	-6.0		(0.0, 1000.0)	gene_7884	0.0	H2O + Starch --> D-glucose				
+r0443_e0	False	cpd11732_e0(Xylan,C10H15O8R*4)	unknown formula		(-1000.0, 1000.0)	gene_10423 or gene_6790	0.0	Xylan <=> Xylose				
+r0448_e0	False	cpd11746_e0(Cellulose,C6H10O52)	0.0		(-1000.0, 1000.0)	gene_2103	0.0	12.0 H+ + 6.0 Cellulose <=> 3.0 H2O + CELB + Cellotriose + D-glucose				
+r0449_c0	False	cpd00523_c0(Trehalose 6-phosphate,C12H22O14P)	unknown formula		(-1000.0, 1000.0)	gene_9571	0.0	UDP-glucose + alpha-D-glucose 6-phosphate <=> UDP + Trehalose 6-phosphate				
+r1048_c0	False	cpd12120_c0(1,4-beta-D-Mannan,C6H10O52)	0.0		(-1000.0, 1000.0)	gene_8768	0.0	GDP-mannose <=> GDP + 1,4-beta-D-Mannan				
+r1050_e0	False	cpd11685_e0(Mannan,C18H32O16)	-12.0		(0.0, 1000.0)	gene_9133	0.0	H2O + Mannan --> D-Mannose				
+r__DASH__0007_c0	False	cpd12121_z0(1,6-beta-D-Glucan,C18H32O16)	12.0	fwd	(-1000.0, 1000.0)	gene_12376	0.0	UDP-glucose <=> UDP + H+ + 1,6-beta-D-Glucan	0.0	0.0	0.0	0.0
+rxn00605_c0	False	cpd00523_c0(Trehalose 6-phosphate,C12H22O14P)	0.0		(0.0, 1000.0)	gene_9007	0.55497099	UDP-glucose + D-glucose-6-phosphate --> UDP + Trehalose 6-phosphate				
+rxn02004_c0	False	cpd00523_c0(Trehalose 6-phosphate,C12H22O14P);cpd00794_c0(TRHL,C12H22O11)	0.0		(0.0, 1000.0)	gene_9007 or gene_9571	0.55497099	H2O + Trehalose 6-phosphate --> Phosphate + TRHL				
+rxn06151_c0	False	cpd11683_c0(Chitin,C8H13NO52)	12.0	fwd	(0.0, 1000.0)	gene_7793	0.0	H2O + Chitin --> Acetate + H+ + Chitosan	0.0	0.0	0.0	0.0
+rxn09397_c0	False	cpd11735_c0(Amylose,C6H10O52)	0.0		(-1000.0, 1000.0)	gene_2798	0.0	UDP-glucose <=> UDP + Amylose				
+rxn09400_c0	False	cpd11791_c0(1,3-beta-Glucan,C6H10O52)	0.0		(0.0, 1000.0)	gene_1960 or gene_9864	0.0	UDP-glucose --> UDP + 1,3-beta-Glucan				
+rxn09611_e0	False	cpd11791_e0(1,3-beta-Glucan,C6H10O52)	0.0		(-1000.0, 1000.0)	gene_9065 or gene_1956	0.0	H2O + 1,3-beta-Glucan <=> D-Glucose				
+rxn13297_c0	False	cpd00155_c0(Glycogen,C6H10O5)	0.0		(0.0, 1000.0)	gene_3773	0.0	H2O + Glycogen --> D-Glucose				
+rxn13300_c0	False	cpd00155_c0(Glycogen,C6H10O5)	0.0		(0.0, 1000.0)	gene_2798	2.28154621	UDP-glucose --> UDP + Glycogen				
+rxn15001_c0	False	cpd00794_c0(TRHL,C12H22O11)	0.0		(0.0, 1000.0)	gene_8631	0.0	H2O + TRHL --> 2.0 beta-D-Glucose				
+rxn15001_e0	False	cpd00794_e0(TRHL,C12H22O11)	0.0		(0.0, 1000.0)	gene_6769	0.0	H2O + TRHL --> 2.0 beta-D-Glucose				
+rxn15558_c0	False	cpd11683_c0(Chitin,C8H13NO52)	0.0		(-1000.0, 1000.0)	(gene_1132 or gene_11308) or gene_8738	0.0	UDP-N-acetylglucosamine <=> UDP + Chitin				
+rxn15578_c0	False	cpd11683_c0(Chitin,C8H13NO52)	0.0		(-1000.0, 1000.0)	gene_4942	0.0	H2O + Chitin <=> N-Acetyl-D-glucosamine				

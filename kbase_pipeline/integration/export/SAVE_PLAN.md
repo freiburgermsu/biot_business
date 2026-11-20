@@ -10,6 +10,23 @@ The only KBase calls were read-only: `get_type_info`, `get_object_info3`, `list_
   - `staging/expression_manifest.json` now reports the 818 exported genes. The earlier file reported 814, because it was built before the final export.
 - **What did not change:** every other payload, and every validation number.
 
+## v2 save (2026-11-20): Phchr4_2 version 2 + one new Media
+
+Phchr4_2 v2 (`../pc/README.md`, section "Version 2"; decisions D1–D3) was exported, validated and packed by the scripts of this folder, run locally on 2026-11-20 with `--org Phchr4_2` / `--only`, so **every other payload and every Caecom1 file is unchanged**. Nothing was saved and no job was run.
+
+| object | type | action | payload md5 | payload bytes | local checks |
+|---|---|---|---|---|---|
+| Phchr4_2_pc_full_final | KBaseFBA.FBAModel-15.0 | save under the same name: **becomes 276551/42/2** (v1 = 276551/42/1, saved 2026-11-19) | 432d2c3b8f86d78033ac15540cedfa84 | 5,361,420 | round trip PASS (formula / charge / bounds / GPR logic mismatches 0), typespec PASS (jsonschema errors 0, 822 feature refs all in 276551/7/1), ATP matrix 24/24 identical (CI glucose 30), s9 scenario grid 48/48 identical and equal to `results_v2`, KBase-Media checks 8/8 equal |
+| KirkDefined_aerobic | KBaseBiochem.Media-4.2 | new | b97e3fbab4a3abf32dd6750eec1f3311 | 3,732 | 21 compounds, all in Biochemistry 489/6/15; KBase <-> cobra bounds equal the chain JSON; same values as the staging TSV `media/out/KirkDefined_aerobic.tsv` (md5 1b20ca0535adba381ca6484ae7df7dec) |
+
+- Curated input `inputs/Phchr4_2_pc_full_final.json`: md5 **e692364f5eb9c248eadd481315cecb7b** (poplar `pc_v2c`, PYTHONHASHSEED 0; the PYTHONHASHSEED 4242 run `pc_v2d` gives the same md5). v1 input kept as `inputs/superseded/Phchr4_2_pc_full_final_v1_276551_42_1.json` (471866fe03ee10de2ef4439369b1c9cc).
+- Export `out/Phchr4_2_pc_full_final.fbamodel.json`: md5 e8569e3bbe8183a59fde86f065bd45c0, 1,328 reactions (35 (0,0) reactions removed), 9,221 compounds, 822 features. Rebuilding gives the same export and payload md5.
+- The exporter writes the cobra model's formula where it differs from the Track A draft record (`out/*.changes.tsv`, 7 `compound_formula_changed`): cpd00155 (glycogen) c0/e0/v0/z0 C24H42O21 -> C6H10O5; M-GLC_c0, M-GLCe_e0, M-dglc-e_e0 null -> C6H12O6. bio1 carries 1.430104 cpd00155_c0.
+- `payloads/payload_manifest.json` reports `name_exists_in_ws_276551 = false` for both, because `checks/kbase_readonly_checks.json` is the 2026-11-19 listing, taken before the v1 save. Phchr4_2_pc_full_final exists (276551/42/1, `save_results.json`); saving the payload creates version 2. KirkDefined_aerobic is new.
+- `media/media_manifest.json` gains the KirkDefined_aerobic row; the 15 existing `media/*.media.json` are byte-identical.
+- Not rebuilt: `staging/` (the expression matrix is already imported as 276551/47/1; `expression_manifest.json` still reports the 818 genes of the v1 export, the v2 export has 822).
+- After saving (a KBase job, so a user decision): `run_flux_balance_analysis` on Phchr4_2_pc_full_final with media ATP_glc_aerobic and target rxn00062_c0 should give 30. The local round trip on the KirkDefined_aerobic Media dict gives bio1 = 1.199399 (KBase's FBA defaults for sinks and drains may differ).
+
 ## 1. What to save
 
 There are 20 Workspace objects, saved with `Workspace.save_objects`, and 1 staging import.
