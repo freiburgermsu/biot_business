@@ -1,0 +1,3787 @@
+ENTRY       M00916            Pathway   Module
+NAME        Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P
+DEFINITION  K06215+K08681
+DIAGRAM     M00916  Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P
+CLASS       Pathway modules; Metabolism of cofactors and vitamins; Cofactor and vitamin metabolism
+PATHWAY     map00750  Vitamin B6 metabolism
+            map01240  Biosynthesis of cofactors
+            map01100  Metabolic pathways
+ORTHOLOGY   K06215  pdxS; pyridoxal 5'-phosphate synthase pdxS subunit [EC:4.3.3.6] [RN:R10089]
+            K08681  pdxT; pyridoxal 5'-phosphate synthase pdxT subunit [EC:4.3.3.6] [RN:R10089]
+COMPLETE    cin  Ciona intestinalis (yellow sea squirt)
+            clep  Clavelina lepadiformis (light-bulb sea squirt)
+            bcoo  Bradysia coprophila
+            eaf  Eurytemora carolleeae
+            lsm  Lepeophtheirus salmonis (salmon louse)
+            tcf  Tigriopus californicus (tidepool copepod)
+            lgi  Lottia gigantea (owl limpet)
+            pvul  Patella vulgata (common limpet)
+            pcan  Pomacea canaliculata (golden apple snail)
+            barl  Babylonia areolata (ivory shell)
+            gae  Gigantopelta aegis (peltospirid snail)
+            hrf  Haliotis rufescens (red abalone)
+            hrj  Haliotis rubra (blacklip abalone)
+            crg  Magallana gigas (Pacific oyster)
+            canu  Magallana angulata (Portugese oyster)
+            cvn  Crassostrea virginica (eastern oyster)
+            oed  Ostrea edulis (European flat oyster)
+            myi  Mizuhopecten yessoensis (Yesso scallop)
+            pmax  Pecten maximus (king scallop)
+            airr  Argopecten irradians (bay scallop)
+            yba  Ylistrum balloti (Ballot's saucer scallop)
+            mcaf  Mytilus californianus (California mussel)
+            mmer  Mercenaria mercenaria (northern quahog)
+            dpol  Dreissena polymorpha (zebra mussel)
+            maea  Mya arenaria (softshell)
+            obi  Octopus bimaculoides (California two-spot octopus)
+            osn  Octopus sinensis (East Asian common octopus)
+            ljp  Liolophura japonica (common chiton)
+            lak  Lingula anatina
+            nve  Nematostella vectensis (starlet sea anemone)
+            epa  Exaiptasia diaphana (Aiptasia)
+            adf  Acropora digitifera (stony coral)
+            amil  Acropora millepora
+            amua  Acropora muricata (staghorn coral)
+            mcaz  Montipora capricornis (leaf plate montipora)
+            mfoo  Montipora foliosa
+            spis  Stylophora pistillata (Smooth Cauliflower Coral)
+            dgt  Dendronephthya gigantea (soft corals)
+            xen  Xenia sp. Carnegie-2017 (soft corals)
+            hsy  Hydractinia symbiolongicarpus
+            res  Rhopilema esculentum
+            aqu  Amphimedon queenslandica (sponge)
+            ath  Arabidopsis thaliana (thale cress)
+            aly  Arabidopsis lyrata (lyrate rockcress)
+            crb  Capsella rubella (pink shepherd's-purse)
+            csat  Camelina sativa (false flax)
+            eus  Eutrema salsugineum (saltwater cress)
+            brp  Brassica rapa (field mustard)
+            bna  Brassica napus (rape)
+            boe  Brassica oleracea (wild cabbage)
+            rsz  Raphanus sativus (radish)
+            thj  Tarenaya hassleriana (spider flower)
+            cpap  Carica papaya (papaya)
+            cit  Citrus sinensis (Valencia orange)
+            cic  Citrus x clementina (clementine)
+            pvy  Pistacia vera (pistachio)
+            minc  Mangifera indica (mango)
+            tcc  Theobroma cacao (cacao)
+            gra  Gossypium raimondii
+            ghi  Gossypium hirsutum (upland cotton)
+            gab  Gossypium arboreum (tree cotton)
+            hsyr  Hibiscus syriacus (Rose-of-Sharon)
+            dzi  Durio zibethinus (durian)
+            egr  Eucalyptus grandis (rose gum)
+            rarg  Rhodamnia argentea (silver malletwood)
+            gmx  Glycine max (soybean)
+            gsj  Glycine soja (wild soybean)
+            pvu  Phaseolus vulgaris (common bean)
+            vra  Vigna radiata (mung bean)
+            var  Vigna angularis (adzuki bean)
+            vun  Vigna unguiculata (cowpea)
+            vum  Vigna umbellata (ricebean)
+            ccaj  Cajanus cajan (pigeon pea)
+            aprc  Abrus precatorius (Indian licorice)
+            mtr  Medicago truncatula (barrel medic)
+            tpra  Trifolium pratense (red clover)
+            cam  Cicer arietinum (chickpea)
+            psat  Lathyrus oleraceus (garden pea)
+            vvo  Vicia villosa (hairy vetch)
+            lja  Lotus japonicus
+            adu  Arachis duranensis
+            aip  Arachis ipaensis
+            ahf  Arachis hypogaea (peanut)
+            lang  Lupinus angustifolius (narrow-leaved blue lupine)
+            pcin  Prosopis cineraria
+            qsa  Quillaja saponaria (soapbark tree)
+            fve  Fragaria vesca (woodland strawberry)
+            aans  Argentina anserina (silverweed cinquefoil)
+            rcn  Rosa chinensis (China rose)
+            pper  Prunus persica (peach)
+            pmum  Prunus mume (Japanese apricot)
+            pavi  Prunus avium (sweet cherry)
+            pdul  Prunus dulcis (almond)
+            mdm  Malus domestica (apple)
+            msyl  Malus sylvestris (European crab apple)
+            pxb  Pyrus x bretschneideri (Chinese white pear)
+            pcox  Pyrus communis (pear)
+            zju  Ziziphus jujuba (Chinese jujube)
+            mnt  Morus notabilis
+            csav  Cannabis sativa (hemp)
+            hlp  Humulus lupulus (common hop)
+            csv  Cucumis sativus (cucumber)
+            cmo  Cucumis melo (muskmelon)
+            bhj  Benincasa hispida (wax gourd)
+            mcha  Momordica charantia (bitter melon)
+            cmax  Cucurbita maxima (winter squash)
+            cmos  Cucurbita moschata (crookneck pumpkin)
+            cpep  Cucurbita pepo subsp. pepo (vegetable marrow)
+            rcu  Ricinus communis (castor bean)
+            mean  Mercurialis annua (annual mercury)
+            jcu  Jatropha curcas (Barbados nut)
+            hbr  Hevea brasiliensis (rubber tree)
+            mesc  Manihot esculenta (cassava)
+            pop  Populus trichocarpa (black cottonwood)
+            peu  Populus euphratica (Euphrates poplar)
+            palz  Populus alba (white poplar)
+            pnz  Populus nigra (Lombardy poplar)
+            jre  Juglans regia (English walnut)
+            cill  Carya illinoinensis (pecan)
+            cave  Corylus avellana (European hazelnut)
+            aglu  Alnus glutinosa (common alder)
+            qsu  Quercus suber (cork oak)
+            qlo  Quercus lobata (valley oak)
+            csaa  Castanea sativa (European chestnut)
+            twl  Tripterygium wilfordii (thunder duke vine)
+            vvi  Vitis vinifera (wine grape)
+            vri  Vitis riparia (riverbank grape)
+            sly  Solanum lycopersicum (tomato)
+            spen  Solanum pennellii
+            sot  Solanum tuberosum (potato)
+            sstn  Solanum stenotomum
+            sdul  Solanum dulcamara (climbing nightshade)
+            sver  Solanum verrucosum
+            cann  Capsicum annuum (peppers)
+            lbb  Lycium barbarum (goji berry)
+            nta  Nicotiana tabacum (common tobacco)
+            nsy  Nicotiana sylvestris (wood tobacco)
+            nto  Nicotiana tomentosiformis
+            nau  Nicotiana attenuata (coyote tobacco)
+            ini  Ipomoea nil (Japanese morning glory)
+            itr  Ipomoea triloba (trilobed morning glory)
+            sind  Sesamum indicum (sesame)
+            oeu  Olea europaea var. sylvestris (wild olive)
+            egt  Erythranthe guttata (spotted monkey flower)
+            sspl  Salvia splendens (scarlet sage)
+            shis  Salvia hispanica (chia)
+            apan  Andrographis paniculata
+            hpum  Henckelia pumila
+            phua  Primulina huaijiensis
+            pebu  Primulina eburnea
+            ptab  Primulina tabacum
+            carb  Coffea arabica (coffee)
+            han  Helianthus annuus (common sunflower)
+            bhw  Bidens hawaiensis
+            ecad  Erigeron canadensis (horseweed)
+            lsv  Lactuca sativa (garden lettuce)
+            ccav  Cynara cardunculus var. scolymus (artichoke)
+            dcr  Daucus carota (carrot)
+            agrv  Apium graveolens (celery)
+            csin  Camellia sinensis (tea plant)
+            rvl  Rhododendron vialii
+            aew  Actinidia eriantha (wild kiwifruit)
+            dlt  Diospyros lotus (date-plum)
+            cflo  Cornus florida (flowering dogwood)
+            bvg  Beta vulgaris (sugar beet)
+            soe  Spinacia oleracea (spinach)
+            cqi  Chenopodium quinoa (quinoa)
+            calb  Chenopodium album (lamb's quarters)
+            atri  Amaranthus tricolor (tampala)
+            slaf  Silene latifolia (white campion)
+            mof  Malania oleifera
+            nnu  Nelumbo nucifera (sacred lotus)
+            ming  Macadamia integrifolia (macadamia nut)
+            tss  Telopea speciosissima (New South Wales waratah)
+            psom  Papaver somniferum (opium poppy)
+            osa  Oryza sativa japonica (Japanese rice)
+            dosa  Oryza sativa japonica (Japanese rice) (RAPDB)
+            obr  Oryza brachyantha (malo sina)
+            ogl  Oryza glaberrima (African rice)
+            bdi  Brachypodium distachyon (stiff brome)
+            ats  Aegilops tauschii (wheat D)
+            tdc  Triticum dicoccoides (wild emmer wheat)
+            taes  Triticum aestivum (bread wheat)
+            tua  Triticum urartu (red wild einkorn wheat)
+            hvg  Hordeum vulgare subsp. vulgare (domesticated barley)
+            lper  Lolium perenne (perennial ryegrass)
+            lrd  Lolium rigidum (rigid ryegrass)
+            sbi  Sorghum bicolor (sorghum)
+            zma  Zea mays (maize)
+            mflo  Miscanthus floridulus
+            sita  Setaria italica (foxtail millet)
+            svs  Setaria viridis (green foxtail)
+            pvir  Panicum virgatum (switchgrass)
+            phai  Panicum hallii (Hall's panicgrass)
+            paua  Phragmites australis (common reed)
+            tang  Typha angustifolia (narrow-leaf cattail)
+            crot  Carex rostrata (bottle sedge)
+            acss  Ananas comosus (pineapple)
+            pda  Phoenix dactylifera (date palm)
+            egu  Elaeis guineensis (African oil palm)
+            mus  Musa acuminata (dessert banana)
+            zof  Zingiber officinale (ginger)
+            dct  Dendrobium catenatum
+            peq  Phalaenopsis equestris
+            aof  Asparagus officinalis (garden asparagus)
+            msin  Magnolia sinica
+            acak  Aristolochia californica
+            ncol  Nymphaea colorata (blue-petal water lily)
+            atr  Amborella trichopoda
+            cjf  Cryptomeria japonica (Japanese cedar)
+            smo  Selaginella moellendorffii
+            ppp  Physcomitrium patens (spreading earthmoss)
+            cre  Chlamydomonas reinhardtii
+            vcn  Volvox carteri f. nagariensis
+            mng  Monoraphidium neglectum
+            cvr  Chlorella variabilis
+            apro  Auxenochlorella protothecoides
+            olu  Ostreococcus lucimarinus
+            ota  Ostreococcus tauri
+            bpg  Bathycoccus prasinos
+            mis  Micromonas commoda
+            mpp  Micromonas pusilla
+            cme  Cyanidioschyzon merolae
+            gsl  Galdieria sulphuraria
+            ccp  Chondrus crispus (carragheen)
+            sce  Saccharomyces cerevisiae (budding yeast)
+            seub  Saccharomyces eubayanus
+            spao  Saccharomyces paradoxus
+            ago  Eremothecium gossypii
+            erc  Eremothecium cymbalariae
+            kla  Kluyveromyces lactis
+            kmx  Kluyveromyces marxianus
+            lth  Lachancea thermotolerans
+            vpo  Vanderwaltozyma polyspora
+            zro  Zygosaccharomyces rouxii
+            ncs  Naumovozyma castellii
+            tpf  Tetrapisispora phaffii
+            tgb  Torulaspora globosa
+            tdl  Torulaspora delbrueckii
+            kng  Huiozyma naganishii
+            zmk  Zygotorulaspora mrakii
+            dha  Debaryomyces hansenii
+            pic  Scheffersomyces stipitis
+            pgu  Meyerozyma guilliermondii
+            spaa  Spathaspora passalidarum
+            lel  Lodderomyces elongisporus
+            lbg  Lodderomyces beijingensis
+            cot  Lodderomyces orthopsilosis
+            cal  Candida albicans
+            ctp  Candida tropicalis
+            cdu  Candida dubliniensis
+            caur  Candidozyma auris
+            asau  Australozyma saopauloensis
+            ppa  Komagataella phaffii
+            pkz  Pichia kudriavzevii
+            bbrx  Brettanomyces bruxellensis
+            opa  Ogataea parapolymorpha
+            yli  Yarrowia lipolytica
+            ncr  Neurospora crassa
+            nte  Neurospora tetrasperma
+            smp  Sordaria macrospora
+            pan  Podospora anserina
+            pbel  Podospora bellae-mahoneyi
+            ppsd  Podospora pseudocomata
+            ppsp  Podospora pseudopauciseta
+            ppsa  Podospora pseudoanserina
+            ttt  Thermothielavioides terrestris
+            mtm  Thermothelomyces thermophilus
+            cthr  Thermochaetoides thermophila
+            rthe  Remersonia thermophila
+            mgr  Pyricularia oryzae
+            ppei  Pyricularia pennisetigena
+            pgri  Pyricularia grisea
+            tmn  Phaeoacremonium minimum
+            fgr  Fusarium graminearum
+            fpu  Fusarium pseudograminearum
+            fpoa  Fusarium poae
+            fvn  Fusarium venenatum
+            fvr  Fusarium verticillioides
+            fox  Fusarium oxysporum
+            nhe  Fusarium vanettenii
+            ffc  Fusarium falciforme
+            fkr  Fusarium keratoplasticum
+            fmu  Fusarium musae
+            tre  Trichoderma reesei QM6a
+            trr  Trichoderma reesei RUT C-30
+            tatv  Trichoderma atroviride
+            tasp  Trichoderma asperellum
+            maj  Metarhizium robertsii
+            mbrn  Metarhizium brunneum
+            pchm  Pochonia chlamydosporia
+            uvi  Ustilaginoidea virens
+            cmt  Cordyceps militaris
+            amus  Akanthomyces muscarius
+            plj  Purpureocillium lilacinum
+            ptkz  Purpureocillium takamizusanense
+            dcon  Drechmeria coniospora
+            cfj  Colletotrichum fioriniae
+            clup  Colletotrichum lupini
+            chig  Colletotrichum higginsianum
+            cdet  Colletotrichum destructivum
+            pfy  Pestalotiopsis fici
+            ssl  Sclerotinia sclerotiorum
+            bfu  Botrytis cinerea (gray mold)
+            mbe  Drepanopeziza brunnea
+            psco  Mollisia scopiformis
+            glz  Glarea lozoyensis
+            ani  Aspergillus nidulans
+            afm  Aspergillus fumigatus
+            act  Aspergillus clavatus
+            nfi  Aspergillus fischeri
+            aor  Aspergillus oryzae
+            ang  Aspergillus niger (black aspergilli)
+            afv  Aspergillus flavus
+            aluc  Aspergillus luchuensis
+            ache  Aspergillus chevalieri
+            apuu  Aspergillus puulaauensis
+            pcs  Penicillium rubens
+            pdp  Penicillium digitatum
+            pou  Penicillium oxalicum
+            ppsf  Penicillium psychrofluorescens
+            tmf  Talaromyces marneffei
+            trg  Talaromyces rugulosus
+            cim  Coccidioides immitis
+            cpw  Coccidioides posadasii
+            ure  Uncinocarpus reesii
+            abe  Trichophyton benhamiae
+            tve  Trichophyton verrucosum
+            pbl  Paracoccidioides lutzii Pb01
+            pbn  Paracoccidioides brasiliensis
+            aje  Histoplasma mississippiense
+            bgh  Blastomyces gilchristii
+            pno  Parastagonospora nodorum
+            pte  Pyrenophora teres
+            ptrr  Pyrenophora tritici-repentis
+            bze  Bipolaris zeicola
+            bsc  Bipolaris sorokiniana
+            bor  Bipolaris oryzae
+            aalt  Alternaria alternata
+            adac  Alternaria dauci
+            arab  Ascochyta rabiei
+            ztr  Zymoseptoria tritici
+            pfj  Pseudocercospora fijiensis
+            ffu  Fulvia fulva
+            cbet  Cercospora beticola
+            bcom  Baudoinia panamericana
+            npa  Neofusicoccum parvum
+            tml  Tuber melanosporum
+            spo  Schizosaccharomyces pombe (fission yeast)
+            som  Schizosaccharomyces osmophilus (fission yeast)
+            cne  Cryptococcus deneoformans JEC21
+            cnb  Cryptococcus deneoformans B-3501A
+            cng  Cryptococcus neoformans var. grubii H99
+            cgi  Cryptococcus gattii
+            cdeu  Cryptococcus deuterogattii
+            cdec  Cryptococcus decagattii
+            cteg  Cryptococcus tetragattii
+            cbas  Cryptococcus bacillisporus
+            cdep  Cryptococcus depauperatus
+            kmg  Kwoniella mangroviensis
+            kne  Kwoniella newhampshirensis
+            kdj  Kwoniella dejecticola
+            kbi  Kwoniella bestiolae
+            kpin  Kwoniella pini
+            ksh  Kwoniella shivajii
+            ker  Kwoniella europaea
+            ksn  Kwoniella shandongensis
+            kbo  Kwoniella botswanensis
+            kep  Kwoniella dendrophila
+            tms  Tremella mesenterica
+            tasa  Trichosporon asahii var. asahii
+            ccac  Cutaneotrichosporon cavernicola
+            tvs  Trametes versicolor
+            dsq  Dichomitus squalens
+            shs  Stereum hirsutum
+            hir  Heterobasidion irregulare
+            psq  Punctularia strigosozonata
+            adl  Auricularia subglabra
+            fme  Fomitiporia mediterranea
+            gtr  Gloeophyllum trabeum
+            rsx  Rhizoctonia solani
+            lbc  Laccaria bicolor
+            cci  Coprinopsis cinerea (gray shag)
+            abp  Agaricus bisporus var. burnettii JB137-S8
+            abv  Agaricus bisporus var. bisporus H97
+            pcub  Psilocybe cubensis (magic mushroom)
+            mrr  Moniliophthora roreri
+            more  Marasmius oreades (fairy-ring mushroom)
+            scm  Schizophyllum commune
+            sla  Serpula lacrymans
+            wse  Wallemia mellicola
+            wic  Wallemia ichthyophaga
+            uma  Mycosarcoma maydis
+            pfp  Pseudozyma flocculosa
+            sgra  Sporisorium graminicola
+            mgl  Malassezia globosa
+            mrt  Malassezia restricta
+            msym  Malassezia sympodialis
+            mjp  Malassezia japonica
+            mves  Malassezia vespertilionis
+            pgr  Puccinia graminis
+            ptrc  Puccinia triticina (wheat leaf rust)
+            pstr  Puccinia striiformis f. sp. tritici (wheat yellow rust fungus)
+            mlr  Melampsora larici-populina
+            rie  Rhizophagus irregularis
+            mbr  Monosiga brevicollis
+            sre  Salpingoeca rosetta
+            ddi  Dictyostelium discoideum (cellular slime mold)
+            dfa  Cavenderia fasciculata (cellular slime mold)
+            acan  Acanthamoeba castellanii
+            pfa  Plasmodium falciparum 3D7
+            pfh  Plasmodium falciparum HB3
+            pgab  Plasmodium gaboni
+            plag  Plasmodium adleri
+            pyo  Plasmodium yoelii
+            pcb  Plasmodium chabaudi
+            pbe  Plasmodium berghei
+            pvv  Plasmodium vinckei vinckei
+            pkn  Plasmodium knowlesi
+            pvx  Plasmodium vivax
+            pcy  Plasmodium cynomolgi
+            pmal  Plasmodium malariae
+            pbrs  Plasmodium brasilianum
+            prel  Plasmodium relictum
+            pcot  Plasmodium coatneyi
+            tgo  Toxoplasma gondii
+            bbes  Besnoitia besnoiti
+            fcy  Fragilariopsis cylindrus
+            tps  Thalassiosira pseudonana
+            pif  Phytophthora infestans
+            psoj  Phytophthora sojae
+            spar  Saprolegnia parasitica
+            ehx  Emiliania huxleyi
+            gtt  Guillardia theta
+            hin  Haemophilus influenzae Rd KW20 (serotype d)
+            hit  Haemophilus influenzae 86-028NP (nontypeable)
+            hip  Haemophilus influenzae PittEE (nontypeable)
+            hiq  Haemophilus influenzae PittGG (nontypeable)
+            hif  Haemophilus influenzae F3031 (nontypeable)
+            hil  Haemophilus influenzae F3047 (nontypeable)
+            hiu  Haemophilus influenzae 10810 (serotype b)
+            hie  Haemophilus influenzae R2846 (nontypeable)
+            hiz  Haemophilus influenzae R2866 (nontypeable)
+            hik  Haemophilus influenzae KR494 (serotype f)
+            hia  Haemophilus influenzae CGSHiCZ412602
+            hih  Haemophilus influenzae Hi375
+            hiw  Haemophilus influenzae 477
+            hic  Haemophilus influenzae C486
+            hix  Haemophilus influenzae 723
+            haeg  Haemophilus aegyptius
+            hdu  Haemophilus ducreyi
+            pmu  Pasteurella multocida subsp. multocida Pm70
+            pmv  Pasteurella multocida subsp. multocida HN06
+            pul  Pasteurella multocida subsp. multocida 3480
+            pmp  Pasteurella multocida 36950
+            pmul  Pasteurella multocida ATCC 43137
+            psky  Phocoenobacter skyensis
+            patl  Phocoenobacter atlanticus
+            mht  Mannheimia haemolytica USDA-ARS-USMARC-185
+            mhq  Mannheimia haemolytica USDA-ARS-USMARC-183
+            mhat  Mannheimia haemolytica USDA-ARS-USMARC-184
+            mhx  Mannheimia haemolytica M42548
+            mhae  Mannheimia haemolytica D153
+            mham  Mannheimia haemolytica D171
+            mhao  Mannheimia haemolytica D174
+            mhal  Mannheimia haemolytica USMARC_2286
+            mhaq  Mannheimia haemolytica 89010807N
+            mhay  Mannheimia haemolytica 89010807N lktA-
+            mpeg  Mannheimia pernigra 17CN0883
+            mann  Mannheimia pernigra ZY170218
+            apl  Actinobacillus pleuropneumoniae L20 (serotype 5b)
+            apj  Actinobacillus pleuropneumoniae JL03 (serotype 3)
+            apa  Actinobacillus pleuropneumoniae AP76 (serotype 7)
+            asi  Actinobacillus suis H91-0380
+            ass  Actinobacillus suis ATCC 33415
+            aeu  Actinobacillus equuli subsp. equuli
+            alig  Actinobacillus lignieresii
+            agp  Actinobacillus genomosp. 1
+            gan  Gallibacterium anatis
+            gss  Gallibacterium salpingitidis
+            bto  Bibersteinia trehalosi USDA-ARS-USMARC-192
+            btre  Bibersteinia trehalosi USDA-ARS-USMARC-188
+            btrh  Bibersteinia trehalosi USDA-ARS-USMARC-189
+            btra  Bibersteinia trehalosi USDA-ARS-USMARC-190
+            rhae  Rodentibacter haemolyticus
+            rabs  Rodentibacter abscessus
+            bhud  Bisgaardia hudsonensis
+            msep  Mergibacter septicus
+            paet  Pasteurella aerogenes
+            fau  Frateuria aurantia
+            emo  Entomomonas moraniae
+            eaz  Entomomonas asaccharolytica
+            ento  Entomomonas sp. E2T0
+            rvi  Rickettsiella viridis
+            ftu  Francisella tularensis subsp. tularensis SCHU S4
+            ftq  Francisella tularensis subsp. tularensis SCHU S4 NR-28534
+            ftf  Francisella tularensis subsp. tularensis FSC198
+            ftw  Francisella tularensis subsp. tularensis WY96-3418
+            ftr  Francisella tularensis subsp. tularensis NE061598
+            ftt  Francisella tularensis subsp. tularensis TI0902
+            ftg  Francisella tularensis subsp. tularensis TIGB03
+            ftl  Francisella tularensis subsp. holarctica LVS
+            fth  Francisella tularensis subsp. holarctica OSU18
+            fta  Francisella tularensis subsp. holarctica FTNF002-00
+            fts  Francisella tularensis subsp. holarctica F92
+            fti  Francisella tularensis subsp. holarctica FSC200
+            fto  Francisella tularensis subsp. holarctica PHIT-FT049
+            ftc  Francisella tularensis subsp. holarctica FTT_1
+            ftv  Francisella tularensis subsp. holarctica VT68
+            ftz  Francisella tularensis subsp. holarctica 425
+            ftm  Francisella tularensis subsp. mediasiatica FSC147
+            ftn  Francisella tularensis subsp. novicida U112
+            ftx  Francisella tularensis subsp. novicida U112
+            ftd  Francisella tularensis subsp. novicida F6168
+            fty  Francisella tularensis subsp. novicida DPG 3A-IS
+            fcf  Francisella cf. novicida Fx1
+            fcn  Francisella hispaniensis 3523
+            fhi  Francisella hispaniensis FSC454
+            fph  Francisella philomiragia subsp. philomiragia ATCC 25017
+            fpt  Francisella philomiragia subsp. philomiragia ATCC 25015 O#319L
+            fpi  Francisella philomiragia O#319-029
+            fpm  Francisella philomiragia O#319-036
+            fpx  Francisella philomiragia O#319-067
+            fpz  Francisella philomiragia GA01-2794
+            fpj  Francisella philomiragia GA01-2801
+            frt  Francisella salina
+            fna  Francisella orientalis Toba 04
+            fnl  Francisella orientalis LADL 07-285A
+            fper  Francisella persica
+            fha  Francisella halioticida
+            frx  Francisella uliginis
+            fad  Francisella adeliensis
+            fmi  Francisella marina
+            fnn  Francisella noatunensis subsp. noatunensis
+            fsr  Francisella salimarina
+            frl  Francisella sp. LA112445
+            mej  Methylophaga nitratireducenticrescens
+            cys  Cysteiniphilum sp. QT6929
+            tmb  Thioflavicoccus mobilis
+            ttc  Thiohalobacter thiocyanaticus
+            thic  Thiohalobacter sp. COW1
+            zpl  Zymobacter palmae
+            haa  Halotalea alkalilenta
+            gap  Gilliamella apicola
+            gaq  Gilliamella apis
+            orb  Zophobihabitans entericus
+            omo  Orbus mooreae
+            ubr  Utexia brackfieldae
+            cbly  Competibacteraceae bacterium Lyne_18-Q3-R50-59_BATAC.383_cln
+            bnu  Bandiella numerosa
+            bwf  Bandiella euplotis
+            sdo  Sulfitobacter donghicola
+            coq  Commensalibacter melissae AMU001
+            comm  Commensalibacter melissae ESL0284
+            acr  Acidiphilium cryptum
+            amv  Acidiphilium multivorum
+            dds  Desulfovibrio desulfuricans ATCC 27774
+            dfi  Desulfovibrio fairfieldensis
+            dpg  Desulfovibrio piger
+            def  Desulfovibrio falkowii G11
+            dfk  Desulfovibrio falkowii WGS1351
+            dtr  Desulfovibrio trichonymphae
+            delf  Desulfovibrio sp. 86
+            dlg  Desulfovibrio legallii
+            tmur  Taurinivorans muris
+            bws  Bilophila wadsworthia
+            dba  Desulfomicrobium baculatum
+            desu  Desulfomicrobium sp. ZS1
+            thew  Thermodesulfomicrobium sp. WS
+            dov  Desulfosarcina ovata subsp. sediminis
+            dml  Desulfococcus multivorans
+            dli  Desulfonema limicola
+            dmm  Desulfonema magnum
+            sat  Syntrophus aciditrophicus
+            sbus  Syntrophus buswellii
+            dti  Desulfomonile tiedjei
+            pbru  Pendulispora brunnea
+            prue  Pendulispora rubella
+            palj  Pendulispora albinea
+            mrm  Minicystis rosea
+            tro  Thermomicrobium roseum
+            pcu  Protochlamydia amoebophila
+            pnl  Protochlamydia naegleriophila
+            puv  Parachlamydia acanthamoebae
+            ney  Neochlamydia sp. S13
+            wch  Waddlia chondrophila
+            uam  Uabimicrobium amorphum
+            uhl  Uabimicrobium helgolandensis
+            ssm  Sediminispirochaeta smaragdinae
+            sfc  Spirochaeta africana
+            sper  Thiospirochaeta perfilievii
+            slr  Salinispira pacifica
+            ock  Oceanispirochaeta crateris
+            hpri  Haliotispira prima
+            sgp  Sphaerochaeta pleomorpha
+            pcah  Pleomorphochaeta caudata
+            tsu  Treponema succinifaciens
+            tri  Treponema ruminis
+            tper  Treponema peruense
+            scd  Gracilinema caldarium
+            sta  Winmispira thermophila DSM 6192
+            stq  Winmispira thermophila DSM 6578
+            aba  Koribacter versatilis
+            aca  Acidobacterium capsulatum
+            acm  Granulicella tundricola
+            gma  Granulicella mallensis
+            grw  Granulicella sp. WH15
+            grb  Granulicella sp. 5B5
+            tsa  Terriglobus saanensis
+            trs  Terriglobus roseus
+            talb  Terriglobus albidus
+            abas  Acidisarcina polymorpha
+            eda  Edaphobacter sp. 12200R-103
+            edg  Edaphobacter albus
+            epl  Edaphobacter paludis
+            adin  Alloacidobacterium dinghuense
+            orp  Occallatibacter riparius
+            obv  Occallatibacter bavaricus
+            tgi  Tunturiibacter gelidiferens
+            temp  Tunturiibacter empetritectus
+            tpsc  Tunturiibacter psychrotolerans
+            sus  Solibacter usitatus
+            pfer  Paludibaculum fermentans
+            ctm  Chloracidobacterium thermophilum
+            cvl  Chloracidobacterium validum
+            chlo  Chloracidobacterium sp. MS 40/45
+            scor  Sulfidibacter corallicola
+            fsu  Fibrobacter succinogenes
+            fsc  Fibrobacter succinogenes
+            bsa  Phocaeicola salanitronis
+            mica  Microbacter sp. GSS18
+            aps  Azobacteroides pseudotrichonymphae
+            osp  Odoribacter splanchnicus
+            buy  Butyricimonas faecalis
+            bvir  Butyricimonas virosa
+            bfh  Butyricimonas faecihominis
+            pmz  Prevotella melaninogenica
+            pdn  Prevotella denticola
+            pit  Prevotella intermedia
+            pdt  Prevotella dentalis
+            pro  Prevotella sp. oral taxon 299
+            pfus  Prevotella fusca
+            pje  Prevotella jejuni
+            pni  Prevotella nigrescens
+            pmuf  Prevotella multiformis
+            phis  Prevotella histicola
+            pher  Prevotella herbatica
+            pvf  Prevotella veroralis
+            pscj  Prevotella scopos
+            pcou  Prevotella communis
+            pbiv  Prevotella bivia
+            pmik  Prevotella mikamonis
+            pru  Xylanibacter ruminicola
+            pcoi  Segatella copri
+            poc  Segatella oris
+            pby  Segatella bryantii
+            shoi  Segatella hominis
+            sbao  Segatella baroniae
+            peo  Hoylesella enoeca
+            pbuc  Hoylesella buccalis
+            hsac  Hoylesella saccharolytica
+            che  Cardinium endosymbiont cEper1 of Encarsia pergandiella
+            apib  Apibacter sp. B2966
+            apic  Apibacter sp. B3706
+            fml  Fidelibacter multiformis
+            cex  Caldisericum exile
+            caby  Caldithrix abyssi
+            dth  Dictyoglomus thermophilum
+            dtu  Dictyoglomus turgidum
+            tvx  Thermatribacter velox
+            atho  Atrimonas thermophila
+            csah  Caldatribacterium saccharofermentans
+            zth  Zhurongbacter thermophilus
+            bsu  Bacillus subtilis subsp. subtilis 168
+            bsr  Bacillus subtilis subsp. subtilis RO-NN-1
+            bsl  Bacillus subtilis subsp. subtilis BSP1
+            bsh  Bacillus subtilis subsp. subtilis 6051-HGW
+            bsy  Bacillus subtilis subsp. subtilis BAB-1
+            bsut  Bacillus subtilis subsp. subtilis AG1839
+            bsul  Bacillus subtilis subsp. subtilis JH642
+            bsus  Bacillus subtilis subsp. subtilis OH 131.1
+            bso  Bacillus subtilis subsp. natto BEST195
+            bsn  Bacillus subtilis BSn5
+            bsq  Bacillus subtilis QB928
+            bsx  Bacillus subtilis XF-1
+            bsp  Bacillus subtilis PY79
+            bss  Bacillus subtilis subsp. spizizenii W23
+            bst  Bacillus spizizenii TU-B-10
+            bit  Bacillus spizizenii T30
+            bli  Bacillus licheniformis ATCC 14580
+            bld  Bacillus licheniformis DSM 13 = ATCC 14580
+            blh  Bacillus paralicheniformis
+            bay  Bacillus velezensis FZB42
+            baq  Bacillus velezensis CAU B946
+            bya  Bacillus velezensis YAU B9601-Y2
+            bqy  Bacillus velezensis YAU B9601-Y2
+            bamp  Bacillus velezensis AS43.3
+            baml  Bacillus velezensis UCMB5036
+            bama  Bacillus velezensis UCMB5033
+            bamn  Bacillus velezensis UCMB5113
+            bamb  Bacillus velezensis NAU-B3
+            bamt  Bacillus velezensis TrigoCor1448
+            bamy  Bacillus velezensis SQR9
+            bmp  Bacillus velezensis JS25R
+            bao  Bacillus amyloliquefaciens DSM 7
+            baz  Bacillus amyloliquefaciens TA208
+            bql  Bacillus amyloliquefaciens LL3
+            bxh  Bacillus amyloliquefaciens XH7
+            bami  Bacillus amyloliquefaciens IT-45
+            bamc  Bacillus amyloliquefaciens CC178
+            bamf  Bacillus amyloliquefaciens LFB112
+            bsia  Bacillus siamensis
+            bae  Bacillus atrophaeus
+            bvm  Bacillus vallismortis
+            bson  Bacillus sonorensis
+            bht  Bacillus halotolerans
+            bmoj  Bacillus mojavensis
+            bteq  Bacillus tequilensis
+            biq  Bacillus inaquosorum
+            bstr  Bacillus stercoris
+            ban  Bacillus anthracis Ames
+            bar  Bacillus anthracis Ames Ancestor
+            bat  Bacillus anthracis Sterne
+            bah  Bacillus anthracis CDC 684
+            bai  Bacillus anthracis A0248
+            bax  Bacillus anthracis H9401
+            bant  Bacillus anthracis A16
+            banr  Bacillus anthracis A16R
+            bans  Bacillus anthracis SVA11
+            banh  Bacillus anthracis HYU01
+            banv  Bacillus anthracis Vollum
+            bal  Bacillus cereus biovar anthracis CI
+            bce  Bacillus cereus ATCC 14579
+            bca  Bacillus cereus ATCC 10987
+            bcz  Bacillus cereus E33L
+            bcr  Bacillus cereus AH187
+            bcb  Bacillus cereus B4264
+            bcu  Bacillus cereus AH820
+            bcg  Bacillus cereus G9842
+            bcq  Bacillus cereus Q1
+            bcx  Bacillus cereus 03BB102
+            bnc  Bacillus cereus NC7401
+            bcf  Bacillus cereus F837/76
+            bcer  Bacillus cereus FRI-35
+            bcef  Bacillus cereus FT9
+            bcy  Bacillus cytotoxicus
+            btk  Bacillus thuringiensis serovar konkukian 97-27
+            btl  Bacillus thuringiensis Al Hakam
+            btb  Bacillus thuringiensis BMB171
+            btt  Bacillus thuringiensis serovar kurstaki HD73
+            bthr  Bacillus thuringiensis serovar kurstaki YBT-1520
+            bthi  Bacillus thuringiensis serovar kurstaki HD-1
+            btc  Bacillus thuringiensis serovar chinensis CT-43
+            btf  Bacillus thuringiensis serovar finitimus YBT-020
+            btg  Bacillus thuringiensis Bt407
+            bti  Bacillus thuringiensis HD-771
+            btn  Bacillus thuringiensis HD-789
+            btht  Bacillus thuringiensis serovar thuringiensis IS5056
+            bthu  Bacillus thuringiensis YBT-1518
+            btw  Bacillus thuringiensis HD1011
+            bthy  Bacillus thuringiensis YWC2-8
+            bwe  Bacillus mycoides KBAB4
+            bww  Bacillus mycoides WSBC 10204
+            bmyo  Bacillus mycoides ATCC 6462
+            btm  Bacillus toyonensis biovar Thuringiensis
+            bty  Bacillus toyonensis BCT-7112
+            bmyc  Bacillus pseudomycoides 219298
+            bby  Bacillus bombysepticus
+            bwd  Bacillus wiedmannii
+            btro  Bacillus tropicus
+            bmob  Bacillus mobilis
+            bnt  Bacillus nitratireducens
+            bpac  Bacillus pacificus
+            bpan  Bacillus paranthracis
+            balu  Bacillus albus
+            baap  Bacillus sp. ABP14
+            bpam  Bacillus paramobilis
+            bahb  Bacillus sp. HBCD-sjtu
+            bpay  Bacillus paramycoides
+            bpu  Bacillus pumilus SAFR-032
+            bpum  Bacillus pumilus MTCC B6033
+            bpus  Bacillus pumilus SH-B9
+            bif  Bacillus infantis
+            bmet  Bacillus methanolicus
+            bsm  Bacillus smithii
+            bgy  Bacillus glycinifermentans
+            bxi  Bacillus xiamenensis
+            balt  Bacillus altitudinis
+            baer  Bacillus aerophilus
+            bsaf  Bacillus safensis
+            bshi  Bacillus shivajii
+            bcab  Bacillus cabrialesii
+            bry  Bacillus rugosus
+            bjs  Bacillus sp. JS
+            baci  Bacillus sp. 1NLA3E
+            gst  Bacillus sp. X1(2014)
+            bacw  Bacillus sp. WP8
+            bacp  Bacillus sp. Pc3
+            bacb  Bacillus sp. BH072
+            bacy  Bacillus sp. YP1
+            bacl  Bacillus sp. BS34A
+            balm  Bacillus sp. LM 4-2
+            bacs  Bacillus sp. SDLI1
+            bacq  Bacillus sp. Y1
+            baca  Bacillus sp. S3
+            baqu  Bacillus aquiflavi
+            bzh  Bacillus zhangzhouensis
+            bhai  Bacillus haikouensis
+            bcao  Bacillus carboniphilus
+            bard  Bacillus arachidis
+            baei  Bacillus aerius
+            basb  Bacillus sp. SB49
+            bacf  Bacillus sp. FJAT-18017
+            bafc  Bacillus sp. FCW2
+            bkn  Bacillus kandeliae
+            basd  Bacillus sp. SD-4
+            bham  Bacillus haimaensis
+            bacv  Bacillus sp. V3
+            baez  Bacillus sp. E25
+            bazs  Bacillus sp. 275
+            bach  Bacillus sp. H15-1
+            bacj  Bacillus sp. 1s-1
+            bawr  Bacillus sp. WR11
+            baaz  Bacillus sp. A260
+            bacn  Bacillus sp. N1-1
+            babd  Bacillus sp. BD59S
+            bacd  Bacillus sp. DU-106
+            banp  Bacillus sp. NSP9.1
+            back  Bacillus sp. KH172YL63
+            bacr  Bacillus sp. RZ2MS9
+            bakc  Bacillus sp. KICET-3
+            bapp  Bacillus sp. PGP15
+            babz  Bacillus sp. B25(2016b)
+            bacx  Bacillus sp. R45
+            bacm  Bacillus sp. Man122
+            bapm  Bacillus sp. PM8313
+            bcrb  Bacillus sp. CRB-7
+            baki  Bacillus sp. KICET-1
+            bapv  Bacillus sp. PVC-6B
+            bco  Evansella cellulosilytica
+            bhk  Sutcliffiella horikoshii
+            bcoh  Sutcliffiella cohnii
+            bcir  Niallia circulans
+            ntx  Niallia taxi
+            nil  Niallia sp. Man26
+            ntgc  Niallia tiangongensis
+            niak  Niallia sp. Kr1
+            bmq  Priestia megaterium QM B1551
+            bmd  Priestia megaterium DSM 319
+            bmh  Bacillus megaterium WSH-002
+            bmeg  Bacillus megaterium NBRC 15308 = ATCC 14581
+            beo  Priestia filamentosa
+            bfx  Priestia flexa
+            pks  Priestia koreensis
+            prie  Priestia sp. MF3
+            bha  Halalkalibacterium halodurans
+            bkw  Halalkalibacter krulwichiae
+            bcl  Shouchella clausii
+            ble  Shouchella lehensis
+            shua  Shouchella hunanensis
+            bgi  Alkalicoccobacillus gibsonii
+            bpf  Alkalihalophilus pseudofirmus
+            bon  Cytobacillus oceanisediminis
+            bko  Cytobacillus kochii
+            cgot  Cytobacillus gottheilii
+            cfir  Cytobacillus firmus
+            csoa  Cytobacillus solani
+            cspg  Cytobacillus spongiae
+            cpss  Cytobacillus pseudoceanisediminis
+            bda  Cytobacillus dafuensis
+            cyx  Cytobacillus sp. BC1816
+            csua  Litchfieldia suaedae
+            oih  Oceanobacillus iheyensis
+            ojd  Oceanobacillus jeddahensis
+            oon  Oceanobacillus oncorhynchi
+            okm  Oceanobacillus kimchii
+            lsp  Lysinibacillus sphaericus C3-41
+            lgy  Lysinibacillus sphaericus GY32
+            lfu  Lysinibacillus fusiformis
+            lyb  Lysinibacillus sp. B2A1
+            lyg  Lysinibacillus sp. SGAir0095
+            lpak  Lysinibacillus pakistanensis
+            lagr  Lysinibacillus agricola
+            lmac  Lysinibacillus macroides
+            lyc  Lysinibacillus sp. CD3-6
+            lcap  Lysinibacillus capsici
+            lyp  Lysinibacillus sp. PLM2
+            liu  Lysinibacillus irui
+            lyq  Lysinibacillus sp. Ag94
+            lyo  Lysinibacillus sp. OF-1
+            lyi  Lysinibacillus sp. BS3
+            lxn  Lysinibacillus xylanilyticus
+            lyr  Lysinibacillus sp. RS11
+            hhd  Halobacillus halophilus
+            hmn  Halobacillus mangrovi
+            hli  Halobacillus litoralis
+            hnz  Halobacillus naozhouensis
+            hshi  Halobacillus shinanisalinarum
+            hamy  Halobacillus amylolyticus
+            tap  Terribacillus saccharophilus
+            taid  Terribacillus sp. DMT04
+            vir  Virgibacillus sp. SK37
+            vhl  Virgibacillus halodenitrificans
+            vig  Virgibacillus sp. 6R
+            vil  Virgibacillus phasianinus
+            vne  Virgibacillus necropolis
+            vpn  Virgibacillus dokdonensis
+            vim  Virgibacillus sp. MSP4-1
+            vpt  Virgibacillus pantothenticus
+            vnt  Virgibacillus natechei
+            vik  Virgibacillus salidurans
+            lao  Lentibacillus amyloliquefaciens
+            lex  Lentibacillus sp. CBA3610
+            sje  Salimicrobium jeotgali
+            apak  Aeribacillus pallidus
+            acop  Aeribacillus composti
+            bsj  Peribacillus simplex
+            bmur  Peribacillus muralis
+            pbut  Peribacillus butanolivorans
+            pasa  Peribacillus asahii
+            ppsr  Peribacillus psychrosaccharolyticus
+            pfri  Peribacillus frigoritolerans
+            peri  Peribacillus sp. R9-11
+            perj  Peribacillus sp. JNUCC41
+            pers  Peribacillus sp. S4
+            pesi  Peribacillus sedimenti
+            perr  Peribacillus sp. RS7
+            aqt  Radiobacillus deserti
+            rax  Radiobacillus kanasensis
+            bthv  Caldibacillus thermoamylovorans
+            psyh  Psychrobacillus sp. AK 1817
+            psyo  Psychrobacillus glaciei
+            psyb  Psychrobacillus sp. INOP01
+            ppsn  Psychrobacillus psychrodurans
+            psyl  Psychrobacillus sp. L3
+            psyu  Psychrobacillus sp. L4
+            grc  Gracilibacillus salitolerans
+            gcs  Gracilibacillus caseinilyticus
+            gsm  Gracilibacillus salinarum
+            rue  Salicibibacter kimchii
+            sale  Salicibibacter halophilus
+            scib  Salicibibacter cibi
+            scia  Salicibibacter cibarius
+            pof  Pontibacillus sp. HMF3514
+            pchu  Pontibacillus chungwhensis
+            pona  Pontibacillus sp. ALD_SL1
+            nmk  Neobacillus mesonae
+            ntm  Neobacillus thermocopriae
+            ndt  Neobacillus drentensis
+            ncm  Neobacillus cucumis
+            nnv  Neobacillus novalis
+            noce  Neobacillus oceani
+            nna  Neobacillus niacini
+            npg  Neobacillus phoenicis
+            nnr  Neobacillus nitrireducens
+            meku  Metabacillus elymi
+            msem  Metabacillus sediminilitoris
+            mdg  Metabacillus dongyingensis
+            mlit  Metabacillus litoralis
+            menl  Metabacillus endolithicus
+            mebz  Metabacillus sp. B2-18
+            mrl  Metabacillus rhizosphaerae
+            msee  Metabacillus sediminis
+            mhrf  Metabacillus hrfriensis
+            bwh  Metabacillus harenarius
+            aia  Anaerobacillus isosaccharinicus
+            blen  Lederbergia lenta
+            sedd  Sediminibacillus dalangtanensis
+            bvq  Rossellomorea vietnamensis
+            rmf  Rossellomorea marisflavi
+            raz  Rossellomorea aquimaris
+            rod  Rossellomorea sp. DA94
+            ross  Rossellomorea sp. y25
+            rsj  Rossellomorea sedimentorum
+            bck  Heyndrickxia coagulans 2-6
+            bag  Heyndrickxia coagulans 36D1
+            bcoa  Heyndrickxia coagulans DSM 1 = ATCC 7050
+            bvj  Heyndrickxia vini
+            bou  Heyndrickxia oleronia
+            hspo  Heyndrickxia sporothermodurans
+            cthu  Caldalkalibacillus thermarum
+            bbev  Salisediminibacterium beveridgei
+            bse  Bacillus selenitireducens
+            mcui  Mangrovibacillus cuniculi
+            gaj  Gottfriedia acidiceleris
+            psua  Paenalkalicoccus suaedae
+            slms  Salipaludibacillus sp. LMS25
+            mjo  Mesobacillus jeotgali
+            msut  Mesobacillus subterraneus
+            ecto  Ectobacillus sp. JY-23
+            alkl  Alkalihalobacillus sp. LMS39
+            alkg  Alkalihalobacillus sp. AL-G
+            aphe  Alkalihalobacillus phoenicis
+            dom  Domibacillus sp. DTU_2020_1001157_1_SI_ALB_TIR_016
+            ahal  Alkalicoccus halolimnae
+            achp  Aciduricibacillus chroicocephali
+            bbad  Pseudobacillus badius
+            pmaf  Paraperibacillus marinus
+            pest  Paraperibacillus esterisolvens
+            rpho  Robertmurraya phoenicis
+            bbam  Bacillaceae bacterium IKA-2
+            sacl  Schinkia acidoalkalinis
+            fpn  Fictibacillus phosphorivorans
+            far  Fictibacillus arsenicus
+            fec  Fictibacillus enclensis
+            ftgc  Fictibacillus tiangongensis
+            pnh  Pseudalkalibacillus nanhaiensis
+            phj  Guptibacillus hwajinpoensis
+            gka  Geobacillus kaustophilus
+            gte  Geobacillus thermoleovorans CCB_US3_UF5
+            gtk  Geobacillus thermoleovorans KCTC 3570
+            gtm  Geobacillus thermocatenulatus
+            gli  Geobacillus lituanicus
+            bcal  Bacillus caldolyticus
+            gtn  Geobacillus thermodenitrificans
+            gwc  Geobacillus sp. WCH70
+            gyc  Geobacillus sp. Y412MC61
+            gya  Geobacillus sp. Y412MC52
+            gct  Geobacillus sp. C56-T3
+            gmc  Geobacillus sp. Y4.1MC1
+            ggh  Geobacillus sp. GHH01
+            gjf  Geobacillus genomosp. 3
+            gea  Geobacillus sp. 12AMOR1
+            gel  Geobacillus sp. LC300
+            gse  Geobacillus stearothermophilus
+            gsr  Geobacillus subterraneus
+            gej  Geobacillus sp. JS12
+            gza  Geobacillus zalihae
+            gic  Geobacillus icigianus
+            gth  Parageobacillus thermoglucosidasius C56-YS93
+            ptl  Parageobacillus thermoglucosidasius DSM 2542
+            ptb  Parageobacillus toebii NBRC 107807
+            parg  Parageobacillus sp. KH3-4
+            pcal  Parageobacillus caldoxylosilyticus
+            afl  Anoxybacillus flavithermus
+            agn  Anoxybacillus gonensis
+            anm  Anoxybacillus sp. B2M1
+            anl  Anoxybacillus sp. B7M1
+            and  Anoxybacillus sp. PDR2
+            aayd  Anoxybacillus ayderensis
+            anox  Anoxybacillus dikiliensis
+            acai  Thermaerobacillus caldiproteolyticus
+            aamy  Anoxybacteroides amylolyticum
+            stea  Sporolactobacillus terrae
+            puk  Pullulanibacillus sp. KACC 23026
+            sau  Staphylococcus aureus subsp. aureus N315 (MRSA/VSSA)
+            sav  Staphylococcus aureus subsp. aureus Mu50 (MRSA/VISA)
+            saw  Staphylococcus aureus subsp. aureus Mu3 (MRSA/hetero-VISA)
+            sah  Staphylococcus aureus subsp. aureus JH1 (MRSA/VSSA)
+            saj  Staphylococcus aureus subsp. aureus JH9 (MRSA/VISA)
+            sam  Staphylococcus aureus subsp. aureus MW2 (CA-MRSA)
+            sas  Staphylococcus aureus subsp. aureus MSSA476 (MSSA)
+            sar  Staphylococcus aureus subsp. aureus MRSA252 (MRSA)
+            sac  Staphylococcus aureus subsp. aureus COL (MRSA)
+            sax  Staphylococcus aureus subsp. aureus USA300_TCH1516 (CA-MRSA)
+            saa  Staphylococcus aureus subsp. aureus USA300_FPR3757 (CA-MRSA)
+            sao  Staphylococcus aureus subsp. aureus NCTC8325
+            sae  Staphylococcus aureus subsp. aureus Newman
+            sad  Staphylococcus aureus subsp. aureus ED98
+            suu  Staphylococcus aureus subsp. aureus M013 (CA-MRSA)
+            suv  Staphylococcus aureus subsp. aureus VC40
+            sue  Staphylococcus aureus subsp. aureus ED133
+            suj  Staphylococcus aureus subsp. aureus JKD6159 (CA-MRSA)
+            suk  Staphylococcus aureus subsp. aureus JKD6008 (MRSA/VISA)
+            suc  Staphylococcus aureus subsp. aureus ECT-R 2 (MSSA)
+            sut  Staphylococcus aureus subsp. aureus T0131 (MRSA)
+            suq  Staphylococcus aureus subsp. aureus TCH60
+            suz  Staphylococcus aureus subsp. aureus 11819-97 (CA-MRSA)
+            sud  Staphylococcus aureus subsp. aureus 71193 (MSSA)
+            sux  Staphylococcus aureus subsp. aureus HO 5096 0412 (MRSA)
+            suw  Staphylococcus aureus subsp. aureus TW20 (MRSA)
+            sug  Staphylococcus aureus subsp. aureus ST398 (MRSA)
+            suf  Staphylococcus aureus subsp. aureus LGA251 (MRSA)
+            saua  Staphylococcus aureus subsp. aureus 55/2053
+            saue  Staphylococcus aureus subsp. aureus 6850 (MSSA)
+            saun  Staphylococcus aureus subsp. aureus CN1 (CA-MRSA)
+            saus  Staphylococcus aureus subsp. aureus SA40 (CA-MRSA)
+            sauu  Staphylococcus aureus subsp. aureus SA957 (CA-MRSA)
+            saug  Staphylococcus aureus subsp. aureus SA268 (CA-MRSA)
+            sauz  Staphylococcus aureus subsp. aureus Z172 (MRSA/VISA)
+            saut  Staphylococcus aureus subsp. aureus ST228/10388 (MRSA)
+            sauj  Staphylococcus aureus subsp. aureus ST228/10497 (MRSA)
+            sauk  Staphylococcus aureus subsp. aureus ST228/15532 (MRSA)
+            sauq  Staphylococcus aureus subsp. aureus ST228/16035 (MRSA)
+            sauv  Staphylococcus aureus subsp. aureus ST228/18412 (MRSA)
+            sauw  Staphylococcus aureus subsp. aureus ST228/16125 (MRSA)
+            saux  Staphylococcus aureus subsp. aureus ST228/18341 (MRSA)
+            sauy  Staphylococcus aureus subsp. aureus ST228/18583 (MRSA)
+            sauf  Staphylococcus aureus subsp. aureus FDAARGOS_5
+            sab  Staphylococcus aureus RF122
+            suy  Staphylococcus aureus 04-02981 (MRSA)
+            saub  Staphylococcus aureus 08BA02176 (LA-MRSA)
+            saum  Staphylococcus aureus M1 (MRSA)
+            sauc  Staphylococcus aureus CA-347 (MRSA)
+            saur  Staphylococcus aureus Bmb9393 (MRSA)
+            saui  Staphylococcus aureus USA300-ISMMS1 (MRSA)
+            saud  Staphylococcus aureus 502A
+            sams  Staphylococcus aureus MS4
+            suh  Staphylococcus argenteus
+            ser  Staphylococcus epidermidis RP62A (MRSE)
+            sep  Staphylococcus epidermidis ATCC 12228
+            sepp  Staphylococcus epidermidis PM221
+            seps  Staphylococcus epidermidis SEI
+            sha  Staphylococcus haemolyticus JCSC1435
+            shh  Staphylococcus haemolyticus Sh29/312/L2
+            ssp  Staphylococcus saprophyticus
+            sca  Staphylococcus carnosus subsp. carnosus
+            slg  Staphylococcus lugdunensis HKU09-01
+            sln  Staphylococcus lugdunensis N920143
+            ssd  Staphylococcus pseudintermedius HKU10-03
+            sdt  Staphylococcus pseudintermedius ED99
+            sdp  Staphylococcus delphini
+            surs  Staphylococcus ursi
+            swa  Staphylococcus warneri
+            spas  Staphylococcus pasteuri
+            sxy  Staphylococcus xylosus HKUOPL8
+            sxl  Staphylococcus xylosus SMQ-121
+            sxo  Staphylococcus xylosus C2a
+            shu  Staphylococcus hyicus
+            scap  Staphylococcus capitis subsp. capitis
+            ssch  Staphylococcus schleiferi 1360-13
+            sscz  Staphylococcus schleiferi 2317-03
+            sagq  Staphylococcus agnetis
+            seqo  Staphylococcus equorum
+            ssif  Staphylococcus simulans
+            scv  Staphylococcus condimenti
+            spet  Staphylococcus pettenkoferi
+            slz  Staphylococcus lutrae
+            scoh  Staphylococcus cohnii
+            sury  Staphylococcus ureilyticus
+            snl  Staphylococcus nepalensis
+            skl  Staphylococcus kloosii
+            sfq  Staphylococcus felis
+            shom  Staphylococcus hominis
+            smus  Staphylococcus muscae
+            scar  Staphylococcus caprae
+            schr  Staphylococcus chromogenes
+            sarl  Staphylococcus arlettae
+            spic  Staphylococcus piscifermentans
+            ssh  Staphylococcus schweitzeri
+            ssim  Staphylococcus simiae
+            sdb  Staphylococcus debuckii
+            sllo  Staphylococcus lloydii
+            saul  Staphylococcus auricularis
+            ssac  Staphylococcus saccharolyticus
+            srai  Staphylococcus ratti
+            spsd  Staphylococcus shinii
+            stas  Staphylococcus taiwanensis
+            seda  Staphylococcus edaphicus
+            scaq  Staphylococcus casei
+            sdev  Staphylococcus devriesei
+            srot  Staphylococcus roterodami
+            stap  Staphylococcus sp. AntiMn-1
+            shsi  Staphylococcus hsinchuensis
+            sgai  Staphylococcus gallinarum
+            ssuc  Staphylococcus succinus
+            staz  Staphylococcus sp. NRL 16/872
+            stam  Staphylococcus halotolerans
+            spak  Staphylococcus parequorum
+            smls  Staphylococcus massiliensis
+            sscu  Mammaliicoccus sciuri
+            sff  Mammaliicoccus fleurettii
+            sste  Mammaliicoccus stepanovicii
+            mlen  Mammaliicoccus lentus
+            mvt  Mammaliicoccus vitulinus
+            macr  Macrococcus sp. IME1552
+            mary  Macrococcus armenti
+            mbru  Macrococcus brunensis
+            mepi  Macrococcus epidermidis
+            mequ  Macrococcus equipercicus
+            mboc  Macrococcus bovicus
+            mpsh  Macrococcus psychrotolerans
+            maeq  Macrococcus equi
+            manm  Macrococcus animalis
+            mcl  Macrococcoides caseolyticum
+            mcak  Macrococcoides canis
+            mboe  Macrococcoides bohemicum
+            shv  Salinicoccus halodurans
+            sbah  Salinicoccus bachuensis
+            sahz  Salinicoccus sp. HZC-1
+            sbac  Abyssicoccus albus
+            lmo  Listeria monocytogenes EGD-e (serotype 1/2a)
+            lmn  Listeria monocytogenes 08-5578 (serotype 1/2a)
+            lmy  Listeria monocytogenes 08-5923 (serotype 1/2a)
+            lmt  Listeria monocytogenes 10403S (serotype 1/2a)
+            lmoc  Listeria monocytogenes SLCC5850 (serotype 1/2a)
+            lmoe  Listeria monocytogenes La111 (serotype 1/2a)
+            lmob  Listeria monocytogenes N53-1 (serotype 1/2a)
+            lmod  Listeria monocytogenes EGD (serotype 1/2a)
+            lmow  Listeria monocytogenes WSLC1001 (serotype 1/2a)
+            lmoq  Listeria monocytogenes 6179 (serotype 1/2a)
+            lmr  Listeria monocytogenes R479a (serotype 1/2a)
+            lmom  Listeria monocytogenes Lm60 (serotype 1/2a)
+            lmf  Listeria monocytogenes F2365 (serotype 4b)
+            lmc  Listeria monocytogenes CLIP 80459 (serotype 4b)
+            lmog  Listeria monocytogenes serotype 4b LL195
+            lmp  Listeria monocytogenes 07PF0776 (serotype 4b)
+            lmol  Listeria monocytogenes L312 (serotype 4b)
+            lmoj  Listeria monocytogenes J1816 (serotype 4b)
+            lmoz  Listeria monocytogenes J1-220 (serotype 4b)
+            lmox  Listeria monocytogenes WSLC1042 (serotype 4b)
+            lmh  Listeria monocytogenes HCC23 (serotype 4a)
+            lmq  Listeria monocytogenes M7 (serotype 4a)
+            lml  Listeria monocytogenes L99 (serotype 4a)
+            lmg  Listeria monocytogenes FSL R2-561
+            lms  Listeria monocytogenes Finland 1998
+            lmj  Listeria monocytogenes J0161
+            lmw  Listeria monocytogenes SLCC2755 (serotype 1/2b)
+            lmx  Listeria monocytogenes SLCC2372 (serotype 1/2c)
+            lmz  Listeria monocytogenes serotype 7 SLCC2482
+            lmon  Listeria monocytogenes SLCC2376 (serotype 4c)
+            lmos  Listeria monocytogenes SLCC7179 (serotype 3a)
+            lmoo  Listeria monocytogenes SLCC2378 (serotype 4e)
+            lmoy  Listeria monocytogenes SLCC2479 (serotype 3c)
+            lmot  Listeria monocytogenes SLCC2540 (serotype 3b)
+            lmoa  Listeria monocytogenes ATCC 19117 (serotype 4d)
+            lmok  Listeria monocytogenes NE dc2014
+            lmv  Listeria monocytogenes CFSAN006122
+            lin  Listeria innocua (serotype 6a)
+            lwe  Listeria welshimeri
+            lsg  Listeria seeligeri
+            liv  Listeria ivanovii subsp. ivanovii PAM 55
+            lii  Listeria ivanovii subsp. ivanovii WSLC 3010
+            liw  Listeria ivanovii WSLC3009
+            lia  Listeria londonensis WSLC 30167
+            lio  Listeria londonensis WSLC 30151
+            lgz  Listeria grayi
+            lmar  Listeria marthii
+            liwa  Listeria swaminathanii
+            lnw  Paenilisteria newyorkensis
+            lwi  Paenilisteria weihenstephanensis
+            bths  Brochothrix thermosphacta
+            esi  Exiguobacterium sibiricum
+            eat  Exiguobacterium sp. AT1b
+            ean  Exiguobacterium antarcticum
+            exm  Exiguobacterium sp. MH3
+            exu  Exiguobacterium sp. U13-1
+            eap  Exiguobacterium alkaliphilum
+            eace  Exiguobacterium acetylicum
+            eaur  Exiguobacterium aurantiacum
+            emm  Exiguobacterium marinum
+            epf  Exiguobacterium profundum
+            exi  Exiguobacterium sp. N4-1P
+            exh  Exiguobacterium sp. Helios
+            emex  Exiguobacterium mexicanum
+            bbe  Brevibacillus brevis
+            blr  Brevibacillus laterosporus
+            bfm  Brevibacillus formosus
+            bagr  Brevibacillus agri
+            brw  Brevibacillus sp. 7WMA2
+            bchs  Brevibacillus choshinensis
+            bcop  Brevibacillus composti
+            bpab  Brevibacillus parabrevis
+            bhui  Brevibacillus humidisoli
+            bayd  Brevibacillus aydinogluensis
+            bbor  Brevibacillus borstelensis
+            brum  Brevibacillus ruminantium
+            breh  Brevibacillus sp. HD3.3A
+            ased  Brevibacillus sedimenti
+            brep  Brevibacillus sp. NSP2.1
+            bgel  Brevibacillus gelatini
+            brew  Brevibacillus sp. WF146
+            pjd  Paenibacillus sp. JDR-2
+            gym  Paenibacillus sp. Y412MC10
+            ppy  Paenibacillus polymyxa E681
+            ppm  Paenibacillus polymyxa SC2
+            ppo  Paenibacillus polymyxa M1
+            ppq  Paenibacillus polymyxa SQR-21
+            ppoy  Paenibacillus polymyxa Sb3-1
+            pms  Paenibacillus mucilaginosus KNP414
+            pmq  Paenibacillus mucilaginosus 3016
+            pmw  Paenibacillus mucilaginosus K02
+            pta  Paenibacillus terrae
+            plv  Paenibacillus larvae
+            psab  Paenibacillus sabinae
+            pdu  Paenibacillus durus
+            pbd  Paenibacillus borealis
+            pgm  Paenibacillus graminis
+            pod  Paenibacillus odorifer
+            paen  Paenibacillus sp. FSL P4-0081
+            paef  Paenibacillus sp. FSL R5-0345
+            paeq  Paenibacillus sp. FSL R5-0912
+            pste  Paenibacillus stellifer
+            paea  Paenibacillus sp. FSL R7-0273
+            paee  Paenibacillus sp. FSL R7-0331
+            paeh  Paenibacillus sp. FSL H7-0357
+            paej  Paenibacillus sp. FSL H7-0737
+            pbj  Paenibacillus beijingensis
+            pih  Paenibacillus sp. IHBB 10380
+            pri  Paenibacillus riograndensis
+            pson  Paenibacillus sonchi
+            ppeo  Paenibacillus peoriae
+            pnp  Paenibacillus naphthalenovorans
+            pow  Paenibacillus sp. 32O-W
+            pbv  Paenibacillus bovis
+            pxl  Paenibacillus xylanexedens
+            pyg  Paenibacillus yonginensis
+            pswu  Paenibacillus swuensis
+            pdh  Paenibacillus donghaensis
+            pib  Paenibacillus ihbetae
+            pcx  Paenibacillus crassostreae
+            pkb  Paenibacillus kribbensis
+            paih  Paenibacillus sp. IHB B 3084
+            pvo  Paenibacillus vortex
+            plw  Paenibacillus lautus
+            plen  Paenibacillus lentus
+            ppsc  Paenibacillus psychroresistens
+            plut  Paenibacillus lutimineralis
+            palb  Paenibacillus albus
+            pchi  Paenibacillus chitinolyticus
+            pbk  Paenibacillus baekrokdamisoli
+            pprt  Paenibacillus protaetiae
+            pbac  Paenibacillus barcinonensis
+            prz  Paenibacillus rhizovicinus
+            plyc  Paenibacillus lycopersici
+            psop  Paenibacillus sophorae
+            ptri  Paenibacillus tritici
+            palo  Paenibacillus algicola
+            pcel  Paenibacillus cellulosilyticus
+            ptj  Paenibacillus tianjinensis
+            palr  Paenibacillus albicereus
+            pthi  Paenibacillus thiaminolyticus
+            pka  Paenibacillus kyungheensis
+            pui  Paenibacillus urinalis
+            pmah  Paenibacillus marchantiae
+            pdy  Paenibacillus dendritiformis
+            pmae  Paenibacillus macerans
+            pwn  Paenibacillus woosongensis
+            pspn  Paenibacillus spongiae
+            ppog  Paenibacillus polygoni
+            paun  Paenibacillus aurantius
+            phk  Paenibacillus hunanensis
+            pnk  Paenibacillus nuruki
+            ppab  Paenibacillus pabuli
+            pkp  Paenibacillus konkukensis
+            pglu  Paenibacillus glucanolyticus
+            phex  Paenibacillus hexagrammi
+            plzh  Paenibacillus sp. lzh-N1
+            pacl  Paenibacillus sp. CAA11
+            pezz  Paenibacillus sp. E222
+            paub  Paenibacillus sp. URB8-2
+            proo  Paenibacillus roseipurpureus
+            pelg  Paenibacillus elgii
+            pajn  Paenibacillus sp. JNUCC32
+            payg  Paenibacillus sp. YPG26
+            ptun  Paenibacillus tundrae
+            pnj  Paenibacillus nitricinens
+            prud  Paenibacillus sp. RUD330
+            ptac  Paenibacillus taichungensis
+            pasz  Paenibacillus sp. S02
+            pazr  Paenibacillus azoreducens
+            pasb  Paenibacillus sp. S25
+            pamz  Paenibacillus sp. M2
+            pady  Paenibacillus salivarius
+            pafa  Paenibacillus sp. FA6
+            pacu  Paenibacillus sp. Cedars
+            pheb  Paenibacillus hebaui
+            pamy  Paenibacillus amylolyticus
+            papk  Paenibacillus sp. PK1-4R
+            plir  Paenibacillus litoralis
+            pasn  Paenibacillus sp. SN-8-1
+            pgly  Paenibacillus glycanilyticus
+            ppos  Paenibacillus polysaccharolyticus
+            tco  Thermobacillus composti
+            anx  Aneurinibacillus sp. XH2
+            asoc  Aneurinibacillus soli
+            athe  Aneurinibacillus thermoaerophilus
+            aud  Aneurinibacillus uraniidurans
+            aneu  Aneurinibacillus sp. Ricciae_BoGa-3
+            coh  Cohnella candida
+            cohn  Cohnella abietis
+            cchl  Cohnella cholangitidis
+            cheb  Cohnella herbarum
+            cohl  Cohnella sp. LGH
+            saca  Saccharibacillus brassicae
+            plig  Pristimantibacillus lignocellulolyticus
+            aac  Alicyclobacillus acidocaldarius subsp. acidocaldarius DSM 446
+            aad  Alicyclobacillus acidocaldarius subsp. acidocaldarius Tc-4-1
+            aaco  Alicyclobacillus acidoterrestris
+            adau  Alicyclobacillus dauci
+            afas  Alicyclobacillus fastidiosus
+            alic  Alicyclobacillus sp. SO9
+            afx  Paenalicyclobacillus mengziensis
+            acur  Paenalicyclobacillus curvatus
+            acyc  Paenalicyclobacillus cycloheptanicus
+            bts  Kyrpidia tusciae
+            kyr  Kyrpidia spormannii
+            tum  Tumebacillus avium
+            tab  Tumebacillus algifaecis
+            eff  Effusibacillus dendaii
+            ffe  Fodinisporobacter ferrooxydans
+            siv  Solibacillus silvestris StLB046
+            ssil  Solibacillus silvestris DSM 12223
+            pln  Planococcus sp. PAMC 21323
+            pku  Planococcus kocurii
+            prt  Planococcus rifietoensis
+            pana  Planococcus antarcticus
+            pdg  Planococcus donghaensis
+            phc  Planococcus halocryophilus
+            pmar  Planococcus sp. Y42
+            ppla  Planococcus plakortidis
+            pfae  Planococcus faecalis
+            plx  Planococcus sp. MB-3u-03
+            pmat  Planococcus maritimus
+            pdec  Planococcus dechangensis
+            play  Planococcus halotolerans
+            pliq  Planococcus liqunii
+            pshe  Planococcus shenhongbingii
+            pshx  Planococcus shixiaomingii
+            pkw  Planococcus koreensis
+            plao  Planococcus sp. 11815
+            pdai  Planococcus daihaiensis
+            pgla  Planococcus glaciei
+            jeo  Jeotgalibacillus malaysiensis
+            jeb  Jeotgalibacillus sp. 10bf12
+            kur  Kurthia sp. 11kri321
+            kzo  Kurthia zopfii
+            panc  Paenisporosarcina antarctica
+            vij  Viridibacillus arvi
+            cauu  Chryseomicrobium aureum
+            lfb  Laceyella sacchari
+            tvu  Thermoactinomyces vulgaris
+            pabs  Polycladomyces abyssicola
+            hyi  Hydrogenibacillus sp. N12
+            spn  Streptococcus pneumoniae TIGR4 (virulent serotype 4)
+            spd  Streptococcus pneumoniae D39 (virulent serotype 2)
+            spr  Streptococcus pneumoniae R6 (avirulent serotype 2)
+            spw  Streptococcus pneumoniae CGSP14 (serotype 14)
+            sjj  Streptococcus pneumoniae JJA (serotype 14)
+            snv  Streptococcus pneumoniae INV200 (serotype 14)
+            spx  Streptococcus pneumoniae G54 (serotype 19F)
+            snt  Streptococcus pneumoniae Taiwan19F-14 (serotype 19F)
+            snd  Streptococcus pneumoniae ST556 (serotype 19F)
+            spnn  Streptococcus pneumoniae A026 (serotype 19F)
+            sne  Streptococcus pneumoniae ATCC 700669 (serotype 23F ST81 lineage)
+            spv  Streptococcus pneumoniae Hungary19A 6 (serotype 19A)
+            snc  Streptococcus pneumoniae TCH8431/19A (serotype 19A)
+            snm  Streptococcus pneumoniae 70585 (serotype 5)
+            spp  Streptococcus pneumoniae P1031 (serotype 1)
+            sni  Streptococcus pneumoniae INV104 (serotype 1)
+            spng  Streptococcus pneumoniae gamPNI0373 (virulent serotype 1)
+            snb  Streptococcus pneumoniae 670-6B (serotype 6B)
+            snp  Streptococcus pneumoniae AP200 (serotype 11A)
+            snx  Streptococcus pneumoniae OXC141 (serotype 3)
+            snu  Streptococcus pneumoniae SPNA45 (serotype 3)
+            spne  Streptococcus pneumoniae SPN034156 (serotype 3)
+            spnu  Streptococcus pneumoniae SPN034183 (serotype 3)
+            spnm  Streptococcus pneumoniae SPN994038 (serotype 3)
+            spno  Streptococcus pneumoniae SPN994039 (serotype 3)
+            sga  Streptococcus gallolyticus UCN34
+            sgg  Streptococcus gallolyticus subsp. gallolyticus ATCC BAA-2069
+            sgt  Streptococcus gallolyticus subsp. gallolyticus ATCC 43143
+            smb  Streptococcus mitis
+            sgw  Streptococcus gwangjuensis
+            stoy  Streptococcus toyakuensis
+            sor  Streptococcus oralis
+            ssr  Streptococcus salivarius CCHSS3
+            stf  Streptococcus salivarius 57.I
+            stj  Streptococcus salivarius JIM8777
+            strs  Streptococcus salivarius NCTC 8618
+            ssah  Streptococcus salivarius HSISS4
+            std  Streptococcus pseudopneumoniae
+            smn  Streptococcus macedonicus
+            sif  Streptococcus infantarius subsp. infantarius
+            stv  Streptococcus sp. VT 162
+            strn  Streptococcus sp. NPS 308
+            svb  Streptococcus vestibularis
+            srum  Streptococcus ruminicola
+            sacy  Streptococcus alactolyticus
+            spam  Streptococcus parapneumoniae
+            snid  Streptococcus nidrosiense
+            stku  Streptococcus sp. KHUD_015
+            lmal  Liquorilactobacillus mali
+            lhil  Lentilactobacillus hilgardii
+            lrm  Ligilactobacillus ruminis
+            ooe  Oenococcus oeni
+            oen  Oenococcus sp. UCMA 16435
+            osi  Oenococcus sicerae
+            llf  Leuconostoc lactis
+            lgc  Leuconostoc garlicum
+            aur  Aerococcus sp. Group 1
+            aun  Aerococcus urinae
+            aloy  Aerococcus loyolae
+            amit  Aerococcus mictus
+            atj  Aerococcus tenax
+            cml  Carnobacterium maltaromaticum
+            cdj  Carnobacterium divergens
+            marr  Marinilactibacillus sp. 15R
+            alkf  Alkalibacterium sp. f15
+            cac  Clostridium acetobutylicum ATCC 824
+            cae  Clostridium acetobutylicum DSM 1731
+            cay  Clostridium acetobutylicum EA 2018
+            cbl  Clostridium botulinum A3 Loch Maree
+            cbe  Clostridium beijerinckii NCIMB 8052
+            cbz  Clostridium beijerinckii ATCC 35702
+            cbei  Clostridium beijerinckii NCIMB 14988
+            cdy  Clostridium beijerinckii DSM 15410
+            ckl  Clostridium kluyveri DSM 555
+            ckr  Clostridium kluyveri NBRC 12016
+            clj  Clostridium ljungdahlii
+            ccb  Clostridium cellulovorans
+            clb  Clostridium sp. BNL1100
+            csr  Clostridium saccharoperbutylacetonicum
+            cpas  Clostridium pasteurianum BC1
+            cpat  Clostridium pasteurianum DSM 525 = ATCC 6013
+            cpae  Clostridium pasteurianum DSM 525 = ATCC 6013
+            csb  Clostridium saccharobutylicum
+            cah  Clostridium autoethanogenum
+            clt  Clostridium bornimense
+            cbv  Clostridium baratii
+            cld  Clostridium sporogenes
+            cck  Clostridium carboxidivorans
+            cbut  Clostridium butyricum
+            ctyk  Clostridium tyrobutyricum
+            ceu  Clostridium estertheticum
+            carg  Clostridium argentinense
+            cgas  Clostridium gasigenes
+            ccaa  Clostridium cadaveris
+            cmah  Clostridium manihotivorum
+            crw  Clostridium felsineum DSM 7320
+            cfb  Clostridium felsineum DSM 794
+            caun  Clostridium felsineum DSM 793
+            cgel  Clostridium gelidum
+            ctag  Clostridium tagluense
+            clol  Clostridium sp. LQ25
+            clom  Clostridium sp. MF28
+            cloo  Clostridium sp. OS1-26
+            asf  Arthromitus sp. SFB-mouse-Japan
+            asm  Arthromitus sp. SFB-mouse-Yit
+            aso  Arthromitus sp. SFB-mouse-NL
+            asb  Arthromitus sp. SFB-rat-Yit
+            cale  Caloramator sp. E03
+            crs  Crassaminicella thermophila
+            sarj  Sarcina troglodytae
+            ocw  Oceanirhabdus sp. W0125-5
+            ose  Oceanirhabdus seepicola
+            proq  Anaerococcoides asporogena
+            cce  Ruminiclostridium cellulolyticum
+            rher  Ruminiclostridium herbifermentans
+            rpay  Ruminiclostridium papyrosolvens
+            ccel  Clostridium cellulosi
+            eha  Ethanoligenens harbinense
+            ruj  Ruminococcus bovis
+            caml  Caproicibacterium amylolyticum
+            clf  Caproicibacterium lactatifermentans
+            carl  Caproicibacterium argilliputei
+            sman  Solibaculum mannosilyticum
+            petr  Petroclostridium sp. X23
+            bie  Bengtsoniella intestinalis
+            rbp  Ruminococcaceae bacterium CPB6
+            esr  Eubacterium siraeum V10Sc8a
+            esu  Eubacterium siraeum 70/3
+            cfem  Caproicibacter fermentans
+            bpoc  Butyricicoccus porcorum
+            cmic  Caldinitratiruptor microaerophilus
+            slp  Syntrophothermus lipocalidus
+            dsy  Desulfitobacterium hafniense Y51
+            dhd  Desulfitobacterium hafniense DCB-2
+            ddh  Desulfitobacterium dehalogenans
+            ddl  Desulfitobacterium dichloroeliminans
+            dmt  Desulfitobacterium metallireducens
+            desd  Desulfitobacterium sp. AusDCA
+            sgy  Syntrophobotulus glycolicus
+            dor  Desulfosporosinus orientis
+            dai  Desulfosporosinus acidiphilus
+            dmi  Desulfosporosinus meridiei
+            ded  Dehalobacter sp. DCA
+            dec  Dehalobacter sp. CF
+            drs  Dehalobacter restrictus
+            deha  Dehalobacter sp. CP
+            deht  Dehalobacter sp. TBBPA1
+            dca  Desulfotomaculum nigrificans
+            pth  Pelotomaculum thermopropionicum
+            drm  Desulforamulus reducens
+            dru  Desulforamulus ruminis
+            dfg  Desulforamulus ferrireducens
+            dae  Desulfofarcimen acetoxidans
+            dku  Desulfofundulus kuznetsovii
+            tfr  Thermanaerosceptrum fracticalcis
+            fwa  Formimonas warabiya
+            aacx  Acididesulfobacillus acetoxydans
+            phos  Phosphitispora sp. TUW77
+            tjr  Thermincola carboxydiphila
+            dgi  Desulfoscipio gibsoniae
+            desl  Desulfoscipio sp. L
+            hmo  Heliomicrobium modesticaldum
+            hcv  Heliorestis convoluta
+            emt  Eubacterium maltosivorans
+            elim  Eubacterium limosum
+            evn  Eubacterium ventriosum
+            awo  Acetobacterium woodii
+            amaj  Acetobacterium malicum subsp. dehalogenans
+            tmr  Thermaerobacter marianensis
+            thef  Thermaerobacter sp. FW80
+            thep  Thermaerobacter sp. PB12/4term
+            tcp  Thermaerobacter composti
+            say  Sulfobacillus acidophilus TPY
+            sap  Sulfobacillus acidophilus DSM 10332
+            sthr  Sulfobacillus thermotolerans
+            hfv  Hydrogenisulfobacillus filiaventi
+            cthm  Carboxydocella thermautotrophica
+            tmix  Tianxiuia mixotrophica
+            ccl  Acetivibrio clariflavus
+            bcro  Eshraghiella crossota
+            rix  Roseburia intestinalis XB6B4
+            rrk  Roseburia rectibacter
+            rfc  Roseburia faecis
+            roq  Roseburia sp. 499
+            coo  Coprococcus sp. ART55/1
+            cev  Coprococcus eutactus
+            bpro  Blautia producta
+            bcoc  Blautia producta DSM 935
+            bmas  Blautia massiliensis
+            blar  Blautia parvula
+            blui  Blautia luti
+            csh  Clostridium saccharolyticum WM1
+            bprl  Anaerostipes hadrus
+            arf  Anaerostipes rhamnosivorans
+            acac  Anaerostipes caccae
+            ehl  Anaerobutyricum hallii
+            anr  Anaerocolumna sedimenticola
+            eel  Eubacterium eligens
+            rto  Ruminococcus torques
+            rgn  Mediterraneibacter gnavus
+            rlr  Ruminococcus lactaris
+            eclf  Enterocloster clostridioformis
+            dlo  Dorea longicatena
+            dfm  Dorea formicigenerans
+            wcp  Wujia chipingensis
+            ahb  Anaeromicropila herbilytica
+            ere  Agathobacter rectalis ATCC 33656
+            ert  Agathobacter rectalis DSM 17629
+            era  Agathobacter rectalis M104/1
+            cle  Cellulosilyticum lentocellum
+            cew  Cellulosilyticum sp. WCF-2
+            vgu  Vallitalea guaymasensis
+            vpy  Vallitalea pronyensis
+            hprf  Helicovermis profundi
+            cspo  Caminicella sporogenes
+            amic  Aminipila terrae
+            tmy  Terrisporobacter mayombei
+            tvt  Terrisporobacter vanillatitrophus
+            teb  Tepidibacter aestuarii
+            thyr  Tepidibacter hydrothermalis
+            ibr  Intestinibacter bartlettii
+            eac  Peptoclostridium acidaminophilum
+            cst  Acetoanaerobium sticklandii
+            anot  Acetoanaerobium noterae
+            cmiu  Christensenella minuta
+            dau  Desulforudis audaxviator
+            tte  Caldanaerobacter subterraneus subsp. tengcongensis
+            tex  Thermoanaerobacter sp. X514
+            thx  Thermoanaerobacter sp. X513
+            tit  Thermoanaerobacter italicus
+            tmt  Thermoanaerobacter mathranii
+            tbo  Thermoanaerobacter brockii
+            tpd  Thermoanaerobacter pseudethanolicus
+            twi  Thermoanaerobacter wiegelii
+            tki  Thermoanaerobacter kivui
+            thez  Thermoanaerobacter sp. RKWS2
+            chy  Carboxydothermus hydrogenoformans
+            adg  Ammonifex degensii
+            tpz  Thermacetogenium phaeum
+            gek  Gelria sp. Kuro-4
+            ttm  Thermoanaerobacterium thermosaccharolyticum DSM 571
+            tto  Thermoanaerobacterium thermosaccharolyticum M0795
+            txy  Thermoanaerobacterium xylanolyticum
+            tsh  Thermoanaerobacterium saccharolyticum
+            thed  Thermoanaerobacterium sp. RBIITD
+            aaut  Aceticella autotrophica
+            dtf  Desulfosceptrum tomskiensis
+            mas  Mahella australiensis
+            mta  Moorella thermoacetica ATCC 39073
+            mtho  Neomoorella thermoacetica DSM 521
+            mthz  Neomoorella thermoacetica DSM 2955
+            mhui  Neomoorella humiferrea
+            ncj  Neomoorella carbonis
+            dbc  Metallumcola ferriviriculae
+            bacg  Biomaibacter acetigenes
+            ncd  Natranaerofaba carboxydovora
+            hpk  Halanaerobium praevalens
+            aar  Acetohalobium arabaticum
+            hhl  Halobacteroides halobius
+            aft  Anoxybacter fermentans
+            kme  Koleobacter methoxysyntrophicus
+            cazo  Caloranaerobacter azorensis
+            dho  Dialister hominis
+            diu  Dialister sp. UW_FK_DIAL1_1
+            sri  Selenomonas ruminantium subsp. lactilytica
+            mhg  Megamonas hypermegale
+            mfun  Megamonas funiformis
+            puf  Pelosinus sp. UFO1
+            pft  Pelosinus fermentans
+            mana  Methylomusa anaerophila
+            ssph  Sporomusa sphaeroides DSM 2875
+            sova  Sporomusa ovata
+            ssid  Sporomusa silvacetica
+            sacv  Sporomusa acidovorans
+            scao  Sporomusa carbonis
+            sgbi  Anaerosinus gibii
+            pfac  Phascolarctobacterium faecium
+            tur  Turicibacter sp. H121
+            tsg  Turicibacter sanguinis
+            tbb  Turicibacter bilis
+            fit  Faecalibacillus intestinalis
+            lpil  Limnochorda pilosa
+            calk  Contubernalis alkaliaceticus
+            csc  Caldicellulosiruptor saccharolyticus
+            ate  Caldicellulosiruptor bescii
+            cob  Caldicellulosiruptor obsidiansis
+            chd  Caldicellulosiruptor hydrothermalis
+            cow  Caldicellulosiruptor owensensis
+            cki  Caldicellulosiruptor acetigenus I77R1B
+            clc  Caldicellulosiruptor acetigenus 6A
+            ckn  Caldicellulosiruptor kronotskyensis
+            ccha  Caldicellulosiruptor changbaiensis
+            cdia  Anaerocellum diazotrophicum
+            cnag  Caldicellulosiruptor naganoensis
+            cmor  Caldicellulosiruptor morganii
+            cdan  Anaerocellum danielii
+            manr  Mariniplasma anaerobium
+            xcl  Xianfuyuplasma coldseepsis
+            tbk  Hujiaoplasma nucleasis
+            tbm  Tenericutes bacterium MO-XQ
+            tbz  Tenericutes bacterium MZ-XQ
+            mtu  Mycobacterium tuberculosis H37Rv
+            mtv  Mycobacterium tuberculosis H37Rv
+            mtc  Mycobacterium tuberculosis CDC1551
+            mra  Mycobacterium tuberculosis H37Ra
+            mtf  Mycobacterium tuberculosis F11
+            mtb  Mycobacterium tuberculosis KZN 1435
+            mtk  Mycobacterium tuberculosis KZN 4207
+            mtz  Mycobacterium tuberculosis KZN 605
+            mtg  Mycobacterium tuberculosis RGTB327
+            mti  Mycobacterium tuberculosis RGTB423
+            mte  Mycobacterium tuberculosis CCDC5079
+            mtur  Mycobacterium tuberculosis CCDC5079
+            mtl  Mycobacterium tuberculosis CCDC5180
+            mto  Mycobacterium tuberculosis CTRI-2
+            mtd  Mycobacterium tuberculosis UT205
+            mtn  Mycobacterium tuberculosis Erdman = ATCC 35801
+            mtj  Mycobacterium tuberculosis Beijing/NITR203
+            mtub  Mycobacterium tuberculosis 7199-99
+            mtuc  Mycobacterium tuberculosis CAS/NITR204
+            mtue  Mycobacterium tuberculosis EAI5/NITR206
+            mtx  Mycobacterium tuberculosis EAI5
+            mtul  Mycobacterium tuberculosis Haarlem
+            mtut  Mycobacterium tuberculosis BT1
+            mtuu  Mycobacterium tuberculosis BT2
+            mtq  Mycobacterium tuberculosis HKBS1
+            mbo  Mycobacterium tuberculosis variant bovis AF2122/97
+            mbb  Mycobacterium tuberculosis variant bovis BCG Pasteur 1173P2
+            mbt  Mycobacterium tuberculosis variant bovis BCG Tokyo 172
+            mbm  Mycobacterium tuberculosis variant bovis BCG Mexico
+            mbk  Mycobacterium tuberculosis variant bovis BCG Korea 1168P
+            mbx  Mycobacterium tuberculosis variant bovis BCG ATCC 35743
+            maf  Mycobacterium tuberculosis variant africanum
+            mmic  Mycobacterium tuberculosis variant microti
+            mce  Mycobacterium canetti CIPT 140010059
+            mcq  Mycobacterium canettii CIPT 140060008
+            mcv  Mycobacterium canettii CIPT 140070008
+            mcx  Mycobacterium canettii CIPT 140070010
+            mcz  Mycobacterium canettii CIPT 140070017
+            mory  Mycobacterium orygis
+            mle  Mycobacterium leprae TN
+            mlb  Mycobacterium leprae Br4923
+            mpa  Mycobacterium avium subsp. paratuberculosis K-10
+            mao  Mycobacterium avium subsp. paratuberculosis MAP4
+            mavi  Mycobacterium avium subsp. paratuberculosis E1
+            mavu  Mycobacterium avium subsp. paratuberculosis E93
+            mav  Mycobacterium avium 104
+            mavm  Mycobacterium avium subsp. avium
+            mit  Mycobacterium intracellulare MOTT-02
+            mia  Mycobacterium intracellulare ATCC 13950
+            mid  Mycobacterium intracellulare subsp. intracellulare
+            myo  Mycobacterium intracellulare subsp. yongonense
+            mchi  Mycobacterium intracellulare subsp. chimaera
+            mir  Mycobacterium paraintracellulare
+            mmal  Mycobacterium marseillense
+            mlp  Mycobacterium lepraemurium
+            mman  Mycobacterium mantenii
+            mser  Mycobacterium senriense
+            mul  Mycobacterium ulcerans
+            mmi  Mycobacterium marinum M
+            mmae  Mycobacterium marinum E11
+            mli  Mycobacterium liflandii
+            mpse  Mycobacterium pseudoshottsii
+            msho  Mycobacterium shottsii
+            msa  Mycobacterium sp. JS623
+            mmc  Mycobacterium sp. MCS
+            mkm  Mycobacterium sp. KMS
+            mjl  Mycobacterium sp. JLS
+            mmm  Mycobacterium sp. MOTT36Y
+            mkn  Mycobacterium kansasii ATCC 12478
+            myv  Mycobacterium sp. VKM Ac-1817D
+            mye  Mycobacterium sp. EPa45
+            mhad  Mycobacterium haemophilum
+            mdx  Mycobacterium dioxanotrophicus
+            mshg  Mycobacterium shigaense
+            mfj  Mycobacterium florentinum
+            msto  Mycobacterium stomatepiae
+            msim  Mycobacterium simiae
+            msak  Mycobacterium saskatchewanense
+            mku  Mycobacterium kubicae
+            mlw  Mycobacterium lentiflavum
+            mxe  Mycobacterium xenopi
+            mnv  Mycobacterium noviomagense
+            mpag  Mycobacterium paragordonae
+            mnm  Mycobacterium novum
+            mgor  Mycobacterium vicinigordonae
+            mcoo  Mycobacterium cookii
+            mbai  Mycobacterium basiliense
+            mseo  Mycobacterium seoulense
+            mhek  Mycobacterium heckeshornense
+            mgau  Mycobacterium gallinarum
+            mlj  Mycobacterium lacus
+            mbrd  Mycobacterium branderi
+            mshj  Mycobacterium shinjukuense
+            mmam  Mycobacterium malmoense
+            mspg  Mycobacterium spongiae
+            mot  Mycobacterium ostraviense
+            mlm  Mycobacterium lepromatosis
+            mpaa  Mycobacterium paraterrae
+            mmeh  Mycobacterium methanotrophicum
+            mky  Mycobacterium kiyosense
+            madi  Mycobacterium adipatum
+            mwu  Mycobacterium wuenschmannii
+            myw  Mycobacterium sp. MS1601
+            myj  Mycobacterium sp. djl-10
+            mhaf  Mycobacterium hainanense
+            mfg  Mycobacterium farcinogenes
+            myq  Mycobacterium antarcticum
+            mkr  Mycobacterium (subgen. Mycolicibacillus) koreense
+            mpak  Mycobacterium (subgen. Mycolicibacillus) parakoreensis
+            mbug  Mycobacterium burgundiense
+            mter  Mycolicibacter terrae
+            mmin  Mycolicibacter minnesotensis
+            mhib  Mycolicibacter hiberniae
+            mher  Mycolicibacter heraklionensis
+            mvm  Mycolicibacter virginiensis
+            mkk  Mycobacterium kokjensenii
+            msm  Mycolicibacterium smegmatis MC2 155
+            msg  Mycolicibacterium smegmatis MC2 155
+            msb  Mycolicibacterium smegmatis MC2 155
+            msn  Mycolicibacterium smegmatis INHR1
+            msh  Mycolicibacterium smegmatis INHR2
+            mva  Mycolicibacterium vanbaalenii
+            maus  Mycolicibacterium austroafricanum
+            mgi  Mycolicibacterium gilvum PYR-GCK
+            msp  Mycolicibacterium gilvum Spyr1
+            mcb  Mycolicibacterium chubuense
+            mne  Mycolicibacterium neoaurum VKM Ac-1815D
+            myn  Mycolicibacterium neoaurum NRRL B-3805
+            mft  Mycolicibacterium fortuitum
+            mphl  Mycolicibacterium phlei
+            mvq  Mycolicibacterium vaccae
+            mrh  Mycolicibacterium rhodesiae
+            mthn  Mycolicibacterium thermoresistibile
+            mhas  Mycolicibacterium hassiacum
+            mdu  Mycolicibacterium duvalii
+            mcht  Mycolicibacterium chitae
+            mdr  Mycolicibacterium doricum
+            mauu  Mycolicibacterium aurum
+            mmag  Mycolicibacterium madagascariense
+            mmor  Mycolicibacterium moriokaense
+            mfx  Mycolicibacterium fallax
+            maic  Mycolicibacterium aichiense
+            mij  Mycolicibacterium insubricum
+            malv  Mycolicibacterium alvei
+            mty  Mycolicibacterium tokaiense
+            mpsc  Mycolicibacterium psychrotolerans
+            marz  Mycolicibacterium arabiense
+            mgad  Mycolicibacterium gadium
+            mhev  Mycolicibacterium helvum
+            msar  Mycolicibacterium sarraceniae
+            many  Mycolicibacterium anyangense
+            maub  Mycolicibacterium aubagnense
+            mpof  Mycolicibacterium poriferae
+            mphu  Mycolicibacterium phocaicum
+            mmuc  Mycolicibacterium mucogenicum
+            mmat  Mycolicibacterium mageritense
+            mbok  Mycolicibacterium boenickei
+            msei  Mycolicibacterium sediminis
+            mflv  Mycolicibacterium flavescens
+            mcee  Mycolicibacterium celeriflavum
+            mbrm  Mycolicibacterium brumae
+            mmon  Mycolicibacterium monacense
+            mgo  Mycolicibacterium goodii
+            mhol  Mycolicibacterium holsaticum
+            msen  Mycolicibacterium senegalense
+            mpae  Mycolicibacterium pallens
+            mrf  Mycolicibacterium rufum
+            mdf  Mycolicibacterium diernhoferi
+            mcro  Mycolicibacterium crocinum
+            mgro  Mycolicibacterium grossiae
+            mfre  Mycolicibacterium frederiksbergense
+            mflu  Mycolicibacterium fluoranthenivorans
+            myh  Mycolicibacterium sp. HK-90
+            mpat  Mycolicibacterium parafortuitum
+            mwj  Mycolicibacterium wolinskyi
+            myce  Mycolicibacterium sp. ELW1
+            mjd  Mycolicibacter sinensis
+            mab  Mycobacteroides abscessus ATCC 19977
+            mmv  Mycobacteroides abscessus subsp. massiliense GO 06
+            mabb  Mycobacteroides abscessus subsp. bolletii 50594
+            mabl  Mycobacteroides abscessus subsp. massiliense CCUG 48898 = JCM 15300
+            mche  Mycobacteroides chelonae
+            miz  Mycobacteroides immunogenum
+            mste  Mycobacteroides stephanolepidis
+            msao  Mycobacteroides saopaulense
+            msal  Mycobacteroides salmoniphilum
+            myy  Mycobacteroides sp. PCS013
+            asd  Hoyosella subflava
+            cgl  Corynebacterium glutamicum ATCC 13032 (Kyowa Hakko)
+            cgb  Corynebacterium glutamicum ATCC 13032 (Bielefeld)
+            cgu  Corynebacterium glutamicum K051
+            cgt  Corynebacterium glutamicum R
+            cgs  Corynebacterium glutamicum SCgG1
+            cgg  Corynebacterium glutamicum SCgG2
+            cgm  Corynebacterium glutamicum MB001
+            cgj  Corynebacterium glutamicum ATCC 21831
+            cgq  Corynebacterium glutamicum AR1
+            cgx  Corynebacterium glutamicum B253
+            cdi  Corynebacterium diphtheriae NCTC 13129
+            cdp  Corynebacterium diphtheriae 241
+            cdh  Corynebacterium diphtheriae INCA 402
+            cdt  Corynebacterium diphtheriae HC01
+            cde  Corynebacterium diphtheriae HC02
+            cdr  Corynebacterium diphtheriae HC03
+            cda  Corynebacterium diphtheriae HC04
+            cdz  Corynebacterium diphtheriae 31A
+            cdb  Corynebacterium diphtheriae BH8
+            cds  Corynebacterium diphtheriae C7 (beta)
+            cdd  Corynebacterium diphtheriae CDCE 8392
+            cdw  Corynebacterium diphtheriae PW8
+            cdv  Corynebacterium diphtheriae VA01
+            cdip  Corynebacterium diphtheriae NCTC11397
+            cjk  Corynebacterium jeikeium
+            car  Corynebacterium aurimucosum
+            ckp  Corynebacterium kroppenstedtii
+            cpu  Corynebacterium pseudotuberculosis FRC41
+            cpl  Corynebacterium pseudotuberculosis 3/99-5
+            cpg  Corynebacterium pseudotuberculosis 316
+            cpp  Corynebacterium pseudotuberculosis P54B96
+            cpk  Corynebacterium pseudotuberculosis 1002
+            cpq  Corynebacterium pseudotuberculosis C231
+            cpx  Corynebacterium pseudotuberculosis I19
+            cpz  Corynebacterium pseudotuberculosis PAT10
+            cor  Corynebacterium pseudotuberculosis 267
+            cop  Corynebacterium pseudotuberculosis 31
+            cod  Corynebacterium pseudotuberculosis 1/06-A
+            cos  Corynebacterium pseudotuberculosis 42/02-A
+            coi  Corynebacterium pseudotuberculosis CIP 52.97
+            coe  Corynebacterium pseudotuberculosis 258
+            cou  Corynebacterium pseudotuberculosis Cp162
+            cpse  Corynebacterium pseudotuberculosis 48252
+            cpsu  Corynebacterium pseudotuberculosis CS_10
+            cpsf  Corynebacterium pseudotuberculosis Ft_2193/67
+            crd  Corynebacterium resistens
+            cul  Corynebacterium ulcerans BR-AD22
+            cuc  Corynebacterium ulcerans 809
+            cue  Corynebacterium ulcerans 0102
+            cun  Corynebacterium ulcerans 210932
+            cus  Corynebacterium ulcerans FRC0011
+            cva  Corynebacterium variabile
+            chn  Corynebacterium halotolerans
+            ccn  Corynebacterium callunae
+            cter  Corynebacterium terpenotabidum
+            caz  Corynebacterium argentoratense
+            cfn  Corynebacterium falsenii
+            cvt  Corynebacterium vitaeruminis
+            cgy  Corynebacterium glyciniphilum
+            cax  Corynebacterium atypicum
+            coa  Corynebacterium sp. ATCC 6931
+            csx  Corynebacterium singulare
+            cmq  Corynebacterium marinum
+            cku  Corynebacterium kutscheri
+            ccj  Corynebacterium camporealensis
+            cei  Corynebacterium epidermidicanis
+            clw  Corynebacterium lactis
+            cdx  Corynebacterium deserti
+            csp  Corynebacterium simulans
+            ccjz  Corynebacterium crudilactis
+            cfk  Corynebacterium frankenforstense
+            cpho  Corynebacterium phocae
+            cfc  Corynebacterium flavescens
+            cstr  Corynebacterium striatum
+            caqu  Corynebacterium aquilae
+            cmin  Corynebacterium minutissimum
+            cpeg  Corynebacterium pelargi
+            cxe  Corynebacterium xerosis
+            csan  Corynebacterium sanguinis
+            cgk  Corynebacterium geronticis
+            crf  Corynebacterium rouxii
+            ccho  Corynebacterium choanae
+            cpre  Corynebacterium provencense
+            cpso  Corynebacterium pseudopelargi
+            csur  Corynebacterium suranareeae
+            ckf  Corynebacterium kefirresidentii
+            cans  Corynebacterium anserum
+            clia  Corynebacterium liangguodongii
+            camc  Corynebacterium amycolatum
+            cglu  Corynebacterium glucuronolyticum
+            cuo  Corynebacterium urogenitale
+            cliz  Corynebacterium lizhenjunii
+            csil  Corynebacterium silvaticum
+            ctub  Corynebacterium tuberculostearicum
+            cqn  Corynebacterium qintianiae
+            ckw  Corynebacterium kalinowskii
+            ccoe  Corynebacterium comes
+            cok  Corynebacterium occultum
+            czo  Corynebacterium zhongnanshanii
+            cmf  Corynebacterium macginleyi
+            cuw  Corynebacterium uberis
+            cpoy  Corynebacterium poyangense
+            cacc  Corynebacterium accolens
+            cfy  Corynebacterium freneyi
+            chin  Corynebacterium hindlerae
+            chei  Corynebacterium heidelbergense
+            cfg  Corynebacterium freiburgense
+            ccaw  Corynebacterium canis
+            caui  Corynebacterium auris
+            cfeu  Corynebacterium felinum
+            caus  Corynebacterium auriscanis
+            cdur  Corynebacterium durum
+            ccou  Corynebacterium confusum
+            chan  Corynebacterium hansenii
+            cpyr  Corynebacterium pyruviciproducens
+            cpsk  Corynebacterium pseudokroppenstedtii
+            ches  Corynebacterium hesseae
+            cbel  Corynebacterium belfantii
+            cors  Corynebacterium sp. SCR221107
+            core  Corynebacterium sp. Z-1
+            crhn  Corynebacterium rhinophilum
+            cmal  Corynebacterium macclintockiae
+            cjam  Corynebacterium jamesii
+            caxi  Corynebacterium axilliensis
+            cden  Corynebacterium dentalis
+            cmau  Corynebacterium marquesiae
+            bfv  Brevibacterium flavum
+            nfa  Nocardia farcinica IFM 10152
+            nfr  Nocardia farcinica NCTC11134
+            ncy  Nocardia cyriacigeorgica
+            nbr  Nocardia brasiliensis
+            nno  Nocardia nova
+            nsl  Nocardia mangyaensis
+            nsr  Nocardia seriolae
+            ntp  Nocardia terpenica
+            noz  Nocardia sp. CS682
+            nod  Nocardia otitidiscaviarum
+            nah  Nocardia arthritidis
+            nad  Nocardia asteroides
+            nwl  Nocardia wallacei
+            nie  Nocardia iowensis
+            ntc  Nocardia tengchongensis
+            nhu  Nocardia huaxiensis
+            nya  Nocardia yamanashiensis
+            ngp  Nocardia gipuzkoensis
+            nspu  Nocardia sputorum
+            nyu  Nocardia yunnanensis
+            nvu  Nocardia vulneris
+            rha  Rhodococcus jostii
+            rer  Rhodococcus erythropolis PR4
+            rey  Rhodococcus erythropolis CCM2595
+            reb  Rhodococcus erythropolis BG43
+            rqi  Rhodococcus qingshengii
+            rop  Rhodococcus opacus B4
+            roa  Rhodococcus opacus PD630
+            rpy  Rhodococcus pyridinivorans SB3094
+            rby  Rhodococcus pyridinivorans TG9
+            rhb  Rhodococcus sp. B7740
+            rav  Rhodococcus aetherivorans IcdP1
+            raet  Rhodococcus aetherivorans PSBB011
+            rhw  Rhodococcus sp. WMMA185
+            rrz  Rhodococcus ruber
+            rhu  Rhodococcus sp. PBTS 1
+            rhq  Rhodococcus sp. p52
+            rhod  Rhodococcus sp. 008
+            rrt  Rhodococcus rhodochrous
+            rcr  Rhodococcus coprophilus
+            rtm  Rhodococcus triatomae
+            rko  Rhodococcus koreensis
+            rgo  Rhodococcus globerulus
+            roz  Rhodococcus oxybenzonivorans
+            rpsk  Rhodococcus pseudokoreensis
+            rgor  Rhodococcus gordoniae
+            rant  Rhodococcus antarcticus
+            rhop  Rhodococcus sp. P1Y
+            rhoo  Rhodococcus sp. DN22
+            rhou  Rhodococcus sp. 11-3
+            rhow  Rhodococcus sp. WB1
+            rhoj  Rhodococcus sp. JVH1
+            rhos  Rhodococcus sp. M8-50
+            rhoq  Rhodococcus sp. M8-33
+            rhoy  Rhodococcus sp. AH-ZY2
+            rhoh  Rhodococcus sp. H-CA8f
+            rhox  Rhodococcus sp. D-6
+            rhjs  Rhodococcus sp. JS3073
+            rsf  Rhodococcus sacchari
+            rhzq  Rhodococcus sp. 21391
+            rhzg  Rhodococcus sp. 2G
+            rhbh  Rhodococcus sp. BH4
+            rhpd  Rhodococcus sp. PD04
+            rhon  Rhodococcus sp. NJ-530
+            rhwb  Rhodococcus sp. WB9
+            rhpm  Rhodococcus sp. PAMC28705
+            rhpc  Rhodococcus sp. PAMC28707
+            rhsq  Rhodococcus sp. SGAir0479
+            rhwy  Rhodococcus sp. WAY2
+            rhdm  Rhodococcus sp. DMU1
+            rhwq  Rhodococcus sp. W8901
+            rhmm  Rhodococcus sp. M8
+            rhzp  Rhodococcus sp. ZPP
+            rhrc  Rhodococcus sp. RCBS9
+            rhny  Rhodococcus sp. NyZ502
+            rhrd  Rhodococcus sp. RDE2
+            rhdk  Rhodococcus aromaticivorans
+            rhmz  Rhodococcus sp. M8-35
+            rio  Rhodococcus indonesiensis
+            rhde  Rhodococcus sp. DK176
+            req  Rhodococcus equi
+            psow  Rhodococcus (subgen. Prescottella) soli
+            rfa  Rhodococcoides fascians D188
+            rhs  Rhodococcoides fascians PBTS 2
+            whr  Williamsia herbipolensis
+            gbr  Gordonia bronchialis
+            gpo  Gordonia polyisoprenivorans
+            gor  Gordonia sp. KTR9
+            goq  Gordonia phthalatica
+            gta  Gordonia terrae
+            git  Gordonia iterans
+            gru  Gordonia rubripertincta
+            gom  Gordonia insulae
+            gav  Gordonia alkanivorans
+            god  Gordonia sp. 135
+            gos  Gordonia sp. SMJS1
+            goj  Gordonia sp. JH63
+            gam  Gordonia amarae
+            gpd  Gordonia pseudamarae
+            gji  Gordonia jinghuaiqii
+            goi  Gordonia otitidis
+            ghn  Gordonia hongkongensis
+            gami  Gordonia amicalis
+            gmg  Gordonia mangrovi
+            gsi  Gordonia sihwensis
+            goo  Gordonia sp. X0973
+            gop  Gordonia sp. PS3
+            gon  Gordonia sp. NB41Y
+            gabs  Gordonia abscondita
+            spin  Skermania pinensis
+            tpr  Tsukamurella paurometabola
+            tsm  Tsukamurella tyrosinosolvens
+            tpul  Tsukamurella pulmonis
+            tsd  Tsukamurella sp. PLM1
+            srt  Segniliparus rotundus
+            dtm  Dietzia timorensis
+            dit  Dietzia sp. oral taxon 368
+            diz  Dietzia sp. JS16-p6b
+            dpc  Dietzia psychralcaliphila
+            dlu  Dietzia lutea
+            dkn  Dietzia kunjamensis
+            dcd  Dietzia maris
+            did  Dietzia sp. DQ12-45-1b
+            cbq  Lawsonella clevelandensis
+            toy  Tomitella fengzijianii
+            sco  Streptomyces coelicolor
+            salb  Streptomyces albidoflavus
+            sma  Streptomyces avermitilis
+            sgr  Streptomyces griseus
+            sgb  Streptomyces globisporus
+            sfi  Streptomyces microflavus
+            sanl  Streptomyces anulatus
+            sgrf  Streptomyces graminofaciens
+            scye  Streptomyces cyaneofuscatus
+            scb  Streptomyces scabiei
+            ssx  Streptomyces sp. SirexAA-E
+            svl  Streptomyces violaceusniger
+            shy  Streptomyces hygroscopicus subsp. jinggangensis 5008
+            sho  Streptomyces hygroscopicus subsp. jinggangensis TL01
+            src  Streptomyces rapamycinicus
+            smal  Streptomyces malaysiensis subsp. malaysiensis DSM 4137
+            sauo  Streptomyces malaysiensis subsp. malaysiensis CGMCC0516
+            ssoi  Streptomyces malaysiensis HNM0141
+            sant  Streptomyces antimycoticus
+            sfa  Streptomyces pratensis
+            sbh  Streptomyces bingchenggensis
+            sve  Streptomyces venezuelae
+            sdv  Streptomyces davaonensis
+            sals  Streptomyces albus
+            strp  Streptomyces sp. PAMC 26508
+            sci  Streptomyces collinus
+            slv  Streptomyces lividans
+            sgu  Streptomyces glaucescens
+            svt  Streptomyces vietnamensis
+            stre  Streptomyces sp. 769
+            scw  Streptomyces cyaneogriseus
+            sld  Streptomyces lydicus A02
+            slc  Streptomyces lydicus 103
+            sxi  Streptomyces xiamenensis
+            strm  Streptomyces sp. Mg1
+            strc  Streptomyces sp. CNQ-509
+            samb  Streptomyces ambofaciens
+            spri  Streptomyces pristinaespiralis
+            scz  Streptomyces sp. CFMR 7
+            scx  Streptomyces sp. CdTB01
+            srw  Streptomyces reticuli
+            strf  Streptomyces sp. 4F
+            sle  Streptomyces leeuwenhoekii
+            srn  Streptomyces rubrolavendulae
+            spav  Streptomyces parvulus
+            strt  Streptomyces sp. SAT1
+            sclf  Streptomyces clavuligerus
+            sgs  Streptomyces griseochromogenes
+            stsi  Streptomyces qaidamensis
+            sky  Streptomyces koyangensis
+            salw  Streptomyces alboniger
+            sgm  Streptomyces aurantiacus
+            scad  Streptomyces cadmiisoli
+            sphw  Streptomyces phaeoluteigriseus
+            sgrs  Streptomyces griseoaurantiacus
+            sls  Streptomyces lincolnensis NRRL 2936
+            slib  Streptomyces lincolnensis B48
+            snr  Streptomyces noursei ATCC 11455
+            salu  Streptomyces noursei NK660
+            sall  Streptomyces noursei ZPM
+            splu  Streptomyces pluripotens
+            strd  Streptomyces sp. CCM_MD2014
+            snw  Streptomyces niveus
+            ssia  Streptomyces alfalfae
+            svu  Streptomyces violaceoruber
+            spun  Streptomyces fodineus
+            sgv  Streptomyces gilvosporeus
+            slau  Streptomyces laurentii
+            salf  Streptomyces alboflavus
+            salj  Streptomyces albireticuli
+            slx  Streptomyces lavendulae subsp. lavendulae
+            stro  Streptomyces sp. MOE7
+            sfk  Streptomyces formicae
+            snz  Streptomyces nigra
+            sge  Streptomyces griseorubiginosus
+            srj  Streptomyces rochei
+            svq  Streptomyces vinaceusdrappus
+            slk  Streptomyces lunaelactis
+            sdx  Streptomyces dengpaensis
+            sgd  Streptomyces griseoviridis
+            sqz  Streptomyces qinzhouensis
+            scya  Streptomyces cyaneochromogenes
+            sast  Streptomyces calvus
+            snq  Streptomyces nodosus
+            stir  Streptomyces tirandamycinicus
+            ska  Streptomyces kanamyceticus
+            sgz  Streptomyces globosus
+            svn  Streptomyces vinaceus
+            snk  Streptomyces nitrosporeus
+            shaw  Streptomyces hawaiiensis
+            srk  Streptomyces rectiverticillatus
+            sfic  Streptomyces ficellus
+            sgal  Streptomyces galilaeus
+            sspo  Streptomyces spongiicola
+            svr  Streptomyces viridifaciens
+            spad  Streptomyces paludis
+            sfy  Streptomyces fagopyri
+            saqu  Streptomyces aquilus
+            sgf  Streptomyces griseofuscus
+            scav  Streptomyces cavourensis
+            sseo  Streptomyces seoulensis
+            sby  Streptomyces buecherae
+            srim  Streptomyces rimosus
+            ssub  Streptomyces subrutilus
+            sphv  Streptomyces phaeolivaceus
+            scin  Streptomyces cinereoruber
+            sfug  Streptomyces fungicidicus
+            spac  Streptomyces pactum
+            stsu  Streptomyces tsukubensis
+            scha  Streptomyces chartreusis
+            sgx  Streptomyces gardneri
+            scoe  Streptomyces coeruleorubidus
+            sbat  Streptomyces bathyalis
+            sspb  Streptomyces spectabilis
+            snf  Streptomyces nojiriensis
+            spla  Streptomyces platensis
+            sbro  Streptomyces broussonetiae
+            stui  Streptomyces tuirus
+            sata  Streptomyces atratus
+            schf  Streptomyces chromofuscus
+            shun  Streptomyces hundungensis
+            shar  Streptomyces harbinensis
+            scyg  Streptomyces cyanogenus
+            sfeu  Streptomyces ferrugineus
+            slia  Streptomyces liangshanensis
+            sdw  Streptomyces decoyicus
+            svd  Streptomyces viridosporus
+            scal  Streptomyces californicus
+            sauh  Streptomyces auratus
+            sfb  Streptomyces fradiae
+            smob  Streptomyces mobaraensis
+            spra  Streptomyces prasinus
+            speu  Streptomyces peucetius subsp. caesius
+            sroi  Streptomyces roseirectus
+            sxn  Streptomyces xanthii
+            sgj  Streptomyces genisteinicus
+            shk  Streptomyces huasconensis
+            sanu  Streptomyces angustmyceticus
+            sdd  Streptomyces dangxiongensis
+            sact  Streptomyces actuosus
+            smao  Streptomyces marincola
+            sgob  Streptomyces gobiensis
+            sine  Streptomyces inhibens
+            slf  Streptomyces liliifuscus
+            sdec  Streptomyces deccanensis
+            saov  Streptomyces aureoverticillatus
+            sdur  Streptomyces durmitorensis
+            syan  Streptomyces yangpuensis
+            srug  Streptomyces rutgersensis
+            sakb  Streptomyces akebiae
+            staa  Streptomyces tanashiensis
+            snig  Streptomyces nigrescens
+            svio  Streptomyces violascens
+            scae  Streptomyces caniscabiei
+            stub  Streptomyces tubbatahanensis
+            sspn  Streptomyces spinosirectus
+            scir  Streptomyces cinnabarinus
+            sxt  Streptomyces xanthophaeus
+            slon  Streptomyces longhuiensis
+            sdrz  Streptomyces drozdowiczii
+            stud  Streptomyces tubercidicus
+            stee  Streptomyces tendae
+            seng  Streptomyces endophytica
+            sgk  Streptomyces goshikiensis
+            syun  Streptomyces yunnanensis
+            sarg  Streptomyces argyrophylli
+            sjn  Streptomyces violaceus
+            scyn  Streptomyces cynarae
+            sov  Streptomyces olivoreticuli
+            sfiy  Streptomyces finlayi
+            shau  Streptomyces halobius
+            skg  Streptomyces koelreuteriae
+            scoa  Streptomyces coralus
+            slai  Streptomyces laculatispora
+            sfp  Streptomyces flavofungini
+            schg  Streptomyces changanensis
+            sttn  Streptomyces sp. TN58
+            sinn  Streptomyces incarnatus
+            strz  Streptomyces sp. 71268
+            scay  Streptomyces cathayae
+            kbu  Streptomyces sp. NL15-2K
+            sarm  Streptomyces armeniacus
+            sprf  Streptomyces profundus
+            sluo  Streptomyces luomodiensis
+            stpb  Streptomyces sp. PBH53
+            srpa  Streptomyces sp. RPA4-5
+            smib  Streptomyces mirabilis
+            scaj  Streptomyces camelliae
+            strw  Streptomyces sp. WP-1
+            strl  Streptomyces sp. RLB1-33
+            stsd  Streptomyces sp. S1D4-11
+            srpz  Streptomyces sp. RPA4-2
+            sche  Streptomyces chengbuensis
+            sgly  Streptomyces glycanivorans
+            scat  Streptomyces castrisilvae
+            stii  Streptomyces sp. ICC1
+            stic  Streptomyces sp. ICC4
+            sabd  Streptomyces albidicamelliae
+            strv  Streptomyces sp. VN1
+            spaz  Streptomyces parvus
+            spih  Streptomyces phytohabitans
+            smod  Streptomyces moderatus
+            spof  Streptomyces poriferorum
+            stbr  Streptomyces sp. BRB040
+            sgro  Streptomyces griseoincarnatus
+            stac  Streptomyces tabacisoli
+            stvb  Streptomyces sp. VB1
+            ssoc  Streptomyces solicamelliae
+            ssli  Streptomyces solicathayae
+            styi  Streptomyces sp. YIM 121038
+            scit  Streptomyces citrinus
+            ssir  Streptomyces sirii
+            strj  Streptomyces sp. JH002
+            sexp  Streptomyces explomaris
+            sflu  Streptomyces flavusporus
+            soke  Streptomyces okerensis
+            ssto  Streptomyces stoeckheimensis
+            slua  Streptomyces luteireticuli
+            stgo  Streptomyces sp. Go40/10
+            stcm  Streptomyces sp. CMC78
+            stid  Streptomyces sp. ID38640
+            stcz  Streptomyces sp. CA-256286
+            stsg  Streptomyces sp. Sge12
+            sthu  Streptomyces sp. HU2014
+            strq  Streptomyces sp. 11-1-2
+            ssec  Streptomyces secundicynarae
+            shug  Streptomyces huangiella
+            strk  Streptomyces sp. N50
+            stjl  Streptomyces sp. JL2001
+            sthp  Streptomyces sp. HP-A2021
+            strx  Streptomyces sp. S8
+            stfr  Streptomyces sp. FR-008
+            stfd  Streptomyces sp. fd1-xmd
+            stcl  Streptomyces sp. CLI2509
+            stsm  Streptomyces sp. SM17
+            stfi  Streptomyces sp. F41
+            stpg  Streptomyces sp. Go-475
+            stpj  Streptomyces sp. JL1001
+            skor  Streptomyces kordofanensis
+            scaf  Streptomyces carpaticus
+            ssel  Streptomyces sediminicola
+            sbon  Streptomyces boninensis
+            sthc  Streptomyces thermocarboxydus
+            sbun  Streptomyces bungoensis
+            aliq  Streptomyces cyclosori
+            stne  Streptomyces sp. NEAU-S7GS2
+            stcb  Streptomyces sp. CB09001
+            stws  Streptomyces sp. W1SF4
+            sfil  Streptomyces fildesensis
+            stsc  Streptomyces sp. SCPE 10
+            sct  Streptantibioticus cattleyicolor NRRL 8057 = DSM 46488
+            scy  Streptantibioticus cattleyicolor NRRL 8057 = DSM 46488
+            ksk  Kitasatospora setae
+            kab  Kitasatospora albolonga
+            kau  Kitasatospora aureofaciens
+            kit  Kitasatospora sp. MMS16-BH015
+            kis  Kitasatospora sp. NA04385
+            kch  Kitasatospora cathayae
+            kcm  Kitasatospora camelliae
+            knb  Kitasatospora hibisci
+            kic  Kitasatospora sp. CMC57
+            kpur  Kitasatospora purpeofusca
+            stri  Peterkaempfera bronchialis
+            ppod  Peterkaempfera podocarpi
+            yia  Yinghuangia sp. ASG 101
+            strh  Streptacidiphilus sp. P02-A3a
+            stpz  Streptacidiphilus sp. PB12-B1b
+            abry  Actinacidiphila bryophytorum
+            agla  Actinacidiphila glaucinigra
+            arev  Actinacidiphila reveromycinica
+            eaus  Embleya australiensis
+            twh  Tropheryma whipplei Twist
+            tws  Tropheryma whipplei TW08/27
+            lxl  Luteimicrobium xylanilyticum
+            psic  Pengzhenrongella sicca
+            lxx  Leifsonia xyli subsp. xyli CTCB07
+            lxy  Leifsonia xyli subsp. cynodontis DSM 46306
+            leif  Leifsonia sp. PS1209
+            lse  Leifsonia shinshuensis
+            leiz  Leifsonia sp. ZF2019
+            leil  Leifsonia sp. McL0608
+            cmi  Clavibacter michiganensis subsp. michiganensis
+            cmh  Clavibacter michiganensis subsp. insidiosus
+            cms  Clavibacter sepedonicus
+            cmc  Clavibacter nebraskensis
+            ccap  Clavibacter capsici
+            czh  Clavibacter zhangzhiyongii
+            cpha  Clavibacter phaseoli
+            ccaf  Clavibacter californiensis
+            csei  Clavibacter seminis
+            cqs  Clavibacter quasicaliforniensis
+            mts  Microbacterium testaceum
+            mim  Microbacterium sp. CGR1
+            mio  Microbacterium sp. No. 7
+            mip  Microbacterium sp. PAMC 28756
+            mcw  Microbacterium aurantiacum
+            mpal  Microbacterium paludicola
+            mih  Microbacterium sp. BH-3-3-3
+            micr  Microbacterium sp. 1.5R
+            maur  Microbacterium aurum
+            mhos  Microbacterium hominis
+            mfol  Microbacterium foliorum
+            moo  Microbacterium oleivorans
+            mlv  Microbacterium lemovicicum
+            mwa  Microbacterium wangchenii
+            mprt  Microbacterium protaetiae
+            msed  Microbacterium sediminis
+            moy  Microbacterium oxydans
+            mcaw  Microbacterium caowuchunii
+            mlz  Microbacterium lushaniae
+            mrn  Microbacterium resistens
+            mics  Microbacterium sp. SGAir0570
+            mbin  Microbacterium binotii
+            mliq  Microbacterium maritypicum
+            mtec  Microbacterium terricola
+            mpao  Microbacterium paraoxydans
+            maza  Microbacterium azadirachtae
+            mnf  Microbacterium neungamense
+            msuw  Microbacterium suwonense
+            mark  Microbacterium arborescens
+            mrg  Microbacterium rhizosphaerae
+            minv  Microbacterium invictum
+            mest  Microbacterium esteraromaticum
+            moj  Microbacterium oryzae
+            mpln  Microbacterium plantarum
+            mliy  Microbacterium limosum
+            mice  Microbacterium sp. RG1
+            maug  Microbacterium aurugineum
+            msuf  Microbacterium sufflavum
+            mhot  Microbacterium horticulturae
+            mgab  Microbacterium galbinum
+            mbet  Microbacterium betulae
+            micm  Microbacterium sp. che218
+            mici  Microbacterium sp. HA-8
+            malp  Microbacterium albipurpureum
+            mwn  Microbacterium wangruii
+            mphs  Microbacterium phosphatis
+            minx  Microbacterium sp. Nx66
+            mprl  Microbacterium proteolyticum
+            micp  Microbacterium sp. PAMC21962
+            mipp  Microbacterium sp. PAMC22086
+            micj  Microbacterium sp. J1-1
+            mimz  Microbacterium triticisoli
+            mcli  Microbacterium sp. Clip185
+            mibd  Microbacterium sp. BDGP8
+            mphb  Microbacterium phoenicis
+            mian  Microbacterium sp. A8/3-1
+            mpra  Microbacterium pratiae
+            mflm  Microbacterium fluminis
+            mchn  Paramicrobacterium chengjingii
+            rla  Rhodoluna lacicola
+            rpla  Rhodoluna planktonica
+            rhok  Rhodoluna sp. KAS3
+            aqg  Aquiluna borgnonia
+            aqk  Aquiluna sp. KACHI24
+            rtx  Rathayibacter toxicus 70137
+            rtc  Rathayibacter toxicus WAC3373
+            rtn  Rathayibacter tritici
+            rry  Rathayibacter rathayi
+            ria  Rathayibacter iranicus
+            rfs  Rathayibacter festucae
+            rte  Rathayibacter tanaceti
+            rath  Rathayibacter sp. VKM Ac-2759
+            cum  Curtobacterium sp. MR_MD2014
+            cub  Curtobacterium sp. BH-2-1-1
+            cug  Curtobacterium sp. SGAir0471
+            cqf  Curtobacterium flaccumfaciens pv. flaccumfaciens P990
+            cpoi  Curtobacterium flaccumfaciens AGQB46
+            ccit  Curtobacterium citreum
+            cuf  Curtobacterium aetherium
+            cuy  Curtobacterium sp. YC1
+            curz  Curtobacterium sp. C1
+            curo  Curtobacterium sp. TC1
+            cpom  Curtobacterium pomorum
+            cpon  Curtobacterium poinsettiae
+            curb  Curtobacterium sp. 458
+            mvd  Microterricola viridarii
+            frp  Frondihabitans sp. PAMC 28766
+            fsb  Frondihabitans sucicola
+            agy  Agromyces aureus
+            agm  Agromyces badenianii
+            agf  Agromyces protaetiae
+            aarc  Agromyces archimandritae
+            amau  Agromyces marinus
+            asoi  Agromyces soli
+            amav  Agromyces mangrovi
+            alav  Agromyces larvae
+            ail  Agromyces intestinalis
+            aeg  Agromyces endophyticus
+            cart  Cryobacterium arcticum
+            cry  Cryobacterium sp. LW097
+            cphy  Cnuibacter physcomitrellae
+            amin  Aurantimicrobium minutum
+            aum  Aurantimicrobium photophilum
+            auw  Aurantimicrobium sp. MWH-Uga1
+            aut  Aurantimicrobium sp. INA4
+            psai  Pontimonas salivibrio
+            malk  Microcella alkaliphila
+            chre  Chryseoglobus sp. 28M-23
+            mhum  Microcella humidisoli
+            mdb  Microcella daejeonensis
+            myl  Mycetocola zhujimingii
+            mspo  Mycetocola spongiae
+            salc  Homoserinimonas hongtaonis
+            sala  Salinibacterium sp. UTAS2018
+            sald  Salinibacterium sp. dk2585
+            hum  Humibacter sp. BT305
+            huw  Humibacter ginsenosidimutans
+            gry  Gryllotalpicola protaetiae
+            lyd  Protaetiibacter intestinalis
+            lyk  Protaetiibacter larvae
+            proa  Protaetiibacter sp. SSC-01
+            plap  Plantibacter sp. PA-3-X8
+            pflu  Plantibacter flavus
+            plaa  Plantibacter sp. RU18
+            ltn  Leucobacter tenebrionis
+            agg  Agrococcus sp. SGAir0287
+            agro  Agrococcus sp. Marseille-Q4369
+            aphn  Agrococcus phoenicis
+            agrs  Agrococcus sp. SL85
+            agri  Agrococcus sp. SCSIO52902
+            mant  Marisediminicola antarctica
+            heh  Herbiconiux sp. L3-i23
+            frn  Frigoribacterium sp. NBH87
+            gln  Glaciihabitans sp. INWT7
+            agx  Agreia sp. COWG
+            subt  Subtercola sp. PAMC28395
+            suba  Subtercola endophyticus
+            psev  Pseudoclavibacter triregionum
+            gsd  Gulosibacter sediminis
+            gmn  Gulosibacter molinativorax
+            hom  Homoserinibacter sp. YIM 151385
+            naei  Naasia aerilata
+            lyh  Lysinibacter sp. HNR
+            aog  Antiquaquibacter oligotrophicus
+            hfa  Humidisolicoccus flavus
+            ofr  Okibacterium fritillariae
+            art  Arthrobacter sp. FB24
+            arr  Arthrobacter sp. Rue61a
+            arm  Arthrobacter sp. PAMC 25486
+            arl  Arthrobacter sp. 'calajunan' LS16
+            are  Arthrobacter sp. ERGS1:01
+            aaq  Arthrobacter alpinus R3.8
+            arw  Arthrobacter alpinus A3
+            arh  Arthrobacter sp. Hiyo8
+            ary  Arthrobacter sp. YC-RL1
+            aru  Arthrobacter sp. U41
+            arq  Arthrobacter sp. QXT-31
+            arn  Arthrobacter sp. YN
+            arx  Arthrobacter sp. ZXY-2
+            arth  Arthrobacter sp. PGP41
+            artp  Arthrobacter sp. PAMC25564
+            acit  Arthrobacter citreus
+            aagi  Arthrobacter agilis
+            asun  Arthrobacter sunyaminii
+            asuf  Arthrobacter sulfonylureivorans
+            arty  Arthrobacter sp. Hiyo4
+            apoa  Arthrobacter polaris
+            aww  Arthrobacter woluwensis
+            acao  Arthrobacter caoxuetaonis
+            azh  Arthrobacter zhangbolii
+            ageg  Arthrobacter gengyunqii
+            aod  Arthrobacter oryzae
+            ako  Arthrobacter koreensis
+            artm  Arthrobacter sp. MN05-02
+            artu  Arthrobacter sp. UKPF54-2
+            artz  Arthrobacter sp. 24S4-2
+            artq  Arthrobacter sp. 7749
+            artt  Arthrobacter sp. TES
+            artc  Arthrobacter sp. PAMC25284
+            artl  Arthrobacter sp. Helios
+            arte  Arthrobacter sp. EM1
+            artn  Arthrobacter sp. NyZ413
+            ari  Psychromicrobium lacuslunae
+            aau  Paenarthrobacter aurescens
+            pue  Paenarthrobacter ureafaciens
+            pnv  Paenarthrobacter nicotinovorans
+            payj  Paenarthrobacter sp. YJN-5
+            pago  Paenarthrobacter sp. GOM3
+            payn  Paenarthrobacter sp. YJN-D
+            phrz  Paenarthrobacter sp. R1
+            pany  Paenarthrobacter sp. NyZ202
+            pil  Paenarthrobacter ilicis
+            arz  Arthrobacter sp. ATCC 21022
+            ach  Pseudarthrobacter chlorophenolicus
+            apn  Pseudarthrobacter phenanthrenivorans
+            psul  Pseudarthrobacter sulfonivorans
+            psni  Pseudarthrobacter sp. NIBRBAC000502771
+            psey  Pseudarthrobacter psychrotolerans
+            pdel  Pseudarthrobacter defluvii
+            pok  Pseudarthrobacter oxydans
+            psls  Pseudarthrobacter sp. L1SW
+            pqa  Pseudarthrobacter quantipunctorum
+            psnb  Pseudarthrobacter sp. NIBRBAC000502770
+            aai  Glutamicibacter arilaitensis
+            gar  Glutamicibacter halophytocola
+            gcr  Glutamicibacter creatinolyticus
+            glu  Glutamicibacter sp. ZJUTW
+            gpr  Glutamicibacter protophormiae
+            gmi  Glutamicibacter mishrai
+            gmy  Glutamicibacter nicotianae NBNZ-009
+            gnc  Glutamicibacter nicotianae AT6
+            glm  Glutamicibacter sp. M10
+            gey  Glutamicibacter ectropisis
+            rsa  Renibacterium salmoninarum
+            krh  Kocuria rhizophila
+            kpl  Kocuria palustris
+            kfv  Kocuria flava
+            kii  Kocuria marina subsp. indica
+            krs  Kocuria rosea
+            kod  Kocuria sp. KD4
+            kvr  Kocuria varians
+            mlu  Micrococcus luteus NCTC 2665
+            myu  Micrococcus luteus TT9
+            mick  Micrococcus sp. KBS0714
+            mpor  Micrococcus porci
+            mteu  Micrococcus terreus
+            micu  Micrococcus sp. HOU01
+            rmu  Rothia mucilaginosa
+            rdn  Rothia dentocariosa
+            raj  Rothia aeria
+            rter  Rothia terrae
+            rama  Rothia amarae
+            rkr  Rothia kristinae
+            satk  Sinomonas atrocyanea
+            ccyc  Sinomonas cyclohexanicum
+            spue  Sinomonas puerhi
+            nae  Neomicrococcus aestuarii
+            cig  Citricoccus sp. SGAir0253
+            cmua  Citricoccus muralis
+            paey  Paeniglutamicibacter sp. Y32M11
+            acry  Crystallibacter crystallopoietes
+            bcv  Beutenbergia cavernae
+            brx  Brachybacterium sp. P6-10-X1
+            brv  Brachybacterium avium
+            bgg  Brachybacterium ginsengisoli
+            brz  Brachybacterium vulturis
+            bsau  Brachybacterium saurashtrense
+            brr  Brachybacterium sp. SGAir0954
+            bki  Brachybacterium kimchii
+            brha  Brachybacterium sp. NBEC-018
+            bhh  Brachybacterium halotolerans subsp. kimchii
+            bhq  Brachybacterium huguangmaarense
+            brac  Brachybacterium sp. GU-2
+            jde  Jonesia denitrificans
+            kse  Kytococcus sedentarius
+            dni  Dermacoccus nishinomiyaensis
+            lmoi  Luteipulveratus mongoliensis
+            yim  Yimella sp. cx-51
+            alx  Allobranchiibius sp. GilTou73
+            bei  Barrientosiimonas endolithica
+            xce  Xylanimonas cellulosilytica
+            xyl  Xylanimonas allomyrinae
+            xya  Xylanimonas protaetiae
+            iva  Isoptericola variabilis
+            ido  Isoptericola dokdonensis
+            iha  Isoptericola halotolerans
+            cet  Cellulosimicrobium sp. TH-20
+            cceu  Cellulosimicrobium cellulans
+            cprt  Cellulosimicrobium protaetiae
+            prou  Promicromonospora sp. Populi
+            proz  Promicromonospora sp. MS192
+            sanw  Sanguibacter sp. HDW7
+            cfl  Cellulomonas flavigena
+            cfi  Cellulomonas fimi
+            cga  Cellulomonas gilvus
+            cez  Cellulomonas sp. PSBB021
+            celz  Cellulomonas shaoxiangyii
+            cej  Cellulomonas sp. JZ18
+            celh  Cellulomonas sp. H30R-01
+            cira  Cellulomonas iranensis
+            cpal  Cellulomonas palmilytica
+            celc  Cellulomonas sp. C5510
+            cdon  Cellulomonas dongxiuzhuiae
+            cwan  Cellulomonas wangleii
+            cfen  Cellulomonas fengjieae
+            cwn  Cellulomonas wangsupingiae
+            cche  Cellulomonas chengniuliangii
+            cxie  Cellulomonas xiejunii
+            cele  Cellulomonas sp. ES6
+            cela  Cellulomonas sp. ATA003
+            celn  Cellulomonas electrica
+            oek  Oerskovia sp. KBS0722
+            psek  Paraoerskovia sediminicola
+            ica  Intrasporangium calvum
+            ars  Arsenicicoccus sp. oral taxon 190
+            jte  Janibacter indicus
+            jli  Janibacter limosus
+            jay  Janibacter sp. YB324
+            jcr  Janibacter cremeus
+            jai  Janibacter alittae
+            jtr  Janibacter terrae
+            jzh  Janibacter zhangyanbonis
+            jza  Janibacter zhaoxuefangae
+            teh  Nostocoides sp. HKS02
+            pei  Phycicoccus endophyticus
+            ted  Terrabacter sp. C0L_2
+            kno  Knoellia sp. S7-12
+            serj  Serinicoccus hydrothermalis
+            orn  Ornithinimicrobium avium
+            orz  Ornithinimicrobium ciconiae
+            ord  Ornithinimicrobium sp. INDO-MA30-4
+            ocp  Ornithinimicrobium cryptoxanthini
+            ofa  Ornithinimicrobium faecis
+            serw  Ornithinimicrobium pratense
+            opu  Ornithinimicrobium pulveris
+            bly  Brevibacterium linens BS258
+            blin  Brevibacterium aurantiacum
+            bri  Brevibacterium sp. CS2
+            bcau  Brevibacterium casei
+            bspo  Brevibacterium spongiae
+            breb  Brevibacterium sp. BDJS002
+            brej  Brevibacterium sp. JSBI002
+            bkr  Brevibacterium koreense
+            sevr  Saxibacter everestensis
+            dco  Dermatophilus congolensis
+            aus  Austwickia sp. Fred_18-Q3-R57-64_BATAC.85v2
+            halt  Ruania alkalisoli
+            rhal  Ruania halotolerans
+            rsua  Ruania suaedae
+            dem  Demequina sp. TMPB413
+            dss  Demequina sediminis
+            dcp  Demequina capsici
+            gez  Georgenia wutianyii
+            gyu  Georgenia yuyongxinii
+            gew  Georgenia sp. TF02-10
+            gpe  Georgenia phoenicis
+            pac  Cutibacterium acnes KPA171202
+            pak  Cutibacterium acnes SK137
+            pav  Cutibacterium acnes TypeIA2 P.acn17
+            pax  Cutibacterium acnes TypeIA2 P.acn31
+            paz  Cutibacterium acnes TypeIA2 P.acn33
+            paw  Cutibacterium acnes 266
+            pad  Cutibacterium acnes subsp. defendens ATCC 11828
+            pcn  Cutibacterium acnes 6609
+            pacc  Cutibacterium acnes C1
+            pach  Cutibacterium acnes HL096PA1
+            pacn  Cutibacterium acnes hdn-1
+            cacn  Cutibacterium acnes KCOM 1861 (= ChDC B594)
+            pra  Cutibacterium avidum
+            prl  Cutibacterium modestum
+            cgrn  Cutibacterium granulosum
+            cequ  Cutibacterium equinum
+            pfr  Propionibacterium freudenreichii subsp. shermanii CIRM-BIA1
+            pfre  Propionibacterium freudenreichii subsp. freudenreichii DSM 20271
+            pacd  Propionibacterium acidifaciens
+            paus  Propionibacterium australiense
+            pbo  Acidipropionibacterium acidipropionici ATCC 4875
+            aaci  Acidipropionibacterium acidipropionici CGMCC 1.2230
+            acij  Acidipropionibacterium virtanenii
+            aji  Acidipropionibacterium jensenii
+            mph  Microlunatus phosphovorus
+            mik  Microlunatus elymi
+            micg  Microlunatus sp. Gsoil 973
+            tfl  Tessaracoccus flavus
+            tez  Tessaracoccus sp. T2.5-30
+            tla  Tessaracoccus lapidicaptus
+            rain  Raineyella fluvialis
+            broo  Brooklawnia propionicigenes
+            cnu  Carbonicoccus niuqiaonis
+            nca  Nocardioides sp. JS614
+            ndk  Nocardioides dokdonensis
+            noy  Nocardioides euryhalodurans
+            noi  Nocardioides jishulii
+            noo  Nocardioides dongxiaopingii
+            ndp  Nocardioides daphniae
+            nsn  Nocardioides seonyuensis
+            nbe  Nocardioides baekrokdamisoli
+            nano  Nocardioides anomalus
+            nmes  Nocardioides mesophilus
+            naro  Nocardioides aromaticivorans
+            npi  Nocardioides piscis
+            naqu  Nocardioides aquaticus
+            nro  Nocardioides rotundus
+            noq  Nocardioides okcheonensis
+            ncq  Nocardioides coralli
+            npc  Nocardioides panacisoli
+            nps  Nocardioides panacis
+            nmar  Nocardioides marmotae
+            nfc  Nocardioides faecalis
+            nrn  Nocardioides renjunii
+            nbi  Nocardioides bizhenqiangii
+            nocr  Nocardioides sp. Arc9.136
+            nocw  Nocardioides sp. WV_118_6
+            noca  Nocardioides sp. JQ2195
+            nocl  Nocardioides sp. LMS-CY
+            nocd  Nocardioides sp. L-11A
+            nocq  Nocardioides sp. QY071
+            nlb  Nocardioides lacus
+            nocs  Nocardioides sp. S5-5
+            npk  Nocardioides pymetrozini
+            psim  Pimelobacter simplex
+            aer  Aeromicrobium erythreum
+            aez  Aeromicrobium chenweiae
+            aeb  Aeromicrobium sp. A1-2
+            aef  Aeromicrobium yanjiei
+            asez  Aeromicrobium senzhongii
+            adb  Aeromicrobium duanguangcaii
+            awn  Aeromicrobium wangtongii
+            mgg  Micropruina glycogenica
+            muz  Mumia sp. ZJ1417
+            mqr  Mumia qirimensis
+            nbt  Nocardioidaceae bacterium TYQ2
+            kfl  Kribbella flavida
+            kqi  Kribbella qitaiheensis
+            ksl  Kribbella soli
+            kri  Kribbella sp. CA-293567
+            tfu  Thermobifida fusca
+            thao  Thermobifida halotolerans
+            talx  Thermobifida alba
+            nda  Nocardiopsis dassonvillei
+            nal  Nocardiopsis alba
+            ngv  Nocardiopsis gilva
+            nex  Nocardiopsis exhalans
+            nake  Nocardiopsis akebiae
+            ncg  Nocardiopsis changdeensis
+            nocb  Nocardiopsis sp. LDBS0036
+            nmor  Nocardiopsis moroccensis
+            nocm  Nocardiopsis sp. M1B1
+            strr  Streptomonospora litoralis
+            snah  Streptomonospora nanhaiensis
+            saiu  Spiractinospora alimapuensis
+            tcu  Thermomonospora curvata
+            actw  Actinomadura sp. WMMB 499
+            agra  Actinomadura graeca
+            acir  Actinomadura citrea
+            aws  Actinomadura welshii
+            spiq  Spirillospora sp. NBC_01491
+            actq  Actinoallomurus sp. NBC_01490
+            sro  Streptosporangium roseum
+            noa  Actinomadura parvosata subsp. kistnae
+            now  Nonomuraea phyllanthi
+            ncx  Nonomuraea coxensis
+            ngn  Nonomuraea gerenzanensis
+            nfs  Nonomuraea fuscirosea
+            tbi  Thermobispora bispora
+            mhai  Microbispora hainanensis
+            fra  Frankia casuarinae
+            fal  Frankia alni
+            fre  Parafrankia sp. EAN1pec
+            fsy  Protofrankia datiscae
+            fri  Pseudofrankia inefficax
+            ace  Acidothermus cellulolyticus
+            nml  Nakamurella multipartita
+            naka  Nakamurella sp. PAMC28650
+            gob  Geodermatophilus obscurus
+            geod  Geodermatophilus sp. DSM 44513
+            bsd  Blastococcus saxobsidens
+            blap  Blastococcus sp. PRF04-17
+            bbrg  Blastococcus brunescens
+            bmon  Blastococcus montanus
+            mmar  Modestobacter italicus
+            mom  Modestobacter sp. L9-4
+            kra  Kineococcus radiotolerans
+            kih  Kineococcus sp. DHX-1
+            angu  Angustibacter sp. McL0619
+            sen  Saccharopolyspora erythraea
+            sacg  Saccharopolyspora sp. ASAGF58
+            sacc  Saccharomonospora xinjiangensis
+            amd  Amycolatopsis mediterranei U32
+            amn  Amycolatopsis mediterranei S699
+            amm  Amycolatopsis mediterranei S699
+            amz  Amycolatopsis mediterranei RB
+            aoi  Amycolatopsis keratiniphila
+            aja  Amycolatopsis japonica
+            amq  Amycolatopsis methanolica
+            amyc  Amycolatopsis sp. AA4
+            amyb  Amycolatopsis sp. BJA-103
+            aab  Amycolatopsis albispora
+            amyy  Amycolatopsis sp. YIM 10
+            aori  Amycolatopsis orientalis
+            aacd  Amycolatopsis acidiphila
+            aprt  Amycolatopsis sp. FBCC-B4732
+            aroo  Amycolatopsis roodepoortensis
+            athm  Amycolatopsis thermalba
+            arhd  Amycolatopsis rhabdoformis
+            amog  Amycolatopsis mongoliensis
+            acyn  Amycolatopsis cynarae
+            acor  Amycolatopsis coloradensis
+            amyz  Amycolatopsis sp. CA-230715
+            acab  Amycolatopsis carbonis
+            anw  Amycolatopsis nalaikhensis
+            amyd  Amycolatopsis sp. DSM 110486
+            abar  Amycolatopsis bartoniae
+            amye  Amycolatopsis sp. EV170708-02-1
+            amys  Amycolatopsis sp. TNS106
+            arhi  Amycolatopsis rhizosphaerihabitans
+            amyo  Amycolatopsis cyclosori
+            pdx  Pseudonocardia benzenivorans
+            psea  Pseudonocardia sp. AL041005-10
+            psee  Pseudonocardia sp. EC080625-04
+            pseh  Pseudonocardia sp. HH130629-09
+            pseq  Pseudonocardia sp. EC080610-09
+            pecq  Pseudonocardia sp. EC080619-01
+            phh  Pseudonocardia sp. HH130630-07
+            paut  Pseudonocardia autotrophica
+            pbro  Pseudonocardia broussonetiae
+            ppel  Pseudonocardia petroleophila
+            psds  Pseudonocardia sp. DSM 110487
+            palq  Pseudonocardia alni
+            apre  Actinosynnema pretiosum
+            ami  Actinosynnema mirum
+            sesp  Saccharothrix espanaensis
+            ssyi  Saccharothrix syringae
+            sacx  Saccharothrix sp. 6-C
+            shog  Saccharothrix hoggarensis
+            sisg  Saccharothrix isguenensis
+            scah  Saccharothrix camelliae
+            kal  Kutzneria viridogrisea
+            kut  Kutzneria sp. CA-103260
+            kbr  Kutzneria buriramensis
+            kphy  Kibdelosporangium phytohabitans
+            led  Lentzea guizhouensis
+            lxr  Lentzea xerophila
+            lent  Lentzea sp. JNUCC 0626
+            ahm  Actinoalloteichus hymeniacidonis
+            acti  Actinoalloteichus sp. GBA129-24
+            acad  Actinoalloteichus fjordicus
+            ahg  Actinoalloteichus hoggarensis
+            acta  Actinoalloteichus sp. AHMU CJ021
+            acau  Actinoalloteichus caeruleus
+            alo  Alloactinosynnema sp. L-07
+            pmad  Prauserella marina
+            sace  Allosaccharopolyspora coralli
+            actu  Actinokineospora sp. UTMC 2448
+            aaur  Actinokineospora auranticolor
+            cros  Crossiella sp. CA-258035
+            acty  Actinomycetospora sp. NBC_00405
+            ume  Umezawaea sp. Da 62-37
+            stp  Salinispora tropica
+            saq  Salinispora arenicola
+            mau  Micromonospora aurantiaca
+            mil  Micromonospora sp. L5
+            micb  Micromonospora sp. B006
+            mtua  Micromonospora tulbaghiae
+            mich  Micromonospora sp. HM134
+            mtem  Micromonospora terminaliae
+            mcab  Micromonospora carbonacea
+            msag  Micromonospora sagamiensis
+            vma  Micromonospora maris
+            mcra  Micromonospora craniellae
+            ver  Verrucosispora sp. NA02020
+            meno  Micromonospora endophytica
+            mchl  Micromonospora chalcea
+            mfeu  Micromonospora robiginosa
+            mprn  Micromonospora profundi
+            mhaw  Micromonospora halotolerans
+            mcay  Micromonospora cathayae
+            micf  Micromonospora sp. FIMYZ51
+            micn  Micromonospora sp. SH-82
+            mcyn  Micromonospora cynarisoli
+            mue  Micromonospora ureilytica
+            vet  Verrucosispora sp. TAA-831
+            ase  Actinoplanes sp. SE50/110
+            ams  Actinoplanes missouriensis
+            actn  Actinoplanes sp. N902-109
+            acts  Actinoplanes sp. SE50
+            aih  Actinoplanes ianthinogenes
+            actr  Actinoplanes sp. NBRC 14428
+            actl  Actinoplanes sp. L3-i22
+            asic  Actinoplanes sichuanensis
+            aou  Actinoplanes oblitus
+            acte  Actinoplanes sp. OR16
+            afs  Actinoplanes friuliensis
+            plk  Plantactinospora sp. KBS50
+            plab  Plantactinospora sp. BC1
+            plat  Plantactinospora sp. BB1
+            pfla  Phytohabitans flavus
+            psuu  Phytohabitans suffuscus
+            atl  Actinocatenispora thailandica
+            aser  Actinocatenispora sera
+            pry  Polymorphospora rubra
+            cati  Catellatospora sp. IY07-71
+            dvc  Dactylosporangium vinaceum NRRL B-16297
+            dmat  Dactylosporangium vinaceum NRRL B-16293
+            dfu  Dactylosporangium fulvum
+            dros  Dactylosporangium roseum
+            daur  Dactylosporangium aurantiacum
+            dact  Dactylosporangium sp. AC04546
+            nhy  Natronosporangium hydrolyticum
+            ccaz  Couchioplanes caeruleus
+            lon  Longispora agrisoli
+            solw  Solwaraspora sp. WMMA2056
+            cai  Catenulispora acidiphila
+            sna  Stackebrandtia nassauensis
+            nav  Natronoglycomyces albus
+            gly  Glycomyces sp. TRM65418
+            ahe  Arcanobacterium haemolyticum
+            arca  Arcanobacterium buesumense
+            apho  Arcanobacterium phocisimile
+            apii  Arcanobacterium pinnipediorum
+            awl  Arcanobacterium wilhelmae
+            acas  Arcanobacterium canis
+            ahx  Arcanobacterium hippocoleae
+            mcu  Mobiluncus curtisii
+            tpy  Trueperella pyogenes TP6375
+            tpec  Trueperella pecoris
+            amy  Schaalia meyeri
+            soo  Schaalia odontolytica
+            stuc  Schaalia turicensis
+            szu  Schaalia zhouxuedongae
+            sacq  Schaalia sp. 19OD2882
+            aos  Actinomyces oris
+            ard  Actinomyces radicidentis
+            actp  Actinomyces gaoshouyii
+            actc  Actinomyces sp. Chiba101
+            acto  Actinomyces sp. oral taxon 897
+            ane  Actinomyces naeslundii
+            ahw  Actinomyces howellii
+            actz  Actinomyces sp. 432
+            air  Actinomyces israelii
+            avc  Actinomyces viscosus
+            amam  Actinomyces marmotae
+            amas  Actinomyces massiliensis
+            acap  Actinomyces capricornis
+            auo  Actinomyces urogenitalis
+            acth  Actinomyces sp. HMT897
+            achn  Actinomyces sp. HMT 175
+            atin  Actinomyces timonensis
+            actm  Tongtianella jiaweipingae
+            wne  Winkia neuii subsp. anitrata
+            vcb  Varibaculum cambriense
+            phon  Pauljensenia hongkongensis
+            bfy  Buchananella felis
+            blo  Bifidobacterium longum NCC2705
+            blj  Bifidobacterium longum DJO10A
+            bln  Bifidobacterium longum subsp. infantis ATCC 15697 (JGI)
+            blon  Bifidobacterium longum subsp. infantis ATCC 15697 (Tokyo)
+            blf  Bifidobacterium longum subsp. infantis 157F
+            bll  Bifidobacterium longum subsp. longum JDM301
+            blb  Bifidobacterium longum subsp. longum BBMN68
+            blm  Bifidobacterium longum subsp. longum JCM 1217
+            blk  Bifidobacterium longum subsp. longum KACC 91563
+            blg  Bifidobacterium longum subsp. longum F8
+            blz  Bifidobacterium longum subsp. longum GT15
+            blx  Bifidobacterium longum BXY01
+            bad  Bifidobacterium adolescentis ATCC 15703
+            badl  Bifidobacterium adolescentis 22L
+            bado  Bifidobacterium adolescentis BBMN23
+            bfj  Bifidobacterium adolescentis JCM 19861
+            bla  Bifidobacterium animalis subsp. lactis AD011
+            blc  Bifidobacterium animalis subsp. lactis Bl-04
+            blt  Bifidobacterium animalis subsp. lactis DSM 10140
+            bbb  Bifidobacterium animalis subsp. lactis BB-12
+            bbc  Bifidobacterium animalis subsp. lactis BLC1
+            bnm  Bifidobacterium animalis subsp. lactis CNCM I-2494
+            blv  Bifidobacterium animalis subsp. lactis V9
+            blw  Bifidobacterium animalis subsp. lactis B420
+            bls  Bifidobacterium animalis subsp. lactis Bi-07
+            bani  Bifidobacterium animalis subsp. lactis Bl12
+            banl  Bifidobacterium animalis subsp. lactis ATCC 27673
+            bni  Bifidobacterium animalis subsp. animalis ATCC 25527
+            banm  Bifidobacterium animalis RH
+            bde  Bifidobacterium dentium Bd1
+            bdn  Bifidobacterium dentium JCM 1195 = DSM 20436
+            bbp  Bifidobacterium bifidum PRL2010
+            bbi  Bifidobacterium bifidum S17
+            bbf  Bifidobacterium bifidum BGN4
+            bbv  Bifidobacterium breve ACS-071-V-Sch8b
+            bbru  Bifidobacterium breve UCC2003
+            bbre  Bifidobacterium breve 12L
+            bbrv  Bifidobacterium breve 689b
+            bbrj  Bifidobacterium breve JCM 7017
+            bbrc  Bifidobacterium breve JCM 7019
+            bbrn  Bifidobacterium breve NCFB 2258
+            bbrs  Bifidobacterium breve S27
+            bbrd  Bifidobacterium breve DSM 20213 = JCM 1192
+            btp  Bifidobacterium thermophilum
+            bka  Bifidobacterium catenulatum subsp. puerorum PV20-2
+            bks  Bifidobacterium catenulatum subsp. kashiwanohense JCM 15439 = DSM 21854
+            bcat  Bifidobacterium catenulatum DSM 16992 = JCM 1194 = LMG 11043
+            bpsp  Bifidobacterium pseudolongum
+            bang  Bifidobacterium angulatum
+            bpsc  Bifidobacterium pseudocatenulatum
+            bcho  Bifidobacterium choerinum
+            blem  Bifidobacterium lemurum
+            beu  Bifidobacterium eulemuris
+            bsue  Bifidobacterium subtile
+            baqk  Bifidobacterium aquikefiricola
+            bfk  Bifidobacterium fermentum
+            bcru  Bifidobacterium crudilactis
+            bfca  Bifidobacterium canis
+            gvg  Gardnerella vaginalis ATCC 14019
+            gva  Gardnerella vaginalis 409-05
+            gvh  Gardnerella vaginalis HMP9231
+            gpt  Gardnerella piotii
+            gsw  Gardnerella swidsinskii
+            aey  Actinopolyspora erythraea
+            plan  Planktophila lacus
+            plak  Planktophila dulcis
+            plim  Planktophila limnetica
+            psuf  Planktophila sulfonica
+            pvs  Planktophila versatilis
+            pvn  Planktophila vernalis
+            abam  Nanopelagicus limnae
+            nhi  Nanopelagicus hibericus
+            nab  Nanopelagicus abundans
+            eke  Epidermidibacterium keratini
+            jtl  Jatrophihabitans telluris
+            jcy  Jatrophihabitans cynanchi
+            jat  Jatrophihabitans sp. GAS493
+            abai  Actinobacteria bacterium
+            fvg  Fannyhessea vaginae
+            pcat  Parolsenella catena
+            atb  Atopobium sp. oral taxon 416
+            caer  Collinsella aerofaciens
+            ccu  Cryptobacterium curtum
+            seig  Slackia exigua
+            ele  Eggerthella lenta
+            egd  Eggerthella guodeyinii
+            aeq  Adlercreutzia equolifaciens
+            ahat  Adlercreutzia hattorii
+            ddt  Denitrobacterium detoxificans
+            bwa  Berryella wangjianweii
+            rts  Raoultibacter timonensis
+            ebz  Xiamenia xianingshaonis
+            erz  Egibacter rhizosphaerae
+            euz  Euzebya pacifica
+            rxy  Rubrobacter xylanophilus
+            rrd  Rubrobacter radiotolerans
+            rub  Rubrobacter tropicus
+            bsol  Baekduia soli
+            bala  Baekduia alba
+            baek  Baekduia sp. Peel2402
+            pbaj  Svornostia abyssi
+            cwo  Conexibacter woesei
+            parn  Paraconexibacter antarcticus
+            parq  Paraconexibacter sp. AEG42_29
+            sbae  Capillimicrobium parvum
+            talu  Thermoleophilum album
+            afo  Acidimicrobium ferrooxidans
+            aym  Ilumatobacter coccineus
+            atq  Actinomarinicola tropica
+            aqz  Aquihabitans sp. G128
+            adae  Aquihabitans daechungensis
+            iam  Iamia sp. SCSIO 61187
+            ima  Iamia majanohamensis
+            dhi  Dermatobacter hominis
+            ahai  Actinospongiicola halichondriae
+            det  Dehalococcoides mccartyi 195
+            deh  Dehalococcoides mccartyi CBDB1
+            deb  Dehalococcoides mccartyi BAV1
+            dev  Dehalococcoides mccartyi VS
+            deg  Dehalococcoides mccartyi GT
+            dmc  Dehalococcoides mccartyi BTF08
+            dmd  Dehalococcoides mccartyi DCMB5
+            dmg  Dehalococcoides mccartyi GY50
+            dmx  Dehalococcoides mccartyi CG1
+            dmy  Dehalococcoides mccartyi CG4
+            dmz  Dehalococcoides mccartyi CG5
+            duc  Dehalococcoides sp. UCH007
+            dly  Dehalogenimonas lykanthroporepellens
+            dew  Dehalogenimonas sp. WBC-2
+            dfo  Dehalogenimonas formicexedens
+            deth  Dehalogenimonas etheniformans
+            dlf  Dehalogenimonas loeffleri
+            lmaj  Lucifugimonas marina
+            rrs  Roseiflexus sp. RS-1
+            rca  Roseiflexus castenholzii
+            cau  Chloroflexus aurantiacus
+            chl  Chloroflexus aurantiacus Y-400-fl
+            cag  Chloroflexus aggregans
+            hau  Herpetosiphon aurantiacus
+            call  Chlorohelix allophototropha
+            ttr  Thermobaculum terrenum
+            atm  Anaerolinea thermophila
+            psub  Pelolinea submarina
+            lek  Leptolinea sp. HRD-7
+            cap  Caldilinea aerophila
+            pbf  Promineifilum breve
+            kbs  Ktedonosporobacter rubrisoli
+            kbb  Ktedonobacteria bacterium brp13
+            tbh  Tepidiforma bonchosmolovskayae
+            tfla  Tepidiforma flava
+            thug  Thermoflexus hugenholtzii
+            pmet  Phototrophicus methaneseepsis
+            ccz  Chthonomonas calidirosea
+            fgi  Fimbriimonas ginsengisoli
+            fim  Fimbriimonas sp. LA-C6
+            ccot  Capsulimonas corticalis
+            npy  Nitrosymbiomonas proteolyticus
+            vab  Vulcanimicrobium alpinum
+            dra  Deinococcus radiodurans
+            dge  Deinococcus geothermalis
+            ddr  Deinococcus deserti
+            dmr  Deinococcus maricopensis
+            dpt  Deinococcus proteolyticus
+            dgo  Deinococcus gobiensis
+            dpd  Deinococcus peraridilitoris
+            dsw  Deinococcus radiopugnans
+            dch  Deinococcus soli
+            dab  Deinococcus actinosclerus
+            dpu  Deinococcus puniceus
+            dez  Deinococcus irradiatisoli
+            dwu  Deinococcus wulumuqiensis
+            dfc  Deinococcus ficus
+            dein  Deinococcus sp. AJ005
+            dga  Deinococcus grandis
+            dph  Deinococcus psychrotolerans
+            drd  Deinococcus radiophilus
+            drb  Deinococcus rubellus
+            dah  Deinococcus aetherius
+            daqu  Deinococcus aquaticus
+            dtae  Deinococcus taeanensis
+            dmb  Deinococcus metallilatus
+            dsc  Deinococcus sonorensis
+            deid  Deinococcus sp. D7000
+            tra  Truepera radiovictrix
+            tth  Thermus thermophilus HB27
+            ttj  Thermus thermophilus HB8
+            tts  Thermus thermophilus SG0.5JP17-16
+            ttl  Thermus thermophilus JL-18
+            tsc  Thermus scotoductus
+            thc  Thermus sp. CCB_US3_UF1
+            tos  Thermus oshimai
+            taq  Thermus aquaticus
+            tpar  Thermus parvatiensis
+            tbc  Thermus brockianus
+            tant  Thermus antranikianii
+            tbf  Thermus brevis
+            mrb  Meiothermus ruber DSM 1279
+            mre  Meiothermus ruber DSM 1279
+            mtai  Meiothermus taiwanensis
+            msv  Allomeiothermus silvanus
+            opr  Oceanithermus profundus
+            mhd  Marinithermus hydrothermalis
+            tai  Thermanaerovibrio acidaminovorans
+            cpor  Cloacibacillus porcorum
+            tli  Thermovirga lienii
+            tma  Thermotoga maritima MSB8
+            tmm  Thermotoga maritima MSB8
+            tmi  Thermotoga maritima MSB8
+            tmw  Thermotoga maritima MSB8
+            tmq  Thermotoga maritima Tma100
+            tmx  Thermotoga maritima Tma200
+            tpt  Thermotoga petrophila RKU-1
+            tnp  Thermotoga petrophila RKU-10
+            trq  Thermotoga sp. RQ2
+            tna  Thermotoga neapolitana
+            thq  Thermotoga sp. 2812B
+            thz  Thermotoga sp. Cell2
+            thr  Thermotoga sp. RQ7
+            tle  Pseudothermotoga lettingae
+            tta  Pseudothermotoga thermarum
+            phy  Pseudothermotoga hypogea
+            tme  Thermosipho melanesiensis
+            taf  Thermosipho africanus
+            thp  Thermosipho sp. 1063
+            ther  Thermosipho sp. 1070
+            tfe  Thermosipho ferrireducens
+            fno  Fervidobacterium nodosum
+            fpe  Fervidobacterium pennivorans
+            fia  Fervidobacterium islandicum
+            frr  Fervidobacterium riparium
+            fng  Fervidobacterium ngatamarikiense
+            fgw  Fervidobacterium gondwanense
+            fthl  Fervidobacterium thailandense
+            ocy  Tepiditoga spiralis
+            mpz  Marinitoga piezophila
+            marn  Marinitoga sp. 1137
+            maeo  Marinitoga aeolica
+            ocs  Oceanotoga sp. DSM 15011
+            kol  Kosmotoga olearia
+            kpf  Kosmotoga pacifica
+            mpg  Mesotoga prima
+            minf  Mesotoga infera
+            asac  Athalassotoga saccharophila
+            fva  Fusobacterium varium
+            ful  Fusobacterium ulcerans
+            fmo  Fusobacterium mortiferum
+            fho  Fusobacterium hominis
+            ipo  Ilyobacter polytropus
+            ptra  Piscibacter tructae
+            lba  Leptotrichia buccalis
+            leo  Leptotrichia sp. oral taxon 212
+            leq  Leptotrichia sp. oral taxon 498
+            lsz  Leptotrichia shahii
+            lrug  Leptotrichia rugosa
+            lala  Leptotrichia alba
+            str  Sebaldella termitidis
+            smf  Streptobacillus moniliformis
+            sns  Sneathia vaginalis
+            bana  Bipolaricaulis sanaerobius
+            bih  Bipolaricaulis sibiricus
+            fsh  Fervidibacter sacchari
+            kbn  Kaiserbacteria bacterium NC_groundwater_79_Ag_B-0.1um_58_26
+            mja  Methanocaldococcus jannaschii
+            mfe  Methanocaldococcus fervens
+            mvu  Methanocaldococcus vulcanius
+            mfs  Methanocaldococcus sp. FS406-22
+            mif  Methanocaldococcus infernus
+            mjh  Methanocaldococcus bathoardescens
+            mesg  Methanocaldococcus lauensis SG7
+            mesa  Methanocaldococcus lauensis SG1
+            mig  Methanotorris igneus
+            mmp  Methanococcus maripaludis S2
+            mmq  Methanococcus maripaludis C5
+            mmx  Methanococcus maripaludis C6
+            mmz  Methanococcus maripaludis C7
+            mmd  Methanococcus maripaludis X1
+            mmak  Methanococcus maripaludis KA1
+            mmao  Methanococcus maripaludis OS7
+            mmad  Methanococcus maripaludis DSM 2067
+            mae  Methanococcus aeolicus
+            mvn  Methanococcus vannielii
+            mvo  Methanococcus voltae
+            mmvi  Methanococcus mangrovi
+            mok  Methanothermococcus okinawensis
+            meax  Methanothermococcus jasoni
+            metf  Methanofervidicoccus sp. A16
+            mth  Methanothermobacter thermautotrophicus
+            mmg  Methanothermobacter marburgensis
+            mwo  Methanothermobacter wolfeii
+            mtee  Methanothermobacter tenebrarum
+            metc  Methanothermobacter sp. CaT2
+            mete  Methanothermobacter sp. EMTCatA1
+            metz  Methanothermobacter sp. MT-2
+            metk  Methanothermobacter sp. KEPCO-1
+            mthm  Methanothermobacter sp. THM-1
+            metj  Methanothermobacter sp. THM-2
+            mst  Methanosphaera stadtmanae
+            meb  Methanobrevibacter sp. AbM4
+            mol  Methanobrevibacter olleyae
+            maro  Methanobrevibacter arboriphilus
+            metv  Methanobrevibacter sp. TLL-48-HuF1
+            mine  Methanobrevibacter intestini
+            mel  Methanobacterium lacus
+            mew  Methanobacterium paludis
+            meth  Methanobacterium sp. MB1
+            mfc  Methanobacterium formicicum BRM9
+            mfi  Methanobacterium formicicum DSM1535
+            mcub  Methanobacterium congolense
+            msub  Methanobacterium subterraneum
+            metn  Methanobacterium sp. MZ-A1
+            mett  Methanobacterium sp. BRmetb2
+            meto  Methanobacterium sp. BAmetb5
+            meme  Methanobacterium alkalithermotolerans
+            mfeg  Methanobacterium ferruginis
+            mrid  Methanobacterium aridiramus
+            meac  Methanobacterium nebraskense
+            mfv  Methanothermus fervidus
+            msoc  Methanothermus sociabilis
+            mka  Methanopyrus kandleri
+            afu  Archaeoglobus fulgidus DSM 4304
+            afg  Archaeoglobus fulgidus DSM 8774
+            apo  Archaeoglobus profundus
+            ave  Archaeoglobus veneficus
+            ast  Archaeoglobus sulfaticallidus
+            fpl  Ferroglobus placidus
+            gac  Geoglobus acetivorans
+            gah  Geoglobus ahangari
+            pfu  Pyrococcus furiosus DSM 3638
+            pfi  Pyrococcus furiosus COM1
+            pho  Pyrococcus horikoshii
+            pab  Pyrococcus abyssi
+            pyn  Pyrococcus sp. NA2
+            pya  Pyrococcus yayanosii
+            pys  Pyrococcus sp. ST04
+            pyc  Pyrococcus kukulkanii
+            pwe  Pyrococcus woesei
+            tko  Thermococcus kodakarensis
+            ton  Thermococcus onnurineus
+            tga  Thermococcus gammatolerans
+            the  Thermococcus sp. 4557
+            tha  Thermococcus sp. AM4
+            thm  Thermococcus cleftensis
+            tlt  Thermococcus litoralis
+            tnu  Thermococcus nautili
+            teu  Thermococcus eurythermalis
+            tgy  Thermococcus guaymasensis
+            thv  Thermococcus sp. 2319x1
+            tch  Thermococcus chitonophagus
+            tpep  Thermococcus peptonophilus
+            tpie  Thermococcus piezophilus
+            tgg  Thermococcus gorgonarius
+            tce  Thermococcus celer
+            tbs  Thermococcus barossii
+            tsl  Thermococcus siculi
+            ttd  Thermococcus thioreducens
+            tprf  Thermococcus profundus
+            tpaf  Thermococcus pacificus
+            thy  Thermococcus sp. P6
+            tic  Thermococcus indicus
+            tcq  Thermococcus camini
+            them  Thermococcus aciditolerans
+            tagg  Thermococcus aggregans
+            ppac  Palaeococcus pacificus
+            mba  Methanosarcina barkeri Fusaro
+            mby  Methanosarcina barkeri MS
+            mbw  Methanosarcina barkeri Wiesmoor
+            mbar  Methanosarcina barkeri 227
+            mbak  Methanosarcina barkeri 3
+            mac  Methanosarcina acetivorans
+            mma  Methanosarcina mazei Go1
+            mmaz  Methanosarcina mazei Tuc01
+            mmj  Methanosarcina mazei S-6
+            mmac  Methanosarcina mazei C16
+            mvc  Methanosarcina vacuolata
+            mek  Methanosarcina sp. Kolksee
+            mls  Methanosarcina lacustris
+            metm  Methanosarcina sp. MTP4
+            mef  Methanosarcina sp. WH1
+            meq  Methanosarcina sp. WWM596
+            msj  Methanosarcina siciliae C2J
+            msz  Methanosarcina siciliae HI350
+            msw  Methanosarcina siciliae T4/M
+            mthr  Methanosarcina thermophila TM-1
+            mthe  Methanosarcina thermophila CHTI-55
+            mhor  Methanosarcina horonobensis
+            mfz  Methanosarcina flavescens
+            mhab  Methanosarcina hadiensis
+            metw  Methanosarcina sp. 795
+            mmaj  Methanosarcina mangrovi
+            msds  Methanosarcina sediminis
+            mbu  Methanococcoides burtonii
+            mmet  Methanococcoides methylutens
+            melo  Methanococcoides orientis
+            mmap  Methanococcoides mangrovi
+            msel  Methanococcoides seepicolus
+            mmh  Methanohalophilus mahii
+            mhaz  Methanohalophilus halophilus
+            mpot  Methanohalophilus portucalensis
+            mev  Methanohalobium evestigatum
+            mzh  Methanosalsum zhilinae
+            mpy  Methanolobus psychrophilus
+            mzi  Methanolobus zinderi
+            mmav  Methanolobus mangrovi
+            mseb  Methanolobus sediminis
+            mezk  Methanolobus sp. ZRKC1
+            mhz  Methanomethylovorans hollandica
+            mtp  Methanothrix thermoacetophila
+            mcj  Methanothrix soehngenii
+            mhi  Methanothrix harundinacea
+            mhu  Methanospirillum hungatei
+            mrtj  Methanospirillum purgamenti
+            mlaa  Methanospirillum lacunae
+            mstm  Methanospirillum stamsii
+            mla  Methanocorpusculum labreanum
+            mem  Methanoculleus marisnigri
+            mchk  Methanoculleus chikugoensis
+            msum  Methanoculleus submarinus
+            mrc  Methanoculleus receptaculi
+            mpi  Methanolacinia petrolearia
+            mend  Methanoplanus endosymbiosus
+            mefw  Methanochimaera problematica
+            maqe  Methanofollis aquaemaris
+            mfk  Methanofollis formosanus
+            mou  Methanogenium organophilum
+            mesb  Methanogenium sp. S4BF
+            manq  Methanomicrobium antiquum
+            mbn  Methanoregula boonei
+            mfo  Methanoregula formicica
+            mesk  Methanoregula sp. SKADARSKE-2
+            mpl  Methanosphaerula palustris
+            mpum  Methanocalculus pumilus
+            mpd  Methanocella paludicola
+            mez  Methanocella conradii
+            rci  Methanocella arvoryzae
+            mjk  Methanospirare jalkutatii
+            hal  Halobacterium salinarum NRC-1
+            hsl  Halobacterium salinarum R1
+            hanr  Halobacterium salinarum NRC-34001
+            hdl  Halobacterium sp. DL1
+            hhb  Halobacterium hubeiense
+            hags  Halobacterium sp. GSL-19
+            habo  Halobacterium sp. BOL4-2
+            hno  Halobacterium noricense
+            hlu  Halobacterium litoreum
+            hanx  Halobacterium sp. NMX12-1
+            hsu  Halanaeroarchaeum sulfurireducens HSR2
+            hsf  Halanaeroarchaeum sulfurireducens M27-SA2
+            salr  Salarchaeum sp. JOR-1
+            halr  Halarchaeum sp. CBA1220
+            hje  Halalkalicoccus jeotgali
+            hdo  Halococcus dombrowskii
+            halx  Halorussus limi
+            haxz  Halorussus gelatinilyticus
+            hayc  Halorussus salilacus
+            haxy  Halorussus vallis
+            sali  Salinarchaeum sp. Harcht-Bsk1
+            saim  Salinarchaeum sp. IM2453
+            hara  Natranaeroarchaeum sulfidigenes
+            hma  Haloarcula marismortui ATCC 43049
+            hsin  Haloarcula marismortui ATCC 33800
+            hhi  Haloarcula hispanica ATCC 33960
+            hhn  Haloarcula hispanica N601
+            hab  Haloarcula sp. CBA1115
+            hta  Haloarcula taiwanensis
+            halj  Haloarcula sp. JP-L23
+            hsaa  Haloarcula salina
+            hut  Halorhabdus utahensis
+            hti  Halorhabdus tiamatea
+            hala  Halorhabdus sp. CBA1104
+            hasv  Halorhabdus sp. SVX81
+            habn  Halorhabdus sp. BNX81
+            hmu  Halomicrobium mukohataei
+            halz  Halomicrobium mukohataei JP60
+            hall  Halomicrobium sp. LC1Hm
+            hazp  Halomicrobium sp. ZPS1
+            hali  Halorientalis sp. IM1011
+            hpal  Halorientalis pallida
+            hsn  Halapricum salinum
+            hds  Halapricum desulfuricans
+            hrr  Halosimplex rubrum
+            hpel  Halosimplex pelagicum
+            hlt  Halosimplex litoreum
+            harc  Halococcoides cellulosivorans
+            ssai  Salinirubellus salinus
+            haad  Halocatena salina
+            nph  Natronomonas pharaonis
+            nmo  Natronomonas moolapensis
+            nho  Natronomonas halophila
+            nsal  Natronomonas salina
+            hwa  Haloquadratum walsbyi DSM 16790
+            hwc  Haloquadratum walsbyi C23
+            hvo  Haloferax volcanii DS2
+            hale  Haloferax volcanii wsp1
+            hln  Haloferax volcanii SVX82
+            hme  Haloferax mediterranei
+            hgi  Haloferax gibbonsii
+            hls  Haloferax larsenii
+            hdr  Haloferax denitrificans
+            hbo  Halogeometricum borinquense
+            haq  Haloplanus rubicundus CBA1112
+            haj  Haloplanus rubicundus CBA1113
+            haer  Haloplanus aerogenes
+            hra  Haloplanus salinarum
+            hrl  Haloplanus ruber
+            hlm  Halobellus limi
+            halm  Haloprofundus sp. MHR1
+            hla  Halorubrum lacusprofundi
+            halp  Halorubrum sp. PV6
+            halb  Halorubrum sp. BOL3-1
+            hezz  Halorubrum ezzemoulense
+            halq  Halorubrum sp. CBA1229
+            hss  Halorubrum ruber
+            hsai  Halorubrum salinarum
+            hazz  Halorubrum sp. 2020YC2
+            htp  Halorubrum trapanicum
+            hxj  Halorubrum xinjiangense
+            srub  Salinigranum rubrum
+            hae  Halohasta litchfieldiae
+            halg  Halorarum halophilum
+            halu  Halorarum salinum
+            hmp  Halobaculum magnesiiphilum
+            hre  Halobaculum roseum
+            hrm  Halobaculum rubrum
+            hacb  Halobaculum sp. CBA1158
+            hdf  Halalkaliarchaeum desulfuricum
+            haaa  Halalkaliarchaeum sp. AArc-CO
+            hah  Halophilic archaeon
+            htu  Haloterrigena turkmenica
+            hsal  Haloterrigena salifodinae
+            hakz  Haloterrigena alkaliphila
+            nmg  Natrialba magadii
+            hxa  Halopiger xanaduensis
+            nat  Natrinema gari
+            npe  Natrinema pellirubrum
+            nvr  Natrinema versiforme
+            npl  Natrinema pallidum
+            nay  Natrinema zhouii
+            haly  Natrinema halophilum
+            hjt  Natrinema thermotolerans
+            hlo  Natrinema longum
+            nge  Natronobacterium gregoryi
+            hlc  Natronobacterium lacisalsi
+            hru  Halovivax ruber
+            sawl  Natronosalvus rutilus
+            halv  Natronosalvus halobius
+            nou  Natronococcus occultus
+            hlr  Halostagnicola larsenii
+            naj  Natrarchaeobaculum aegyptiacum
+            nag  Natrarchaeobaculum sulfurireducens AArc-Mg
+            nan  Natrarchaeobaculum sulfurireducens AArc1
+            nara  Natrialbaceae archaeon AArc-T1-2
+            nbg  Natronorubrum bangense
+            nas  Natronorubrum aibiense
+            hda  Natronorubrum daqingense
+            melu  Methanoliparum sp. LAM-1
+            tac  Thermoplasma acidophilum
+            tvo  Thermoplasma volcanium
+            omr  Oxyplasma meridianum
+            pto  Picrophilus oshimae
+            fac  Ferroplasma acidarmanus
+            fai  Ferroplasma acidiphilum
+            cdiv  Cuniculiplasma divulgatum
+            tar  Thermoplasmatales archaeon BRNA1
+            max  Methanomethylophilus alvi
+            mer  Methanomassiliicoccus intestinalis Issoire-Mx1
+            meuz  Methanogranum gryphiswaldense
+            abi  Aciduliprofundum boonei
+            acf  Aciduliprofundum sp. MAR08-339
+            smr  Staphylothermus marinus
+            iho  Ignicoccus hospitalis
+            iis  Ignicoccus islandicus
+            ipc  Ignicoccus pacificus
+            dka  Desulfurococcus amylolyticus 1221n
+            dfd  Desulfurococcus amylolyticus DSM 16532
+            dmu  Desulfurococcus mucosus
+            tag  Thermosphaera aggregans
+            iag  Ignisphaera aggregans
+            hbu  Hyperthermus butylicus
+            pfm  Pyrolobus fumarii
+            pdl  Pyrodictium delaneyi
+            pabi  Pyrodictium abyssi
+            sto  Sulfurisphaera tokodaii
+            soh  Sulfurisphaera ohwakuensis
+            sjv  Sulfurisphaera javensis
+            sso  Saccharolobus solfataricus P2
+            sol  Saccharolobus solfataricus 98/2
+            ssoa  Saccharolobus solfataricus SULA
+            sshi  Saccharolobus shibatae
+            scas  Saccharolobus caldissimus
+            sis  Saccharolobus islandicus L.S.2.15
+            sia  Saccharolobus islandicus M.14.25
+            sim  Saccharolobus islandicus M.16.27
+            sid  Saccharolobus islandicus M.16.4
+            siy  Saccharolobus islandicus Y.G.57.14
+            sin  Saccharolobus islandicus Y.N.15.51
+            sii  Saccharolobus islandicus L.D.8.5
+            sih  Saccharolobus islandicus HVE10/4
+            sir  Saccharolobus islandicus REY15A
+            sic  Saccharolobus islandicus LAL14/1
+            sula  Saccharolobus sp. A20
+            sule  Saccharolobus sp. E5-1-F
+            sai  Sulfolobus acidocaldarius DSM 639
+            sacn  Sulfolobus acidocaldarius N8
+            sacr  Sulfolobus acidocaldarius Ron12/I
+            sacs  Sulfolobus acidocaldarius SUSAZ
+            sulo  Sulfolobus sp. E11-6
+            sull  Sulfolobus sp. S-194
+            mse  Metallosphaera sedula DSM 5348
+            memj  Metallosphaera sedula MJ1HA
+            mpru  Metallosphaera sedula Ron 12/II
+            mcn  Metallosphaera cuprina
+            mhk  Metallosphaera hakonensis JCM 8857 = DSM 7519
+            mten  Metallosphaera tengchongensis
+            mjn  Metallosphaera javensis
+            aho  Acidianus hospitalis
+            aman  Acidianus manzaensis
+            abri  Acidianus brierleyi
+            asul  Acidianus sulfidivorans
+            aamb  Acidianus ambivalens
+            acih  Acidianus sp. HS-5
+            sacd  Sulfodiicoccus acidiphilus
+            sazo  Stygiolobus azoricus
+            csty  Stygiolobus caldivivus
+            step  Sulfuracidifex tepidarius
+            smet  Sulfuracidifex metallicus
+            sahs  Sulfolobales archaeon HS-7
+            pai  Pyrobaculum aerophilum
+            pis  Pyrobaculum islandicum
+            pcl  Pyrobaculum calidifontis
+            pas  Pyrobaculum arsenaticum
+            pyr  Pyrobaculum ferrireducens
+            pog  Pyrobaculum oguniense
+            tne  Pyrobaculum neutrophilum
+            pyw  Pyrobaculum sp. WP30
+            cma  Caldivirga maquilingensis
+            ttn  Thermoproteus tenax
+            vdi  Vulcanisaeta distributa
+            vso  Vulcanisaeta souniana
+            ape  Aeropyrum pernix
+            acj  Aeropyrum camini
+            kcr  Korarchaeum cryptofilum
+            nmr  Nitrosopumilus maritimus
+            nir  Nitrosopumilus sediminis
+            nkr  Nitrosopumilus koreensis
+            nid  Nitrosopumilus piranensis
+            nin  Nitrosopumilus adriaticus
+            niw  Nitrosopumilus sp. SW
+            ncl  Nitrosopumilus cobalaminigenes
+            nox  Nitrosopumilus oxyclinae
+            nue  Nitrosopumilus ureiphilus
+            nip  Nitrosopumilus sp. K4
+            nzt  Nitrosopumilus zosterae
+            nct  Nitrosomarinus catalinensis
+            nic  Nitrosarchaeum sp. AC2
+            nga  Nitrososphaera gargensis
+            nvn  Nitrososphaera viennensis
+            nev  Nitrososphaera evergladensis
+            taa  Nitrosocosmicus oleophilus
+            nfn  Nitrosocosmicus franklandianus
+            ncv  Nitrosocaldus cavascurensis
+            ndv  Nitrosotalea devaniterrae
+            csy  Cenarchaeum symbiosum
+            nbv  Nitrosopelagicus brevis
+            tah  Nitrosotenuis cloacae
+            niu  Nitrosotenuis sp. DW1
+            flt  Fermentimicrarchaeum limneticum
+            agw  Archaeon GW2011_AR10
+REACTION    R10089  C00117 + C00118 + C00064 -> C00018
+COMPOUND    C00117  D-Ribose 5-phosphate
+            C00118  D-Glyceraldehyde 3-phosphate
+            C00064  L-Glutamine
+            C00018  Pyridoxal phosphate
+REFERENCE   PMID:17822383
+  AUTHORS   Fitzpatrick TB, Amrhein N, Kappes B, Macheroux P, Tews I, Raschle T
+  TITLE     Two independent routes of de novo vitamin B6 biosynthesis: not that different after all.
+  JOURNAL   Biochem J 407:1-13 (2007)
+            DOI:10.1042/BJ20070765
+REFERENCE   PMID:16030023
+  AUTHORS   Raschle T, Amrhein N, Fitzpatrick TB
+  TITLE     On the two components of pyridoxal 5'-phosphate synthase from Bacillus subtilis.
+  JOURNAL   J Biol Chem 280:32291-300 (2005)
+            DOI:10.1074/jbc.M501356200
+REFERENCE   PMID:16157873
+  AUTHORS   Tambasco-Studart M, Titiz O, Raschle T, Forster G, Amrhein N, Fitzpatrick TB.
+  TITLE     Vitamin B6 biosynthesis in higher plants.
+  JOURNAL   Proc Natl Acad Sci U S A 102:13687-92 (2005)
+            DOI:10.1073/pnas.0506228102
+///

@@ -14,3 +14,5 @@ __pycache__/
 # verifier model dumps (regenerable)
 integration/verify/**/*.json
 !integration/verify/**/*summary*.json
+# downloaded third-party literature/model files (re-fetch per research/sterol scripts)
+research/sterol/lit/

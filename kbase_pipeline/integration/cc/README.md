@@ -4,6 +4,213 @@
 (`trackA_v2/results/full/Caecom1_full.fbamodel.json`, 830 reactions / 387 genes, genome 276551/10/1, all stored
 reversible) through stages s0-s10 and apply fixes C1, C2, C3, V1 and X1. They import and wrap the round-2 code.
 
+## Version 2 (2026-11-20): glycogen/ACP carbon (C-D2), gene links (C-4), tetrahymanol (C-5)
+
+**Status of the biomass variants (v2).**
+
+| variant | status | sim. growth h-1 | gapfill-medium growth h-1 |
+|---|---|---|---|
+| **bio1_tetrahymanol_hemin** | **recommended (literature + genome)** | 0.450543 | 0.455037 |
+| bio1_nosterol_noheme | iNlan20 convention | 0.453057 | 0.457187 |
+| bio1_nosterol_hemin | iNlan20 convention (+ hemin) | 0.451941 | 0.456051 |
+| bio1_ergosterol_noheme | not supported (sensitivity only) | 0.453057 | 0.457187 |
+| bio1_ergosterol_hemin | not supported (sensitivity only) | 0.451941 | 0.456051 |
+
+- Ergosterol: Caecom1 has no ERG1 / ERG11 / ERG25 / ERG3 gene and 0 P450 domains (`../../research/sterol/genome_evidence_Caecom1_vs_Phchr4_2.tsv`), so these variants only test a sterol supplement.
+- All numbers: final v2 run on poplar (`/scratch/afreiburger/biot_poplar/integration_ccv2/cc/results_v2`, PYTHONHASHSEED 0, 16:09-16:22 CST), copied to `results_v2/` (tables) and `models_v2/` (gitignored). The v1 outputs in `results/` and `models/` are unchanged.
+- Run: `CC_ROOT=/scratch/afreiburger/biot_poplar/integration_ccv2 bash sync_poplar.sh`, then on poplar `CC_ROOT=<root> CC_OUT=cc/results_v2 nohup bash code/kbase_pipeline/integration/cc/run_cc_full.sh` (about 13 min). The v2 build uses its own poplar root, a hard-linked copy of the shared code tree; `sync_poplar.sh` refuses to sync when a shared input differs from git HEAD. FVA workers are capped at `BIOT_PROCESSES` (4).
+- Nothing was saved to KBase and no git commit was made.
+
+### C-D2: glycogen and polymer carbon accounting
+
+**Finding.** Caecom1 did not have the Phchr4_2 glycogen problem. The v1 chain had already rewritten the branching enzyme rxn09399 to 4 amylose + H2O -> glycogen (C24H42O21), so no glycogen reaction created carbon. The v1 strict residual of 0.0245 C-mmol/gDW/h (all 4 variants) came from the acyl-carrier protein instead:
+- the draft writes ACP as `HRS` and every acyl-ACP as acyl-`RS`, with the 4'-phosphopantetheine arm hidden in R; apo-ACP is `HOR`;
+- so CoA + apo-ACP -> PAP + ACP (rxn06023) loses 11 C per turnover, and bio1 (ACP consumed, apo-ACP released, 0.0049 each) carries that carbon into biomass uncounted: 0.0049 x 11 x 0.4545 = 0.0245.
+
+**Changes (`cc_full_lib.apply_polymer_units`, `rescale_glycogen_biomass`; they replace `cc_curation.apply_polymer_repairs` at s1, in the gapfill candidate pool and after every gapfill integration).**
+1. One glycogen unit = one anhydroglucosyl residue, C6H10O5 (162.14 g/mol). cpd00155 (c0, e0) gets that formula. Every DB and template glycogen synthase, phosphorylase and glucosidase already transfers one residue per turnover.
+2. rxn09399 (branching enzyme) goes back to the DB stoichiometry, 1 amylose residue -> 1 glycogen residue (the v1 4:1 rewrite is undone). Amylose keeps its v1 formula C6H10O5.
+3. Pool reactions on the residue basis: rxn10348 (alpha-amylase) becomes 5 amylose + H2O -> maltopentaose. Rewrites for the glycogen(n-1)-carrier reactions rxn09398, rxn08615, rxn05740 and rxn10533 are defined, but the round-2 blacklist already excludes them (DB mass imbalance). Any polymer reaction still C-unbalanced is blocked: in the pool these are the starch reactions rxn06094 and rxn06096 (starch C36 vs amylose C6) and rxn10363 (glycogen phosphorylase on branching glycogen). None of them is in the model.
+4. bio1 glycogen coefficient, at constant glycogen mass:
+   - 0.347863 mmol/gDW x M(C24H42O21) 666.578 g/mol = 231.88 mg/gDW;
+   - 231.88 / M(C6H10O5) 162.141 = **1.430104 mmol residues/gDW** (factor 4.1111, not 4, because the C24 formula includes one H2O per 4 residues);
+   - glycogen carbon rises from 8.349 to 8.581 C-mmol/gDW (+2.8 %). Log: `results_v2/CCF_s1_glycogen_unit_rescale.tsv`.
+5. ACP family (34 metabolites at s1, e.g. ACP HRS -> C11H22N2O7PS, butyryl-ACP C4H7ORS -> C15H28N2O8PS, apo-ACP HOR -> HO): the DB formula with the carrier-protein R group omitted. The protein appears unchanged on both sides of every reaction, so every ACP reaction stays balanced, and the independent checker (which treats any R formula as unknown) can now count the carbon.
+6. Other biomass polymers: there are none. bio1 contains glycogen, and trehalose is a defined disaccharide (C12H22O11, made by TPS1/TPS2, balanced). Glucan, chitin and mannan are not in the Caecom1 bio1. The non-biomass polymer species with R-dropped draft formulas (cellulose / 1,3-beta-glucan / 1,4-beta-mannan `C6H10O52`, chitin `C8H13NO52`, starch `C12H20O102`) have the right carbon count. They carry no flux at the optimum and were not changed (they are the 6 pre-existing E-test flags of the independent checker).
+
+**Strict carbon balance** (C_in - C_out - mu x biomass C, every species counted with the carbon written in its formula; s9 `CCF_s9_strict_carbon_balance.tsv`):
+
+| | v1 models (C24 glycogen, ACP `HRS`) | v2 models |
+|---|---|---|
+| residual, all variants (C-mmol/gDW/h) | 0.0245 (rxn06023) | **0.0** (all 5; also 0.0 in the independent checker's F test) |
+| C-unbalanced reactions carrying flux | rxn06023_c0 | none |
+
+Growth effect: v2 growth on the simulation medium is now sugar-limited (glucose, sucrose, maltose and malto-oligosaccharides at their bounds). With the v1 glycogen carbon (1.39145 residues) bio1_nosterol_noheme would grow at 0.454274 instead of 0.453057, so the residue basis explains most of the change from v1 (0.454549, which was capped by cysteine uptake).
+
+### C-4: gene links for gapfilled reactions
+
+**Why the links were missing (v1 code).**
+- `hydrogenosome_cc/scripts/cc_gapfill.py` `integrate()` (l. 388-416) sets `gpr_status = "gapfilled_no_gene"` on every integrated reaction (l. 405) and never writes a GPR.
+- The genes it does find come from `evidence_class()` (l. 366-385) through `_ec_gene_index()` (l. 352-363). That index holds CDD/Pfam/TIGR domain descriptions that quote an EC (`cazyme_gating/cache/dms_2959_59_2.json`), not KOfam. They are written only to the report column `domain_EC_genes(not used as GPR)` (l. 411).
+- v1 s4 (`cc_full_lib.vitamin_gene_additions`, v1 l. 893) used only the curated `VITAMIN_ECS` / `PRECURSOR_ECS`. The Phchr4_2 F4 KEGG-module pass (`../pc/evidence.py` `module_reaction_support` / `vitamin_candidates`) had not been ported, and there was no amino-acid module at all. So the BCAA, citrate-synthase and purine steps reached the model only through gene-less gapfill.
+
+**(a) s4 KEGG-module pass (`kegg_module_additions`; table `results_v2/CCF_s4_kegg_module_pass.tsv`).**
+- Modules: the 2026-11-13 vitamin + bio1-precursor snapshot (M00034, M00048, M00050, M00115, M00119, M00120, M00123-M00127, M00133, M00134, M00573, M00577, M00840, M00841, M00895-M00899, M00911-M00913, M00916, M00950, map00790_pABA, map00760_NADK).
+- The amino-acid modules of the Pc v2 pass (M00010, M00015, M00022-M00026, M00028, M00030, M00433, M00570, M00844, M00845, map00220_CPSA, map00250_GDH; copied at 15:37 CST, md5 in `inputs/README_kegg_snapshot.txt`).
+- Terpenoid backbone M00095, M00849 and M00367 (fetched 2026-11-20). M00849's archaeal steps have no Caecom1 gene. Its K00054 class II HMGR, and the HMGR ECs in general, are excluded here: C-5 adds HMGR with a cofactor decision.
+- Rules: KEGG RN -> ModelSEED via DB aliases (EC fallback); gene support = KOfam-assigned genes of the line's KO; Fungi-template reactions only; O2/H2O2/O2- reactions never added; NAD forms of NADPH-only DHFR never added.
+- Direction: Fungi template, then DB, then the module's REACTION line (main substrate -> product, using the reaction's own KEGG alias), else reversible. Aminotransferases (EC 2.6.1.-) stay reversible, because M00119 runs the valine aminotransferase in the degradation direction.
+- Decisions: 29 ADD_gene_supported, 11 ADD_localisation_duplicate (c0 copies of m0-only enzymes, flagged), 94 present, 50 missing_no_gene, 41 not in the template, 2 NOT_added (DHFR-NAD rxn00684; NadB-O2 rxn00338), 2 excluded (HMGR rxn01500 / rxn01501).
+
+| module group | reactions added (genes) |
+|---|---|
+| Arg | NAGS rxn00192_c0 dup (gene_7878), ornithine acetyltransferase rxn01636_c0 dup (gene_7878), NAGK rxn01917_c0 and NAGSA-DH rxn02465_c0 (gene_1739, gene_16704) |
+| Glu (M00010) | citrate synthase rxn00256_c0 (gene_680), IDH-NAD rxn00505_c0 and IDH-NADP rxn00198_c0 dup (gene_3000) |
+| His | rxn02160_c0 (gene_3237), HisC rxn02320_c0 (gene_13394), rxn02835_c0 (gene_1915), rxn03135_c0 (gene_12640) |
+| Ile/Val | Thr deaminase rxn00737_c0 dup, ALS rxn08043_c0 dup (gene_9762/13095/13851), KARI rxn03435_c0 dup + rxn03436_c0 (gene_2920), DHAD rxn03437_c0 (gene_1766), BCAT rxn01575_c0 (gene_1622) |
+| Lys | homocitrate synthase rxn00202_c0 (gene_6865/12108), homoaconitase rxn02466_c0 + rxn03034_c0 dup (gene_895/2642), HIDH rxn01419_c0 (gene_7837), AAR rxn06675_c0 / rxn06802_c0 (gene_14270) |
+| Phe / Pro / Trp | rxn01000_c0 (gene_7811) / rxn00931_c0 (gene_2695), rxn02373_c0 (gene_19885) / anthranilate synthase rxn00726_c0 (gene_2300/2301/2327) |
+| folate | Fol1 c0 copies rxn02200/02201/02503/02504_c0 (gene_10388), rxn03167_c0 (alkaline phosphatases gene_55/1014; module KO K01077) |
+| pantothenate / CoA | Val aminotransferase rxn00903_c0 (gene_1622), PPCS rxn12512_c0 (gene_7138) |
+| purine | GAR synthetase rxn02895_c0 (gene_6229), GMP synthase rxn00916_c0 (gene_1401), PurK/PurE rxn05114_c0 / rxn05115_c0 (gene_9204/15723) |
+| pyridoxal | rxn03445_c0 (gene_11274, SerC/PdxF) |
+| terpenoid | HMG-CoA synthase (DB form) rxn01454_c0 (gene_1463/11410) |
+
+s4 adds 72 reactions in all: 30 from the v1 vitamin-EC pass, 40 from the module pass and 2 from C-5. Every s4 audit stays 0.
+
+**(b) s7/s8 KOfam GPRs on gapfilled reactions (`attach_kofam_gprs_to_gapfilled`; every row in `results_v2/CCF_s7_s8_kofam_gpr_attachments.tsv`).**
+- Rule: GPR = OR(genes) only when a gene is KOfam-assigned (score/threshold >= 1, any rank) to a KO whose EC equals one of the reaction's full DB ECs.
+- It applies to single-compartment, non-boundary, non-token reactions without a GPR. Pfam/CDD and sub-threshold evidence are never used.
+- Status `gapfilled_kofam_gene(EC-exact)`. 11 distinct reactions, 50 attachments over the 5 variants:
+
+| reaction | DB EC | GPR (KO, score/threshold, rank) | variants |
+|---|---|---|---|
+| rxn00137_c0 | 3.1.3.7 | gene_7693 (K01082 1.447 r1) | 5 |
+| rxn00605_c0 TPS1 | 2.4.1.15 | gene_782/11969 (K00697 r1), gene_1606/3355/13576 (K16055 r1) | 5 |
+| rxn00898_c0 DHAD | 4.2.1.9 | gene_1766 (K01687 1.600 r1) | 5 |
+| rxn02185_c0 ALS | 2.2.1.6 | gene_9762/13095 (K01652 r1), gene_13851 (K01653 4.971 r1) | 5 |
+| rxn02186_c0 KARI | 1.1.1.86 | gene_2920 (K00053 6.823 r1) | 5 |
+| rxn06023_c0 AcpS | 2.7.8.7 | gene_6456, gene_7066 (K00997 ~1.13, **rank 3**; gene_7066 is the FAS) | 5 |
+| rxn09399_c0 GBE | 2.4.1.18 | gene_917/6787/6789 (K00700 r1) | 5 |
+| rxn00527_c0 Tyr-AT | 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 | gene_2673 (K14454 GOT, 2.6.1.1), gene_13394 (K00817 HisC, 2.6.1.9) - **multi-EC DB record** | 5 |
+| rxn00346_c0 panD | 4.1.1.11;4.1.1.15 | gene_1073 (K01580 **glutamate** decarboxylase, matched 4.1.1.15) - **multi-EC DB record** | 5 (s7 in 4, s8 in tetrahymanol) |
+| rxn00306_c0 / rxn00520_c0 SCS | 6.2.1.4 | gene_5864 (K01900 r1), gene_3139/6874 (K01899 **rank 2**); OR of both subunits (not AND) | 3 / 2 |
+
+- The multi-EC rows meet the rule only through a secondary EC of the DB record, so the activity on this substrate is an inference. They are flagged `kofam_ec_exact_multi_ec`. rxn00346 matters: it flips the pantothenate case (below).
+- Rank-1 vs any rank: rank>1 rows are used for rxn06023 (both genes, rank 3) and for the K01899 genes gene_3139 / gene_6874 on rxn00306 / rxn00520 (rank 2). Every other attached gene is rank 1, and each of these reactions also has a rank-1 gene except rxn06023.
+- Round-3 scan rerun (`../verify/round3/geneless_with_gene_scan.py`, unchanged, `results_v2/verify_v2/scan_v2Cc_*.tsv`): **0** gene-less reactions with an EC-exact rank-1 KOfam gene in all 5 models (v1: 18, of which 17 carried flux).
+
+**Vitamin cases, re-derived** (`CCF_s9_vitamin_cases.tsv`; identical in all 5 variants except where noted). Route counts are the pFBA route with every gapfill reaction open, as s4 additions / s7 gapfilled + KOfam GPR / s8 gapfilled + KOfam GPR / s7 gene-less / s8 gene-less:
+
+| vitamin | case v2 | route counts (nosterol_hemin; tetrahymanol) | v1 case |
+|---|---|---|---|
+| folate | gapfilled gene-less (s8) | 9/0/0/1/5 | gapfilled gene-less (s8) |
+| thiamine | gapfilled gene-less (s8) | 5/0/0/2/7 | gapfilled gene-less (s8) |
+| riboflavin | gapfilled gene-less (s8) | 9/0/0/3/3 | gapfilled gene-less (s8) |
+| pantothenate / CoA | genes + s4 additions + gapfilled with KOfam GPR (s7; s7+s8 in tetrahymanol) **[via the secondary EC of rxn00346: GAD gene_1073 as aspartate decarboxylase]** | 10/4/0/5/2; 10/3/1/5/2 | gapfilled gene-less (s8) |
+| pyridoxal | genes (draft route) | 4/0/0/2/2 | genes (draft route) |
+| NAD | genes + added reactions (s4) | 10/0/0/4/2 | genes + s4 |
+| biotin | uptake only | - | uptake only |
+
+- Without the rxn00346 GAD inference, pantothenate is again a candidate auxotrophy: there is no panD gene.
+- Folate, riboflavin and thiamine have no gene for pabB/pabC, RibB/RibE (3.5.4.26 / 2.5.1.9 / 4.1.99.12) or ThiC/THI4. Their s4 module additions (the Fol1 c0 copies, purine steps) do sit on the routes.
+- The independent checker blocks ALL gene-less reactions, including generic s7 steps such as adenylosuccinate lyase rxn00800/rxn03136 (no KOfam gene for 4.3.2.2) and aconitase rxn00973. With that stricter test only PLP is made de novo (indep_verify G).
+
+### C-5: tetrahymanol (recommended variant)
+
+**Route** (s4, `results_v2/CCF_s4_tetrahymanol_route.tsv`): acetyl-CoA -> acetoacetyl-CoA (rxn00178, gene_5850) -> HMG-CoA (rxn30701 / rxn01454, gene_1463) -> **mevalonate (HMGR rxn01501_c0, NADPH, reductive only, gene_1025; added)** -> MVK rxn01607 (gene_2484) -> PMVK rxn02322 (gene_8190) -> MVD rxn00829 (gene_4933) -> IDI rxn00830 (gene_106) -> GPP / FPP rxn01213_c0 / rxn01466_c0 (gene_1643; already in the draft, so the research table's 'absent from model' note is outdated) -> squalene (rxn00498 + rxn02062 NADPH / rxn28880 NADH / rxn04147, all gene_12122, draft) -> **tetrahymanol (rxn02064_c0, squalene + H2O, forward only, gene_7790; added by hand)**. The only missing steps were HMGR and rxn02064.
+
+**HMGR cofactor: NADPH (rxn01501, EC 1.1.1.34).** Evidence in `inputs/hmgr_cofactor_evidence/` (alignment script, UniProt references, PubMed abstracts).
+- At the Pseudomonas mevalonii NAD-specificity residue Asp146 (Friesen et al. 1996, PMID 8810898), gene_1025 has **Cys**. Every NAD(H)-specific class II enzyme (P. mevalonii, B. cenocepacia, D. acidovorans) and the dual A. fulgidus enzyme has Asp there; the NADPH enzymes have Tyr.
+- At the Leu152 position before the GGG loop, gene_1025 has **Arg**, as the NADPH-preferring S. pneumoniae (Miller & Kung 2018, PMID 29224355) and E. faecalis MvaE do (K-R-GGG). The NADH enzymes have G/N-L-GGG.
+- This is a sequence inference; no Caecom1 activity has been measured.
+- The NADH form rxn01500 is blacklisted in the gapfill, because both forms together would act as a transhydrogenase.
+- Sensitivity: the NADH form gives the same growth (0.450543) and ATP (4.0; 54 ATP per tetrahymanol).
+
+**Biomass.** bio1_tetrahymanol_hemin = bio1_nosterol_hemin (the 5 template sterols and UQ8 removed, heme kept and supplied as hemin) + tetrahymanol cpd03625 at **0.005 mmol/gDW** (2.14 mg/gDW). The coefficient is an **assumption**; no measured content exists. The medium is MaltExtract_anaerobic(+_gapfill)_hemin, the same as the _hemin variants, so no new Media object is needed.
+
+**Acceptance for the route** (`CCF_s9_tetrahymanol_route_checks.tsv`, all pass):
+- tetrahymanol demand with the O2/H2O2/O2- exchanges closed is 0.726, and no O2-, H2O2- or O2--containing reaction is in its route;
+- 0 with no carbon source;
+- the anaerobic glucose ATP yield falls from 4.0 to 3.46 when 0.01 tetrahymanol per glucose is forced, an ATP cost of 54 mol ATP per mol tetrahymanol: the route consumes ATP, it does not create it;
+- NAD(P)H and reduced-Fd drains with no carbon are 0;
+- the independent checker passes all tests on this model.
+
+**Coefficient sensitivity** (`CCF_s10_tetrahymanol_sensitivity.tsv`, final model, no re-gapfill):
+
+| tetrahymanol mmol/gDW (mg/gDW) | growth sim. | growth gapfill med. | ATP/glucose | route ATP cost mmol/gDW (% of bio1 GAM 60) |
+|---|---|---|---|---|
+| 0 | 0.451945 | 0.456467 | 4.0 | 0 |
+| 0.002 (0.86) | 0.451383 | 0.455894 | 4.0 | 0.108 (0.18 %) |
+| **0.005 (2.14)** | **0.450543** | **0.455037** | 4.0 | 0.270 (0.45 %) |
+| 0.012 (5.15) | 0.448595 | 0.453050 | 4.0 | 0.648 (1.08 %) |
+| HMGR blocked | 0 | 0 | - | - |
+
+### v2 acceptance (`CCF_s9_acceptance.tsv`, all 5 variants)
+
+| test | value (all 5) |
+|---|---|
+| ATP / GTP / PPi from nothing, every compartment, H+ open/closed, O2 closed/offered | 0 |
+| reductant drains incl. reduced Fd; electron creation with 10 free ATP | 0 / 0 |
+| O2 / H2O2 / superoxide production with their exchanges closed (2 media, every compartment) | 0 / 0 / 0 |
+| net O2 production with O2 uptake open (biomass closed; FVA at max growth) | 0 |
+| reactions open in a DB-forbidden direction (H2O-tolerant matcher) | 0 |
+| ATP per carbon, every C exchange | max 0.667 (glucose, malto-oligosaccharides) |
+| STRICT carbon balance at max growth | 0 |
+| growth on inorganic ions only | 0 |
+
+**Independent checker** (`../verify/round3/indep_verify.py`, unchanged; `results_v2/verify_v2/v2Cc_*_summary.json`), all 5 models:
+- A, energy/redox creation: 0/88 failures. B, O2/H2O2/O2- with O2 closed: 0/28.
+- C1, structural oxidant violations: 0. C2, net O2 secretion: 0.
+- D: no non-whitelisted reaction is open against the DB; at the optimum only GAPDH rxn00781 carries flux against the DB, plus SDH/FRD rxn00288_m0 (0.05) in ergosterol_hemin and tetrahymanol_hemin; both are whitelisted.
+- E: the same 6 flags as v1 (CELLU-e pseudo-polymer; cellulose / 1,3-beta-glucan at 4 ATP per C6 unit).
+- F: residual 0 (v1: 0.024).
+- G: gene-less with KOfam gene 0.
+- I: 41-42 H2O-consuming one-direction reactions. New: homocitrate synthase, HMG-CoA synthase rxn01454, homoaconitase and squalene-tetrahymanol cyclase, all in the correct biosynthetic direction. Gone: v1 rxn09399.
+
+**s10** (`CCF_s10_*`):
+- Anaerobic glucose ATP is 4.0 in all 5 variants. With the bifurcating hydrogenase rxn16350_m0 off, or all hydrogenases off, or PFOR off, it is 3.0; with PFOR-only Fd halving it is 3.333.
+- The max-ATP spectrum is 4 H2 + 2 acetate + 2 CO2.
+- Blank growth on the simulation medium: see the table at the top. Products, e.g. tetrahymanol: H2 30.85, acetate 15.44, CO2 15.10, formate 0.06.
+- +cellulose (10 glc-eq, placeholder): 0.454549 in every variant (the L-cysteine cap of v1).
+
+**Gapfill sizes (s7 / s8 per variant):** nosterol_noheme 53/15, nosterol_hemin 52/15, ergosterol_noheme 53/15, ergosterol_hemin 52/15, tetrahymanol_hemin 52/16. v1: 64-67 / 18-20. Final models have 1716-1717 reactions and 578 genes (v1: 1690-1692 / 552).
+
+**Determinism.** Two full runs from s0 (PYTHONHASHSEED 0 and 4242, `cc/results_v2` and `cc/results_v2_rerun` on poplar):
+- all 17 stage and final model JSONs are md5-identical;
+- 43 of 47 tables are byte-identical, and the other 4 differ only in `seconds` / `build_s` / CCF_meta timing (`results_v2/verify_v2/determinism_compare_runs.txt`).
+
+**KBase export (no save).** Scripts are in `../export/v2/` (copies of the git-HEAD export scripts with v2 paths). The genome_ref is 276551/10/1 and the template 12998/5/7. Every object passes the round trip, typespec (0 jsonschema errors), the ATP matrix, growth and the KBase-Media checks.
+- The exported glycogen is C6H10O5 with coefficient 1.430104, the ACP family has the new formulas, HMGR rxn01501 is '<' and rxn02064 is '>'.
+- Payload provenance: script `kbase_pipeline/kbase_export/export_fbamodel.py`, command line `integration/export/v2/build_exports_v2.py`.
+- Validator fix in the v2 copy: the inherited `+cellulose` growth check set the glucan bound before `L.growth` re-applied the medium, so it tested blank growth. That was invisible in v1, where both were cysteine-capped.
+
+| object (ws 276551) | payload md5 | bytes | in ws |
+|---|---|---|---|
+| Caecom1_cc_full_final_bio1_nosterol_noheme | 3b9007eecd80fadc1e0e99b4bd1aad9e | 2415382 | yes (43) -> version 2 |
+| Caecom1_cc_full_final_bio1_nosterol_hemin | cc6f52db7fbe1e79231faf9834cf36de | 2414294 | yes (44) -> version 2 |
+| Caecom1_cc_full_final_bio1_ergosterol_noheme | 8712d371c42af4785b67e98c0a315c4f | 2415567 | yes (45) -> version 2 |
+| Caecom1_cc_full_final_bio1_ergosterol_hemin | 784cd0c206c44342ba217cb25d64550d | 2414405 | yes (46) -> version 2 |
+| **Caecom1_cc_full_final_bio1_tetrahymanol_hemin** | 84c77d4865a40a38e7a2caa9af77530b | 2415215 | new |
+
+Payloads: `../export/v2/payloads/<name>.save_objects.json` (manifest `payload_manifest.json`). Validation: `../export/v2/results/`. Refreshed read-only ws listing: `../export/v2/checks/kbase_readonly_checks.json`. No new Media payload is needed.
+
+**Open issues (v2).**
+1. **The pantothenate case depends on rxn00346 <- GAD gene_1073** (a secondary EC of the multi-EC DB record). The same is true of rxn00527 <- HisC. The rule as given admits them; reject them if only the primary EC should count.
+2. **Localisation.** 11 c0 copies of m0-only enzymes were added (flagged `localisation_duplicate`). The hydrogenosomal versus cytosolic location of BCAA, Lys, Arg and Fol1 activity is not resolved.
+3. **Subunit logic.** The SCS GPR from C-4b is OR over the alpha and beta genes, not AND.
+4. **No measured tetrahymanol content.** The 0.005 coefficient is an assumption (sensitivity above). HMGR NADPH is a sequence inference.
+5. Unchanged from v1: no de novo cysteine (no sulfate-assimilation genes); spermidine through the gene-less homospermidine route; the bifurcating-hydrogenase inference (4 vs 3 ATP); the malt-extract medium is a collaborator question.
+
+**v2 files.**
+- Code: `cc_full.py`, `cc_full_lib.py` (v2 section at the end), `run_cc_full.sh` / `sync_poplar.sh` (CC_ROOT / CC_OUT), `make_kegg_tables_cc.py`, `verify/v2_verify.sh` (determinism + independent checker + gene-less scan on poplar), `verify/summarize_v2.py` (-> `results_v2/summary_v2.md`).
+- Inputs: `inputs/` (KEGG snapshot + `README_kegg_snapshot.txt` with md5s; `hmgr_cofactor_evidence/`).
+- Outputs: `results_v2/` (all CCF_ tables; new: `CCF_s1_glycogen_unit_rescale`, `CCF_s4_kegg_module_pass`, `CCF_s4_tetrahymanol_route`, `CCF_s7_s8_kofam_gpr_attachments`, `CCF_s9_strict_carbon_balance`, `CCF_s9_o2_open`, `CCF_s9_tetrahymanol_route_checks`, `CCF_s10_tetrahymanol_sensitivity`), `results_v2/verify_v2/`, `models_v2/` (gitignored).
+- Export: `../export/v2/{build_exports_v2,validate_exports_v2,build_payloads_v2,kbase_readonly_checks_v2}.py`, `out/`, `results/`, `payloads/`, `checks/`.
+
+
+## Version 1 (integration rounds 2-3; outputs in `results/`, `models/`)
+
 **Integration round 2 (second verification, 2026-11-13).** Some direction layers that were Cc-only now live in the shared
 library `atp_harness/biot_model_tools.py`, so the P. chrysosporium chain uses the same rules. These are: the DB whitelist,
 the direction corrections, the oxidant rule, the carboxylase rule, H2O-tolerant DB orientation, and the hydrolysis-rule

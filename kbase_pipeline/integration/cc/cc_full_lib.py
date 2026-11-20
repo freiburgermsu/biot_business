@@ -556,7 +556,7 @@ def oxidant_creation_test(model, media_sets, route=True, tol=1e-7):
     that has the species. Every value must be 0. 'ALL_OPEN' = every EX_ uptake open (-1000) except the oxidants."""
     rows = []
     for mlabel, med in media_sets.items():
-        for cpd, nm in ((O2, "O2"), (H2O2, "H2O2")):
+        for cpd, nm in ((O2, "O2"), (H2O2, "H2O2"), (SUPEROX, "superoxide")):   # v2: superoxide added
             for met in sorted([x for x in model.metabolites if bt.base_id(x) == cpd], key=lambda x: x.id):
                 with model:
                     if med == "ALL_OPEN":
@@ -1048,7 +1048,9 @@ def add_cazyme_layer_full(model, ds_by_substrate=None):
 # C2: biomass variants 2 x 2
 # ======================================================================================
 HEME = "cpd00028"
-VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin"]
+# v2: + bio1_tetrahymanol_hemin (C-5; recommended). The 4 v1 variants are kept for comparison.
+VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin",
+            "bio1_tetrahymanol_hemin"]
 SUPPLEMENTS = {"ergosterol": {"cpd01170": (-1.0, 1000.0)}, "hemin": {HEME: (-1.0, 1000.0)}}
 
 
@@ -1119,3 +1121,920 @@ def make_biomass_variants_2x2(model, tpl_data):
         model.add_reactions([t])
         log.append({"action": "added_transport", "id": t.id, "detail": src + ": " + t.build_reaction_string()})
     return log
+
+
+# ======================================================================================================================
+# v2 (2026-11-20): C-D2 polymer / carrier carbon accounting, C-4 gene links (KEGG-module pass + post-gapfill KOfam GPRs),
+# C-5 tetrahymanol. Everything below is new in v2; nothing above was changed except where marked 'v2'.
+# ======================================================================================================================
+def _elements(formula):
+    """{element: count} of a formula string ('R' kept as an element); {} for empty/None."""
+    out = {}
+    for el, n in re.findall(r"([A-Z][a-z]?)(\d*\.?\d*)", formula or ""):   # decimals: cellulose-acetate units (DS)
+        out[el] = out.get(el, 0) + ((float(n) if "." in n else int(n)) if n else 1)
+    return out
+
+
+def _formula(el):
+    """Hill order (C, H, then alphabetical) from an element dict; zero counts dropped."""
+    keys = [k for k in ("C", "H") if el.get(k)] + sorted(k for k in el if k not in ("C", "H") and el[k])
+    return "".join(f"{k}{el[k] if el[k] != 1 else ''}" for k in keys)
+
+
+def explicit_carbon(met):
+    """Carbon atoms written in the formula (an R group counts 0 C); None if the species has no formula at all."""
+    if not met.formula or "*" in met.formula:
+        return None
+    return _elements(met.formula).get("C", 0)
+
+
+# ---------------------------------------------------------------------------------------------------------------- C-D2
+# One glycogen unit = one anhydroglucosyl residue C6H10O5 (162.14 g/mol). ModelSEED stores glycogen cpd00155 as
+# C24H42O21 (4 residues + H2O), while every DB / Fungi-template glycogen synthase, phosphorylase and glucosidase adds or
+# removes ONE residue per turnover (rxn13300, rxn13297, rxn10533, rxn05740; template rxn09398/rxn08615 through the
+# glycogen(n-1) carrier). The v1 chain had instead rewritten the branching enzyme rxn09399 to 4 amylose + H2O ->
+# glycogen (C24); v2 uses the residue as the unit everywhere and rescales the biomass coefficient at constant mass.
+GLYCOGEN, AMYLOSE, GLYCOGEN_N1, BRANCHING_GLYCOGEN, STARCH = "cpd00155", "cpd11735", "cpd15302", "cpd15413", "cpd11657"
+GLYCOGEN_DB_FORMULA, GLUCOSYL_UNIT = "C24H42O21", "C6H10O5"
+UNIT_FORMULAS = {
+    GLYCOGEN: (GLUCOSYL_UNIT, "glycogen = one anhydroglucosyl residue (v2 C-D2; DB C24H42O21 = 4 residues + H2O, but every "
+                              "DB/template glycogen reaction transfers one residue per turnover)"),
+    AMYLOSE: (GLUCOSYL_UNIT, "amylose = one anhydroglucosyl residue (v1 repair of the draft formula 'C6H10O52' = C6H10O5R2 "
+                             "with R dropped; template C30H52O26)"),
+    BRANCHING_GLYCOGEN: (GLUCOSYL_UNIT, "branching glycogen (template rxn08605 product) = one residue, as glycogen"),
+}
+# reactions rewritten to the residue basis ({cpd: coef} without H+; H+ is re-balanced from the formulas in the
+# reaction's compartment). Every other reaction that touches a polymer species and is carbon-unbalanced with these
+# formulas is BLOCKED (model: never the case; gapfill pool: the starch reactions rxn06094/rxn06096, which write starch
+# as C36 and amylose as C30).
+POLYMER_UNIT_REWRITES = {
+    "rxn09399": ({AMYLOSE: -1, GLYCOGEN: 1}, "1,4-alpha-glucan branching enzyme: one amylose residue -> one glycogen residue "
+                                             "(DB stoichiometry; undoes the v1 4:1 rewrite)"),
+    "rxn09398": ({"cpd00026": -1, "cpd00014": 1, GLYCOGEN: 1}, "glycogen synthase (UDPGlc): UDP-glucose -> UDP + one "
+                                                                "residue (template glycogen(n-1) carrier dropped; = DB rxn13300)"),
+    "rxn08615": ({"cpd00387": -1, "cpd00008": 1, GLYCOGEN: 1}, "glycogen synthase (ADPGlc): ADP-glucose -> ADP + one "
+                                                                "residue (glycogen(n-1) carrier dropped)"),
+    "rxn05740": ({GLYCOGEN: -1, "cpd00009": -1, "cpd00089": 1}, "glycogen phosphorylase: one residue + Pi -> "
+                                                                 "glucose-1-phosphate (glycogen(n-1) carrier dropped)"),
+    "rxn10533": ({GLYCOGEN: -1, "cpd00001": -1, "cpd00027": 1}, "glucan 1,4-alpha-glucosidase: one residue + H2O -> "
+                                                                 "glucose (glycogen(n-1) carrier dropped; = DB rxn13297)"),
+    "rxn10348": ({AMYLOSE: -5, "cpd00001": -1, "cpd15495": 1}, "alpha-amylase: 5 amylose residues + H2O -> maltopentaose "
+                                                                "(template wrote 1 amylose(C30) -> maltopentaose)"),
+}
+POLYMER_CPDS = {GLYCOGEN, AMYLOSE, GLYCOGEN_N1, BRANCHING_GLYCOGEN, STARCH}
+
+# Acyl-carrier protein family: the draft writes ACP as 'HRS' and acyl-ACPs as acyl-RS (the 4'-phosphopantetheine arm
+# C11H21N2O7P hidden in R), apo-ACP as 'HOR'. CoA:apo-ACP pantetheinephosphotransferase rxn06023 (CoA + apo-ACP -> PAP +
+# ACP) therefore destroys 11 C per ACP made, and bio1 (ACP consumed, apo-ACP released, 0.0049 each) carries that carbon
+# into biomass uncounted: the v1 residual 0.0245 C-mmol/gDW/h. v2 writes the whole family as the DB formula with the
+# carrier-protein R group omitted (the protein appears unchanged on both sides of every reaction, so balances are kept).
+ACP, APO_ACP = "cpd11493", "cpd12370"
+ACP_ARM = {"C": 11, "H": 21, "N": 2, "O": 7, "P": 1}
+_ACP_NAME = re.compile(r"\bACP\b|acyl-carrier|\[acp\]|-acp\b|acp-c$", re.I)
+
+
+def _acp_target_formula(met):
+    b = bt.base_id(met)
+    f = met.formula or ""
+    if not f or "*" in f:
+        return None
+    el = _elements(f)
+    if b == APO_ACP:
+        el.pop("R", None)
+        return _formula(el)
+    if "R" not in el or "S" not in el:
+        return None
+    nm = (met.name or "") + " " + (hy.load_msdb()[1].get(b, {}).get("name") or "")
+    if b != ACP and not _ACP_NAME.search(nm):
+        return None
+    if "N" not in el and "P" not in el:            # draft acyl-RS convention: add the phosphopantetheine arm
+        for k, v in ACP_ARM.items():
+            el[k] = el.get(k, 0) + v
+    el.pop("R", None)
+    return _formula(el)
+
+
+def _set_stoich(model, r, st):
+    cmp = r.id.rsplit("_", 1)[1]
+    want = {}
+    for c, v in st.items():
+        mid = f"{c}_{cmp}"
+        if mid not in model.metabolites:
+            return False
+        want[model.metabolites.get_by_id(mid)] = v
+    r.subtract_metabolites(dict(r.metabolites))
+    r.add_metabolites(want)
+    h = hy._h_imbalance(r)
+    if h is not None and abs(h) > 1e-9:
+        hp = f"{HPLUS}_{cmp}"
+        if hp in model.metabolites:
+            r.add_metabolites({model.metabolites.get_by_id(hp): -h})
+    return True
+
+
+def reaction_carbon_imbalance(r):
+    """products - reactants in explicit C atoms; None if a species has no formula."""
+    tot = 0
+    for m, c in r.metabolites.items():
+        x = explicit_carbon(m)
+        if x is None:
+            return None
+        tot += c * x
+    return tot
+
+
+def apply_polymer_units(model, stage="polymer_units"):
+    """v2 C-D2 (replaces cc_curation.apply_polymer_repairs everywhere it is called: s1, the gapfill pool in
+    cc_gapfill.make_gapfiller, and after every gapfill integration). Idempotent. Returns log rows (key 'id')."""
+    log = []
+    for m in sorted(model.metabolites, key=lambda x: x.id):
+        b = bt.base_id(m)
+        if b in UNIT_FORMULAS and m.formula != UNIT_FORMULAS[b][0]:
+            log.append({"stage": stage, "id": m.id, "action": f"formula {m.formula} -> {UNIT_FORMULAS[b][0]}",
+                        "justification": UNIT_FORMULAS[b][1]})
+            m.notes["cc_full_v2"] = f"{stage}: formula {m.formula} -> {UNIT_FORMULAS[b][0]}"
+            m.formula = UNIT_FORMULAS[b][0]
+            continue
+        t = _acp_target_formula(m)
+        if t is not None and t != m.formula:
+            log.append({"stage": stage, "id": m.id, "action": f"formula {m.formula} -> {t}",
+                        "justification": "ACP family: DB convention (4'-phosphopantetheine arm explicit), carrier-protein "
+                                         "R group omitted (v2 C-D2 strict carbon accounting)"})
+            m.notes["cc_full_v2"] = f"{stage}: formula {m.formula} -> {t} (ACP family)"
+            m.formula = t
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        b = r.id.rsplit("_", 1)[0]
+        if b in POLYMER_UNIT_REWRITES and not r.boundary:
+            st, why = POLYMER_UNIT_REWRITES[b]
+            cmp = r.id.rsplit("_", 1)[1]
+            cur = {m.id: c for m, c in r.metabolites.items() if bt.base_id(m) != HPLUS}
+            if cur != {f"{k}_{cmp}": v for k, v in st.items()}:
+                before = r.build_reaction_string()
+                if _set_stoich(model, r, st):
+                    note(r, "cc_full", f"{stage}: polymer residue basis ({why[:60]})")
+                    log.append({"stage": stage, "id": r.id, "action": f"{before} -> {r.build_reaction_string()}",
+                                "justification": why})
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if r.boundary or r.bounds == (0, 0) or not any(bt.base_id(m) in POLYMER_CPDS for m in r.metabolites):
+            continue
+        dc = reaction_carbon_imbalance(r)
+        if dc is not None and abs(dc) > 1e-9:
+            log.append({"stage": stage, "id": r.id, "action": f"blocked (C imbalance {dc:+g} on the residue basis; bounds "
+                                                              f"{tuple(r.bounds)} -> (0, 0))",
+                        "justification": "polymer reaction that cannot be written on the residue basis",
+                        "equation": r.build_reaction_string()})
+            r.bounds = (0.0, 0.0)
+            note(r, "cc_full", f"{stage}: blocked (polymer C imbalance {dc:+g})")
+    return log
+
+
+def rescale_glycogen_biomass(model, stage="s1"):
+    """bio* glycogen coefficient on the residue basis at constant glycogen MASS:
+    coef_new = coef_old x M(C24H42O21) / M(C6H10O5). Must run before apply_polymer_units changes the formula."""
+    rows = []
+    m_old = Metabolite("x", formula=GLYCOGEN_DB_FORMULA).formula_weight
+    m_new = Metabolite("y", formula=GLUCOSYL_UNIT).formula_weight
+    for r in sorted(model.reactions, key=lambda x: x.id):
+        if not r.id.startswith("bio"):
+            continue
+        for met, c in list(r.metabolites.items()):
+            if bt.base_id(met) != GLYCOGEN:
+                continue
+            if met.formula and met.formula != GLYCOGEN_DB_FORMULA:
+                rows.append({"stage": stage, "id": r.id, "action": f"not rescaled (glycogen formula already {met.formula})"})
+                continue
+            new = c * m_old / m_new
+            r.add_metabolites({met: new - c})
+            note(r, "cc_full", f"{stage}: glycogen {c:g} (C24H42O21) -> {new:.10g} anhydroglucosyl residues (constant mass)")
+            rows.append({"stage": stage, "id": r.id, "metabolite": met.id, "coef_before": c, "coef_after": new,
+                         "M_C24H42O21": round(m_old, 5), "M_C6H10O5": round(m_new, 5),
+                         "mass_mg_per_gDW": round(-c * m_old, 4), "C_mmol_before": round(-c * 24, 6),
+                         "C_mmol_after": round(-new * 6, 6),
+                         "action": f"glycogen coefficient {c:.12g} x {m_old:.5f}/{m_new:.5f} = {new:.12g}"})
+    return rows
+
+
+def strict_carbon_balance(model, medium, target, extra_bounds=None):
+    """STRICT carbon balance at max growth (pFBA): C in (uptakes) - C out (secretions) - mu x biomass C, every species
+    counted with the carbon atoms written in its model formula (glycogen as written; no unit allowance; an R group
+    counts 0 C). Species without any formula on a flux-carrying boundary or in the biomass are listed."""
+    out = {"biomass": target}
+    with model:
+        apply_growth_media(model, medium)
+        for rid, b in (extra_bounds or {}).items():
+            model.reactions.get_by_id(rid).bounds = b
+        for r in model.reactions:
+            if r.id.startswith("bio") and r.id != target:
+                r.bounds = (0, 0)
+        model.objective = target
+        mu = model.slim_optimize(error_value=float("nan"))
+        if mu != mu or mu < 1e-9:
+            return dict(out, growth=0.0)
+        f = cobra.flux_analysis.pfba(model, fraction_of_optimum=1.0).fluxes
+    cin = cout = 0.0
+    unknown = []
+    for r in model.boundary:
+        v = float(f[r.id])
+        if abs(v) < 1e-12:
+            continue
+        x = list(r.metabolites)[0]
+        if bt.base_id(x) == "cpd11416":
+            continue
+        c = explicit_carbon(x)
+        if c is None:
+            unknown.append(f"{r.id}:{v:.4g}")
+            continue
+        if v < 0:
+            cin += -v * c
+        else:
+            cout += v * c
+    br = model.reactions.get_by_id(target)
+    cbio = 0.0
+    for x, co in br.metabolites.items():
+        if bt.base_id(x) == "cpd11416":
+            continue
+        c = explicit_carbon(x)
+        if c is None:
+            unknown.append(f"{target}:{x.id}(no formula)")
+            continue
+        cbio += -co * c
+    mu = float(f[target])
+    unb = []
+    for r in model.reactions:
+        v = float(f[r.id])
+        if abs(v) < 1e-9 or r.boundary or r.id.startswith("bio"):
+            continue
+        dc = reaction_carbon_imbalance(r)
+        if dc is not None and abs(dc * v) > 1e-9:
+            unb.append(f"{r.id}:{dc * v:+.6g}")
+    out.update(growth=round(mu, 9), C_in=round(cin, 6), C_out=round(cout, 6), C_biomass=round(mu * cbio, 6),
+               residual=round(cin - cout - mu * cbio, 9), unknown_formula_items=";".join(sorted(unknown)),
+               C_unbalanced_reactions_with_flux=";".join(sorted(unb)))
+    return out
+
+
+# ------------------------------------------------------------------------------------------------------- C-4a (s4)
+# KEGG-module gene-supported additions before gapfill: the Phchr4_2 chain's F4 approach (integration/pc/evidence.py
+# module_reaction_support / vitamin_candidates), copied and adapted for Caecom1. Inputs are snapshots in inputs/ (see
+# inputs/README_kegg_snapshot.txt): vitamin + bio1-precursor modules (2026-11-13), the amino-acid modules used by the Pc v2
+# pass (2026-11-20), and terpenoid backbone M00095 / M00849 / M00367 (2026-11-20, for tetrahymanol).
+CC_INPUTS = os.path.join(HERE, "inputs")
+KEGG_MODULE_TABLES = [os.path.join(CC_INPUTS, f) for f in ("kegg_modules_2026-11-13.tsv", "kegg_modules_aa_2026-11-20.tsv",
+                                                           "kegg_modules_terpenoid_2026-11-20.tsv")]
+KEGG_MODULE_REACTIONS = os.path.join(CC_INPUTS, "kegg_module_reactions_cc_2026-11-20.tsv")
+EC_FULL = re.compile(r"^\d+\.\d+\.\d+\.\d+$")
+# HMG-CoA reductase enters only through C-5 (one cofactor form, chosen from the gene_1025 sequence); the automatic pass
+# would otherwise add the NAD (rxn01500) and NADP (rxn01501) forms together = a net NADPH <-> NADH transhydrogenase.
+MODULE_PASS_EXCLUDED_ECS = {"1.1.1.34": "HMG-CoA reductase: added by C-5 with the cofactor decision",
+                            "1.1.1.88": "HMG-CoA reductase: added by C-5 with the cofactor decision"}
+
+
+def _read_rows(path):
+    with open(path, newline="") as fh:
+        return list(csv.DictReader((ln for ln in fh if not ln.startswith("#")), delimiter="\t"))
+
+
+def gene_ko_rows():
+    """Every row of gene_ko_Caecom1.tsv (all are KOfam-ASSIGNED: score >= adaptive threshold), with float score ratio,
+    rank and the KO's full ECs (from the definition '[EC:...]')."""
+    if "gene_ko_rows" in _ANN:
+        return _ANN["gene_ko_rows"]
+    rows = []
+    for r in _read_rows(GENE_KO):
+        m = re.search(r"\[EC:([^\]]+)\]", r.get("definition") or "")
+        rows.append({"gene": r["gene_id"], "ko": r["ko"], "rank": int(r["rank_in_gene"]),
+                     "ratio": float(r["score_over_threshold"]), "definition": r.get("definition", ""),
+                     "ecs": sorted({e for e in (m.group(1).split() if m else []) if EC_FULL.match(e)})})
+    _ANN["gene_ko_rows"] = rows
+    return rows
+
+
+def _kegg_rxn_alias_index():
+    idx = {}
+    for rid, rec in hy.load_msdb()[0].items():
+        if rec.get("is_obsolete") == "1":
+            continue
+        for part in (rec.get("aliases") or "").split("|"):
+            if part.startswith("KEGG:"):
+                for rn in re.findall(r"R\d{5}", part):
+                    idx.setdefault(rn, set()).add(rid)
+    return idx
+
+
+def _kegg_cpd_alias_index():
+    idx = {}
+    for cid, rec in hy.load_msdb()[1].items():
+        for part in (rec.get("aliases") or "").split("|"):
+            if part.strip().startswith("KEGG:"):
+                for c in re.findall(r"C\d{5}", part):
+                    idx.setdefault(c, set()).add(cid)
+    return idx
+
+
+def module_reaction_support():
+    """{(group, rxn): {'genes': {gene: (ko, ratio, module)}, 'modules', 'match', 'role', 'rn', 'ec'}} (Pc
+    evidence.module_reaction_support logic): a module ORTHOLOGY line maps to ModelSEED reactions through the DB KEGG
+    aliases of its RN ids, else through its full EC numbers; gene support = genes with an ASSIGNED KOfam KO of that
+    line (the specific KO, not any gene with the EC)."""
+    alias = _kegg_rxn_alias_index()
+    gk = {}
+    for x in gene_ko_rows():
+        gk.setdefault(x["ko"], {})[x["gene"]] = x["ratio"]
+    lines = {}
+    for path in KEGG_MODULE_TABLES:
+        for r in _read_rows(path):
+            k = (r["module"], r["ec"], r["rn"], r["group"])
+            L_ = lines.setdefault(k, {"kos": set(), "ec": set(), "rn": set(), "module": r["module"], "group": r["group"],
+                                      "role": r.get("role", "")})
+            L_["kos"].add(r["ko"])
+            L_["ec"].update(e for e in r["ec"].split() if EC_FULL.match(e))
+            L_["rn"].update(r["rn"].split())
+    ec_idx = {}
+    for rid, rec in hy.load_msdb()[0].items():
+        if rec.get("is_obsolete") == "1":
+            continue
+        for e in (rec.get("ec_numbers") or "").split("|"):
+            if EC_FULL.match(e):
+                ec_idx.setdefault(e, set()).add(rid)
+    out = {}
+    for k in sorted(lines):
+        L_ = lines[k]
+        rx = sorted({x for rn in L_["rn"] for x in alias.get(rn, ())})
+        how = "kegg_alias"
+        if not rx:
+            rx = sorted({x for e in L_["ec"] for x in ec_idx.get(e, ())})
+            how = "ec_fallback"
+        genes = {g: (ko, sc, L_["module"]) for ko in sorted(L_["kos"]) for g, sc in gk.get(ko, {}).items()}
+        for rxn in rx:
+            d = out.setdefault((L_["group"], rxn), {"genes": {}, "modules": set(), "match": set(), "role": L_["role"],
+                                                     "rn": set(), "ec": set(), "kos": set()})
+            for g, v in genes.items():
+                if g not in d["genes"] or v[1] > d["genes"][g][1]:
+                    d["genes"][g] = v
+            d["modules"].add(L_["module"])
+            d["match"].add(how)
+            d["rn"].update(L_["rn"])
+            d["ec"].update(L_["ec"])
+            d["kos"].update(L_["kos"])
+    return out
+
+
+def _orient_vs_stoich(r, ref):
+    """+1/-1/0: model reaction orientation vs a reference stoichiometry {cpd_<cmp letter>: coef} (H+, H2O ignored)."""
+    votes = set()
+    for m, c in r.metabolites.items():
+        b = bt.base_id(m)
+        if b in (HPLUS, H2O):
+            continue
+        k = f"{b}_{m.compartment[0]}"
+        if k in ref and abs(ref[k]) > 1e-12:
+            votes.add(1 if (c > 0) == (ref[k] > 0) else -1)
+    return votes.pop() if len(votes) == 1 else 0
+
+
+def rxn_kegg_aliases(rb):
+    """KEGG R ids in the ModelSEED DB 'aliases' field of reaction rb."""
+    rec = hy.load_msdb()[0].get(rb, {})
+    return sorted({rn for part in (rec.get("aliases") or "").split("|") if part.startswith("KEGG:")
+                   for rn in re.findall(r"R\d{5}", part)})
+
+
+def kegg_module_direction(r, rns, kegg_cpd=None, mrx=None):
+    """(+1/-1, line) when a KEGG module REACTION line of one of rns (the reaction's OWN KEGG aliases) gives the step
+    direction (main substrates -> main products, '->' in the module) that the model reaction's orientation can be
+    matched to (all matched main compounds vote the same way); else (0, '')."""
+    kegg_cpd = kegg_cpd or _kegg_cpd_alias_index()
+    mrx = mrx if mrx is not None else _read_rows(KEGG_MODULE_REACTIONS)
+    bases = {}
+    for m, c in r.metabolites.items():
+        bases[bt.base_id(m)] = bases.get(bt.base_id(m), 0) + c
+    for x in mrx:
+        if not set(x["rn"].split()) & set(rns) or str(x.get("reversible_in_module")) == "True":
+            continue
+        s = {c for t in re.findall(r"C\d{5}", x["substrates"]) for c in kegg_cpd.get(t, ())}
+        p = {c for t in re.findall(r"C\d{5}", x["products"]) for c in kegg_cpd.get(t, ())}
+        # forward = module direction when the main substrates are consumed (coef < 0) and the products made (coef > 0)
+        votes = {(1 if bases[b] < 0 else -1) for b in s if b in bases} | {(1 if bases[b] > 0 else -1) for b in p if b in bases}
+        if len(votes) == 1:
+            return votes.pop(), f"{x['module']}:{x['rn']} {x['substrates']} -> {x['products']}"
+    return 0, ""
+
+
+def addition_direction(r, tpl_entry, rns=()):
+    """C-4a direction rule for a gene-supported addition: Fungi template '>'/'<' (orientation-checked), then the
+    ModelSEED DB '>'/'<' (orientation-checked, H2O-tolerant), then the KEGG module REACTION direction (evidence), else
+    reversible. Returns (bounds, rule)."""
+    if tpl_entry and tpl_entry["direction"] in (">", "<"):
+        o = _orient_vs_stoich(r, tpl_entry["stoich"])
+        if o:
+            d = tpl_entry["direction"] if o == 1 else {">": "<", "<": ">"}[tpl_entry["direction"]]
+            return ((0.0, 1000.0) if d == ">" else (-1000.0, 0.0)), f"fungi_template:{tpl_entry['direction']}"
+    d = db_direction(r)
+    if d in (">", "<"):
+        return ((0.0, 1000.0) if d == ">" else (-1000.0, 0.0)), f"modelseed_db:{d}"
+    ecs = {e for e in (hy.load_msdb()[0].get(r.id.rsplit("_", 1)[0], {}).get("ec_numbers") or "").split("|") if e}
+    if any(e.startswith("2.6.1.") for e in ecs):
+        # aminotransferases are near-equilibrium; a module's direction is pathway context only (M00119 even runs the
+        # valine aminotransferase in the degradation direction), so they stay reversible
+        return (-1000.0, 1000.0), "reversible (aminotransferase EC 2.6.1.-: module direction not applied)"
+    s, line = kegg_module_direction(r, rns)
+    if s:
+        return ((0.0, 1000.0) if s > 0 else (-1000.0, 0.0)), f"kegg_module_direction:{line}"
+    return (-1000.0, 1000.0), "reversible (template and DB '='/'?', no module direction)"
+
+
+def kegg_module_additions(model, tpl_data, stage="s4_kegg_modules"):
+    """C-4a: for every (module group, ModelSEED reaction) of module_reaction_support that is in the Fungi template:
+      ADD_gene_supported          missing from the model and the module KO has an assigned Caecom1 gene;
+      ADD_localisation_duplicate  in the model only outside c0 (open), the template has a c copy: c0 copy, same genes,
+                                  flagged (the in vivo location is not resolved);
+      GPR_SET(gene-less model reaction)  an open model copy without GPR gets the module-KO genes;
+      present / missing_no_gene / NOT_added(O2|NAD variant of NADPH-only EC|multi-compartment|HMGR) otherwise.
+    O2/H2O2/superoxide reactions are never added. Returns (rows, added_ids, gpr_set_ids)."""
+    sup = module_reaction_support()
+    rxn_db = hy.load_msdb()[0]
+    tpl = _template_reactions(tpl_data)
+    kegg_cpd = _kegg_cpd_alias_index()
+    mrx = _read_rows(KEGG_MODULE_REACTIONS)
+    present = {}
+    for r in model.reactions:
+        present.setdefault(r.id.rsplit("_", 1)[0], []).append(r.id)
+    rows, added, gset = [], [], []
+    for (grp, rb) in sorted(sup):
+        d = sup[(grp, rb)]
+        rec = rxn_db.get(rb, {})
+        ecs = sorted({e for e in (rec.get("ec_numbers") or "").split("|") if EC_FULL.match(e)})
+        genes = sorted(d["genes"], key=gkey)
+        row = {"group": grp, "role": d["role"], "reaction": rb, "name": (rec.get("name") or "")[:70], "db_ec": ";".join(ecs),
+               "kegg_modules": ";".join(sorted(d["modules"])), "kegg_rn": " ".join(sorted(d["rn"])),
+               "kegg_match": ";".join(sorted(d["match"])), "module_kos": ";".join(sorted(d["kos"])),
+               "genes": " ".join(genes),
+               "gene_evidence": ";".join(f"{g}:{d['genes'][g][0]}@{d['genes'][g][1]:.3f}" for g in genes),
+               "in_template": ";".join(sorted(t["id"] for t in tpl.get(rb, []))),
+               "in_model": ";".join(sorted(present.get(rb, [])))}
+        if rb not in tpl:
+            rows.append(dict(row, decision="not_in_fungi_template"))
+            continue
+        excl = sorted({MODULE_PASS_EXCLUDED_ECS[e] for e in ecs if e in MODULE_PASS_EXCLUDED_ECS})
+        if excl:
+            rows.append(dict(row, decision="excluded(" + "; ".join(excl) + ")"))
+            continue
+        pres = sorted(present.get(rb, []))
+        if pres:
+            open_ = [i for i in pres if model.reactions.get_by_id(i).bounds != (0, 0)]
+            did_gpr = False
+            if genes:
+                for i in open_:
+                    r = model.reactions.get_by_id(i)
+                    if not r.gene_reaction_rule.strip() and not r.boundary:
+                        r.gene_reaction_rule = " or ".join(genes)
+                        r.notes.update({"gpr_status": "kegg_module_gene_supported(GPR set on gene-less model reaction)",
+                                        "kegg_modules": row["kegg_modules"], "kos": row["gene_evidence"]})
+                        note(r, "cc_full", f"{stage}: GPR set from KEGG module KOs ({row['kegg_modules']})")
+                        gset.append(i)
+                        did_gpr = True
+                        rows.append(dict(row, decision="GPR_SET(gene-less model reaction)", model_ids=i,
+                                         bounds=str(r.bounds)))
+            c_copy = [t for t in tpl[rb] if t["cmp"] == "c"]
+            if not (genes and open_ and c_copy and not any(i.endswith("_c0") for i in pres)):
+                if not did_gpr:
+                    rows.append(dict(row, decision="present" if open_ else "present(blocked in the model; not duplicated)"))
+                continue
+            t = c_copy[0]
+            decision = "ADD_localisation_duplicate"
+        else:
+            if not genes:
+                rows.append(dict(row, decision="missing_no_gene"))
+                continue
+            t = sorted(tpl[rb], key=lambda t: {"c": 0, "m": 1}.get(t["cmp"], 2))[0]
+            decision = "ADD_gene_supported"
+        bases = {k.rsplit("_", 1)[0] for k in t["stoich"]}
+        if bases & {O2, H2O2, SUPEROX}:
+            rows.append(dict(row, decision="NOT_added(O2/H2O2/superoxide-dependent)"))
+            continue
+        if set(ecs) & NADPH_ONLY_ECS and bases & {"cpd00003", "cpd00004"}:
+            rows.append(dict(row, decision="NOT_added(NAD variant of an NADPH-specific enzyme)"))
+            continue
+        cmps = sorted({k.rsplit("_", 1)[1] for k in t["stoich"]})
+        if len(cmps) > 1:
+            rows.append(dict(row, decision="NOT_added(multi-compartment template reaction)"))
+            continue
+        cmp = cmps[0] + "0"
+        rid = f"{rb}_{cmp}"
+        if rid in model.reactions:
+            rows.append(dict(row, decision="present", model_ids=rid))
+            continue
+        try:
+            new = hy.build_db_reaction(model, rb, rid, {0: cmp}, (-1000.0, 1000.0), name=rec.get("name", rb))
+        except Exception as e:  # pragma: no cover
+            rows.append(dict(row, decision=f"NOT_added(build failed: {type(e).__name__})"))
+            continue
+        bnds, rule = addition_direction(new, t, rxn_kegg_aliases(rb))
+        new.bounds = bnds
+        model.add_reactions([new])
+        r = model.reactions.get_by_id(rid)
+        r.gene_reaction_rule = " or ".join(genes)
+        r.notes.update({"cc_full": f"{stage}: added ({grp}; {decision}; KEGG {row['kegg_modules']})",
+                        "gpr_status": "kegg_module_gene_supported", "kegg_group": grp, "kegg_modules": row["kegg_modules"],
+                        "kos": row["gene_evidence"], "direction_rule": rule})
+        if grp in VITAMIN_ECS:
+            r.notes["vitamin"] = grp
+        if decision == "ADD_localisation_duplicate":
+            r.notes["localisation_duplicate"] = (f"c0 copy of {';'.join(pres)} (the model had it only outside the cytosol); "
+                                                 "the in vivo location of the activity is not resolved here")
+        present.setdefault(rb, []).append(rid)
+        added.append(rid)
+        rows.append(dict(row, decision=decision, model_ids=rid, bounds=str(r.bounds), direction_rule=rule,
+                         gpr=r.gene_reaction_rule[:200], db_reversibility=rec.get("reversibility", ""),
+                         equation=r.build_reaction_string(use_metabolite_names=True)[:200]))
+    return rows, added, gset
+
+
+# ------------------------------------------------------------------------------------------------------- C-4b (s7/s8)
+GAPFILL_KOFAM_STATUS = "gapfilled_kofam_gene(EC-exact)"
+
+
+def attach_kofam_gprs_to_gapfilled(model, rows_integrated, stage, variant):
+    """C-4b: after gapfill integration, a gapfilled reaction WITHOUT a GPR gets GPR = OR(genes) only when a Caecom1 gene
+    is KOfam-ASSIGNED (score/threshold >= 1, any rank) to a KO whose EC equals one of the reaction's full ModelSEED-DB
+    ECs (4-field, exact string). Pfam/CDD-domain or sub-threshold evidence is never used. Single-compartment,
+    non-boundary, non-pseudo-token reactions only. Returns one row per gapfilled reaction examined."""
+    rxn_db = hy.load_msdb()[0]
+    by_ec = {}
+    for x in gene_ko_rows():
+        if x["ratio"] < 1.0:
+            continue
+        for e in x["ecs"]:
+            by_ec.setdefault(e, []).append(x)
+    out = []
+    for gr in rows_integrated:
+        rid = gr["reaction"]
+        if rid not in model.reactions:
+            continue
+        r = model.reactions.get_by_id(rid)
+        b = rid.rsplit("_", 1)[0]
+        ecs = sorted({e for e in (rxn_db.get(b, {}).get("ec_numbers") or "").split("|") if EC_FULL.match(e)})
+        row = {"biomass": variant, "stage": stage, "reaction": rid, "db_ec": ";".join(ecs), "name": (r.name or "")[:60],
+               "gpr_before": r.gene_reaction_rule}
+        if r.boundary or len({m.compartment for m in r.metabolites}) > 1 or b in cg.PSEUDO_TOKENS:
+            out.append(dict(row, action="not_eligible(boundary/transport/pseudo-token)"))
+            continue
+        if r.gene_reaction_rule.strip():
+            out.append(dict(row, action="has_gpr(kept)"))
+            continue
+        hits = [x for e in ecs for x in by_ec.get(e, ())]
+        if not hits:
+            out.append(dict(row, action="no_EC_exact_assigned_KOfam_gene"))
+            continue
+        best = {}
+        for x in hits:
+            if x["gene"] not in best or x["ratio"] > best[x["gene"]]["ratio"]:
+                best[x["gene"]] = x
+        genes = sorted(best, key=gkey)
+        r.gene_reaction_rule = " or ".join(genes)
+        ev = ";".join(f"{g}:{best[g]['ko']}@{best[g]['ratio']:.3f}(rank{best[g]['rank']},EC {','.join(sorted(set(best[g]['ecs']) & set(ecs)))})"
+                      for g in genes)
+        matched = sorted({e for g in genes for e in best[g]["ecs"]} & set(ecs))
+        multi = (f"multi-EC DB record: matched {','.join(matched)} of {';'.join(ecs)} (the gene's KO is defined for the "
+                 "matched EC; activity on this reaction's substrate is an inference)") if len(ecs) > 1 and set(matched) != set(ecs) else ""
+        r.notes.update({"gpr_status": GAPFILL_KOFAM_STATUS, "kofam_ec_exact": ev})
+        if multi:
+            r.notes["kofam_ec_exact_multi_ec"] = multi
+        note(r, "cc_full", f"{stage}: GPR attached from EC-exact KOfam-assigned genes ({ev[:120]})")
+        out.append(dict(row, action="GPR_attached", gpr_after=r.gene_reaction_rule, evidence=ev, multi_ec_flag=multi,
+                        n_genes=len(genes), n_rank1_genes=sum(1 for g in genes if best[g]["rank"] == 1),
+                        rank1_only_gpr=" or ".join(g for g in genes if best[g]["rank"] == 1)))
+    return out
+
+
+# ------------------------------------------------------------------------------------------------------- C-5 (s4, s6)
+# Tetrahymanol (literature: Takishita 2012 Biol Direct; Wiersma 2020 AEM; Murphy 2019 AEM; Butkovich 2025 Metabolites;
+# genome: gene_7790 = JGI 456585 squalene-tetrahymanol cyclase, SQHop_cyclase_N/C, tetrahymanol-type His at the AacSHC
+# Phe601 position; ../../research/sterol/genome_evidence_Caecom1_vs_Phchr4_2.tsv). O2-independent route:
+# acetyl-CoA -> HMG-CoA (draft) -> mevalonate (HMGR, class II gene_1025, ADDED here) -> IPP/DMAPP -> GPP -> FPP (draft,
+# gene_1643) -> squalene (draft, gene_12122) -> tetrahymanol (squalene + H2O, EC 4.2.1.123, gene_7790, ADDED here).
+TETRAHYMANOL, SQUALENE = "cpd03625", "cpd00559"
+TETRAHYMANOL_COEF = 0.005          # mmol/gDW; ASSUMPTION (~2.1 mg/gDW at 428.7 g/mol); no measured content exists
+TETRAHYMANOL_VARIANT = "bio1_tetrahymanol_hemin"
+HMGR_FORMS = {"NADPH": "rxn01501", "NADH": "rxn01500"}
+HMGR_COFACTOR = "NADPH"            # decision and evidence: inputs/hmgr_cofactor_evidence/ (see README, C-5)
+HMGR_EVIDENCE = ("gene_1025 (JGI 445132, KOfam K00054 class II HMGR, score/threshold 2.094; no class I K00021 gene): at "
+                 "the P. mevalonii NAD-specificity position Asp146 (Friesen et al. 1996 Biochemistry 35:11945) gene_1025 "
+                 "has Cys, where every NAD(H)-specific (P. mevalonii, B. cenocepacia, D. acidovorans) and the dual "
+                 "(A. fulgidus) class II enzyme has Asp, and it has Arg at the Leu152 position before the GGG loop, as the "
+                 "NADPH-preferring S. pneumoniae (Miller & Kung 2018 Biochemistry 57:654) and E. faecalis MvaE (K-R-GGG); "
+                 "inference from sequence, no measured activity")
+TETRAHYMANOL_ROUTE_GENES = {"rxn01213": "gene_1643", "rxn01466": "gene_1643", "rxn04147": "gene_12122",
+                            "rxn00498": "gene_12122", "rxn02062": "gene_12122", "rxn28880": "gene_12122"}
+MVA_STEPS = {"rxn00178": "ACAT gene_5850", "rxn30701": "HMGS gene_1463", "rxn01607": "MVK gene_2484",
+             "rxn02322": "PMVK gene_8190", "rxn00829": "MVD gene_4933", "rxn00830": "IDI gene_106"}
+
+
+def _side_sign(r, cpd):
+    c = sum(co for m, co in r.metabolites.items() if bt.base_id(m) == cpd)
+    return 0 if abs(c) < 1e-12 else (1 if c > 0 else -1)
+
+
+def add_tetrahymanol_route(model, stage="s4_tetrahymanol", hmgr=HMGR_COFACTOR):
+    """C-5: add HMGR (one cofactor form, reductive only, GPR gene_1025) and squalene-tetrahymanol cyclase rxn02064
+    (forward only, GPR gene_7790; added by hand: the Fungi template maps rxn02064 to a wrong role and stores it
+    reversible). Checks that GPP/FPP synthase and squalene synthase carry their genes. Returns log rows."""
+    rows = []
+    rb = HMGR_FORMS[hmgr]
+    rid = f"{rb}_c0"
+    if rid not in model.reactions:
+        new = hy.build_db_reaction(model, rb, rid, {0: "c0"}, (-1000.0, 1000.0),
+                                   name=f"HMG-CoA reductase ({hmgr}), class II (gene_1025)")
+        s = _side_sign(new, "cpd00292")          # HMG-CoA; the reductive direction consumes it
+        new.bounds = (-1000.0, 0.0) if s > 0 else (0.0, 1000.0)
+        model.add_reactions([new])
+        r = model.reactions.get_by_id(rid)
+        r.gene_reaction_rule = "gene_1025"
+        r.notes.update({"gpr_status": "evidence_gpr(C-5: KOfam K00054 class II HMGR)", "cofactor_decision": HMGR_EVIDENCE,
+                        "cc_full": f"{stage}: added, reductive direction only (HMG-CoA + 2 {hmgr} -> mevalonate + CoA)"})
+        rows.append({"stage": stage, "reaction": rid, "action": "added", "gpr": "gene_1025", "bounds": str(r.bounds),
+                     "evidence": HMGR_EVIDENCE, "equation": r.build_reaction_string(use_metabolite_names=True)})
+    rid = "rxn02064_c0"
+    if rid not in model.reactions:
+        new = hy.build_db_reaction(model, "rxn02064", rid, {0: "c0"}, (-1000.0, 1000.0),
+                                   name="squalene-tetrahymanol cyclase (squalene + H2O -> tetrahymanol), gene_7790")
+        s = _side_sign(new, TETRAHYMANOL)
+        new.bounds = (0.0, 1000.0) if s > 0 else (-1000.0, 0.0)
+        model.add_reactions([new])
+        r = model.reactions.get_by_id(rid)
+        r.gene_reaction_rule = "gene_7790"
+        r.notes.update({"gpr_status": "evidence_gpr(C-5: squalene-tetrahymanol cyclase gene_7790 = JGI 456585)",
+                        "cc_full": f"{stage}: added by hand, forward only (EC 4.2.1.123; O2-independent); the Fungi template "
+                                   "maps rxn02064 to a wrong role and stores it reversible"})
+        rows.append({"stage": stage, "reaction": rid, "action": "added", "gpr": "gene_7790", "bounds": str(r.bounds),
+                     "evidence": "SQHop_cyclase_N/C domains; tetrahymanol-type His at the AacSHC Phe601 position; "
+                                 "Butkovich 2025 names JGI 456585 as the C. churrovis STC",
+                     "equation": r.build_reaction_string(use_metabolite_names=True)})
+    for b, g in sorted(TETRAHYMANOL_ROUTE_GENES.items()):
+        ids = [r.id for r in model.reactions if r.id.rsplit("_", 1)[0] == b]
+        for i in ids:
+            r = model.reactions.get_by_id(i)
+            act = "present_with_gene"
+            if g not in {x.id for x in r.genes}:
+                r.gene_reaction_rule = f"({r.gene_reaction_rule}) or {g}" if r.gene_reaction_rule.strip() else g
+                act = "gene_added_to_gpr"
+            rows.append({"stage": stage, "reaction": i, "action": act, "gpr": r.gene_reaction_rule, "bounds": str(r.bounds),
+                         "equation": r.build_reaction_string(use_metabolite_names=True)})
+        if not ids:
+            rows.append({"stage": stage, "reaction": b, "action": "absent (not added; see C-4a module pass)", "gpr": g})
+    for b, lab in sorted(MVA_STEPS.items()):
+        ids = [r.id for r in model.reactions if r.id.rsplit("_", 1)[0] == b]
+        rows.append({"stage": stage, "reaction": ";".join(ids) or b, "action": "mevalonate step " + ("present" if ids else "ABSENT"),
+                     "gpr": " | ".join(model.reactions.get_by_id(i).gene_reaction_rule for i in ids), "evidence": lab,
+                     "bounds": " ".join(str(model.reactions.get_by_id(i).bounds) for i in ids)})
+    return rows
+
+
+def make_tetrahymanol_variant(model, coef=TETRAHYMANOL_COEF, base="bio1_nosterol_hemin", vid=TETRAHYMANOL_VARIANT):
+    """C-5 biomass: bio1 with the 5 template sterols removed (and UQ8, as in every variant), heme kept and supplied
+    (= bio1_nosterol_hemin), plus tetrahymanol cpd03625 at `coef` mmol/gDW (ASSUMPTION). Returns log rows."""
+    b = model.reactions.get_by_id(base)
+    t = hy._ensure_met(model, TETRAHYMANOL, "c0")
+    v = b.copy()
+    v.id = vid
+    v.name = f"{b.name}; tetrahymanol {coef:g} mmol/gDW (C-5, literature + genome; coefficient an assumption)"
+    v.add_metabolites({t: -coef})
+    v.notes["biomass_variant"] = (b.notes.get("biomass_variant", "") + f"; tetrahymanol {coef:g} mmol/gDW (de novo, "
+                                  "O2-independent: squalene-tetrahymanol cyclase gene_7790)")
+    v.bounds = (0, 1000)
+    if vid in model.reactions:
+        model.remove_reactions([vid])
+    model.add_reactions([v])
+    mw = t.formula_weight
+    return [{"action": "biomass_variant", "id": vid,
+             "detail": f"{base} + tetrahymanol {t.id} {coef:g} mmol/gDW (= {coef * mw:.3f} mg/gDW at {mw:.2f} g/mol; "
+                       "ASSUMPTION, no measured content) | " + v.notes["biomass_variant"]}]
+
+
+def net_o2_production_o2_open(model, medium, target):
+    """v2 acceptance: O2 uptake opened (EX_cpd00007_e0 -1000..1000) on the simulation medium: (a) maximum net O2
+    SECRETION with the biomass closed, (b) at maximum growth, the O2 exchange flux range (FVA). Every value must be
+    <= 0 (no net O2 production)."""
+    out = {"biomass": target}
+    ex = f"EX_{O2}_e0"
+    if ex not in model.reactions:
+        return dict(out, note="no O2 exchange")
+    with model:
+        apply_growth_media(model, medium)
+        model.reactions.get_by_id(ex).bounds = (-1000.0, 1000.0)
+        for r in model.reactions:
+            if r.id.startswith("bio"):
+                r.bounds = (0, 0)
+        model.objective = ex
+        model.objective_direction = "max"
+        v = model.slim_optimize(error_value=float("nan"))
+        out["max_net_O2_secretion_biomass_closed"] = 0.0 if v != v else round(float(v), 9)
+    with model:
+        apply_growth_media(model, medium)
+        model.reactions.get_by_id(ex).bounds = (-1000.0, 1000.0)
+        for r in model.reactions:
+            if r.id.startswith("bio") and r.id != target:
+                r.bounds = (0, 0)
+        model.objective = target
+        mu = model.slim_optimize(error_value=float("nan"))
+        out["growth_O2_open"] = 0.0 if mu != mu else round(float(mu), 9)
+        if mu == mu and mu > 1e-9:
+            fva = cobra.flux_analysis.flux_variability_analysis(model, [ex], fraction_of_optimum=1.0)
+            out["O2_exchange_FVA_min_at_max_growth"] = round(float(fva.loc[ex, "minimum"]), 9)
+            out["O2_exchange_FVA_max_at_max_growth"] = round(float(fva.loc[ex, "maximum"]), 9)
+    return out
+
+
+def _demand(model, cpd_cmp):
+    dm = Reaction(f"TEST_DM_{cpd_cmp}", lower_bound=0, upper_bound=1000)
+    dm.add_metabolites({model.metabolites.get_by_id(cpd_cmp): -1})
+    model.add_reactions([dm])
+    return dm
+
+
+def atp_turnover_at_max_growth(model, medium, target):
+    """(growth, ATP-forming flux) at max growth (pFBA): sum of positive ATP production over non-boundary, non-biomass,
+    single-compartment reactions (substrate-level phosphorylation and kinases run forward)."""
+    with model:
+        apply_growth_media(model, medium)
+        for r in model.reactions:
+            if r.id.startswith("bio") and r.id != target:
+                r.bounds = (0, 0)
+        model.objective = target
+        mu = model.slim_optimize(error_value=float("nan"))
+        if mu != mu or mu < 1e-9:
+            return 0.0, 0.0
+        f = cobra.flux_analysis.pfba(model, fraction_of_optimum=1.0).fluxes
+    tot = 0.0
+    for r in model.reactions:
+        v = float(f[r.id])
+        if abs(v) < 1e-12 or r.boundary or r.id.startswith("bio") or len({m.compartment for m in r.metabolites}) > 1:
+            continue
+        c = sum(co for m, co in r.metabolites.items() if bt.base_id(m) == "cpd00002")
+        if c * v > 0:
+            tot += c * v
+    return round(float(mu), 9), round(tot, 6)
+
+
+def tetrahymanol_route_checks(model, medium, target=TETRAHYMANOL_VARIANT):
+    """C-5 acceptance for the tetrahymanol route (biomass reactions closed in every test):
+      1 max tetrahymanol demand on the simulation medium with every O2 / H2O2 / superoxide exchange closed (> 0: the
+        route needs no O2) and the O2-containing reactions in its pFBA route (must be none);
+      2 tetrahymanol demand with NO carbon uptake (only inorganic ions / H2O / H+): must be 0 (the route makes nothing
+        from nothing);
+      3 ATP cost: max ATP (CFCMM ATP test, glucose 1, anaerobic) with the tetrahymanol demand fixed at 0 and at 0.01
+        mmol per mmol glucose; the route must LOWER the ATP yield (cost > 0), never raise it;
+      4 reductant: max NADH/NADPH/reduced-Fd drain with no carbon while tetrahymanol synthesis is open (= 0)."""
+    rows = []
+    t = f"{TETRAHYMANOL}_c0"
+    if t not in model.metabolites:
+        return [{"test": "tetrahymanol species absent", "value": None}]
+    with model:
+        apply_growth_media(model, medium)
+        _close_oxidant_exchanges(model)
+        for r in model.reactions:
+            if r.id.startswith("bio"):
+                r.bounds = (0, 0)
+        dm = _demand(model, t)
+        model.objective = dm
+        v = model.slim_optimize(error_value=float("nan"))
+        v = 0.0 if v != v else float(v)
+        o2r, route = [], []
+        if v > 1e-9:
+            dm.bounds = (min(v, 1.0), min(v, 1.0))
+            model.objective = model.problem.Objective(0)
+            f = cobra.flux_analysis.pfba(model).fluxes
+            route = sorted(k for k, x in f.items() if abs(x) > 1e-9 and not k.startswith("TEST_"))
+            o2r = [k for k in route if any(bt.base_id(m) in (O2, H2O2, SUPEROX) for m in model.reactions.get_by_id(k).metabolites)]
+        rows.append({"test": "1 max tetrahymanol demand, simulation medium, O2/H2O2/O2- exchanges closed", "value": round(v, 6),
+                     "expected": "> 0", "pass": v > 1e-9,
+                     "detail": f"O2/H2O2/O2- reactions in the pFBA route: {o2r or 'none'}; route key steps: " +
+                               " ".join(k for k in route if k.rsplit('_', 1)[0] in set(MVA_STEPS) | set(TETRAHYMANOL_ROUTE_GENES)
+                                        | set(HMGR_FORMS.values()) | {"rxn02064"})})
+        rows.append({"test": "1b O2-dependent reactions carrying flux in that route", "value": len(o2r), "expected": 0,
+                     "pass": not o2r, "detail": ";".join(o2r)})
+    with model:
+        for r in model.boundary:
+            if r.id.startswith("EX_"):
+                r.bounds = (0.0, 1000.0)
+            elif r.id.startswith(("SK_", "DM_")):
+                r.bounds = (0, 0)
+        for c in ("cpd00001", "cpd00067", "cpd00009", "cpd00013", "cpd00048", "cpd10515", "cpd00971", "cpd00205",
+                  "cpd00254", "cpd00099"):
+            if f"EX_{c}_e0" in model.reactions:
+                model.reactions.get_by_id(f"EX_{c}_e0").bounds = (-1000.0, 1000.0)
+        for r in model.reactions:
+            if r.id.startswith("bio"):
+                r.bounds = (0, 0)
+        dm = _demand(model, t)
+        model.objective = dm
+        v = model.slim_optimize(error_value=float("nan"))
+        v = 0.0 if v != v else float(v)
+        rows.append({"test": "2 tetrahymanol demand with no carbon source (inorganic ions, H2O, H+ only)", "value": round(v, 9),
+                     "expected": 0, "pass": v <= 1e-9})
+    res = {}
+    for fix in (0.0, 0.01):
+        with model:
+            # bt.atp_yield closes every non-exchange boundary, so the fixed demand is added after the test set-up
+            bt._setup_atp_problem(model, bt.GLUCOSE, False, 1.0, ())
+            dm = _demand(model, t)
+            dm.bounds = (fix, fix)
+            v = model.slim_optimize(error_value=float("nan"))
+            res[fix] = None if v != v else round(float(v), 6)
+    cost = None if (res[0.0] is None or res[0.01] is None) else round((res[0.0] - res[0.01]) / 0.01, 4)
+    rows.append({"test": "3 ATP per glucose (anaerobic, CFCMM test) with tetrahymanol demand 0 / 0.01 per glucose",
+                 "value": f"{res[0.0]} / {res[0.01]}", "expected": "second <= first (route costs ATP)",
+                 "pass": cost is not None and cost >= -1e-6,
+                 "detail": f"ATP cost per tetrahymanol = {cost} mol ATP/mol (from the yield difference)"})
+    with model:
+        for r in model.boundary:
+            if r.id.startswith("EX_"):
+                r.bounds = (0.0, 1000.0)
+        for c in ("cpd00001", "cpd00067", "cpd00009", "cpd00013", "cpd00048"):
+            if f"EX_{c}_e0" in model.reactions:
+                model.reactions.get_by_id(f"EX_{c}_e0").bounds = (-1000.0, 1000.0)
+        for r in model.reactions:
+            if r.id.startswith("bio"):
+                r.bounds = (0, 0)
+        worst = 0.0
+        for red, ox in (("cpd00004", "cpd00003"), ("cpd00005", "cpd00006"), (FD_RED, FD_OX)):
+            for cmp in ("c0", "m0"):
+                if f"{red}_{cmp}" not in model.metabolites or f"{ox}_{cmp}" not in model.metabolites:
+                    continue
+                with model:
+                    d = Reaction(f"TEST_drain_{red}_{cmp}", lower_bound=0, upper_bound=1000)
+                    d.add_metabolites({model.metabolites.get_by_id(f"{red}_{cmp}"): -1,
+                                       model.metabolites.get_by_id(f"{ox}_{cmp}"): 1})
+                    model.add_reactions([d])
+                    model.objective = d
+                    v = model.slim_optimize(error_value=0.0)
+                    worst = max(worst, float(v))
+        rows.append({"test": "4 NADH / NADPH / reduced-Fd drain (c0, m0) with no carbon, tetrahymanol route open",
+                     "value": round(worst, 9), "expected": 0, "pass": worst <= 1e-9})
+    for x in rows:
+        x["biomass"] = target
+    return rows
+
+
+def tetrahymanol_atp_cost(model, step=0.01):
+    """mol ATP per mol tetrahymanol: drop of the anaerobic glucose ATP yield (CFCMM test, glucose 1) when a tetrahymanol
+    demand of `step` per glucose is forced, divided by `step` (well defined, unlike pFBA flux sums)."""
+    t = f"{TETRAHYMANOL}_c0"
+    res = {}
+    for fix in (0.0, step):
+        with model:
+            bt._setup_atp_problem(model, bt.GLUCOSE, False, 1.0, ())
+            dm = _demand(model, t)
+            dm.bounds = (fix, fix)
+            v = model.slim_optimize(error_value=float("nan"))
+            res[fix] = None if v != v else float(v)
+    if res[0.0] is None or res[step] is None:
+        return None
+    return round((res[0.0] - res[step]) / step, 4)
+
+
+def tetrahymanol_sensitivity(model, sim_medium, gf_medium, coefs=(0.0, 0.002, 0.005, 0.012), target=TETRAHYMANOL_VARIANT):
+    """C-5 sensitivity: the bio1_tetrahymanol_hemin tetrahymanol coefficient set to each value (no re-gapfill): growth on
+    the simulation and gapfill media, anaerobic glucose ATP yield, ATP-forming flux at max growth, strict C residual;
+    plus the HMGR cofactor alternative (NADH form rxn01500 instead of the NADPH form) at the default coefficient."""
+    rows = []
+    t = model.metabolites.get_by_id(f"{TETRAHYMANOL}_c0")
+    b = model.reactions.get_by_id(target)
+    c0 = b.metabolites.get(t, 0.0)
+    cost = tetrahymanol_atp_cost(model)
+    gam = -sum(c for m, c in b.metabolites.items() if bt.base_id(m) == "cpd00002")
+    for coef in coefs:
+        with model:
+            b.add_metabolites({t: -coef - c0})
+            mu = growth(model, sim_medium, target)
+            y = bt.atp_yield(model, bt.GLUCOSE, False, pfba=False).get("yield_")
+            sc = strict_carbon_balance(model, sim_medium, target)
+            rows.append({"case": f"tetrahymanol {coef:g} mmol/gDW" + (" (default)" if abs(coef - TETRAHYMANOL_COEF) < 1e-12 else ""),
+                         "coef": coef, "mg_per_gDW": round(coef * t.formula_weight, 3),
+                         "growth_simulation_medium": mu, "growth_gapfill_medium": growth(model, gf_medium, target),
+                         "ATP_per_glucose_anaerobic": y, "ATP_cost_mol_per_mol_tetrahymanol": cost,
+                         "tetrahymanol_ATP_cost_mmol_per_gDW": None if cost is None else round(coef * cost, 5),
+                         "percent_of_bio1_ATP_(GAM)": None if cost is None else round(100 * coef * cost / gam, 3),
+                         "tetrahymanol_flux_at_max_growth": round(coef * mu, 9),
+                         "strict_C_residual": sc.get("residual")})
+    alt = HMGR_FORMS["NADH" if HMGR_COFACTOR == "NADPH" else "NADPH"]
+    cur = f"{HMGR_FORMS[HMGR_COFACTOR]}_c0"
+    with model:
+        new = hy.build_db_reaction(model, alt, f"{alt}_c0", {0: "c0"}, (-1000.0, 1000.0))
+        new.bounds = (-1000.0, 0.0) if _side_sign(new, "cpd00292") > 0 else (0.0, 1000.0)
+        model.add_reactions([new])
+        if cur in model.reactions:
+            model.reactions.get_by_id(cur).bounds = (0.0, 0.0)
+        mu = growth(model, sim_medium, target)
+        y = bt.atp_yield(model, bt.GLUCOSE, False, pfba=False).get("yield_")
+        rows.append({"case": f"HMGR cofactor alternative: {alt} ({'NADH' if HMGR_COFACTOR == 'NADPH' else 'NADPH'}) instead "
+                             f"of {cur}, tetrahymanol {TETRAHYMANOL_COEF:g}", "coef": TETRAHYMANOL_COEF,
+                     "growth_simulation_medium": mu, "growth_gapfill_medium": growth(model, gf_medium, target),
+                     "ATP_per_glucose_anaerobic": y, "ATP_cost_mol_per_mol_tetrahymanol": tetrahymanol_atp_cost(model)})
+    with model:
+        if cur in model.reactions:
+            model.reactions.get_by_id(cur).bounds = (0.0, 0.0)
+        rows.append({"case": f"HMGR blocked ({cur} off): tetrahymanol route closed", "coef": TETRAHYMANOL_COEF,
+                     "growth_simulation_medium": growth(model, sim_medium, target),
+                     "growth_gapfill_medium": growth(model, gf_medium, target)})
+    return rows

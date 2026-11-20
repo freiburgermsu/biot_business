@@ -1,0 +1,88 @@
+{
+ "PASS": true,
+ "atp_matrix": {
+  "ATP_glucose_anaerobic": 4.0,
+  "n": 10,
+  "non_identical": 0,
+  "not_equal_chain": 0
+ },
+ "growth": {
+  "n": 4,
+  "non_identical": 0,
+  "not_equal_chain": 0,
+  "simulation_blank": 0.451940619
+ },
+ "kbase_media": {
+  "n": 4,
+  "not_equal": 0
+ },
+ "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+ "roundtrip": {
+  "PASS": true,
+  "biomass_mismatch": 0,
+  "bounds_intentionally_normalised(>1000 -> 1000)": 2,
+  "bounds_mismatch": 0,
+  "charge_mismatch": 0,
+  "curated_reactions_nonboundary": 1010,
+  "curated_zero_bound": 30,
+  "drain_mismatch": 0,
+  "exchange_bounds_differ(media; not exported)": 10,
+  "exchange_ids_extra_in_roundtrip": [],
+  "exchange_ids_missing_in_roundtrip": [],
+  "expected_in_roundtrip": 980,
+  "extra_in_roundtrip": [],
+  "formula_mismatch": 0,
+  "gpr_logic_mismatch": 0,
+  "gpr_string_only_differs": 32,
+  "metabolite_compartment_mismatch": 0,
+  "metabolites_extra_in_roundtrip": [],
+  "metabolites_missing_in_roundtrip": [],
+  "missing_in_roundtrip": [],
+  "roundtrip_reactions_nonboundary": 980,
+  "stoichiometry_mismatch": 0
+ },
+ "typespec": {
+  "PASS": true,
+  "curated_genes": 578,
+  "dangling_internal_refs": {
+   "biomass_compound": 0,
+   "compound_compartment": 0,
+   "drain_compound": 0,
+   "reaction_compartment": 0,
+   "reagent_compound": 0
+  },
+  "duplicate_compound_ids": 0,
+  "duplicate_reaction_ids": 0,
+  "export_features_not_in_curated_open_genes": [],
+  "feature_refs": 572,
+  "feature_refs_all_gene_N": true,
+  "feature_refs_not_in_genome": [],
+  "feature_refs_not_in_genome_features_list": [],
+  "genes_of_open_curated_reactions_missing_from_export": [],
+  "genes_only_on_removed_zero_bound_reactions": [
+   "gene_1346",
+   "gene_2208",
+   "gene_2984",
+   "gene_414",
+   "gene_5678",
+   "gene_6478"
+  ],
+  "genome_ref": "276551/10/1",
+  "genome_ref_name": "Caecom1",
+  "genome_ref_type": "KBaseGenomes.Genome-11.1",
+  "json_bytes": 2595478,
+  "jsonschema_errors": 0,
+  "jsonschema_first_errors": [],
+  "missing_required_top": [],
+  "none_or_nan_examples": [],
+  "none_or_nan_values": 0,
+  "template_compound_refs_dangling_new": [],
+  "template_reaction_refs_dangling_inherited_from_source": 126,
+  "template_reaction_refs_dangling_new": [],
+  "template_ref": "12998/5/7",
+  "template_ref_exported": "12998/5/7",
+  "template_ref_resolved": "12998/5/7",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validator": "jsonschema.Draft4Validator"
+ }
+}

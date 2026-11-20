@@ -1,0 +1,162 @@
+1. Protein Sci. 2000 Jun;9(6):1226-34. doi: 10.1110/ps.9.6.1226.
+
+Dual coenzyme specificity of Archaeoglobus fulgidus HMG-CoA reductase.
+
+Kim DY(1), Stauffacher CV, Rodwell VW.
+
+Author information:
+(1)Department of Biochemistry, Purdue University, West Lafayette, Indiana 47907, 
+USA.
+
+Comparison of the inferred amino acid sequence of orf AF1736 of Archaeoglobus 
+fulgidus to that of Pseudomonas mevalonii HMG-CoA reductase suggested that 
+AF1736 might encode a Class II HMG-CoA reductase. Following polymerase chain 
+reaction-based cloning of AF1736 from A. fulgidus genomic DNA and expression in 
+Escherichia coli, the encoded enzyme was purified to apparent homogeneity and 
+its enzymic properties were determined. Activity was optimal at 85 degrees C, 
+deltaHa was 54 kJ/mol, and the statin drug mevinolin inhibited competitively 
+with HMG-CoA (Ki 180 microM). Protonated forms of His390 and Lys277, the 
+apparent cognates of the active site histidine and lysine of the P. mevalonii 
+enzyme, appear essential for activity. The mechanism proposed for catalysis of 
+P. mevalonii HMG-CoA reductase thus appears valid for A. fulgidus HMG-CoA 
+reductase. Unlike any other HMG-CoA reductase, the A. fulgidus enzyme exhibits 
+dual coenzyme specificity. pH-activity profiles for all four reactions revealed 
+that optimal activity using NADP(H) occurred at a pH from 1 to 3 units more 
+acidic than that observed using NAD(H). Kinetic parameters were therefore 
+determined for all substrates for all four catalyzed reactions using either 
+NAD(H) or NADP(H). NADPH and NADH compete for occupancy of a common site. 
+k(cat)[NAD(H)]/k(cat)[NADP(H)] varied from unity to under 70 for the four 
+reactions, indicative of slight preference for NAD(H). The results indicate the 
+importance of the protonated status of active site residues His390 and Lys277, 
+shown by altered K(M) and k(cat) values, and indicate that NAD(H) and NADP(H) 
+have comparable affinity for the same site.
+
+DOI: 10.1110/ps.9.6.1226
+PMCID: PMC2144654
+PMID: 10892815 [Indexed for MEDLINE]
+
+
+2. Biochemistry. 2018 Oct 2;57(39):5715-5725. doi: 10.1021/acs.biochem.8b00869. 
+Epub 2018 Sep 19.
+
+New Crystallographic Snapshots of Large Domain Movements in Bacterial 
+3-Hydroxy-3-methylglutaryl Coenzyme A Reductase.
+
+Ragwan ER(1), Arai E(1), Kung Y(1).
+
+Author information:
+(1)Department of Chemistry , Bryn Mawr College , 101 North Merion Avenue , Bryn 
+Mawr , Pennsylvania 19010 , United States.
+
+The enzyme 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase (HMGR) 
+catalyzes the first committed step of the mevalonate pathway, which is used 
+across biology in the biosynthesis of countless metabolites. HMGR consumes 2 
+equiv of the cofactor NAD(P)H to perform the four-electron reduction of HMG-CoA 
+to mevalonate toward the production of steroids and isoprenoids, the largest 
+class of natural products. Recent structural data have shown that HMGR contains 
+a highly mobile C-terminal domain (CTD) that is believed to adopt many different 
+conformations to permit binding and dissociation of the substrate, cofactors, 
+and products at specific points during the reaction cycle. Here, we have 
+characterized the HMGR from Delftia acidovorans as an NADH-specific enzyme and 
+determined crystal structures of the enzyme in unbound, mevalonate-bound, and 
+NADH- and citrate-bound states. Together, these structures depict ligand binding 
+in both the active site and the cofactor-binding site while illustrating how a 
+conserved helical motif confers NAD(P)H cofactor specificity. Unexpectedly, the 
+NADH-bound structure also reveals a new conformation of the CTD, in which the 
+domain has "flipped" upside-down, while directly binding the cofactor. By 
+capturing these structural snapshots, this work not only expands the known range 
+of HMGR domain movement but also provides valuable insight into the catalytic 
+mechanism of this biologically important enzyme.
+
+DOI: 10.1021/acs.biochem.8b00869
+PMCID: PMC6319916
+PMID: 30199631 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no competing financial 
+interest.
+
+
+3. Metab Eng. 2011 Sep;13(5):588-97. doi: 10.1016/j.ymben.2011.07.001. Epub 2011 
+Jul 28.
+
+Optimization of a heterologous mevalonate pathway through the use of variant 
+HMG-CoA reductases.
+
+Ma SM(1), Garcia DE, Redding-Johanson AM, Friedland GD, Chan R, Batth TS, 
+Haliburton JR, Chivian D, Keasling JD, Petzold CJ, Lee TS, Chhabra SR.
+
+Author information:
+(1)Joint BioEnergy Institute, Emeryville, CA, USA.
+
+Expression of foreign pathways often results in suboptimal performance due to 
+unintended factors such as introduction of toxic metabolites, cofactor 
+imbalances or poor expression of pathway components. In this study we report a 
+120% improvement in the production of the isoprenoid-derived sesquiterpene, 
+amorphadiene, produced by an engineered strain of Escherichia coli developed to 
+express the native seven-gene mevalonate pathway from Saccharomyces cerevisiae 
+(Martin et al. 2003). This substantial improvement was made by varying only a 
+single component of the pathway (HMG-CoA reductase) and subsequent host 
+optimization to improve cofactor availability. We characterized and tested five 
+variant HMG-CoA reductases obtained from publicly available genome databases 
+with differing kinetic properties and cofactor requirements. The results of our 
+in vitro and in vivo analyses of these enzymes implicate substrate inhibition of 
+mevalonate kinase as an important factor in optimization of the engineered 
+mevalonate pathway. Consequently, the NADH-dependent HMG-CoA reductase from 
+Delftia acidovorans, which appeared to have the optimal kinetic parameters to 
+balance HMG-CoA levels below the cellular toxicity threshold of E. coli and 
+those of mevalonate below inhibitory concentrations for mevalonate kinase, was 
+identified as the best producer for amorphadiene (54% improvement over the 
+native pathway enzyme, resulting in 2.5mM or 520 mg/L of amorphadiene after 48 
+h). We further enhanced performance of the strain bearing the D. acidovorans 
+HMG-CoA reductase by increasing the intracellular levels of its preferred 
+cofactor (NADH) using a NAD(+)-dependent formate dehydrogenase from Candida 
+boidinii, along with formate supplementation. This resulted in an overall 
+improvement of the system by 120% resulting in 3.5mM or 700 mg/L amorphadiene 
+after 48 h of fermentation. This comprehensive study incorporated analysis of 
+several key parameters for metabolic design such as in vitro and in vivo kinetic 
+performance of variant enzymes, intracellular levels of protein expression, 
+in-pathway substrate inhibition and cofactor management to enable the observed 
+improvements. These metrics may be applied to a broad range of heterologous 
+pathways for improving the production of biologically derived compounds.
+
+Copyright © 2011 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.ymben.2011.07.001
+PMID: 21810477 [Indexed for MEDLINE]
+
+
+4. Biochim Biophys Acta. 2014 Feb;1844(2):457-64. doi: 
+10.1016/j.bbapap.2013.11.015. Epub 2013 Dec 3.
+
+Kinetic characterization of an oxidative, cooperative HMG-CoA reductase from 
+Burkholderia cenocepacia.
+
+Schwarz BH(1), Driver J(1), Peacock RB(1), Dembinski HE(1), Corson MH(1), Gordon 
+SS(1), Watson JM(2).
+
+Author information:
+(1)Department of Chemistry and Biochemistry, Gonzaga University, Spokane, WA, 
+USA, 99258.
+(2)Department of Chemistry and Biochemistry, Gonzaga University, Spokane, WA, 
+USA, 99258. Electronic address: watsonj@gonzaga.edu.
+
+3-Hydroxy-3-methylglutaryl coenzyme A reductase (HMGR) is a key enzyme in 
+endogenous cholesterol biosynthesis in mammals and isoprenoid biosynthesis via 
+the mevalonate pathway in other eukaryotes, archaea and some eubacteria. In most 
+organisms that express this enzyme, it catalyzes the NAD(P)H-dependent reduction 
+of HMG-CoA to mevalonate. We have cloned and characterized the 6x-His-tagged 
+HMGR from the opportunistic lung pathogen Burkholderia cenocepacia. Kinetic 
+characterization shows that the enzyme prefers NAD(H) over NADP(H) as a 
+cofactor, suggesting an oxidative physiological role for the enzyme. This 
+hypothesis is supported by the fact that the Burkholderia cenocepacia genome 
+lacks the genes for the downstream enzymes of the mevalonate pathway. The enzyme 
+exhibits positive cooperativity toward the substrates of the reductive reaction, 
+but the oxidative reaction exhibits unusual double-saturation kinetics, 
+distinctive among characterized HMG-CoA reductases. The unusual kinetics may 
+arise from the presence of multiple active oligomeric states, each with 
+different Vmax values.
+
+Copyright © 2013 Elsevier B.V. All rights reserved.
+
+DOI: 10.1016/j.bbapap.2013.11.015
+PMID: 24316250 [Indexed for MEDLINE]

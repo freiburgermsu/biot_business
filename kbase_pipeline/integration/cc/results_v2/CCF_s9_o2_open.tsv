@@ -1,0 +1,6 @@
+biomass	max_net_O2_secretion_biomass_closed	growth_O2_open	O2_exchange_FVA_min_at_max_growth	O2_exchange_FVA_max_at_max_growth
+bio1_nosterol_noheme	0.0	0.453056859	0.0	0.0
+bio1_nosterol_hemin	0.0	0.451940619	0.0	0.0
+bio1_ergosterol_noheme	0.0	0.453056859	0.0	0.0
+bio1_ergosterol_hemin	0.0	0.451940619	0.0	0.0
+bio1_tetrahymanol_hemin	0.0	0.450542911	0.0	0.0

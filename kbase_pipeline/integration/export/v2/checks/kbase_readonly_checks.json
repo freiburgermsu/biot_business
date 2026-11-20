@@ -1,0 +1,301 @@
+{
+ "object_info": {
+  "12998/5/7": {
+   "name": "Fungi",
+   "resolved": "12998/5/7",
+   "save_date": "2018-06-13T20:19:44+0000",
+   "size_bytes": 15909944,
+   "type": "KBaseFBA.NewModelTemplate-1.0"
+  },
+  "276551/10/1": {
+   "name": "Caecom1",
+   "resolved": "276551/10/1",
+   "save_date": "2026-11-13T05:01:21+0000",
+   "size_bytes": 114893809,
+   "type": "KBaseGenomes.Genome-11.1"
+  },
+  "276551/7/1": {
+   "name": "Phchr4_2",
+   "resolved": "276551/7/1",
+   "save_date": "2026-11-13T04:58:33+0000",
+   "size_bytes": 86144365,
+   "type": "KBaseGenomes.Genome-11.1"
+  },
+  "489/6/15": {
+   "name": "default",
+   "resolved": "489/6/15",
+   "save_date": "2020-10-09T18:56:02+0000",
+   "size_bytes": 58288997,
+   "type": "KBaseBiochem.Biochemistry-5.0"
+  },
+  "489/6/5": {
+   "name": "default",
+   "resolved": "489/6/5",
+   "save_date": "2014-08-04T17:29:25+0000",
+   "size_bytes": 24537459,
+   "type": "KBaseBiochem.Biochemistry-3.1"
+  },
+  "NewKBaseModelTemplates/Fungi": {
+   "name": "Fungi",
+   "resolved": "12998/5/7",
+   "save_date": "2018-06-13T20:19:44+0000",
+   "size_bytes": 15909944,
+   "type": "KBaseFBA.NewModelTemplate-1.0"
+  },
+  "kbase/default": {
+   "name": "default",
+   "resolved": "489/6/15",
+   "save_date": "2020-10-09T18:56:02+0000",
+   "size_bytes": 58288997,
+   "type": "KBaseBiochem.Biochemistry-5.0"
+  }
+ },
+ "type_info": {
+  "KBaseBiochem.Media": {
+   "description_head": "Media object\n\n@optional reagents atmosphere_addition atmosphere temperature pH_data isAerobic protocol_link source source_id\n    @metadata ws source_id as Source ID\n    @metadata ws source as Source\n ",
+   "n_json_schema_chars": 4857,
+   "type_def": "KBaseBiochem.Media-4.2"
+  },
+  "KBaseFBA.FBAModel": {
+   "description_head": "FBAModel object\n\n@optional  drain_list other_genome_refs attributes abstractreactions gapfilledcandidates metagenome_ref genome_ref template_refs ATPSynthaseStoichiometry ATPMaintenance quantopts\n    ",
+   "n_json_schema_chars": 58396,
+   "type_def": "KBaseFBA.FBAModel-15.0"
+  },
+  "KBaseFeatureValues.ExpressionMatrix": {
+   "description_head": "A wrapper around a FloatMatrix2D designed for simple matricies of Expression\ndata.  Rows map to features, and columns map to conditions.  The data type \nincludes some information about normalization f",
+   "n_json_schema_chars": 5630,
+   "type_def": "KBaseFeatureValues.ExpressionMatrix-1.0"
+  }
+ },
+ "ws_276551_info": {
+  "global_read": "n",
+  "n_objects": 48,
+  "name": "freiburgermsu:narrative_1794513658420",
+  "owner": "freiburgermsu",
+  "user_permission": "a"
+ },
+ "ws_276551_objects": [
+  {
+   "name": "ATP_acetate_aerobic",
+   "ref": "276551/27/1",
+   "size": 1717,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_acetate_anaerobic",
+   "ref": "276551/28/1",
+   "size": 1722,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_glc_aerobic",
+   "ref": "276551/29/1",
+   "size": 1707,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_glc_anaerobic",
+   "ref": "276551/30/1",
+   "size": 1712,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_nocarbon",
+   "ref": "276551/31/1",
+   "size": 1562,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "Caecom1",
+   "ref": "276551/10/1",
+   "size": 114893809,
+   "type": "KBaseGenomes.Genome-11.1"
+  },
+  {
+   "name": "Caecom1.assembly",
+   "ref": "276551/9/1",
+   "size": 1255097,
+   "type": "KBaseGenomeAnnotations.Assembly-5.1"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
+   "ref": "276551/46/1",
+   "size": 2340482,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
+   "ref": "276551/45/1",
+   "size": 2339174,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+   "ref": "276551/44/1",
+   "size": 2341143,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
+   "ref": "276551/43/1",
+   "size": 2341027,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_draftModel",
+   "ref": "276551/22/1",
+   "size": 4761446,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_draft_defaulttemp",
+   "ref": "276551/24/1",
+   "size": 4647731,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "CoreFungalModelTemplate_V5",
+   "ref": "276551/2/1",
+   "size": 7730394,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "FungalTemplateGenome",
+   "ref": "276551/3/1",
+   "size": 158436351,
+   "type": "KBaseGenomes.Genome-11.1"
+  },
+  {
+   "name": "Glucose-anaerobic",
+   "ref": "276551/5/1",
+   "size": 2374,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "GlucoseMMAerobic",
+   "ref": "276551/4/1",
+   "size": 2170,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_aerobic",
+   "ref": "276551/32/1",
+   "size": 8315,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_aerobic_gapfill",
+   "ref": "276551/33/1",
+   "size": 8276,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic",
+   "ref": "276551/34/1",
+   "size": 8317,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_ergosterol",
+   "ref": "276551/36/1",
+   "size": 8489,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_ergosterol_hemin",
+   "ref": "276551/37/1",
+   "size": 8640,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill",
+   "ref": "276551/35/1",
+   "size": 8278,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_ergosterol",
+   "ref": "276551/38/1",
+   "size": 8450,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_ergosterol_hemin",
+   "ref": "276551/39/1",
+   "size": 8601,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_hemin",
+   "ref": "276551/40/1",
+   "size": 8429,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_hemin",
+   "ref": "276551/41/1",
+   "size": 8468,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "Narrative.1794513658420",
+   "ref": "276551/1/1",
+   "size": 352,
+   "type": "KBaseNarrative.Narrative-4.0"
+  },
+  {
+   "name": "Phchr4_2",
+   "ref": "276551/7/1",
+   "size": 86144365,
+   "type": "KBaseGenomes.Genome-11.1"
+  },
+  {
+   "name": "Phchr4_2.assembly",
+   "ref": "276551/6/1",
+   "size": 3628,
+   "type": "KBaseGenomeAnnotations.Assembly-5.1"
+  },
+  {
+   "name": "Phchr4_2_CFCMMv5_core",
+   "ref": "276551/18/1",
+   "size": 6320634,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Phchr4_2_draftModel",
+   "ref": "276551/13/2",
+   "size": 6320634,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Phchr4_2_draft_defaulttemp",
+   "ref": "276551/15/1",
+   "size": 5112588,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Phchr4_2_expression_log2tpmlike",
+   "ref": "276551/47/1",
+   "size": 871069,
+   "type": "KBaseFeatureValues.ExpressionMatrix-1.0"
+  },
+  {
+   "name": "Phchr4_2_pc_full_final",
+   "ref": "276551/42/1",
+   "size": 5333713,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "proteinCompCaecom1",
+   "ref": "276551/21/1",
+   "size": 4765658,
+   "type": "GenomeComparison.ProteomeComparison-2.0"
+  },
+  {
+   "name": "proteinCompPhchr4_2",
+   "ref": "276551/12/2",
+   "size": 3203601,
+   "type": "GenomeComparison.ProteomeComparison-2.0"
+  }
+ ]
+}

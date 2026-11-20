@@ -1,0 +1,9 @@
+seq	cofactor(literature)	Pm144R	Pm145K	Pm146D	Pm147Q	Pm148L	Pm149L	Pm150N	Pm151S	Pm152L	Pm153G	Pm154G	Pm155G	Pm190V	Pm191N	Pm192T	Pm193M	Pm194A
+Caecom1 gene_1025 (JGI 445132)	query	Q	Y	C	Q	N	M	Y	S	R	G	G	G	A	S	T	V	A
+P13702	NADH-specific (Friesen 1996)	R	K	D	Q	L	L	N	S	L	G	G	G	V	N	T	M	A
+Q8DNS5	NADPH-preferring (Miller & Kung 2018)	Q	A	Y	P	S	I	V	K	R	G	G	G	L	N	T	M	L
+Q59468	NADPH (H. volcanii)	A	A	E	E	T	T	N	H	-	-	G	E	A	T	I	A	T
+O28538	dual NADH/NADPH (Kim et al. 2000)	E	C	D	P	M	L	V	N	L	G	G	G	V	N	T	M	C
+B4EKH5	NADH-only (Burkholderia cenocepacia; class II review)	S	R	D	K	V	L	V	G	L	G	G	G	V	N	T	M	A
+A9BQX8	NADH (Delftia acidovorans)	S	R	D	K	V	L	I	G	L	G	G	G	V	N	T	M	A
+Q9FD70	NADPH (E. faecalis MvaE)	L	S	Y	P	S	I	V	K	R	G	G	G	V	N	A	M	L

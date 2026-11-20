@@ -1,0 +1,5 @@
+media_object	test	roundtrip_on_kbase_media	chain	equal
+ATP_glc_anaerobic	max ATP hydrolysis c0 (carbon <= 1)	4.0	4.0	True
+ATP_nocarbon	max ATP hydrolysis c0 (carbon <= 1)	0.0	0.0	True
+ATP_glc_aerobic	max ATP hydrolysis c0 (carbon <= 1)	4.0	4.0	True
+ATP_acetate_anaerobic	max ATP hydrolysis c0 (carbon <= 1)	0.0	0.0	True

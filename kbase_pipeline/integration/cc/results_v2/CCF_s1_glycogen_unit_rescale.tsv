@@ -1,0 +1,2 @@
+stage	id	metabolite	coef_before	coef_after	M_C24H42O21	M_C6H10O5	mass_mg_per_gDW	C_mmol_before	C_mmol_after	action
+s1	bio1	cpd00155_c0	-0.347863247863248	-1.4301037292198797	666.57768	162.1406	231.8779	8.348718	8.580622	glycogen coefficient -0.347863247863 x 666.57768/162.14060 = -1.43010372922

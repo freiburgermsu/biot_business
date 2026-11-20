@@ -1,0 +1,27 @@
+step	KO	Caecom1_best_gene	Caecom1_jgi_proteinId	Caecom1_score/threshold	Caecom1_assigned	Caecom1_pfam	Phchr4_2_best_gene	Phchr4_2_score/threshold	Phchr4_2_assigned	note
+tetrahymanol synthase THC1/STC (EC 4.2.1.123)	K26054	gene_7790	456585	490.7/none (E=5.2e-147)	no (KO has no threshold)	SQHop_cyclase_N iE1.5e-23; SQHop_cyclase_C iE1.2e-67	gene_3614	68.6/none (E=2.5e-19)	no	730 aa; DFDDTA (SHC-type) motif; His at AacSHC-F601 position as in TtTHC1; 39% id TtTHC1, 34% AacSHC, 29% ScERG7, 26% HsLSS; Butkovich 2025 names 456585 as C. churrovis STC
+squalene-hopene cyclase	K06045	gene_7790	456585	368.5/578.47=0.637	no		gene_3614	293.3/578.47=0.507	no	same gene as above
+lanosterol synthase ERG7	K01852	gene_7790	456585	147.8/979.17=0.151	no		gene_3614	1154.0/979.17=1.179	yes	user listed K01853, which is cycloartenol synthase (CAS1)
+cycloartenol synthase CAS1	K01853	gene_7790	456585	152.4/1336.67=0.114	no		gene_3614	822.5/1336.67=0.615	no	
+squalene synthase ERG9	K00801	gene_12122	465791	466.8/164.20=2.843	yes	SQS_PSY iE2.6e-33	gene_3828	520.5/164.20=3.170	yes	Butkovich 2025 names 465791 as C. churrovis SQS
+squalene monooxygenase ERG1 (O2)	K00511	gene_7807		26.4/178.73=0.148	no	no SE (PF08491)	gene_2935	645.1/178.73=3.609	yes	Caecom1 hit is a generic FAD oxidoreductase
+CYP51 ERG11 (O2)	K05917	none		no hit	no	0 p450 domains genome-wide	gene_9560	656.1/316.33=2.074	yes	Phchr4_2 has 165 PF00067 domains
+C4-methyl oxidase ERG25 (O2)	K07750	none		no hit	no	no FA_hydroxylase	gene_2827	447.3/335.63=1.333	yes	
+C4 decarboxylase ERG26	K07748	gene_11114		150.9/413.97=0.365	no		gene_8317	477.2/413.97=1.153	yes	Caecom1 hit = generic SDR
+3-keto reductase ERG27	K09827	gene_746		64.9/271.27=0.239	no		gene_795	384.4/271.27=1.417	yes	generic SDR
+C14 reductase ERG24	K00222	gene_1002		26.2/722.17=0.036	no	ICMT/PEMT only	gene_8262	636.4/722.17=0.881	no	
+C24 methyltransferase ERG6	K00559	gene_1166		109.0/406.03=0.268	no	generic Methyltransf; no Sterol_MT_C	gene_9185	492.4/406.03=1.213	yes	
+C8 isomerase ERG2	K09829	none		no hit	no	no ERG2_Sigma1R	gene_8943	393.6/220.37=1.786	yes	
+C5 desaturase ERG3 (O2)	K00227	none		no hit	no	no FA_hydroxylase	gene_9169	440.8/135.37=3.256	yes	
+C22 desaturase ERG5 (O2, P450)	K09832	none		no hit	no		gene_11179	322.0/458.90=0.702	no	
+C24(28) reductase ERG4	K00223	gene_18642		22.7/459.03=0.049	no	PEMT only	gene_3563	824.8/459.03=1.797	yes	
+HMGR class I (NADPH)	K00021	gene_9121		57.6/446.07=0.129	no	Patched+Sterol-sensing (SCAP/NPC1-like)	gene_11420	1100.4/446.07=2.467	yes	
+HMGR class II (bacterial type)	K00054	gene_1025	445132	503.6/240.53=2.094	yes	HMG-CoA_red iE6.5e-96	-	-	-	1017 aa; not in any GPR of current Caecom1 model
+HMG-CoA synthase	K01641	gene_1463		720.2/282.67=2.548	yes		gene_3385	680.7/282.67=2.408	yes	
+mevalonate kinase	K00869	gene_2484		377.1/140.53=2.683	yes		gene_9477	362.0/140.53=2.576	yes	
+phosphomevalonate kinase	K00938	gene_8190		422.4/129.93=3.251	yes		gene_4931	469.0/129.93=3.610	yes	
+diphosphomevalonate decarboxylase	K01597	gene_4933		560.9/211.87=2.647	yes		gene_5205	582.1/211.87=2.747	yes	
+IPP isomerase	K01823	gene_106		295.1/37.53=7.863	yes		gene_5564	303.3/37.53=8.082	yes	
+FPP synthase	K00787	gene_1643		447.8/150.40=2.977	yes					not in any GPR of current Caecom1 model; rxn01213/rxn01466 absent from model
+sterol O-acyltransferase	K00637	none			no		gene_3533	1.456	yes	
+oxysterol-binding protein 3/6/7	K20463	gene_16753	556031	590.8/550.87=1.072	yes		gene_5979	1.096	yes	lipid transfer; not diagnostic for sterol uptake

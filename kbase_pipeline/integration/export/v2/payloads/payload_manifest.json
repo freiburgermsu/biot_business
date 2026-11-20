@@ -1,0 +1,67 @@
+[
+ {
+  "data_bytes": 2414143,
+  "jsonschema_errors": 0,
+  "kind": "FBAModel",
+  "meta_bytes": 338,
+  "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
+  "name_exists_in_ws_276551": true,
+  "payload": "integration/export/v2/payloads/Caecom1_cc_full_final_bio1_nosterol_noheme.save_objects.json",
+  "payload_bytes": 2415382,
+  "payload_md5": "3b9007eecd80fadc1e0e99b4bd1aad9e",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validation": "integration/export/v2/results/Caecom1_cc_full_final_bio1_nosterol_noheme_validation.json"
+ },
+ {
+  "data_bytes": 2413059,
+  "jsonschema_errors": 0,
+  "kind": "FBAModel",
+  "meta_bytes": 337,
+  "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+  "name_exists_in_ws_276551": true,
+  "payload": "integration/export/v2/payloads/Caecom1_cc_full_final_bio1_nosterol_hemin.save_objects.json",
+  "payload_bytes": 2414294,
+  "payload_md5": "cc6f52db7fbe1e79231faf9834cf36de",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validation": "integration/export/v2/results/Caecom1_cc_full_final_bio1_nosterol_hemin_validation.json"
+ },
+ {
+  "data_bytes": 2414320,
+  "jsonschema_errors": 0,
+  "kind": "FBAModel",
+  "meta_bytes": 340,
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
+  "name_exists_in_ws_276551": true,
+  "payload": "integration/export/v2/payloads/Caecom1_cc_full_final_bio1_ergosterol_noheme.save_objects.json",
+  "payload_bytes": 2415567,
+  "payload_md5": "8712d371c42af4785b67e98c0a315c4f",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validation": "integration/export/v2/results/Caecom1_cc_full_final_bio1_ergosterol_noheme_validation.json"
+ },
+ {
+  "data_bytes": 2413162,
+  "jsonschema_errors": 0,
+  "kind": "FBAModel",
+  "meta_bytes": 339,
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
+  "name_exists_in_ws_276551": true,
+  "payload": "integration/export/v2/payloads/Caecom1_cc_full_final_bio1_ergosterol_hemin.save_objects.json",
+  "payload_bytes": 2414405,
+  "payload_md5": "784cd0c206c44342ba217cb25d64550d",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validation": "integration/export/v2/results/Caecom1_cc_full_final_bio1_ergosterol_hemin_validation.json"
+ },
+ {
+  "data_bytes": 2413964,
+  "jsonschema_errors": 0,
+  "kind": "FBAModel",
+  "meta_bytes": 341,
+  "name": "Caecom1_cc_full_final_bio1_tetrahymanol_hemin",
+  "name_exists_in_ws_276551": false,
+  "payload": "integration/export/v2/payloads/Caecom1_cc_full_final_bio1_tetrahymanol_hemin.save_objects.json",
+  "payload_bytes": 2415215,
+  "payload_md5": "84c77d4865a40a38e7a2caa9af77530b",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "validation": "integration/export/v2/results/Caecom1_cc_full_final_bio1_tetrahymanol_hemin_validation.json"
+ }
+]

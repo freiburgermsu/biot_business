@@ -1,0 +1,6 @@
+gene	mechanism	family	protein_length	jgi_product_name	secreted_call	dockerin_PF02013	flag
+gene_5515	CBH	GH6	379	exocellobiohydrolase CbhB	N	N	truncated_model (family-only member; no secretion gate)
+gene_14734	CE_acetyl_esterase	CE1	1944	Alpha/Beta hydrolase fold	N	N	truncated_model (family-only member; no secretion gate)
+gene_19200	CE_acetyl_esterase	CE1	386	Alpha/Beta hydrolase fold	N	N	truncated_model (family-only member; no secretion gate)
+gene_3808	EG	GH5	373	Glycoside hydrolase superfamily	Y	N	truncated_model (already in gpr_recommended: passed the gate)
+gene_6670	EG	GH5	1154	cellulase CelD	Y	N	truncated_model (already in gpr_recommended: passed the gate)

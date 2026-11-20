@@ -15,6 +15,15 @@ variant - is written after EVERY stage):
   s8  gapfill of the remainder on the SIMULATION medium MaltExtract_anaerobic, per variant (V1)
   s9  acceptance audits incl. the O2/H2O2 creation test, vitamin classification
   s10 scenarios on MaltExtract_anaerobic (blank / +cellulose), max-ATP product spectrum, glucose ATP yield
+v2 (2026-11-20; see README 'Version 2'):
+  C-D2 glycogen = one anhydroglucosyl residue (formula C6H10O5, every glycogen reaction on that basis, bio coefficient
+       rescaled at constant mass); ACP family in the DB convention (phosphopantetheine arm explicit, carrier R omitted);
+       s9 STRICT carbon balance (carbon atoms as written, no unit allowance)
+  C-4a s4 KEGG-module pass (vitamin/precursor/amino-acid modules of the Pc chain + terpenoid M00095/M00849/M00367):
+       missing module steps with an assigned module-KO gene added before gapfill (template, then DB, then module direction)
+  C-4b s7/s8 gapfilled reactions get a GPR only from KOfam-assigned genes whose KO EC equals the reaction's DB EC
+  C-5  tetrahymanol: HMGR (class II gene_1025, NADPH form, reductive) + squalene-tetrahymanol cyclase rxn02064 (gene_7790)
+       at s4; biomass variant bio1_tetrahymanol_hemin at s6 (recommended); coefficient sensitivity in s10
 usage (poplar): BIOT_MSDB_DIR=<snapshot>/Biochemistry python -I cc_full.py --out <dir> [--min-obj 0.01]
 READ-ONLY with respect to KBase (no fetch: cached public objects only).
 """
@@ -34,8 +43,15 @@ warnings.filterwarnings("ignore")
 import cobra  # noqa: E402
 import pandas as pd  # noqa: E402
 import cc_full_lib as L  # noqa: E402
+
+# v2: FVA worker processes capped (poplar is shared; cobra's default is one process per CPU)
+cobra.Configuration().processes = int(os.environ.get("BIOT_PROCESSES", "4"))
 from cc_full_lib import bt, hy, ca, cg  # noqa: E402
 import cc_curation as cc  # noqa: E402
+
+# v2 C-D2: the residue-basis polymer / ACP-family repair replaces cc_curation.apply_polymer_repairs everywhere it is
+# called (s1 here, the gapfill candidate pool in cc_gapfill.make_gapfiller, and after every gapfill integration)
+cc.apply_polymer_repairs = L.apply_polymer_units
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", default=os.path.join(HERE, "results"))
@@ -97,6 +113,7 @@ def stage_row(model, label, note="", variants=None):
     OX_ROWS.extend(ox)
     row["max_O2_production_O2_closed"] = max([x["max_production"] for x in ox if x["species"] == "O2"], default=0.0)
     row["max_H2O2_production_O2_closed"] = max([x["max_production"] for x in ox if x["species"] == "H2O2"], default=0.0)
+    row["max_superoxide_production_O2_closed"] = max([x["max_production"] for x in ox if x["species"] == "superoxide"], default=0.0)
     row["n_oxidant_tests"] = len(ox)
     row["n_db_direction_violations(excl. whitelist)"] = len(L.db_violations(model))
     r_ = bt.atp_yield(model, bt.GLUCOSE, False, kos=[k for k in HYD_KO if k in model.reactions], pfba=False)
@@ -177,9 +194,21 @@ def run_gapfill(model_b, tpl, tpl_types, blacklist, target, min_obj, medium, med
     res = cg.atp_safe_gapfill(filt, gf, msm, baseline, target, min_obj)
     final = ca.canonical(model_b)
     rows = []
+    att = []
     if res["accepted"] is not None:
         rows = cg.integrate(final, gf.gfmodel, res["accepted"], tpl_types, tag)
         cc.apply_polymer_repairs(final, stage=f"{tag}_integrate")
+        # v2 C-4b: GPRs from EC-exact KOfam-assigned genes on the gapfilled reactions
+        att = L.attach_kofam_gprs_to_gapfilled(final, rows, tag, target)
+        by = {x["reaction"]: x for x in att}
+        for r in rows:
+            x = by.get(r["reaction"], {})
+            r["kofam_ec_exact_action"] = x.get("action", "")
+            r["gpr_after(C-4b)"] = x.get("gpr_after", "")
+            r["kofam_ec_exact_evidence"] = x.get("evidence", "")
+            rr = final.reactions.get_by_id(r["reaction"]) if r["reaction"] in final.reactions else None
+            dc = L.reaction_carbon_imbalance(rr) if rr is not None else None
+            r["C_imbalance_explicit_atoms"] = "" if dc is None else round(dc, 6)
     added = [r["reaction"] for r in rows]
     post_db = L.enforce_db_directions(final, tag, only_ids=set(added))
     post_ox = L.apply_oxidant_rule(final, tag, only_ids=set(added))
@@ -189,27 +218,43 @@ def run_gapfill(model_b, tpl, tpl_types, blacklist, target, min_obj, medium, med
                  "baseline": json.dumps(baseline, sort_keys=True),
                  "status": "solved" if res["accepted"] is not None else "no_accepted_solution",
                  "n_added": len(rows), "n_rounds": len(res["rounds"]), "n_rejected": len(res["rejected"]),
+                 "n_kofam_gpr_attached(C-4b)": sum(1 for x in att if x["action"] == "GPR_attached"),
                  "post_db_direction_changes": sum(1 for x in post_db if x["action"] != "whitelisted_kept"),
                  "post_oxidant_rule_changes": sum(1 for x in post_ox if x["action"] not in ("already_oxidant_consuming", "carboxylase_already_carboxylating", "hydrolysis_already_hydrolysis"))})
     for x in res["rounds"] + res["rejected"] + res["bisection_log"]:
         x["biomass"], x["tag"] = target, tag
+    res["kofam_attachments"] = att
     return ca.canonical(final), rows, info, res
 
 
 # ---------------------------------------------------------------------------------------------- V1 classification
-def vitamin_classification(model, target, s4_added, gapfilled_ids):
+def reaction_tier(model, rid, s4_added, s4_gpr_set, stage_of):
+    """v2 gene-support tier of a reaction: gapfilled gene-less (s7/s8) | gapfilled + KOfam GPR (s7/s8, C-4b) |
+    s4 addition (vitamin EC pass, KEGG-module pass, C-5) | s4 GPR set on a gene-less model reaction | model (draft, s1-s3, s5)."""
+    r = model.reactions.get_by_id(rid)
+    if rid in stage_of:
+        if r.notes.get("gpr_status") == L.GAPFILL_KOFAM_STATUS:
+            return f"gapfill_kofam_{stage_of[rid]}"
+        return f"gapfill_geneless_{stage_of[rid]}" if not r.gene_reaction_rule.strip() else f"gapfill_with_gpr_{stage_of[rid]}"
+    if rid in s4_added:
+        return "s4_added"
+    if rid in s4_gpr_set:
+        return "s4_gpr_set"
+    return "model"
+
+
+def vitamin_classification(model, target, s4_added, gapfilled_ids, s4_gpr_set=()):
     """Per vitamin on the SIMULATION medium (+ variant supplements) with the vitamin's uptake closed: max demand of its
-    cofactor form (a) with every s8 (simulation-medium, 'remainder') gapfill reaction blocked, (b) with them open.
-    The s7 additions were made with every vitamin supplied, so they are not vitamin-pathway completions; the s8 additions
-    are by construction. Case: 'genes (+ s4 additions)' if (a) > 0, 'gapfilled gene-less (s8)' if only (b) > 0,
-    else 'uptake only'. gapfilled_ids = {reaction: 's7'|'s8'}, the gapfill additions of this variant.
-    Verification fix (2026-11-13): (a) blocks every gene-less s8 addition AND the gene-less s7 additions whose DB EC is one
-    of THIS vitamin's biosynthesis ECs (L.VITAMIN_ECS; s7 can add vitamin steps too, e.g. the gene-less panD rxn00346);
-    generic s7 additions (transporters, amino-acid steps) stay open. The gene-less case names the stage(s) whose
-    additions carry the route."""
+    cofactor form (a) with the GENE-LESS gapfill additions blocked, (b) with them open.
+    Gene-less = no GPR after C-4b: every s8 addition without GPR, plus the s7 additions without GPR whose DB EC is one of
+    THIS vitamin's VITAMIN_ECS (verification fix 3, 2026-11-13). v2: gapfilled reactions that received a KOfam GPR
+    (C-4b, EC-exact) are NOT blocked; they are a separate tier in the route counts.
+    Case: (a) > 0 -> 'genes (...)' naming the gene-supported tiers that carry the route (own s4 additions, gapfilled
+    reactions with KOfam GPR); only (b) > 0 -> 'gapfilled gene-less (stages)'; else 'uptake only'."""
     rows = []
     med = L.variant_media("MaltExtract_anaerobic", target)
     stage_of = dict(gapfilled_ids)
+    s4_gpr_set = set(s4_gpr_set)
     rxn_db = L.hy.load_msdb()[0]
 
     def _ecs(rid):
@@ -235,7 +280,7 @@ def vitamin_classification(model, target, s4_added, gapfilled_ids):
                     for rid in geneless:
                         model.reactions.get_by_id(rid).bounds = (0, 0)
                 if tgt not in model.metabolites:
-                    res[mode] = (0.0, "")
+                    res[mode] = (0.0, {})
                     continue
                 dm = cobra.Reaction(f"TEST_DM_{tgt}", lower_bound=0, upper_bound=1000)
                 dm.add_metabolites({model.metabolites.get_by_id(tgt): -1})
@@ -243,19 +288,34 @@ def vitamin_classification(model, target, s4_added, gapfilled_ids):
                 model.objective = dm
                 v = model.slim_optimize(error_value=float("nan"))
                 v = 0.0 if v != v else float(v)
-                used = ""
+                tiers = {}
                 if v > 1e-7:
                     dm.bounds = (min(v, 1.0), min(v, 1.0))
                     model.objective = model.problem.Objective(0)
                     f = cobra.flux_analysis.pfba(model).fluxes
-                    used = ";".join(sorted(k for k, x in f.items() if abs(x) > 1e-9 and (k in s4_added or k in geneless)))
-                res[mode] = (round(v, 6), used)
+                    for k, x in f.items():
+                        if abs(x) > 1e-9 and not k.startswith("TEST_") and not model.reactions.get_by_id(k).boundary:
+                            tiers.setdefault(reaction_tier(model, k, s4_added, s4_gpr_set, stage_of), []).append(k)
+                res[mode] = (round(v, 6), {t: sorted(x) for t, x in tiers.items()})
         own_s4 = {r for r in s4_added if r in model.reactions and model.reactions.get_by_id(r).notes.get("vitamin") == vit}
+        ta, tb = res["geneless_gapfill_blocked"][1], res["all_open"][1]
         if res["geneless_gapfill_blocked"][0] > 1e-7:
-            case = "genes + added reactions (s4)" if any(x in own_s4 for x in res["geneless_gapfill_blocked"][1].split(";") if x) \
-                else "genes (draft route)"
+            parts = []
+            if any(x in own_s4 for x in ta.get("s4_added", [])):
+                parts.append("s4 additions")
+            kof = sorted({t.rsplit("_", 1)[1] for t in ta if t.startswith("gapfill_kofam_")})
+            if kof:
+                parts.append(f"gapfilled with KOfam GPR ({'+'.join(kof)})")
+            case = "genes + " + " + ".join(parts) if parts else "genes (draft route)"
+            if case == "genes + s4 additions":
+                case = "genes + added reactions (s4)"      # v1 label
+            sec = sorted(x for t in ta if t.startswith("gapfill_kofam_") for x in ta[t]
+                         if model.reactions.get_by_id(x).notes.get("kofam_ec_exact_multi_ec"))
+            if sec:
+                case += f" [KOfam GPR via a secondary EC of a multi-EC DB record: {';'.join(sec)}]"
         elif res["all_open"][0] > 1e-7:
-            st = sorted({stage_of[x] for x in res["all_open"][1].split(";") if x in stage_of})
+            # stages of the BLOCKED gene-less candidates (s8, s7 vitamin-EC) that carry the route (v1 convention)
+            st = sorted({stage_of[x] for t in tb if t.startswith("gapfill_geneless_") for x in tb[t] if x in geneless})
             case = f"gapfilled gene-less ({'+'.join(st) or 's7/s8'})"
         else:
             case = "uptake only"
@@ -263,19 +323,24 @@ def vitamin_classification(model, target, s4_added, gapfilled_ids):
             m2 = dict(med)
             m2[ex] = (0.0, 1000.0)
             g_closed = L.growth(model, m2, target)
+        route = tb if res["all_open"][0] > 1e-7 else {}
         rows.append({"biomass": target, "vitamin": vit, "uptake_exchange": f"EX_{ex}_e0", "cofactor_demand_target": tgt,
                      "max_demand_vitamin_closed_geneless_blocked(s8 + s7 vitamin-EC)": res["geneless_gapfill_blocked"][0],
                      "blocked_geneless": ";".join(geneless) if len(geneless) <= 40 else f"{len(geneless)} reactions",
                      "max_demand_vitamin_closed_all_open": res["all_open"][0],
-                     "s4_or_s8_reactions_in_route": res["geneless_gapfill_blocked"][1] or res["all_open"][1],
                      "case": case,
-                     # integration round 2 (verifier fix F4): counts of the gene-less gapfill additions per stage
                      "n_geneless_candidates_s7(vitamin EC)": sum(1 for r in geneless if stage_of[r] == "s7"),
                      "n_geneless_candidates_s8": sum(1 for r in geneless if stage_of[r] == "s8"),
-                     "n_route_s7_geneless": sum(1 for r in (res["all_open"][1] or "").split(";") if stage_of.get(r) == "s7"
-                                                and r in geneless),
-                     "n_route_s8_geneless": sum(1 for r in (res["all_open"][1] or "").split(";") if stage_of.get(r) == "s8"),
-                     "n_route_s4_gene_supported": sum(1 for r in (res["all_open"][1] or "").split(";") if r in s4_added),
+                     # v2: route (all open, pFBA) by gene-support tier
+                     "n_route_s4_added": len(route.get("s4_added", [])),
+                     "n_route_s4_gpr_set": len(route.get("s4_gpr_set", [])),
+                     "n_route_s7_kofam_gpr": len(route.get("gapfill_kofam_s7", [])),
+                     "n_route_s8_kofam_gpr": len(route.get("gapfill_kofam_s8", [])),
+                     "n_route_s7_geneless": len(route.get("gapfill_geneless_s7", [])),
+                     "n_route_s8_geneless": len(route.get("gapfill_geneless_s8", [])),
+                     "route_s4_added": ";".join(route.get("s4_added", [])),
+                     "route_gapfill_kofam_gpr": ";".join(route.get("gapfill_kofam_s7", []) + route.get("gapfill_kofam_s8", [])),
+                     "route_gapfill_geneless": ";".join(route.get("gapfill_geneless_s7", []) + route.get("gapfill_geneless_s8", [])),
                      "growth_simulation_medium_vitamin_closed": g_closed,
                      "growth_simulation_medium": L.growth(model, med, target)})
     return rows
@@ -316,6 +381,8 @@ def main():
     w(dbl, "CCF_s1_db_direction_enforcement.tsv")
     oxl = L.apply_oxidant_rule(m, "s1")
     w(oxl, "CCF_s1_oxidant_rule.tsv")
+    glyc = L.rescale_glycogen_biomass(m, "s1")       # v2 C-D2: before apply_polymer_units changes the glycogen formula
+    w(glyc, "CCF_s1_glycogen_unit_rescale.tsv")
     alog = cc.apply_audit_fixes(m, stage="s1") + cc.apply_polymer_repairs(m, stage="s1")
     elog = L.block_electron_creating(m, "s1") + L.block_mismapped(m, "s1")
     plog = L.apply_polymer_token_rule(m, "s1") + L.apply_carboxylase_rule(m, "s1")
@@ -329,7 +396,8 @@ def main():
     for x in aud:
         x["stage"] = "s1"
     w(aud, "CCF_s1_audit_log.tsv")
-    meta["s1"] = {"restore_rules": pd.Series([str(x["rule"]).split(":")[0] for x in rlog]).value_counts().to_dict(),
+    meta["s1"] = {"glycogen_rescale": glyc,
+                  "restore_rules": pd.Series([str(x["rule"]).split(":")[0] for x in rlog]).value_counts().to_dict(),
                   "db_enforcement": pd.Series([x["action"] for x in dbl]).value_counts().to_dict() if dbl else {},
                   "oxidant_rule": pd.Series([x["action"] for x in oxl]).value_counts().to_dict() if oxl else {},
                   "audit_fixes": sum(1 for x in aud if x.get("reaction")),
@@ -434,15 +502,34 @@ def main():
     log("s4 vitamin biosynthesis genes (KOfam) -> template reactions")
     tpl, tpl_data = cg.load_template()
     tpl_types = {r["id"].rsplit("_", 1)[0]: r["type"] for r in tpl_data["reactions"]}
-    vrows, s4_added = L.vitamin_gene_additions(m, tpl_data)
+    vrows, s4_vit = L.vitamin_gene_additions(m, tpl_data)
+    # v2 C-4a: KEGG-module pass (Pc F4 approach) after the curated vitamin-EC pass
+    krows, s4_mod, s4_gpr_set = L.kegg_module_additions(m, tpl_data)
+    # v2 C-5: HMG-CoA reductase (class II, one cofactor form) + squalene-tetrahymanol cyclase
+    trows = L.add_tetrahymanol_route(m)
+    s4_c5 = [x["reaction"] for x in trows if x["action"] == "added"]
+    s4_added = s4_vit + s4_mod + s4_c5
     dbl4 = L.enforce_db_directions(m, "s4", only_ids=set(s4_added))
     oxl4 = L.apply_oxidant_rule(m, "s4", only_ids=set(s4_added))
     oxl4 += L.apply_hydrolysis_rule(m, "s4", only_ids=set(s4_added))   # integration round 2
+    oxl4 += L.apply_carboxylase_rule(m, "s4", only_ids=set(s4_added))  # v2: as on the draft and the gapfill pool
     w(vrows, "CCF_s4_vitamin_gene_additions.tsv")
+    for x in krows:
+        if x.get("model_ids") in m.reactions:
+            x["bounds_after_s4_rules"] = str(m.reactions.get_by_id(x["model_ids"]).bounds)
+    w(krows, "CCF_s4_kegg_module_pass.tsv")
+    for x in trows:
+        if x["reaction"] in m.reactions:
+            x["bounds_after_s4_rules"] = str(m.reactions.get_by_id(x["reaction"]).bounds)
+    w(trows, "CCF_s4_tetrahymanol_route.tsv")
     w(dbl4 + oxl4, "CCF_s4_db_oxidant_enforcement.tsv")
-    meta["s4"] = {"added": s4_added}
+    meta["s4"] = {"added": s4_added, "added_vitamin_ec_pass": s4_vit, "added_kegg_module_pass": s4_mod,
+                  "added_tetrahymanol_route": s4_c5, "gpr_set_kegg_module_pass": s4_gpr_set,
+                  "kegg_module_decisions": pd.Series([x["decision"].split("(")[0] for x in krows]).value_counts().to_dict()}
     m = ca.canonical(m)
-    stage_row(m, "s4_vitamin_gene_additions", f"{len(s4_added)} gene-supported reactions added")
+    stage_row(m, "s4_vitamin_gene_additions+kegg_modules+tetrahymanol",
+              f"{len(s4_vit)} vitamin-EC + {len(s4_mod)} KEGG-module + {len(s4_c5)} C-5 reactions added; "
+              f"{len(s4_gpr_set)} gene-less model reactions got module-KO GPRs")
     save(m, "Caecom1_s4.json")
     if done("s4"):
         return finish(meta)
@@ -465,10 +552,11 @@ def main():
     # ------------------------------------------------------------------------------------------- s6
     log("s6 biomass variants 2x2")
     blog6 = L.make_biomass_variants_2x2(m, tpl_data)
+    blog6 += L.make_tetrahymanol_variant(m)            # v2 C-5
     blog6 += L.enforce_db_directions(m, "s6") + L.apply_oxidant_rule(m, "s6", only_ids={x["id"] for x in blog6 if x.get("id")})
     w(blog6, "CCF_s6_biomass_variants.tsv")
     m = ca.canonical(m)
-    r6 = stage_row(m, "s6_biomass_variants(pre-gapfill)", "4 variants")
+    r6 = stage_row(m, "s6_biomass_variants(pre-gapfill)", f"{len(VARIANTS)} variants")
     save(m, "Caecom1_s6_pregapfill.json")
     if r6["max_O2_production_O2_closed"] > 1e-7 or r6["max_H2O2_production_O2_closed"] > 1e-7:
         log("STOP: O2/H2O2 creation before gapfill (C1 not satisfied)")
@@ -488,11 +576,15 @@ def main():
         rid = x.get("reaction") or ""
         if rid.startswith("rxn"):
             extra.setdefault(rid.rsplit("_", 1)[0], "audit-constrained reaction (cc_full s1/s3)")
+    for cof, rb in L.HMGR_FORMS.items():      # v2 C-5: only the chosen HMGR cofactor form may exist (else transhydrogenase)
+        if cof != L.HMGR_COFACTOR:
+            extra.setdefault(rb, f"HMG-CoA reductase {cof} form: C-5 added the {L.HMGR_COFACTOR} form (gene_1025 sequence); "
+                                 "both forms together = net NAD(P)H transhydrogenase")
     blacklist = sorted(set(blacklist) | set(extra))
     bl_rows += [{"reference_id": k, "template_id": "", "reason": v, "name": ""} for k, v in sorted(extra.items())]
     w(bl_rows, "CCF_s7_gapfill_blacklist.tsv")
     log(f"blacklist {len(blacklist)} ids")
-    s7, s8, gsum, grows_all, rounds, rej, bis = {}, {}, [], [], [], [], []
+    s7, s8, gsum, grows_all, rounds, rej, bis, katt = {}, {}, [], [], [], [], [], []
     for v in VARIANTS:
         log(f"s7 gapfill {v} on MaltExtract_anaerobic_gapfill")
         med = L.variant_media("MaltExtract_anaerobic_gapfill", v)
@@ -504,6 +596,7 @@ def main():
         rounds += res["rounds"]
         rej += res["rejected"]
         bis += res["bisection_log"]
+        katt += res["kofam_attachments"]
         info.update(stage="s7", growth_after_gapfill_medium=L.growth(g7, med, v),
                     growth_after_simulation_medium=L.growth(g7, L.variant_media("MaltExtract_anaerobic", v), v))
         gsum.append(info)
@@ -524,6 +617,7 @@ def main():
             rounds += res["rounds"]
             rej += res["rejected"]
             bis += res["bisection_log"]
+            katt += res["kofam_attachments"]
             info.update(stage="s8", growth_after_simulation_medium=L.growth(g8, med, v),
                         growth_after_gapfill_medium=L.growth(g8, L.variant_media("MaltExtract_anaerobic_gapfill", v), v))
             gsum.append(info)
@@ -533,6 +627,7 @@ def main():
             w(gsum, "CCF_s7_s8_gapfill_summary.tsv")
             w(grows_all, "CCF_s7_s8_gapfilled_reactions.tsv")
     w(rounds, "CCF_s7_s8_gapfill_rounds.tsv")
+    w(katt, "CCF_s7_s8_kofam_gpr_attachments.tsv")
     w(rej, "CCF_s7_s8_gapfill_rejected.tsv")
     w(bis, "CCF_s7_s8_gapfill_bisection.tsv")
     if done("s8"):
@@ -541,7 +636,7 @@ def main():
     # ------------------------------------------------------------------------------------------- s9
     log("s9 acceptance")
     import cc_chain as cch      # growth_report / carbon_unbalanced_flux helpers (round 2, unchanged)
-    acc, vit, scans = [], [], []
+    acc, vit, scans, strict, o2open, thchk = [], [], [], [], [], []
     for v, g in s8.items():
         gap_ids = [r["reaction"] for r in grows_all if r["biomass"] == v and r["stage"] == "s8"]
         # verification fix: s7 (vitamin-open medium) also adds vitamin-pathway steps (e.g. gene-less panD rxn00346 in the
@@ -561,6 +656,9 @@ def main():
              "value": srow["max_O2_production_O2_closed"], "expected": 0, "n_tests": sum(1 for x in oxr if x["species"] == "O2")},
             {"biomass": v, "test": "H2O2 production, O2/H2O2/O2- exchange closed, every compartment (2 media)",
              "value": srow["max_H2O2_production_O2_closed"], "expected": 0, "n_tests": sum(1 for x in oxr if x["species"] == "H2O2")},
+            {"biomass": v, "test": "superoxide production, O2/H2O2/O2- exchange closed, every compartment (2 media) [v2]",
+             "value": srow["max_superoxide_production_O2_closed"], "expected": 0,
+             "n_tests": sum(1 for x in oxr if x["species"] == "superoxide")},
             {"biomass": v, "test": "reactions open in a DB-forbidden direction (excl. whitelist)",
              "value": srow["n_db_direction_violations(excl. whitelist)"], "expected": 0,
              "detail": ";".join(L.db_violations(g))},
@@ -587,8 +685,31 @@ def main():
         acc.append({"biomass": v, "test": "carbon created by C-unbalanced reactions at max growth (pFBA, simulation medium)",
                     "value": round(sum(x["C_created"] for x in cu), 5), "expected": "~0",
                     "detail": "; ".join(f"{x['reaction']}:{x['C_created']}" for x in cu)})
-        vit += vitamin_classification(g, v, set(meta["s4"]["added"]), gap_stage)
+        # v2 C-D2: STRICT carbon balance (carbon atoms as written in every formula; glycogen residue C6; no unit allowance)
+        scb = L.strict_carbon_balance(g, sm, v)
+        strict.append(scb)
+        acc.append({"biomass": v, "test": "STRICT carbon balance at max growth, simulation medium (C atoms as written; no "
+                    "unit allowance) [v2]", "value": scb.get("residual"), "expected": 0,
+                    "detail": json.dumps({k: scb.get(k) for k in ("growth", "C_in", "C_out", "C_biomass",
+                                                                   "C_unbalanced_reactions_with_flux", "unknown_formula_items")})})
+        # v2: net O2 production with O2 uptake open
+        oo = L.net_o2_production_o2_open(g, sm, v)
+        o2open.append(oo)
+        acc.append({"biomass": v, "test": "net O2 production with O2 uptake open (max net O2 secretion, biomass closed; "
+                    "and max O2 export at max growth) [v2]",
+                    "value": max(oo.get("max_net_O2_secretion_biomass_closed", 0.0), oo.get("O2_exchange_FVA_max_at_max_growth", 0.0)),
+                    "expected": "<= 0", "detail": json.dumps(oo)})
+        if v == L.TETRAHYMANOL_VARIANT:
+            th = L.tetrahymanol_route_checks(g, sm, v)
+            thchk += th
+            acc.append({"biomass": v, "test": "tetrahymanol route (C-5): O2-free synthesis, nothing from nothing, ATP cost >= 0, "
+                        "no reductant creation [v2]", "value": sum(1 for x in th if not x["pass"]), "expected": "0 failures",
+                        "n_tests": len(th), "detail": "; ".join(f"{x['test'][:40]}={x['value']}" for x in th)})
+        vit += vitamin_classification(g, v, set(meta["s4"]["added"]), gap_stage, meta["s4"].get("gpr_set_kegg_module_pass", ()))
     w(acc, "CCF_s9_acceptance.tsv")
+    w(strict, "CCF_s9_strict_carbon_balance.tsv")
+    w(o2open, "CCF_s9_o2_open.tsv")
+    w(thchk, "CCF_s9_tetrahymanol_route_checks.tsv")
     w(vit, "CCF_s9_vitamin_cases.tsv")
     w(scans, "CCF_s9_substrate_scan.tsv")
     if done("s9"):
@@ -645,6 +766,12 @@ def main():
     w(fva, "CCF_s10_scenario_product_fva.tsv")
     w(spec, "CCF_s10_maxATP_product_spectrum.tsv")
     w(atp_rows, "CCF_s10_glucose_atp_yield.tsv")
+    # v2 C-5: tetrahymanol coefficient and HMGR cofactor sensitivity (final tetrahymanol model, no re-gapfill)
+    tv = L.TETRAHYMANOL_VARIANT
+    if tv in s8:
+        sens = L.tetrahymanol_sensitivity(s8[tv], L.variant_media("MaltExtract_anaerobic", tv),
+                                          L.variant_media("MaltExtract_anaerobic_gapfill", tv))
+        w(sens, "CCF_s10_tetrahymanol_sensitivity.tsv")
     return finish(meta)
 
 

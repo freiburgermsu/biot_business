@@ -1,0 +1,5 @@
+medium	kbase_media_object	scenario	chain_model	curated_export_input	roundtrip	roundtrip_on_kbase_media	chain_table	identical	equals_chain
+MaltExtract_anaerobic	MaltExtract_anaerobic_ergosterol_hemin	blank	0.451940619	0.451940619	0.451940619	0.451940619	0.451940619	True	True
+MaltExtract_anaerobic	MaltExtract_anaerobic_ergosterol_hemin	+cellulose	0.454548801	0.454548801	0.454548801	0.454548801	0.454549	True	True
+MaltExtract_anaerobic_gapfill	MaltExtract_anaerobic_gapfill_ergosterol_hemin	blank	0.456050736	0.456050736	0.456050736	0.456050736	0.456050736	True	True
+MaltExtract_anaerobic_gapfill	MaltExtract_anaerobic_gapfill_ergosterol_hemin	+cellulose	0.5011822	0.5011822	0.5011822	0.5011822		True	True

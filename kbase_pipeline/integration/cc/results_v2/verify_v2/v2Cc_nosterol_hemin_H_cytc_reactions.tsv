@@ -1,0 +1,4 @@
+reaction	bounds	cytc_oxidising_direction_open	gpr	eq
+D__DASH__DASH__DASH__LACDcm_c0	(0.0, 0.0)	False	gene_5678	2.0 Cytochrome c3+ + D-Lactate --> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+
+NCP1_m0	(0.0, 0.0)	False	gene_7383	NADPH + 2.0 Cytochrome c3+ --> NADP + 2.0 Cytochrome c2+
+rxn00146_m0	(0.0, 0.0)	False	gene_5678	2.0 Cytochrome c3+ + D-Lactate --> Pyruvate + 2.0 Cytochrome c2+

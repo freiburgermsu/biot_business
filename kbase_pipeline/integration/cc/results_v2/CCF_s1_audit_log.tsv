@@ -1,0 +1,6 @@
+iter	condition	atp_before	action	stage
+0	no_carbon_aerobic	0.0	clean	s1
+0	no_carbon_anaerobic	0.0	clean	s1
+0	redox_sink:cpd00004_c0	0.0	clean	s1
+0	redox_sink:cpd00005_c0	0.0	clean	s1
+0	redox_sink:cpd00004_m0	0.0	clean	s1

@@ -1,0 +1,11 @@
+depth	n_tested	n_base_accepted	violations	items	biomass	tag
+0	53	0	{}	EX_cpd00030_e0<;EX_cpd00034_e0<;EX_cpd00149_e0<;rxn00015_c0>;rxn00029_c0>;rxn00060_c0>;rxn00137_c0>;rxn00339_c0>;rxn00346_c0>;rxn00520_c0>;rxn00527_c0<;rxn00599_c0> ...	bio1_nosterol_noheme	s7
+0	52	0	{}	EX_cpd00030_e0<;EX_cpd00034_e0<;EX_cpd00149_e0<;rxn00015_c0>;rxn00029_c0>;rxn00060_c0>;rxn00137_c0>;rxn00306_c0>;rxn00339_c0>;rxn00346_c0>;rxn00527_c0<;rxn00599_c0> ...	bio1_nosterol_hemin	s7
+0	53	0	{}	EX_cpd00030_e0<;EX_cpd00034_e0<;EX_cpd00149_e0<;rxn00015_c0>;rxn00029_c0>;rxn00060_c0>;rxn00137_c0>;rxn00339_c0>;rxn00346_c0>;rxn00520_c0>;rxn00527_c0<;rxn00599_c0> ...	bio1_ergosterol_noheme	s7
+0	52	0	{}	EX_cpd00030_e0<;EX_cpd00034_e0<;EX_cpd00149_e0<;rxn00015_c0>;rxn00029_c0>;rxn00060_c0>;rxn00137_c0>;rxn00306_c0>;rxn00339_c0>;rxn00346_c0>;rxn00527_c0<;rxn00599_c0> ...	bio1_ergosterol_hemin	s7
+0	52	0	{}	EX_cpd00030_e0<;EX_cpd00034_e0<;EX_cpd00149_e0<;rxn00015_c0>;rxn00029_c0>;rxn00060_c0>;rxn00137_c0>;rxn00306_c0>;rxn00339_c0>;rxn00527_c0<;rxn00599_c0>;rxn00605_c0> ...	bio1_tetrahymanol_hemin	s7
+0	15	0	{}	rxf00076_c0>;rxf00235_c0>;rxf11419_c0<;rxn00048_c0>;rxn00196_c0>;rxn00438_c0>;rxn00509_c0>;rxn01204_c0>;rxn01257_c0>;rxn01307_c0<;rxn01633_c0>;rxn02475_c0> ...	bio1_nosterol_noheme	s8
+0	15	0	{}	rxf00076_c0>;rxf00235_c0>;rxf11419_c0<;rxn00048_c0>;rxn00196_c0>;rxn00438_c0>;rxn00509_c0>;rxn01204_c0>;rxn01257_c0>;rxn01307_c0<;rxn01633_c0>;rxn02475_c0> ...	bio1_nosterol_hemin	s8
+0	15	0	{}	rxf00076_c0>;rxf00235_c0>;rxf11419_c0<;rxn00048_c0>;rxn00196_c0>;rxn00438_c0>;rxn00508_c0>;rxn01204_c0>;rxn01257_c0>;rxn01307_c0<;rxn01633_c0>;rxn02475_c0> ...	bio1_ergosterol_noheme	s8
+0	15	0	{}	rxf00076_c0>;rxf00235_c0>;rxf11419_c0<;rxn00048_c0>;rxn00196_c0>;rxn00438_c0>;rxn00508_c0>;rxn01204_c0>;rxn01257_c0>;rxn01307_c0<;rxn01633_c0>;rxn02475_c0> ...	bio1_ergosterol_hemin	s8
+0	16	0	{}	rxf00076_c0>;rxf00235_c0>;rxf11419_c0<;rxn00048_c0>;rxn00196_c0>;rxn00346_c0>;rxn00438_c0>;rxn00508_c0>;rxn01204_c0>;rxn01257_c0>;rxn01307_c0<;rxn01633_c0> ...	bio1_tetrahymanol_hemin	s8

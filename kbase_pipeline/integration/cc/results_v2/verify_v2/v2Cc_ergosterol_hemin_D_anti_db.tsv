@@ -1,0 +1,7 @@
+reaction	db_dir_model_orientation	match_mode	bounds	flux_at_optimum	anti_db_flux	whitelisted	chain_db_direction	gpr	name	eq
+rxn00288_m0	<	exact	(-1000.0, 1000.0)	0.05029983	True	True	<	gene_2680	CustomReaction_m0	FAD + Succinate <=> Fumarate + FADH2
+rxn00781_c0	<	exact	(-1000.0, 1000.0)	17.42253784	True	True	<	gene_12326 or gene_12946	D-glyceraldehyde-3-phosphate:NAD+ oxidoreductase (	NAD + Phosphate + Glyceraldehyde3-phosphate <=> NADH + H+ + 1,3-Bisphospho-D-glycerate
+rxn01022_c0	<	exact	(0.0, 1000.0)	0.0	False	True	<	gene_12630 or gene_19993	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thi	Phosphate + 5-Methylthioadenosine --> Adenine + methylthioribose-1-phosphate_c0
+rxn01225_c0	<	exact	(0.0, 1000.0)	0.0	False	True	<	gene_5321	Guanine aminohydrolase_c0	H2O + H+ + Guanine --> NH3 + XAN
+rxn03063_c0	<	exact	(0.0, 1000.0)	0.0	False	True	<	gene_19443	S-Adenosyl-L-methionine:zymosterol C-methyltransfe	S-Adenosyl-L-methionine + Zymosterol --> S-Adenosyl-homocysteine + H+ + Fecosterol
+rxn34008_c0	<	h2o	(0.0, 1000.0)	0.0	False	True	<	gene_10504	CustomReaction_c0	3.0 NADPH + 5.0 H+ + Sulfite --> 3.0 H2O + 3.0 NADP + H2S

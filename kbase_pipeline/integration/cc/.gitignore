@@ -1,2 +1,6 @@
 models/
 *.log
+# v2 (2026-11-20)
+models_v2/
+v2_work/
+__pycache__/

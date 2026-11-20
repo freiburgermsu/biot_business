@@ -1,0 +1,69 @@
+1. Biochemistry. 1996 Sep 17;35(37):11945-50. doi: 10.1021/bi9609937.
+
+Structural determinants of nucleotide coenzyme specificity in the distinctive 
+dinucleotide binding fold of HMG-CoA reductase from Pseudomonas mevalonii.
+
+Friesen JA(1), Lawrence CM, Stauffacher CV, Rodwell VW.
+
+Author information:
+(1)Department of Biochemistry, Purdue University, West Lafayette, Indiana 47907, 
+USA.
+
+The 102-residue small domain of the 428-residue NAD(H)-dependent HMG-CoA 
+reductase of Pseudomonas mevalonii (EC 1.1.1.88) binds NAD(H) at a distinctive, 
+non-Rossmann dinucleotide binding fold. The three-dimensional structure reveals 
+that Asp146 lies close to the 2'-OH of NAD-. To investigate the role of this 
+residue in determination of coenzyme specificity, Asp146 was mutated to Ala, 
+Gly, Ser, and Asn. The mutant enzymes were analyzed for their ability to 
+catalyze the oxidative acylation of mevalonate to HMG-CoA using either the 
+natural coenzyme NAD+ or the alternate coenzyme NADP+. Mutation of Asp146 to Ala 
+or Gly increased the specificity for NADP+, expressed as the ratio of kcat/K(m) 
+for NADP+ to kcat/K(m) for NAD+, 1200-fold (enzyme D146G) and 6700-fold (enzyme 
+D146A). Mutation of Asp146 was accompanied by 565-fold (D146G) and 330-fold 
+(D146A) increases in kcat/K(m) for NADP+ and 2-fold (D146G) and 20-fold (D146A) 
+decreases in kcat/K(m) for NAD+. To further improve NADP+ specificity, Gln147, 
+Leu148, Leu149, or Thr192 of enzyme D146G or D146A was replaced by lysine or 
+arginine, which could stabilize the 2'-phosphate of NADP+. Enzymes D146G/T192K, 
+D146G/T192R, D146G/L148K, D146A/L148K, and D146A/L148R exhibited 3200-, 4500-, 
+56000-, 72000-, and 83000-fold increases in the specificity for NADP+ relative 
+to the wild-type enzyme.
+
+DOI: 10.1021/bi9609937
+PMID: 8810898 [Indexed for MEDLINE]
+
+
+2. Biochemistry. 2018 Feb 6;57(5):654-662. doi: 10.1021/acs.biochem.7b00999. Epub
+ 2017 Dec 21.
+
+Structural Features and Domain Movements Controlling Substrate Binding and 
+Cofactor Specificity in Class II HMG-CoA Reductase.
+
+Miller BR(1), Kung Y(1).
+
+Author information:
+(1)Department of Chemistry, Bryn Mawr College , 101 North Merion Avenue, Bryn 
+Mawr, Pennsylvania 19010, United States.
+
+The key mevalonate pathway enzyme 3-hydroxy-3-methylglutaryl coenzyme A 
+(HMG-CoA) reductase (HMGR) uses the cofactor NAD(P)H to reduce HMG-CoA to 
+mevalonate in the production of countless metabolites and natural products. 
+Although inhibition of HMGR by statin drugs is well-understood, several 
+mechanistic details of HMGR catalysis remain unresolved, and the structural 
+basis for the wide range of cofactor specificity for either NADH or NADPH among 
+HMGRs from different organisms is also unknown. Here, we present crystal 
+structures of HMGR from Streptococcus pneumoniae (SpHMGR) alongside kinetic data 
+of the enzyme's cofactor preferences. Our structure of SpHMGR bound with its 
+kinetically preferred NADPH cofactor suggests how NADPH-specific binding and 
+recognition are achieved. In addition, our structure of HMG-CoA-bound SpHMGR 
+reveals large, previously unknown conformational domain movements that may 
+control HMGR substrate binding and enable cofactor exchange without intermediate 
+release during the catalytic cycle. Taken together, this work provides critical 
+new insights into both the HMGR reaction mechanism and the structural basis of 
+cofactor specificity.
+
+DOI: 10.1021/acs.biochem.7b00999
+PMCID: PMC6170158
+PMID: 29224355 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no competing financial 
+interests.

@@ -1,0 +1,28 @@
+# KEGG modules fetched 2026-11-20 (rest.kegg.jp/get/<module>), ORTHOLOGY lines; parsed by make_kegg_tables_cc.py
+module	module_name	group	role	ko	definition	ec	rn
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K00626	acetyl-CoA C-acetyltransferase	2.3.1.9	R00238
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K01641	hydroxymethylglutaryl-CoA synthase	2.3.3.10	R01978
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K00021	3-hydroxy-3-methylglutaryl-CoA reductase	1.1.1.34	R02082
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K00869	mevalonate kinase	2.7.1.36	R02245
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K00938	phosphomevalonate kinase	2.7.4.2	R03245
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K13273	phosphomevalonate kinase	2.7.4.2	R03245
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K01597	diphosphomevalonate decarboxylase	4.1.1.33	R01121
+M00095	C5 isoprenoid biosynthesis, mevalonate pathway	terpenoid_backbone	tetrahymanol_precursor	K01823	isopentenyl-diphosphate delta-isomerase	5.3.3.2	R01123
+M00367	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes	terpenoid_backbone	tetrahymanol_precursor	K01823	IPP <-> DMPP	5.3.3.2	R01123
+M00367	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes	terpenoid_backbone	tetrahymanol_precursor	K00787	DMPP -> GPP -> FPP	2.5.1.1 2.5.1.10	R01658 R02003
+M00367	C10-C20 isoprenoid biosynthesis, non-plant eukaryotes	terpenoid_backbone	tetrahymanol_precursor	K00804	DMPP -> GPP -> FPP -> GGPP	2.5.1.1 2.5.1.10 2.5.1.29	R01658 R02003 R02061
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K00626	acetyl-CoA C-acetyltransferase	2.3.1.9	R00238
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K01641	hydroxymethylglutaryl-CoA synthase	2.3.3.10	R01978
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K00021	hydroxymethylglutaryl-CoA reductase (NADPH)	1.1.1.34	R02082
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K00054	hydroxymethylglutaryl-CoA reductase	1.1.1.88	R02081
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K00869	mevalonate kinase	2.7.1.36	R02245
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K17942	phosphomevalonate decarboxylase	4.1.1.99	R10561
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K25517	mevalonate 5-phosphate dehydratase	4.2.1.182	R12894
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K09128	mevalonate 5-phosphate dehydratase	4.2.1.182	R12894
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K25518	trans-anhydromevalonate 5-phosphate decarboxylase	4.1.1.126	R12895
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K03186	trans-anhydromevalonate 5-phosphate decarboxylase	4.1.1.126	R12895
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K18689	mevalonate-3-kinase	2.7.1.185	R10779
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K18690	mevalonate-3-phosphate-5-kinase	2.7.1.186	R10780
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K22813	bisphosphomevalonate decarboxylase	4.1.1.110	R10781
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K06981	isopentenyl phosphate kinase	2.7.4.26	R10093
+M00849	C5 isoprenoid biosynthesis, mevalonate pathway, archaea	terpenoid_backbone	tetrahymanol_precursor	K01823	isopentenyl-diphosphate Delta-isomerase	5.3.3.2	R01123

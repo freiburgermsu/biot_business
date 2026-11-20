@@ -1,0 +1,156 @@
+# KEGG modules fetched 2026-11-20 (rest.kegg.jp/get/<module>), ORTHOLOGY lines; parsed by make_kegg_aa_table.py
+module	module_name	group	role	step	ko	definition	ec	rn
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	1	K01647	citrate synthase	2.3.3.1	R00351
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	2	K05942	citrate (Re)-synthase	2.3.3.3	R00351
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	3	K01659	2-methylcitrate synthase	2.3.3.5	R00351
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	4	K01681	aconitate hydratase	4.2.1.3	R01325 R01900 R01324
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	4	K27802	aconitate hydratase	4.2.1.3	R01325 R01900 R01324
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	4	K01682	aconitate hydratase	4.2.1.3	R01325 R01900 R01324
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	5	K00031	isocitrate dehydrogenase	1.1.1.42 1.1.1.41	R01899 R00268 R00267 R00709
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	aa_Glu	amino_acid	5	K00030	isocitrate dehydrogenase	1.1.1.42 1.1.1.41	R01899 R00268 R00267 R00709
+M00015	Proline biosynthesis, glutamate => proline	aa_Pro	amino_acid	1	K00931	glutamate 5-kinase	2.7.2.11	R00239
+M00015	Proline biosynthesis, glutamate => proline	aa_Pro	amino_acid	2	K00147	glutamate-5-semialdehyde dehydrogenase	1.2.1.41	R03313
+M00015	Proline biosynthesis, glutamate => proline	aa_Pro	amino_acid	3	K12657	delta-1-pyrroline-5-carboxylate synthetase	2.7.2.11 1.2.1.41	R00239 R03313
+M00015	Proline biosynthesis, glutamate => proline	aa_Pro	amino_acid	4	K00286	pyrroline-5-carboxylate reductase	1.5.1.2	R01251
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	1	K01626	3-deoxy-7-phosphoheptulonate synthase	2.5.1.54	R01826
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	1	K03856	3-deoxy-7-phosphoheptulonate synthase	2.5.1.54	R01826
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	1	K13853	3-deoxy-7-phosphoheptulonate synthase	2.5.1.54	R01826
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	2	K01735	3-dehydroquinate synthase	4.2.3.4	R03083
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	2	K13830	3-dehydroquinate synthase	4.2.3.4	R03083
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	2	K13829	3-dehydroquinate synthase	4.2.3.4	R03083
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	3	K03785	3-dehydroquinate dehydratase	4.2.1.10	R03084
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	3	K03786	3-dehydroquinate dehydratase	4.2.1.10	R03084
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	3	K13832	3-dehydroquinate dehydratase	4.2.1.10	R03084
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	3	K13830	3-dehydroquinate dehydratase	4.2.1.10	R03084
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	4	K00014	shikimate 5-dehydrogenase	1.1.1.25	R02413
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	4	K13832	shikimate 5-dehydrogenase	1.1.1.25	R02413
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	4	K13830	shikimate 5-dehydrogenase	1.1.1.25	R02413
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	5	K00891	shikimate kinase	2.7.1.71	R02412
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	5	K13830	shikimate kinase	2.7.1.71	R02412
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	5	K13829	shikimate kinase	2.7.1.71	R02412
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	6	K00800	3-phosphoshikimate 1-carboxyvinyltransferase	2.5.1.19	R03460
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	6	K24018	3-phosphoshikimate 1-carboxyvinyltransferase	2.5.1.19	R03460
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	6	K13830	3-phosphoshikimate 1-carboxyvinyltransferase	2.5.1.19	R03460
+M00022	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	aa_chorismate	amino_acid	7	K01736	chorismate synthase	4.2.3.5	R01714
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K01657	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K01658	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K13497	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K13503	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K13501	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	1	K01656	anthranilate synthase	4.1.3.27	R00985 R00986
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	2	K00766	anthranilate phosphoribosyltransferase	2.4.2.18	R01073
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	2	K13497	anthranilate phosphoribosyltransferase	2.4.2.18	R01073
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	3	K01817	phosphoribosylanthranilate isomerase	5.3.1.24	R03509
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	3	K24017	phosphoribosylanthranilate isomerase	5.3.1.24	R03509
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	3	K13498	phosphoribosylanthranilate isomerase	5.3.1.24	R03509
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	3	K13501	phosphoribosylanthranilate isomerase	5.3.1.24	R03509
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	4	K01609	indole-3-glycerol phosphate synthase	4.1.1.48	R03508
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	4	K13498	indole-3-glycerol phosphate synthase	4.1.1.48	R03508
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	4	K13501	indole-3-glycerol phosphate synthase	4.1.1.48	R03508
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	4	K01656	indole-3-glycerol phosphate synthase	4.1.1.48	R03508
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	5	K01695	tryptophan synthase	4.2.1.20	R02722
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	5	K01696	tryptophan synthase	4.2.1.20	R02722
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	5	K06001	tryptophan synthase	4.2.1.20	R02722
+M00023	Tryptophan biosynthesis, chorismate => tryptophan	aa_Trp	amino_acid	5	K01694	tryptophan synthase	4.2.1.20	R02722
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K01850	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K04092	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K14187	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K04093	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K14170	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K04516	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K06208	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	1	K06209	chorismate mutase	5.4.99.5	R01715
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	2	K01713	prephenate dehydratase	4.2.1.51	R01373
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	2	K04518	prephenate dehydratase	4.2.1.51	R01373
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	2	K05359	prephenate dehydratase	4.2.1.51	R01373
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	2	K14170	prephenate dehydratase	4.2.1.51	R01373
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	3	K00832	aromatic-amino-acid transaminase	2.6.1.57	R00694
+M00024	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine	aa_Phe	amino_acid	3	K00838	aromatic-amino-acid transaminase	2.6.1.57	R00694
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K01850	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K04092	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K14187	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K04093	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K14170	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K04516	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K06208	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	1	K06209	chorismate mutase	5.4.99.5	R01715
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	2	K04517	prephenate dehydrogenase	1.3.1.12	R01728
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	2	K14187	prephenate dehydrogenase	1.3.1.12	R01728
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	3	K00211	prephenate dehydrogenase (NADP+)	1.3.1.13	R01730
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	4	K00832	aromatic-amino-acid transaminase	2.6.1.57	R00734
+M00025	Tyrosine biosynthesis, chorismate => HPP => tyrosine	aa_Tyr	amino_acid	4	K00838	aromatic-amino-acid transaminase	2.6.1.57	R00734
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	1	K00765	ATP phosphoribosyltransferase	2.4.2.17	R01071
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	1	K02502	ATP phosphoribosyltransferase	2.4.2.17	R01071
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	2	K01523	phosphoribosyl-ATP pyrophosphohydrolase	3.6.1.31	R04035
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	2	K11755	phosphoribosyl-ATP pyrophosphohydrolase	3.6.1.31	R04035
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	2	K14152	phosphoribosyl-ATP pyrophosphohydrolase	3.6.1.31	R04035
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	3	K01496	phosphoribosyl-AMP cyclohydrolase	3.5.4.19	R04037
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	3	K11755	phosphoribosyl-AMP cyclohydrolase	3.5.4.19	R04037
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	3	K14152	phosphoribosyl-AMP cyclohydrolase	3.5.4.19	R04037
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	4	K01814	phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase	5.3.1.16	R04640
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	4	K24017	phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase	5.3.1.16	R04640
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	5	K02500	imidazole glycerol-phosphate synthase	4.3.2.10	R04558
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	5	K02501	imidazole glycerol-phosphate synthase	4.3.2.10	R04558
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	5	K01663	imidazole glycerol-phosphate synthase	4.3.2.10	R04558
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	6	K01693	imidazoleglycerol-phosphate dehydratase	4.2.1.19	R03457
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	7	K00817	histidinol-phosphate aminotransferase	2.6.1.9	R03243
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	8	K04486	histidinol-phosphatase	3.1.3.15	R03013
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	8	K05602	histidinol-phosphatase	3.1.3.15	R03013
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	8	K18649	histidinol-phosphatase	3.1.3.15	R03013
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	8	K28842	histidinol-phosphatase	3.1.3.15	R03013
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	9	K01089	imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase	4.2.1.19 3.1.3.15	R03457 R03013
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	10	K00013	histidinol dehydrogenase	1.1.1.23	R03012 R01163
+M00026	Histidine biosynthesis, PRPP => histidine	aa_His	amino_acid	10	K14152	histidinol dehydrogenase	1.1.1.23	R03012 R01163
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	1	K00618	amino-acid N-acetyltransferase	2.3.1.1	R00259
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	1	K00619	amino-acid N-acetyltransferase	2.3.1.1	R00259
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	1	K14681	amino-acid N-acetyltransferase	2.3.1.1	R00259
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	1	K14682	amino-acid N-acetyltransferase	2.3.1.1	R00259
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	1	K22477	amino-acid N-acetyltransferase	2.3.1.1	R00259
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	2	K00930	acetylglutamate kinase	2.7.2.8	R02649
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	3	K22478	bifunctional N-acetylglutamate synthase/kinase	2.3.1.1 2.7.2.8	R00259 R02649
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	4	K00145	N-acetyl-gamma-glutamyl-phosphate reductase	1.2.1.38	R03443
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	5	K12659	N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase	1.2.1.38 2.7.2.8	R02649 R03443
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	6	K00818	acetylornithine aminotransferase	2.6.1.11	R02283
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	6	K00821	acetylornithine aminotransferase	2.6.1.11	R02283
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	7	K01438	acetylornithine deacetylase	3.5.1.16	R00669
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	8	K14677	aminoacylase	3.5.1.14	R00669
+M00028	Ornithine biosynthesis, glutamate => ornithine	aa_Arg	amino_acid	9	K00620	glutamate N-acetyltransferase / amino-acid N-acetyltransferase	2.3.1.35 2.3.1.1	R00259 R02282
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	1	K01655	homocitrate synthase	2.3.3.14	R00271
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	2	K17450	homoaconitase	4.2.1.-	R03444
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	3	K01705	homoaconitate hydratase	4.2.1.36	R04371
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	4	K05824	homoisocitrate dehydrogenase	1.1.1.87	R01934
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	5	K00838	2-aminoadipate transaminase	2.6.1.39	R01939
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	6	K00143	L-2-aminoadipate reductase	1.2.1.95	R03098 R04863 R04390
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	7	K00293	saccharopine dehydrogenase (NADP+, L-glutamate forming)	1.5.1.10	R02315
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	7	K24034	saccharopine dehydrogenase (NADP+, L-glutamate forming)	1.5.1.10	R02315
+M00030	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	aa_Lys	amino_acid	8	K00290	saccharopine dehydrogenase, L-lysine forming	1.5.1.7	R00715
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	1	K01655	homocitrate synthase	2.3.3.14	R00271
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	2	K17450	homoaconitase	4.2.1.- 4.2.1.36 4.2.1.114	R03444 R04371 R09720
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	2	K01705	homoaconitase	4.2.1.- 4.2.1.36 4.2.1.114	R03444 R04371 R09720
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	2	K16792	homoaconitase	4.2.1.- 4.2.1.36 4.2.1.114	R03444 R04371 R09720
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	2	K16793	homoaconitase	4.2.1.- 4.2.1.36 4.2.1.114	R03444 R04371 R09720
+M00433	Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate	aa_Lys	amino_acid	3	K05824	homoisocitrate dehydrogenase	1.1.1.87	R01934
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	1	K17989	threonine dehydratase	4.3.1.19	R00996
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	1	K01754	threonine dehydratase	4.3.1.19	R00996
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	2	K01652	acetolactate synthase	2.2.1.6	R08648
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	2	K01653	acetolactate synthase	2.2.1.6	R08648
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	2	K11258	acetolactate synthase	2.2.1.6	R08648
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	3	K00053	ketol-acid reductoisomerase	1.1.1.86	R05069 R05068
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	4	K01687	dihydroxy-acid dehydratase	4.2.1.9	R05070
+M00570	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine	aa_Ile	amino_acid	5	K00826	branched-chain amino acid aminotransferase	2.6.1.42	R02199
+M00844	Arginine biosynthesis, ornithine => arginine	aa_Arg	amino_acid	1	K00611	ornithine carbamoyltransferase	2.1.3.3	R01398
+M00844	Arginine biosynthesis, ornithine => arginine	aa_Arg	amino_acid	2	K01940	argininosuccinate synthase	6.3.4.5	R01954
+M00844	Arginine biosynthesis, ornithine => arginine	aa_Arg	amino_acid	3	K01755	argininosuccinate lyase	4.3.2.1	R01086
+M00844	Arginine biosynthesis, ornithine => arginine	aa_Arg	amino_acid	3	K14681	argininosuccinate lyase	4.3.2.1	R01086
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	1	K22478	K22478; bifunctional N-acetylglutamate synthase/kinase	2.3.1.1 2.7.2.8	R00259 R02649
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	2	K00145	argC; N-acetyl-gamma-glutamyl-phosphate reductase	1.2.1.38	R03443
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	3	K00821	argD; acetylornithine aminotransferase	2.6.1.11	R02283
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	4	K09065	argF; N-acetylornithine carbamoyltransferase	2.1.3.9	R07245
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	5	K01438	argE; acetylornithine deacetylase	3.5.1.16	R09107
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	6	K01940	argG; argininosuccinate synthase	6.3.4.5	R01954
+M00845	Arginine biosynthesis, glutamate => acetylcitrulline => arginine	aa_Arg	amino_acid	7	K01755	argH; argininosuccinate lyase	4.3.2.1	R01086
+map00220_CPSA	Arginine biosynthesis map00220: carbamoyl-phosphate synthase, arginine-specific (fungal CPA1/CPA2; no fungal module)	aa_Arg	amino_acid	1	K01956	carbamoyl-phosphate synthase small subunit (CPA1)	6.3.5.5	R00575 R10948 R10949
+map00220_CPSA	Arginine biosynthesis map00220: carbamoyl-phosphate synthase, arginine-specific (fungal CPA1/CPA2; no fungal module)	aa_Arg	amino_acid	1	K01955	carbamoyl-phosphate synthase large subunit (CPA2)	6.3.5.5	R00575 R10948 R10949
+map00250_GDH	Alanine, aspartate and glutamate metabolism map00250: glutamate dehydrogenase (ammonium assimilation into 2-oxoglutarate; no module)	aa_Glu	amino_acid	1	K00262	glutamate dehydrogenase (NADP+)	1.4.1.4	R00248
+map00250_GDH	Alanine, aspartate and glutamate metabolism map00250: glutamate dehydrogenase (ammonium assimilation into 2-oxoglutarate; no module)	aa_Glu	amino_acid	1	K00261	glutamate dehydrogenase (NAD(P)+)	1.4.1.3	R00243 R00248
+map00250_GDH	Alanine, aspartate and glutamate metabolism map00250: glutamate dehydrogenase (ammonium assimilation into 2-oxoglutarate; no module)	aa_Glu	amino_acid	1	K15371	glutamate dehydrogenase	1.4.1.2	R00243

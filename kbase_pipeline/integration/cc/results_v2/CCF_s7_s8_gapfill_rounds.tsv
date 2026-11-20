@@ -1,0 +1,11 @@
+round	status	n_items	n_new	n_reversed	n_rejected	rejected	seconds	biomass	tag
+1	solution	53	53	0	0		4.8	bio1_nosterol_noheme	s7
+1	solution	52	52	0	0		4.7	bio1_nosterol_hemin	s7
+1	solution	53	53	0	0		4.8	bio1_ergosterol_noheme	s7
+1	solution	52	52	0	0		6.2	bio1_ergosterol_hemin	s7
+1	solution	52	52	0	0		4.9	bio1_tetrahymanol_hemin	s7
+1	solution	15	15	0	0		6.8	bio1_nosterol_noheme	s8
+1	solution	15	15	0	0		7.2	bio1_nosterol_hemin	s8
+1	solution	15	15	0	0		7.1	bio1_ergosterol_noheme	s8
+1	solution	15	15	0	0		7.5	bio1_ergosterol_hemin	s8
+1	solution	16	16	0	0		4.8	bio1_tetrahymanol_hemin	s8

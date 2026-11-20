@@ -1,0 +1,7 @@
+biomass	action	bounds_in_curated_model	n_compounds	reason
+bio1	removed	(0.0, 0.0)	74	not the variant of this object (closed (0,0) in the curated model)
+bio1_ergosterol_hemin	removed	(0.0, 1000.0)	69	not the variant of this object
+bio1_nosterol_hemin	removed	(0.0, 1000.0)	68	not the variant of this object
+bio1_nosterol_noheme	removed	(0.0, 1000.0)	67	not the variant of this object
+bio1_tetrahymanol_hemin	removed	(0.0, 1000.0)	69	not the variant of this object
+bio1_ergosterol_noheme	kept as bio1	(0.0, 1000.0)	68	variant of this object
