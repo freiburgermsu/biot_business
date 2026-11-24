@@ -1,0 +1,11 @@
+check	scope	n_genes	n_missing	missing	n_files
+GPR genes in JGI GFF	Phchr4_2_v2(276551/42/2)	832	0		
+GPR genes in JGI GFF	Phchr4_2_v3	843	0		
+GPR genes in JGI GFF	Caecom1_v2_bio1_nosterol_noheme	578	0		
+GPR genes in JGI GFF	Caecom1_v2_bio1_nosterol_hemin	578	0		
+GPR genes in JGI GFF	Caecom1_v2_bio1_ergosterol_noheme	578	0		
+GPR genes in JGI GFF	Caecom1_v2_bio1_ergosterol_hemin	578	0		
+GPR genes in JGI GFF	Caecom1_v2_bio1_tetrahymanol_hemin	578	0		
+gene_N cited in reports/tables/code exist in the JGI GFF	Phchr4_2: integration/pc	841	0		856
+gene_N cited in reports/tables/code exist in the JGI GFF	Caecom1: integration/cc	459	0		257
+gene_N cited in reports/tables/code exist in the JGI GFF	either: integration/RESULTS_FULL.md, integration/export/SAVE_PLAN.md, integration/export/out, integration/export/v2/out, integration/verify/round3, reports	1475	0		266

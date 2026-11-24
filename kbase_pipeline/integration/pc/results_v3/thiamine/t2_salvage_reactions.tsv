@@ -1,0 +1,11 @@
+reaction	bounds	gpr	origin	name	equation
+rxn09657_c0	(0.0, 1000.0)	gene_2886 or gene_6256 or gene_8921 or gene_11259	media_connect.add_evidence_transporters	Thiamine transporter [NCS1 purine-cytosine permease family (	H+ + Thiamin --> H+ + Thiamin
+rxn09632_e0	(0.0, 1000.0)	gene_9580	Track A draft	thiamin diphosphatase, extracellular_e0	2.0 H2O + TPP --> 2.0 Phosphate + H+ + Thiamin
+rxn30439_e0	(0.0, 1000.0)	gene_9580	Track A draft	CustomReaction_e0	H2O + Thiamine phosphate --> Phosphate + Thiamin
+rxn00440_c0	(-1000.0, 1000.0)	gene_9532	Track A draft	ATP:thiamine diphosphotransferase_c0	ATP + Thiamin <=> AMP + TPP + H+
+rxn00436_c0	(0.0, 1000.0)	gene_1165	Track A draft	Thiamin diphosphate phosphohydrolase_c0	H2O + TPP --> Phosphate + Thiamine phosphate
+rxn01539_c0	(-1000.0, 0.0)	gene_5655 or gene_9580 or gene_10103	pc_full s4 (V1 gene-supported propagation gap)	thiamin monophosphate phosphohydrolase [c0]	Phosphate + Thiamin <-- H2O + Thiamine phosphate
+rxn01537_c0	(0.0, 1000.0)	gene_2660	pc_full s4 (V1 gene-supported propagation gap)	Thiamin hydrolase [c0]	H2O + Thiamin --> H+ + Toxopyrimidine + 4-Methyl-5--2-hydroxyethyl-thiazole
+rxn00437_c0	(-1000.0, 1000.0)	gene_9532	pc_full s4 (V1 gene-supported propagation gap)	ATP:thiamine-diphosphate phosphotransferase [c0]	ATP + TPP <=> ADP + Thiamin triphosphate
+rxn02342_m0	(-1000.0, 1000.0)	gene_398	Track A draft	CustomReaction_m0	Lipoamide + 2-Hydroxyethyl-ThPP <=> TPP + S-Acetyldihydrolipoamide
+r__DASH__14__DASH__hm_c0	(-1000.0, 1000.0)	gene_1045	Track A draft	CustomReaction_c0	TPP + trdrd <=> H2O + dTDP + YLR043C disulphide

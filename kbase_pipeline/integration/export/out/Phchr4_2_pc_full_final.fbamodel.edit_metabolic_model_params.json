@@ -1395,7 +1395,7 @@
   },
   {
    "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_1961 or gene_1962",
    "add_reaction_id": "rxn00290",
    "add_reaction_name": "succinyl-CoA:acetoacetate CoA-transferase",
    "reaction_compartment_id": "c0"
@@ -1563,7 +1563,7 @@
   },
   {
    "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_10121",
    "add_reaction_id": "rxn00991",
    "add_reaction_name": "(S)-3-hydroxy-3-methylglutaryl-CoA acetoacetate-lyase (acetyl-CoA-forming)",
    "reaction_compartment_id": "c0"
@@ -1668,7 +1668,7 @@
   },
   {
    "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_3385",
    "add_reaction_id": "rxn01454",
    "add_reaction_name": "acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming)",
    "reaction_compartment_id": "c0"
@@ -1696,7 +1696,7 @@
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_9477",
    "add_reaction_id": "rxn01607",
    "add_reaction_name": "ATP:(R)-mevalonate 5-phosphotransferase",
    "reaction_compartment_id": "c0"
@@ -1843,7 +1843,7 @@
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_8881",
    "add_reaction_id": "rxn02304",
    "add_reaction_name": "protoporphyrinogen-IX:oxygen oxidoreductase",
    "reaction_compartment_id": "c0"
@@ -1990,7 +1990,7 @@
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_1004 or gene_1258 or gene_1261 or gene_9094",
    "add_reaction_id": "rxn03894",
    "add_reaction_name": "R05616",
    "reaction_compartment_id": "c0"
@@ -2004,14 +2004,14 @@
   },
   {
    "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_3563",
    "add_reaction_id": "rxn03913",
    "add_reaction_name": "ergosterol:NADP+ Delta24(24(1))-oxidoreductase",
    "reaction_compartment_id": "c0"
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_3828",
    "add_reaction_id": "rxn04147",
    "add_reaction_name": "squalene synthase",
    "reaction_compartment_id": "c0"
@@ -2165,7 +2165,7 @@
   },
   {
    "add_reaction_direction": ">",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_1290 or gene_8317",
    "add_reaction_id": "rxn07325",
    "add_reaction_name": "R07494",
    "reaction_compartment_id": "c0"

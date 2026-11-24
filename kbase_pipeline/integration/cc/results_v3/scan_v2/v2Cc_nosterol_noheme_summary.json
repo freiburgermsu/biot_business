@@ -1,0 +1,30 @@
+{
+ "dry_run_actions": {
+  "no_EC_exact_assigned_KOfam_gene": 29,
+  "no_full_DB_EC": 40,
+  "not_eligible(biomass/pseudo)": 6,
+  "not_eligible(closed (0,0); removed at export)": 1,
+  "not_eligible(exchange/sink/demand)": 703,
+  "not_eligible(spontaneous)": 2
+ },
+ "dry_run_attached": [],
+ "ec_exact_closed": [],
+ "ec_exact_open": [],
+ "geneless_by_category_closed": {
+  "biomass/pseudo": 1,
+  "other": 1
+ },
+ "geneless_by_category_open": {
+  "biomass/pseudo": 5,
+  "exchange/sink/demand": 703,
+  "gapfilled": 32,
+  "spontaneous": 2,
+  "transport": 37
+ },
+ "growth": 0.453057,
+ "model": "cc/models_v2/Caecom1_cc_full_final_bio1_nosterol_noheme.json",
+ "n_geneless": 781,
+ "n_reactions": 1717,
+ "n_with_gpr": 936,
+ "org": "Caecom1"
+}

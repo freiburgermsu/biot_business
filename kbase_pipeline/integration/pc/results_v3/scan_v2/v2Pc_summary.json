@@ -1,0 +1,47 @@
+{
+ "dry_run_actions": {
+  "GPR_attached": 9,
+  "no_EC_exact_assigned_KOfam_gene": 12,
+  "no_full_DB_EC": 11,
+  "not_eligible(biomass/pseudo)": 1,
+  "not_eligible(exchange/sink/demand)": 702,
+  "not_eligible(spontaneous)": 4
+ },
+ "dry_run_attached": [
+  "rxn00290_c0[primary]=gene_1961 or gene_1962",
+  "rxn00991_c0[primary]=gene_10121",
+  "rxn01454_c0[secondary_ec]=gene_3385",
+  "rxn01607_c0[primary]=gene_9477",
+  "rxn02304_c0[primary]=gene_8881",
+  "rxn03894_c0[primary]=gene_1004 or gene_1258 or gene_1261 or gene_9094",
+  "rxn03913_c0[primary]=gene_3563",
+  "rxn04147_c0[primary]=gene_3828",
+  "rxn07325_c0[primary]=gene_1290 or gene_8317"
+ ],
+ "ec_exact_closed": [],
+ "ec_exact_open": [
+  "rxn00290_c0[primary]",
+  "rxn00991_c0[primary]",
+  "rxn01454_c0[secondary_ec]",
+  "rxn01607_c0[primary]",
+  "rxn02304_c0[primary]",
+  "rxn03894_c0[primary]",
+  "rxn03913_c0[primary]",
+  "rxn04147_c0[primary]",
+  "rxn07325_c0[primary]"
+ ],
+ "geneless_by_category_closed": {},
+ "geneless_by_category_open": {
+  "biomass/pseudo": 1,
+  "exchange/sink/demand": 702,
+  "gapfilled": 25,
+  "spontaneous": 4,
+  "transport": 7
+ },
+ "growth": 1.595371,
+ "model": "export/inputs/superseded/Phchr4_2_pc_full_final_v2_276551_42_2.json",
+ "n_geneless": 739,
+ "n_reactions": 2062,
+ "n_with_gpr": 1323,
+ "org": "Phchr4_2"
+}

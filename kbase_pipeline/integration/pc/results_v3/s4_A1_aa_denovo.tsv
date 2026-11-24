@@ -1,0 +1,49 @@
+group	target	name	max_denovo	stage	medium
+aa_Pro	cpd00129_c0	L-proline	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Lys	cpd00039_c0	L-lysine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Ile	cpd00322_c0	L-isoleucine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_chorismate	cpd00216_c0	chorismate	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Phe	cpd00066_c0	L-phenylalanine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Tyr	cpd00069_c0	L-tyrosine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Trp	cpd00065_c0	L-tryptophan	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Arg	cpd00051_c0	L-arginine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_His	cpd00119_c0	L-histidine	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Glu	cpd00023_c0	L-glutamate	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Met	cpd00060_c0	L-methionine	0.0	s4_before_A1	MaltExtract_aerobic
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	0.0	s4_before_A1	MaltExtract_aerobic
+aa_Pro	cpd00129_c0	L-proline	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Lys	cpd00039_c0	L-lysine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Ile	cpd00322_c0	L-isoleucine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_chorismate	cpd00216_c0	chorismate	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Phe	cpd00066_c0	L-phenylalanine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Tyr	cpd00069_c0	L-tyrosine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Trp	cpd00065_c0	L-tryptophan	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Arg	cpd00051_c0	L-arginine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_His	cpd00119_c0	L-histidine	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Glu	cpd00023_c0	L-glutamate	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Met	cpd00060_c0	L-methionine	0.0	s4_before_A1	KirkDefined_aerobic
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	0.0	s4_before_A1	KirkDefined_aerobic
+aa_Pro	cpd00129_c0	L-proline	6.766831	s4_after_audits	MaltExtract_aerobic
+aa_Lys	cpd00039_c0	L-lysine	5.019959	s4_after_audits	MaltExtract_aerobic
+aa_Ile	cpd00322_c0	L-isoleucine	5.131513	s4_after_audits	MaltExtract_aerobic
+aa_chorismate	cpd00216_c0	chorismate	3.81053	s4_after_audits	MaltExtract_aerobic
+aa_Phe	cpd00066_c0	L-phenylalanine	3.700611	s4_after_audits	MaltExtract_aerobic
+aa_Tyr	cpd00069_c0	L-tyrosine	3.81053	s4_after_audits	MaltExtract_aerobic
+aa_Trp	cpd00065_c0	L-tryptophan	3.040897	s4_after_audits	MaltExtract_aerobic
+aa_Arg	cpd00051_c0	L-arginine	5.930895	s4_after_audits	MaltExtract_aerobic
+aa_His	cpd00119_c0	L-histidine	5.689287	s4_after_audits	MaltExtract_aerobic
+aa_Glu	cpd00023_c0	L-glutamate	7.827732	s4_after_audits	MaltExtract_aerobic
+aa_Met	cpd00060_c0	L-methionine	4.469383	s4_after_audits	MaltExtract_aerobic
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	0.0	s4_after_audits	MaltExtract_aerobic
+aa_Pro	cpd00129_c0	L-proline	10.549451	s4_after_audits	KirkDefined_aerobic
+aa_Lys	cpd00039_c0	L-lysine	7.826087	s4_after_audits	KirkDefined_aerobic
+aa_Ile	cpd00322_c0	L-isoleucine	8.0	s4_after_audits	KirkDefined_aerobic
+aa_chorismate	cpd00216_c0	chorismate	5.940594	s4_after_audits	KirkDefined_aerobic
+aa_Phe	cpd00066_c0	L-phenylalanine	5.769231	s4_after_audits	KirkDefined_aerobic
+aa_Tyr	cpd00069_c0	L-tyrosine	5.940594	s4_after_audits	KirkDefined_aerobic
+aa_Trp	cpd00065_c0	L-tryptophan	4.740741	s4_after_audits	KirkDefined_aerobic
+aa_Arg	cpd00051_c0	L-arginine	9.246231	s4_after_audits	KirkDefined_aerobic
+aa_His	cpd00119_c0	L-histidine	8.869565	s4_after_audits	KirkDefined_aerobic
+aa_Glu	cpd00023_c0	L-glutamate	12.20339	s4_after_audits	KirkDefined_aerobic
+aa_Met	cpd00060_c0	L-methionine	6.967742	s4_after_audits	KirkDefined_aerobic
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	0.0	s4_after_audits	KirkDefined_aerobic

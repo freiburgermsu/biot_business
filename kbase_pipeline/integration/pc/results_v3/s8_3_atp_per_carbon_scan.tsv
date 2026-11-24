@@ -1,0 +1,977 @@
+exchange	cpd	name	aerobic	status	C_atoms	electrons	ATP_per_molecule	ATP_per_C	electron_ceiling	C_balance	unknown_formula_secreted	flag_ATP_per_C_gt_5.5	flag_C_balance_negative	flag_above_electron_ceiling	violation
+EX_CELLU-e_e0	CELLU-e	cellulose	True	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_GLCe_e0	GLCe	alpha-D-glucose	True	optimal	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_GLYCODEX-e_e0	GLYCODEX-e	limited dextrin-[glycogen phosphorylase]	True	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_MANNANe_e0	MANNANe	mannans	True	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_STAR-e_e0	STAR-e	starch	True	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_STARe_e0	STARe	starch	True	optimal	6.0		0.0	0.0		0.0		False	False	False	False
+EX_ca_unit_GFCA_e0	ca_unit_GFCA	cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide))	True	optimal	9.6	38.4	44.4	4.625	62.4	0.0		False	False	False	False
+EX_ca_unit_SACA_e0	ca_unit_SACA	cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide))	True	optimal	10.9	43.6	49.6	4.550459	70.85	0.0		False	False	False	False
+EX_chit-e_e0	chit-e	chitin	True	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_chito-e_e0	chito-e	chitin	True	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00002_e0	cpd00002	ATP	True	not_catabolized	10.0	30.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd00003_e0	cpd00003	NAD	True	not_catabolized	21.0	72.0	0.0	0.0	120.5	0.0		False	False	False	False
+EX_cpd00004_e0	cpd00004	NADH	True	not_catabolized	21.0	74.0	0.0	0.0	123.5	0.0		False	False	False	False
+EX_cpd00005_e0	cpd00005	NADPH	True	not_catabolized	21.0	74.0	0.0	0.0	124.5	0.0		False	False	False	False
+EX_cpd00006_e0	cpd00006	NADP	True	not_catabolized	21.0	72.0	0.0	0.0	121.5	0.0		False	False	False	False
+EX_cpd00008_e0	cpd00008	ADP	True	not_catabolized	10.0	30.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00014_e0	cpd00014	UDP	True	not_catabolized	9.0	30.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd00015_e0	cpd00015	FAD	True	not_catabolized	27.0	94.0	0.0	0.0	156.5	0.0		False	False	False	False
+EX_cpd00017_e0	cpd00017	S-Adenosyl-L-methionine	True	not_catabolized	15.0	60.0	0.0	0.0	97.5	0.0		False	False	False	False
+EX_cpd00018_e0	cpd00018	AMP	True	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00019_e0	cpd00019	S-Adenosyl-homocysteine	True	not_catabolized	14.0	54.0	0.0	0.0	88.0	0.0		False	False	False	False
+EX_cpd00020_e0	cpd00020	Pyruvate	True	optimal	3.0	10.0	12.5	4.166667	16.5	0.0		False	False	False	False
+EX_cpd00022_e0	cpd00022	Acetyl-CoA	True	not_catabolized	23.0	96.0	0.0	0.0	158.5	0.0		False	False	False	False
+EX_cpd00023_e0	cpd00023	L-Glutamate	True	optimal	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00024_e0	cpd00024	2-Oxoglutarate	True	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd00026_e0	cpd00026	UDP-glucose	True	not_catabolized	15.0	54.0	0.0	0.0	90.5	0.0		False	False	False	False
+EX_cpd00027_e0	cpd00027	D-Glucose	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_cpd00029_e0	cpd00029	Acetate	True	optimal	2.0	8.0	8.0	4.0	13.0	0.0		False	False	False	False
+EX_cpd00031_e0	cpd00031	GDP	True	not_catabolized	10.0	28.0	0.0	0.0	49.0	0.0		False	False	False	False
+EX_cpd00032_e0	cpd00032	Oxaloacetate	True	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00033_e0	cpd00033	Glycine	True	optimal	2.0	6.0	7.0	3.5	10.0	0.0		False	False	False	False
+EX_cpd00035_e0	cpd00035	L-Alanine	True	optimal	3.0	12.0	14.0	4.666667	19.5	0.0		False	False	False	False
+EX_cpd00036_e0	cpd00036	Succinate	True	not_catabolized	4.0	14.0	0.0	0.0	23.0	0.0		False	False	False	False
+EX_cpd00037_e0	cpd00037	UDP-N-acetylglucosamine	True	not_catabolized	17.0	62.0	0.0	0.0	103.5	0.0		False	False	False	False
+EX_cpd00038_e0	cpd00038	GTP	True	not_catabolized	10.0	28.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00039_e0	cpd00039	L-Lysine	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00040_e0	cpd00040	Glyoxalate	True	not_catabolized	2.0	4.0	0.0	0.0	7.0	0.0		False	False	False	False
+EX_cpd00041_e0	cpd00041	L-Aspartate	True	optimal	4.0	12.0	14.0	3.5	20.0	0.0		False	False	False	False
+EX_cpd00042_e0	cpd00042	GSH	True	not_catabolized	10.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00043_e0	cpd00043	UDP-galactose	True	not_catabolized	15.0	54.0	0.0	0.0	90.5	0.0		False	False	False	False
+EX_cpd00045_e0	cpd00045	Adenosine 3-5-bisphosphate	True	not_catabolized	10.0	30.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00046_e0	cpd00046	CMP	True	not_catabolized	9.0	30.0	0.0	0.0	50.5	0.0		False	False	False	False
+EX_cpd00047_e0	cpd00047	Formate	True	not_catabolized	1.0	2.0	0.0	0.0	3.5	0.0		False	False	False	False
+EX_cpd00050_e0	cpd00050	FMN	True	optimal	17.0	64.0	0.0	0.0	105.5	0.0		False	False	False	False
+EX_cpd00051_e0	cpd00051	L-Arginine	True	optimal	6.0	22.0	3.0	0.5	36.0	0.0		False	False	False	False
+EX_cpd00052_e0	cpd00052	CTP	True	not_catabolized	9.0	30.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00053_e0	cpd00053	L-Glutamine	True	optimal	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00054_e0	cpd00054	L-Serine	True	optimal	3.0	10.0	12.5	4.166667	16.5	0.0		False	False	False	False
+EX_cpd00055_e0	cpd00055	Formaldehyde	True	not_catabolized	1.0	4.0	0.0	0.0	6.5	0.0		False	False	False	False
+EX_cpd00056_e0	cpd00056	TPP	True	optimal	12.0	56.0	0.0	0.0	92.0	0.0		False	False	False	False
+EX_cpd00059_e0	cpd00059	L-Ascorbate	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00060_e0	cpd00060	L-Methionine	True	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd00061_e0	cpd00061	Phosphoenolpyruvate	True	not_catabolized	3.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00062_e0	cpd00062	UTP	True	not_catabolized	9.0	30.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00064_e0	cpd00064	Ornithine	True	optimal	5.0	22.0	3.0	0.6	35.5	0.0		False	False	False	False
+EX_cpd00065_e0	cpd00065	L-Tryptophan	True	optimal	11.0	46.0	13.1	1.190909	74.5	0.0		False	False	False	False
+EX_cpd00066_e0	cpd00066	L-Phenylalanine	True	not_catabolized	9.0	40.0	0.0	0.0	64.5	0.0		False	False	False	False
+EX_cpd00069_e0	cpd00069	L-Tyrosine	True	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd00071_e0	cpd00071	Acetaldehyde	True	not_catabolized	2.0	10.0	0.0	0.0	16.0	0.0		False	False	False	False
+EX_cpd00073_e0	cpd00073	Urea	True	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00076_e0	cpd00076	Sucrose	True	optimal	12.0	48.0	60.0	5.0	78.0	0.0		False	False	False	False
+EX_cpd00079_e0	cpd00079	D-glucose-6-phosphate	True	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00080_e0	cpd00080	Glycerol-3-phosphate	True	not_catabolized	3.0	14.0	0.0	0.0	23.5	0.0		False	False	False	False
+EX_cpd00082_e0	cpd00082	D-Fructose	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_cpd00083_e0	cpd00083	GDP-mannose	True	optimal	16.0	52.0	25.833333	1.614583	88.0	0.0		False	False	False	False
+EX_cpd00084_e0	cpd00084	L-Cysteine	True	not_catabolized	3.0	18.0	0.0	0.0	28.5	0.0		False	False	False	False
+EX_cpd00085_e0	cpd00085	beta-Alanine	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00089_e0	cpd00089	Glucose-1-phosphate	True	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00091_e0	cpd00091	UMP	True	not_catabolized	9.0	30.0	0.0	0.0	50.5	0.0		False	False	False	False
+EX_cpd00092_e0	cpd00092	Uracil	True	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00093_e0	cpd00093	Anthranilate	True	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00094_e0	cpd00094	2-Oxobutyrate	True	not_catabolized	4.0	16.0	0.0	0.0	26.0	0.0		False	False	False	False
+EX_cpd00096_e0	cpd00096	CDP	True	not_catabolized	9.0	30.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd00097_e0	cpd00097	Pyrroloquinoline-quinone	True	not_catabolized	14.0	40.0	0.0	0.0	67.0	0.0		False	False	False	False
+EX_cpd00098_e0	cpd00098	Choline	True	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00100_e0	cpd00100	Glycerol	True	optimal	3.0	14.0	16.5	5.5	22.5	0.0		False	False	False	False
+EX_cpd00104_e0	cpd00104	BIOT	True	not_catabolized	10.0	50.0	0.0	0.0	80.0	0.0		False	False	False	False
+EX_cpd00105_e0	cpd00105	D-Ribose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00106_e0	cpd00106	Fumarate	True	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00107_e0	cpd00107	L-Leucine	True	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00108_e0	cpd00108	Galactose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00111_e0	cpd00111	Oxidized glutathione	True	not_catabolized	20.0	82.0	0.0	0.0	133.0	0.0		False	False	False	False
+EX_cpd00113_e0	cpd00113	Isopentenyldiphosphate	True	not_catabolized	5.0	28.0	0.0	0.0	46.5	0.0		False	False	False	False
+EX_cpd00116_e0	cpd00116	Methanol	True	not_catabolized	1.0	6.0	0.0	0.0	9.5	0.0		False	False	False	False
+EX_cpd00117_e0	cpd00117	D-Alanine	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00118_e0	cpd00118	Putrescine	True	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd00119_e0	cpd00119	L-Histidine	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00121_e0	cpd00121	L-Inositol	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00122_e0	cpd00122	N-Acetyl-D-glucosamine	True	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00123_e0	cpd00123	3-Methyl-2-oxobutanoate	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00126_e0	cpd00126	GMP	True	not_catabolized	10.0	28.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00128_e0	cpd00128	Adenine	True	not_catabolized	5.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00129_e0	cpd00129	L-Proline	True	optimal	5.0	22.0	3.0	0.6	35.5	0.0		False	False	False	False
+EX_cpd00130_e0	cpd00130	L-Malate	True	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00132_e0	cpd00132	L-Asparagine	True	optimal	4.0	12.0	13.0	3.25	20.0	0.0		False	False	False	False
+EX_cpd00133_e0	cpd00133	Nicotinamide	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00135_e0	cpd00135	Homocysteine	True	not_catabolized	4.0	24.0	0.0	0.0	38.0	0.0		False	False	False	False
+EX_cpd00137_e0	cpd00137	Citrate	True	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00138_e0	cpd00138	D-Mannose	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_cpd00139_e0	cpd00139	Glycolate	True	not_catabolized	2.0	6.0	0.0	0.0	10.0	0.0		False	False	False	False
+EX_cpd00141_e0	cpd00141	Propionate	True	not_catabolized	3.0	14.0	0.0	0.0	22.5	0.0		False	False	False	False
+EX_cpd00143_e0	cpd00143	Phenylpyruvate	True	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd00146_e0	cpd00146	Carbamoylphosphate	True	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00147_e0	cpd00147	5-Methylthioadenosine	True	not_catabolized	11.0	44.0	0.0	0.0	71.5	0.0		False	False	False	False
+EX_cpd00151_e0	cpd00151	Thymine	True	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd00152_e0	cpd00152	Agmatine	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00154_e0	cpd00154	Xylose	True	optimal	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00155_e0	cpd00155	Glycogen	True	optimal	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00156_e0	cpd00156	L-Valine	True	not_catabolized	5.0	24.0	0.0	0.0	38.5	0.0		False	False	False	False
+EX_cpd00157_e0	cpd00157	Glycerone	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00158_e0	cpd00158	CELB	True	optimal	12.0	48.0	60.0	5.0	78.0	0.0		False	False	False	False
+EX_cpd00159_e0	cpd00159	L-Lactate	True	optimal	3.0	12.0	13.25	4.416667	19.5	0.0		False	False	False	False
+EX_cpd00160_e0	cpd00160	Cholesterol	True	not_catabolized	27.0	152.0	0.0	0.0	241.5	0.0		False	False	False	False
+EX_cpd00161_e0	cpd00161	L-Threonine	True	optimal	4.0	16.0	16.5	4.125	26.0	0.0		False	False	False	False
+EX_cpd00162_e0	cpd00162	Aminoethanol	True	not_catabolized	2.0	10.0	0.0	0.0	16.0	0.0		False	False	False	False
+EX_cpd00164_e0	cpd00164	Glucuronate	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00169_e0	cpd00169	3-Phosphoglycerate	True	not_catabolized	3.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00170_e0	cpd00170	Gluconolactone	True	optimal	6.0	22.0	26.5	4.416667	36.0	0.0		False	False	False	False
+EX_cpd00179_e0	cpd00179	Maltose	True	optimal	12.0	48.0	60.0	5.0	78.0	0.0		False	False	False	False
+EX_cpd00180_e0	cpd00180	Oxalate	True	not_catabolized	2.0	2.0	0.0	0.0	4.0	0.0		False	False	False	False
+EX_cpd00182_e0	cpd00182	Adenosine	True	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00184_e0	cpd00184	Thymidine	True	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd00185_e0	cpd00185	D-Arabinose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00190_e0	cpd00190	beta-D-Glucose	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_cpd00193_e0	cpd00193	APS	True	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00197_e0	cpd00197	Protocatechuate	True	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00200_e0	cpd00200	4MOP	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00202_e0	cpd00202	DMAPP	True	not_catabolized	5.0	28.0	0.0	0.0	46.5	0.0		False	False	False	False
+EX_cpd00207_e0	cpd00207	Guanine	True	not_catabolized	5.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd00208_e0	cpd00208	LACT	True	optimal	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00210_e0	cpd00210	Taurine	True	not_catabolized	2.0	12.0	0.0	0.0	19.0	0.0		False	False	False	False
+EX_cpd00211_e0	cpd00211	Butyrate	True	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00212_e0	cpd00212	L-Sorbose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00214_e0	cpd00214	Palmitate	True	not_catabolized	16.0	92.0	0.0	0.0	146.0	0.0		False	False	False	False
+EX_cpd00215_e0	cpd00215	Pyridoxal	True	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00217_e0	cpd00217	Brachiose	True	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00218_e0	cpd00218	Niacin	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00219_e0	cpd00219	Prephenate	True	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd00220_e0	cpd00220	Riboflavin	True	not_catabolized	17.0	64.0	0.0	0.0	104.5	0.0		False	False	False	False
+EX_cpd00221_e0	cpd00221	D-Lactate	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00222_e0	cpd00222	GLCN	True	optimal	6.0	22.0	26.5	4.416667	36.0	0.0		False	False	False	False
+EX_cpd00223_e0	cpd00223	Glycerate	True	not_catabolized	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00224_e0	cpd00224	L-Arabinose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00226_e0	cpd00226	HYXN	True	not_catabolized	5.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00227_e0	cpd00227	L-Homoserine	True	not_catabolized	4.0	16.0	0.0	0.0	26.0	0.0		False	False	False	False
+EX_cpd00229_e0	cpd00229	Glycolaldehyde	True	not_catabolized	2.0	8.0	0.0	0.0	13.0	0.0		False	False	False	False
+EX_cpd00236_e0	cpd00236	D-Erythrose4-phosphate	True	not_catabolized	4.0	16.0	0.0	0.0	27.0	0.0		False	False	False	False
+EX_cpd00246_e0	cpd00246	Inosine	True	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00248_e0	cpd00248	Quinate	True	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00249_e0	cpd00249	Uridine	True	not_catabolized	9.0	30.0	0.0	0.0	49.5	0.0		False	False	False	False
+EX_cpd00256_e0	cpd00256	CDPcholine	True	not_catabolized	14.0	58.0	0.0	0.0	96.0	0.0		False	False	False	False
+EX_cpd00258_e0	cpd00258	D-Ribulose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00259_e0	cpd00259	D-Lyxulose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00260_e0	cpd00260	Isocitrate	True	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00261_e0	cpd00261	L-Lyxulose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00263_e0	cpd00263	Pyridoxol	True	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00264_e0	cpd00264	Spermidine	True	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd00266_e0	cpd00266	Carnitine	True	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd00267_e0	cpd00267	Sphingoid	True	optimal	18.0	102.0	0.0	0.0	162.0	18.0	cpd00167_e0	False	False	False	False
+EX_cpd00269_e0	cpd00269	2-Oxoadipate	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00274_e0	cpd00274	Citrulline	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00276_e0	cpd00276	GLUM	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00277_e0	cpd00277	Deoxyguanosine	True	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00280_e0	cpd00280	D-Galacturonate	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00281_e0	cpd00281	GABA	True	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00283_e0	cpd00283	Geranyldiphosphate	True	not_catabolized	10.0	56.0	0.0	0.0	91.0	0.0		False	False	False	False
+EX_cpd00284_e0	cpd00284	6-Phospho-D-gluconate	True	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00285_e0	cpd00285	Phosphoethanolamine	True	not_catabolized	2.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00288_e0	cpd00288	D-Glucosamine phosphate	True	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00289_e0	cpd00289	Geranylgeranyl diphosphate	True	not_catabolized	20.0	112.0	0.0	0.0	180.0	0.0		False	False	False	False
+EX_cpd00294_e0	cpd00294	dAMP	True	not_catabolized	10.0	32.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd00296_e0	cpd00296	dGMP	True	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00297_e0	cpd00297	dTDP	True	not_catabolized	10.0	38.0	0.0	0.0	64.0	0.0		False	False	False	False
+EX_cpd00298_e0	cpd00298	dTMP	True	not_catabolized	10.0	38.0	0.0	0.0	63.0	0.0		False	False	False	False
+EX_cpd00300_e0	cpd00300	Urate	True	not_catabolized	5.0	6.0	0.0	0.0	11.5	0.0		False	False	False	False
+EX_cpd00301_e0	cpd00301	Sterol	True	not_catabolized	17.0	94.0	0.0	0.0	149.5	0.0		False	False	False	False
+EX_cpd00304_e0	cpd00304	Retinal	True	not_catabolized	20.0	106.0	0.0	0.0	169.0	0.0		False	False	False	False
+EX_cpd00305_e0	cpd00305	Thiamin	True	not_catabolized	12.0	56.0	0.0	0.0	90.0	0.0		False	False	False	False
+EX_cpd00306_e0	cpd00306	Xylitol	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00307_e0	cpd00307	Cytosine	True	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00309_e0	cpd00309	XAN	True	not_catabolized	5.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd00311_e0	cpd00311	Guanosine	True	not_catabolized	10.0	28.0	0.0	0.0	47.0	0.0		False	False	False	False
+EX_cpd00312_e0	cpd00312	Histamine	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00314_e0	cpd00314	D-Mannitol	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00320_e0	cpd00320	D-Aspartate	True	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00322_e0	cpd00322	L-Isoleucine	True	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00332_e0	cpd00332	Mevalonic acid	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00335_e0	cpd00335	Dehydroascorbate	True	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00338_e0	cpd00338	5-Aminolevulinate	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00343_e0	cpd00343	N-Carbamoyl-L-aspartate	True	not_catabolized	5.0	12.0	0.0	0.0	20.5	0.0		False	False	False	False
+EX_cpd00346_e0	cpd00346	L-Aspartate4-semialdehyde	True	not_catabolized	4.0	14.0	0.0	0.0	23.0	0.0		False	False	False	False
+EX_cpd00350_e0	cpd00350	Farnesyldiphosphate	True	not_catabolized	15.0	84.0	0.0	0.0	135.5	0.0		False	False	False	False
+EX_cpd00352_e0	cpd00352	delta1-Piperideine-6-L-carboxylate	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00355_e0	cpd00355	Nicotinamide ribonucleotide	True	not_catabolized	11.0	42.0	0.0	0.0	69.5	0.0		False	False	False	False
+EX_cpd00357_e0	cpd00357	TTP	True	not_catabolized	10.0	38.0	0.0	0.0	65.0	0.0		False	False	False	False
+EX_cpd00359_e0	cpd00359	indol	True	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00360_e0	cpd00360	Purine	True	not_catabolized	5.0	12.0	0.0	0.0	20.5	0.0		False	False	False	False
+EX_cpd00361_e0	cpd00361	ACTN	True	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00362_e0	cpd00362	Estrone	True	not_catabolized	18.0	90.0	0.0	0.0	144.0	0.0		False	False	False	False
+EX_cpd00363_e0	cpd00363	Ethanol	True	not_catabolized	2.0	12.0	0.0	0.0	19.0	0.0		False	False	False	False
+EX_cpd00367_e0	cpd00367	Cytidine	True	not_catabolized	9.0	30.0	0.0	0.0	49.5	0.0		False	False	False	False
+EX_cpd00379_e0	cpd00379	Glutarate	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00380_e0	cpd00380	Itaconate	True	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00381_e0	cpd00381	L-Cystine	True	not_catabolized	6.0	34.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd00382_e0	cpd00382	Melitose	True	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd00388_e0	cpd00388	Allantoate	True	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd00393_e0	cpd00393	Folate	True	not_catabolized	19.0	62.0	0.0	0.0	102.5	0.0		False	False	False	False
+EX_cpd00397_e0	cpd00397	L-Ribulose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00404_e0	cpd00404	D-Ornithine	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00405_e0	cpd00405	Hexadecanal	True	not_catabolized	16.0	94.0	0.0	0.0	149.0	0.0		False	False	False	False
+EX_cpd00408_e0	cpd00408	Pantoate	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00412_e0	cpd00412	Deoxyuridine	True	not_catabolized	9.0	32.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00417_e0	cpd00417	L-Lyxitol	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00419_e0	cpd00419	PM	True	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00424_e0	cpd00424	Cystathionine	True	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd00428_e0	cpd00428	2-Oxopropanal	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00430_e0	cpd00430	PACT	True	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00438_e0	cpd00438	Deoxyadenosine	True	not_catabolized	10.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd00443_e0	cpd00443	ABEE	True	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00447_e0	cpd00447	Betaine aldehyde	True	not_catabolized	5.0	26.0	0.0	0.0	41.5	0.0		False	False	False	False
+EX_cpd00448_e0	cpd00448	D-Glyceraldehyde	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00457_e0	cpd00457	Phosphocholine	True	not_catabolized	5.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00464_e0	cpd00464	alpha-Tolualdehyde	True	not_catabolized	8.0	38.0	0.0	0.0	61.0	0.0		False	False	False	False
+EX_cpd00483_e0	cpd00483	3-Hydroxyanthranilate	True	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00486_e0	cpd00486	Indoleacetaldehyde	True	not_catabolized	10.0	44.0	0.0	0.0	71.0	0.0		False	False	False	False
+EX_cpd00489_e0	cpd00489	4-Hydroxyphenylacetate	True	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00506_e0	cpd00506	gamma-Glutamylcysteine	True	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00507_e0	cpd00507	Glycerophosphocholine	True	not_catabolized	8.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00508_e0	cpd00508	3MOP	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00536_e0	cpd00536	Oleate	True	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd00550_e0	cpd00550	D-Serine	True	not_catabolized	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00551_e0	cpd00551	DTYL	True	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00557_e0	cpd00557	Siroheme	True	not_catabolized	42.0	168.0	0.0	0.0	273.0	0.0		False	False	False	False
+EX_cpd00558_e0	cpd00558	Spermine	True	not_catabolized	10.0	54.0	0.0	0.0	86.0	0.0		False	False	False	False
+EX_cpd00559_e0	cpd00559	Supraene	True	not_catabolized	30.0	170.0	0.0	0.0	270.0	0.0		False	False	False	False
+EX_cpd00567_e0	cpd00567	D-Proline	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00586_e0	cpd00586	D-Arginine	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00588_e0	cpd00588	Sorbitol	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00597_e0	cpd00597	Valerate	True	not_catabolized	5.0	26.0	0.0	0.0	41.5	0.0		False	False	False	False
+EX_cpd00599_e0	cpd00599	SALC	True	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00623_e0	cpd00623	Sphinganine	True	not_catabolized	18.0	104.0	0.0	0.0	165.0	0.0		False	False	False	False
+EX_cpd00633_e0	cpd00633	Ethyl acetate	True	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00637_e0	cpd00637	D-Methionine	True	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd00641_e0	cpd00641	L-Histidinol	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00644_e0	cpd00644	PAN	True	not_catabolized	9.0	40.0	0.0	0.0	64.5	0.0		False	False	False	False
+EX_cpd00653_e0	cpd00653	D-Galactonate	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00654_e0	cpd00654	Deoxycytidine	True	not_catabolized	9.0	32.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00655_e0	cpd00655	Dephospho-CoA	True	not_catabolized	21.0	88.0	0.0	0.0	144.5	0.0		False	False	False	False
+EX_cpd00668_e0	cpd00668	ALCTT	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00683_e0	cpd00683	Dihydropteroate	True	not_catabolized	14.0	46.0	0.0	0.0	76.0	0.0		False	False	False	False
+EX_cpd00699_e0	cpd00699	5-Dehydroquinate	True	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00703_e0	cpd00703	Indoleacetate	True	not_catabolized	10.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00704_e0	cpd00704	Tryptophol	True	not_catabolized	10.0	46.0	0.0	0.0	74.0	0.0		False	False	False	False
+EX_cpd00705_e0	cpd00705	L-2-Aminoadipate	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00709_e0	cpd00709	beta D-Galactose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00712_e0	cpd00712	2-Dehydropantoate	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00724_e0	cpd00724	alpha-D-Galactose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00762_e0	cpd00762	4-Guanidinobutanoate	True	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00764_e0	cpd00764	7-8-Diaminononanoate	True	not_catabolized	9.0	46.0	0.0	0.0	73.5	0.0		False	False	False	False
+EX_cpd00766_e0	cpd00766	Ascorbate radical	True	not_catabolized	6.0	19.0	0.0	0.0	31.5	0.0		False	False	False	False
+EX_cpd00776_e0	cpd00776	Squalene 2,3-oxide	True	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd00793_e0	cpd00793	Thiamine phosphate	True	optimal	12.0	56.0	0.0	0.0	91.0	0.0		False	False	False	False
+EX_cpd00794_e0	cpd00794	TRHL	True	optimal	12.0	48.0	60.0	5.0	78.0	0.0		False	False	False	False
+EX_cpd00800_e0	cpd00800	8-Amino-7-oxononanoate	True	not_catabolized	9.0	44.0	0.0	0.0	70.5	0.0		False	False	False	False
+EX_cpd00801_e0	cpd00801	Cellobiose-1,5-lactone	True	not_catabolized	12.0	46.0	0.0	0.0	75.0	0.0		False	False	False	False
+EX_cpd00815_e0	cpd00815	2-Oxo-5-aminovalerate	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00824_e0	cpd00824	Sphinganine 1-phosphate	True	not_catabolized	18.0	104.0	0.0	0.0	166.0	0.0		False	False	False	False
+EX_cpd00830_e0	cpd00830	4-Hydroxy-2-oxoglutarate	True	not_catabolized	5.0	14.0	0.0	0.0	23.5	0.0		False	False	False	False
+EX_cpd00837_e0	cpd00837	S-Adenosylmethioninamine	True	not_catabolized	14.0	60.0	0.0	0.0	97.0	0.0		False	False	False	False
+EX_cpd00854_e0	cpd00854	Homoprotocatechuate	True	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00856_e0	cpd00856	3-Carboxy-cis,cis-muconate	True	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd00857_e0	cpd00857	Provitamin D3	True	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd00863_e0	cpd00863	beta-D-Glucose 6-phosphate	True	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00868_e0	cpd00868	p-hydroxyphenylpyruvate	True	not_catabolized	9.0	36.0	0.0	0.0	58.5	0.0		False	False	False	False
+EX_cpd00869_e0	cpd00869	4-methylthio 2-oxobutyrate	True	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00876_e0	cpd00876	3-Hydroxyisobutyrate	True	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00885_e0	cpd00885	Phytate	True	not_catabolized	6.0	24.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00902_e0	cpd00902	sn-glycero-3-Phospho-1-inositol	True	not_catabolized	9.0	38.0	0.0	0.0	62.5	0.0		False	False	False	False
+EX_cpd00908_e0	cpd00908	Glycerophosphoethanolamine	True	not_catabolized	5.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd00910_e0	cpd00910	Galactinol	True	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00911_e0	cpd00911	6-phospho-D-glucono-1-5-lactone	True	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00919_e0	cpd00919	Homocitrate	True	not_catabolized	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd00923_e0	cpd00923	3-Hydroxy-N6,N6,N6-trimethyl-L-lysine	True	not_catabolized	9.0	44.0	0.0	0.0	70.5	0.0		False	False	False	False
+EX_cpd00930_e0	cpd00930	imidazole acetol-phosphate	True	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00931_e0	cpd00931	5-Amino-6--5-phosphoribosylaminouracil	True	not_catabolized	9.0	26.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00957_e0	cpd00957	2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone	True	not_catabolized	9.0	26.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00982_e0	cpd00982	FADH2	True	not_catabolized	27.0	96.0	0.0	0.0	159.5	0.0		False	False	False	False
+EX_cpd01015_e0	cpd01015	Cyanate	True	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd01024_e0	cpd01024	Methane	True	not_catabolized	1.0	8.0	0.0	0.0	12.5	0.0		False	False	False	False
+EX_cpd01031_e0	cpd01031	Sorbose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01063_e0	cpd01063	Guaiacol	True	not_catabolized	7.0	32.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd01066_e0	cpd01066	L-Iditol	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01080_e0	cpd01080	ocdca	True	not_catabolized	18.0	104.0	0.0	0.0	165.0	0.0		False	False	False	False
+EX_cpd01088_e0	cpd01088	1-Octanal	True	not_catabolized	8.0	46.0	0.0	0.0	73.0	0.0		False	False	False	False
+EX_cpd01092_e0	cpd01092	Allantoin	True	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd01107_e0	cpd01107	Decanoate	True	not_catabolized	10.0	56.0	0.0	0.0	89.0	0.0		False	False	False	False
+EX_cpd01113_e0	cpd01113	Hexanoate	True	not_catabolized	6.0	32.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd01122_e0	cpd01122	Linoleate	True	not_catabolized	18.0	100.0	0.0	0.0	159.0	0.0		False	False	False	False
+EX_cpd01126_e0	cpd01126	Nonanoate	True	not_catabolized	9.0	50.0	0.0	0.0	79.5	0.0		False	False	False	False
+EX_cpd01133_e0	cpd01133	Stachyose	True	optimal	24.0	96.0	0.0	0.0	156.0	0.0		False	False	False	False
+EX_cpd01157_e0	cpd01157	Chitobiose	True	not_catabolized	16.0	64.0	0.0	0.0	104.0	0.0		False	False	False	False
+EX_cpd01164_e0	cpd01164	D-Rhamnose	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01170_e0	cpd01170	Ergosterol	True	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd01171_e0	cpd01171	Dulcose	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01182_e0	cpd01182	Kynurenate	True	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd01183_e0	cpd01183	Kynurenine	True	not_catabolized	10.0	40.0	0.0	0.0	65.0	0.0		False	False	False	False
+EX_cpd01187_e0	cpd01187	D-Gulitol	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01188_e0	cpd01188	Lanosterol	True	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd01217_e0	cpd01217	Xanthosine	True	not_catabolized	10.0	28.0	0.0	0.0	47.0	0.0		False	False	False	False
+EX_cpd01223_e0	cpd01223	2-Butenoate	True	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd01242_e0	cpd01242	Thyminose	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd01262_e0	cpd01262	Amylotriose	True	optimal	18.0	72.0	90.0	5.0	117.0	0.0		False	False	False	False
+EX_cpd01307_e0	cpd01307	D-Lyxitol	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd01324_e0	cpd01324	L-Histidinal	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd01329_e0	cpd01329	Maltohexaose	True	optimal	36.0	144.0	180.0	5.0	234.0	0.0		False	False	False	False
+EX_cpd01334_e0	cpd01334	Obtusifoliol	True	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd01367_e0	cpd01367	Acetylcholine	True	not_catabolized	7.0	36.0	0.0	0.0	57.5	0.0		False	False	False	False
+EX_cpd01391_e0	cpd01391	Glycylglycine	True	optimal	4.0	12.0	7.0	1.75	20.0	2.0		False	False	False	False
+EX_cpd01399_e0	cpd01399	Maltotetraose	True	optimal	24.0	96.0	120.0	5.0	156.0	0.0		False	False	False	False
+EX_cpd01421_e0	cpd01421	beta-D-Fucose	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01472_e0	cpd01472	Phenoxyacetate	True	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd01487_e0	cpd01487	alpha-D-Xylose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd01490_e0	cpd01490	beta-D-Mannose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01499_e0	cpd01499	2-Methylbutanal	True	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd01567_e0	cpd01567	(R)-Allantoin	True	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd01628_e0	cpd01628	Vitamin E	True	not_catabolized	29.0	162.0	0.0	0.0	257.5	0.0		False	False	False	False
+EX_cpd01646_e0	cpd01646	2-Isopropylmalate	True	not_catabolized	7.0	30.0	0.0	0.0	48.5	0.0		False	False	False	False
+EX_cpd01669_e0	cpd01669	Estrone 3-sulfate	True	not_catabolized	18.0	90.0	0.0	0.0	144.0	0.0		False	False	False	False
+EX_cpd01682_e0	cpd01682	O-Acetylcarnitine	True	not_catabolized	9.0	42.0	0.0	0.0	67.5	0.0		False	False	False	False
+EX_cpd01693_e0	cpd01693	6-Phosphosucrose	True	not_catabolized	12.0	48.0	0.0	0.0	79.0	0.0		False	False	False	False
+EX_cpd01716_e0	cpd01716	3-Dehydroshikimate	True	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd01727_e0	cpd01727	Pimelate	True	not_catabolized	7.0	32.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd01741_e0	cpd01741	ddca	True	not_catabolized	12.0	68.0	0.0	0.0	108.0	0.0		False	False	False	False
+EX_cpd01795_e0	cpd01795	2-Deoxy-D-gluconate	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01804_e0	cpd01804	3-Hydroxykynurenine	True	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd01831_e0	cpd01831	4-Imidazoleacetate	True	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd01879_e0	cpd01879	3-Dehydrosphinganine	True	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd01896_e0	cpd01896	6-Aminopenicillanate	True	not_catabolized	8.0	38.0	0.0	0.0	61.0	0.0		False	False	False	False
+EX_cpd01917_e0	cpd01917	Kyotorphin	True	optimal	15.0	60.0	3.0	0.2	97.5	0.0		False	False	False	False
+EX_cpd01947_e0	cpd01947	BDOH	True	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd01973_e0	cpd01973	4-Guanidinobutanamide	True	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd01974_e0	cpd01974	4-Hydroxy-L-glutamate	True	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd02016_e0	cpd02016	N-Ribosylnicotinamide	True	not_catabolized	11.0	42.0	0.0	0.0	68.5	0.0		False	False	False	False
+EX_cpd02027_e0	cpd02027	S-Methyl-L-methionine	True	not_catabolized	6.0	36.0	0.0	0.0	57.0	0.0		False	False	False	False
+EX_cpd02069_e0	cpd02069	3-Phosphonooxypyruvate	True	not_catabolized	3.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd02169_e0	cpd02169	Presqualene diphosphate	True	not_catabolized	30.0	168.0	0.0	0.0	269.0	0.0		False	False	False	False
+EX_cpd02182_e0	cpd02182	(R)-S-Lactoylglutathione	True	not_catabolized	13.0	54.0	0.0	0.0	87.5	0.0		False	False	False	False
+EX_cpd02197_e0	cpd02197	5-Formyltetrahydrofolate	True	not_catabolized	20.0	68.0	0.0	0.0	112.0	0.0		False	False	False	False
+EX_cpd02235_e0	cpd02235	1-Pyrroline-2-carboxylate	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd02311_e0	cpd02311	4-Imidazolone-5-propanoate	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd02333_e0	cpd02333	Quinolinate	True	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd02364_e0	cpd02364	2-Oxo-5-guanidinopentanoate	True	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd02374_e0	cpd02374	N6,N6,N6-Trimethyl-L-lysine	True	not_catabolized	9.0	46.0	0.0	0.0	73.5	0.0		False	False	False	False
+EX_cpd02428_e0	cpd02428	beta-L-Arabinose 1-phosphate	True	not_catabolized	5.0	20.0	0.0	0.0	33.5	0.0		False	False	False	False
+EX_cpd02431_e0	cpd02431	1-Pyrroline-5-carboxylate	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd02441_e0	cpd02441	3-Dehydro-2-deoxy-D-gluconate	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd02506_e0	cpd02506	5-Amino-4-imidazolecarboxyamide	True	not_catabolized	4.0	8.0	0.0	0.0	14.0	0.0		False	False	False	False
+EX_cpd02611_e0	cpd02611	N-Acetyl-D-glucosamine1-phosphate	True	not_catabolized	8.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd02636_e0	cpd02636	4-Methyl-5--2-hydroxyethyl-thiazole	True	not_catabolized	6.0	34.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd02642_e0	cpd02642	N-5-phosphoribosyl-anthranilate	True	not_catabolized	12.0	48.0	0.0	0.0	79.0	0.0		False	False	False	False
+EX_cpd02654_e0	cpd02654	4-Methyl-5--2-phosphoethyl-thiazole	True	not_catabolized	6.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd02701_e0	cpd02701	S-Adenosyl-4-methylthio-2-oxobutanoate	True	not_catabolized	15.0	58.0	0.0	0.0	94.5	0.0		False	False	False	False
+EX_cpd02740_e0	cpd02740	Guanosine 5'-triphosphate,3'-diphosphate	True	not_catabolized	10.0	28.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd02755_e0	cpd02755	Fecosterol	True	optimal	28.0	156.0	0.0	0.0	248.0	0.0		False	False	False	False
+EX_cpd02772_e0	cpd02772	4-Carboxy-2,5-dihydro-2-oxofuran-5-acetate	True	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd02780_e0	cpd02780	Inositol 1,2,4,5,6-pentakisphosphate	True	not_catabolized	6.0	24.0	0.0	0.0	44.0	0.0		False	False	False	False
+EX_cpd02843_e0	cpd02843	D-erythro-imidazol-glycerol-phosphate	True	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd02893_e0	cpd02893	5'-Phosphoribosyl-4-carboxy-5-aminoimidazole	True	not_catabolized	9.0	28.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd02939_e0	cpd02939	3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate	True	not_catabolized	29.0	158.0	0.0	0.0	251.5	0.0		False	False	False	False
+EX_cpd03014_e0	cpd03014	Fructose(pyranose)	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd03052_e0	cpd03052	Imidazole acetaldehyde	True	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd03195_e0	cpd03195	Melibiitol	True	not_catabolized	12.0	50.0	0.0	0.0	81.0	0.0		False	False	False	False
+EX_cpd03196_e0	cpd03196	Epimelibiose	True	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd03197_e0	cpd03197	Galactosylglycerol	True	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd03198_e0	cpd03198	Melibiose	True	optimal	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd03221_e0	cpd03221	Zymosterol	True	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd03223_e0	cpd03223	5,7,22,24(28)-Ergostatetraenol	True	not_catabolized	28.0	152.0	0.0	0.0	242.0	0.0		False	False	False	False
+EX_cpd03224_e0	cpd03224	Vitamin D2	True	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd03226_e0	cpd03226	Vitamin D3	True	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd03279_e0	cpd03279	Deoxyinosine	True	not_catabolized	10.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd03292_e0	cpd03292	Penicillin G	True	not_catabolized	16.0	74.0	0.0	0.0	119.0	0.0		False	False	False	False
+EX_cpd03295_e0	cpd03295	ACV	True	not_catabolized	14.0	66.0	0.0	0.0	106.0	0.0		False	False	False	False
+EX_cpd03296_e0	cpd03296	Isopenicillin N	True	not_catabolized	14.0	62.0	0.0	0.0	100.0	0.0		False	False	False	False
+EX_cpd03303_e0	cpd03303	4-Oxoglutaramate	True	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd03314_e0	cpd03314	Vanillylmandelic acid	True	not_catabolized	9.0	36.0	0.0	0.0	58.5	0.0		False	False	False	False
+EX_cpd03372_e0	cpd03372	Homoisocitrate	True	not_catabolized	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd03389_e0	cpd03389	Selenocysteine	True	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd03409_e0	cpd03409	4-Amino-4-cyanobutanoic acid	True	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd03426_e0	cpd03426	Sirohydrochlorin	True	not_catabolized	42.0	170.0	0.0	0.0	276.0	0.0		False	False	False	False
+EX_cpd03458_e0	cpd03458	Methylimidazoleacetaldehyde	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd03459_e0	cpd03459	Methylimidazoleacetate	True	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd03471_e0	cpd03471	Nicotinate D-ribonucleoside	True	not_catabolized	11.0	42.0	0.0	0.0	68.5	0.0		False	False	False	False
+EX_cpd03481_e0	cpd03481	2-phenylethanol	True	not_catabolized	8.0	40.0	0.0	0.0	64.0	0.0		False	False	False	False
+EX_cpd03561_e0	cpd03561	2-Hydroxybutyrate	True	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd03640_e0	cpd03640	6-Oxohexanoate	True	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd03641_e0	cpd03641	6-Hydroxyhexanoate	True	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd03642_e0	cpd03642	Adipate	True	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd03651_e0	cpd03651	Sphingosine 1-phosphate	True	not_catabolized	18.0	102.0	0.0	0.0	163.0	0.0		False	False	False	False
+EX_cpd03721_e0	cpd03721	Cellotriose	True	optimal	18.0	72.0	30.0	1.666667	117.0	12.0	DGLCe_e0	False	False	False	False
+EX_cpd03846_e0	cpd03846	octanoate	True	not_catabolized	8.0	44.0	0.0	0.0	70.0	0.0		False	False	False	False
+EX_cpd03847_e0	cpd03847	Myristic acid	True	not_catabolized	14.0	80.0	0.0	0.0	127.0	0.0		False	False	False	False
+EX_cpd03848_e0	cpd03848	Arachidic acid	True	not_catabolized	20.0	116.0	0.0	0.0	184.0	0.0		False	False	False	False
+EX_cpd04382_e0	cpd04382	Tamoxifen	True	not_catabolized	26.0	128.0	0.0	0.0	205.0	0.0		False	False	False	False
+EX_cpd04533_e0	cpd04533	Isoamyl alcohol	True	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd04534_e0	cpd04534	3-Methylbutanal	True	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd05095_e0	cpd05095	Penicillin V	True	not_catabolized	16.0	72.0	0.0	0.0	116.0	0.0		False	False	False	False
+EX_cpd05161_e0	cpd05161	Melezitose	True	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd05191_e0	cpd05191	3-Methylthiopropionate	True	not_catabolized	4.0	26.0	0.0	0.0	41.0	0.0		False	False	False	False
+EX_cpd05235_e0	cpd05235	tetracosanoate	True	not_catabolized	24.0	140.0	0.0	0.0	222.0	0.0		False	False	False	False
+EX_cpd05267_e0	cpd05267	Ribose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd05274_e0	cpd05274	Palmitoleic acid	True	not_catabolized	16.0	90.0	0.0	0.0	143.0	0.0		False	False	False	False
+EX_cpd05286_e0	cpd05286	Dodecane	True	not_catabolized	12.0	74.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd06706_e0	cpd06706	Cyanobenzene	True	not_catabolized	7.0	30.0	0.0	0.0	48.5	0.0		False	False	False	False
+EX_cpd06845_e0	cpd06845	Ochratoxin A	True	not_catabolized	20.0	83.0	0.0	0.0	134.5	0.0		False	False	False	False
+EX_cpd08210_e0	cpd08210	ADC	True	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd08302_e0	cpd08302	4,4-Dimethyl-5alpha-cholesta-8,14,24-trien-3beta-ol	True	not_catabolized	29.0	160.0	0.0	0.0	254.5	0.0		False	False	False	False
+EX_cpd08523_e0	cpd08523	2-Naphthol	True	not_catabolized	10.0	46.0	0.0	0.0	74.0	0.0		False	False	False	False
+EX_cpd08625_e0	cpd08625	5-Hydroxyisourate	True	not_catabolized	5.0	4.0	0.0	0.0	8.5	0.0		False	False	False	False
+EX_cpd08926_e0	cpd08926	Phytosphingosine	True	optimal	18.0	102.0	0.0	0.0	162.0	18.0	cpd08927_e0	False	False	False	False
+EX_cpd09068_e0	cpd09068	Isoamyl acetate	True	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd09075_e0	cpd09075	Phenethyl acetate	True	not_catabolized	10.0	48.0	0.0	0.0	77.0	0.0		False	False	False	False
+EX_cpd10408_e0	cpd10408	Isobutyl alcohol	True	not_catabolized	4.0	24.0	0.0	0.0	38.0	0.0		False	False	False	False
+EX_cpd11230_e0	cpd11230	Benzylamine	True	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd11580_e0	cpd11580	Gly-Gln	True	optimal	7.0	24.0	27.0	3.857143	39.5	0.0		False	False	False	False
+EX_cpd11583_e0	cpd11583	Ala-Leu	True	optimal	9.0	42.0	14.0	1.555556	67.5	0.0		False	False	False	False
+EX_cpd11584_e0	cpd11584	Ala-His	True	optimal	9.0	32.0	14.0	1.555556	52.5	0.0		False	False	False	False
+EX_cpd11585_e0	cpd11585	L-alanylglycine	True	optimal	5.0	18.0	21.0	4.2	29.5	0.0		False	False	False	False
+EX_cpd11587_e0	cpd11587	Ala-Gln	True	optimal	8.0	30.0	14.0	1.75	49.0	0.0		False	False	False	False
+EX_cpd11589_e0	cpd11589	gly-asp-L	True	optimal	6.0	18.0	21.0	3.5	30.0	0.0		False	False	False	False
+EX_cpd11591_e0	cpd11591	Gly-Met	True	optimal	7.0	36.0	7.0	1.0	57.5	0.0		False	False	False	False
+EX_cpd11593_e0	cpd11593	ala-L-asp-L	True	optimal	7.0	24.0	28.0	4.0	39.5	0.0		False	False	False	False
+EX_cpd11601_e0	cpd11601	Pectin	True	not_catabolized	26.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11619_e0	cpd11619	Dolichyl phosphate	True	not_catabolized	25.0	142.0	0.0	0.0	226.5	0.0		False	False	False	False
+EX_cpd11657_e0	cpd11657	Starch	True	optimal	6.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11683_e0	cpd11683	Chitin	True	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11685_e0	cpd11685	Mannan	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_cpd11686_e0	cpd11686	Pectate	True	not_catabolized	18.0	60.0	0.0	0.0	99.0	0.0		False	False	False	False
+EX_cpd11732_e0	cpd11732	Xylan	True	optimal	5.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11741_e0	cpd11741	Chitosan	True	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd11746_e0	cpd11746	Cellulose	True	optimal	6.0		20.0	3.333333		2.0	DGLCe_e0	False	False	False	False
+EX_cpd11791_e0	cpd11791	1,3-beta-Glucan	True	optimal	6.0		30.0	5.0		0.0		False	False	False	False
+EX_cpd11831_e0	cpd11831	Dolichyl beta-D-glucosyl phosphate	True	not_catabolized	31.0	166.0	0.0	0.0	265.5	0.0		False	False	False	False
+EX_cpd12115_e0	cpd12115	Arabinan	True	not_catabolized	15.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd12790_e0	cpd12790	Man-alpha1->3Man-beta1->4GlcNAc-beta1->4GlcNAc-PP-Dol	True	not_catabolized	53.0	254.0	0.0	0.0	409.5	0.0		False	False	False	False
+EX_cpd12811_e0	cpd12811	D-Glucosaminide	True	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd14514_e0	cpd14514	Episterol	True	optimal	28.0	156.0	0.0	0.0	248.0	0.0		False	False	False	False
+EX_cpd14544_e0	cpd14544	4alpha-Methylzymosterol-4-carboxylate	True	not_catabolized	29.0	156.0	0.0	0.0	248.5	0.0		False	False	False	False
+EX_cpd14552_e0	cpd14552	3-Keto-4-methylzymosterol	True	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd15210_e0	cpd15210	4,4-dimethylzymosterol	True	not_catabolized	29.0	162.0	0.0	0.0	257.5	0.0		False	False	False	False
+EX_cpd15237_e0	cpd15237	hexadecenoate	True	not_catabolized	16.0	90.0	0.0	0.0	143.0	0.0		False	False	False	False
+EX_cpd15240_e0	cpd15240	hexacosanoate	True	not_catabolized	26.0	152.0	0.0	0.0	241.0	0.0		False	False	False	False
+EX_cpd15269_e0	cpd15269	octadecenoate	True	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd15388_e0	cpd15388	L-alanine-L-glutamate	True	optimal	8.0	30.0	14.0	1.75	49.0	0.0		False	False	False	False
+EX_cpd15495_e0	cpd15495	Maltopentaose	True	optimal	30.0	120.0	150.0	5.0	195.0	0.0		False	False	False	False
+EX_cpd15608_e0	cpd15608	HPA	True	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd16351_e0	cpd16351	Pentadecylic acid	True	not_catabolized	15.0	86.0	0.0	0.0	136.5	0.0		False	False	False	False
+EX_cpd16359_e0	cpd16359	Tamoxifen N-oxide	True	not_catabolized	26.0	126.0	0.0	0.0	202.0	0.0		False	False	False	False
+EX_cpd16437_e0	cpd16437	5-Fluorouridine	True	not_catabolized	9.0	29.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd16443_e0	cpd16443	beta-D-Ribofuranose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd16471_e0	cpd16471	Benzylpenicilloic acid	True	not_catabolized	16.0	74.0	0.0	0.0	119.0	0.0		False	False	False	False
+EX_cpd16872_e0	cpd16872	2-methylbutyl acetate	True	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd16873_e0	cpd16873	2-methyl-1-butanol	True	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd16874_e0	cpd16874	2-methylpropanal	True	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd16877_e0	cpd16877	N,N-bisformyl-dityrosine	True	not_catabolized	20.0	82.0	0.0	0.0	133.0	0.0		False	False	False	False
+EX_cpd16880_e0	cpd16880	episterol ester, yeast-specific	True	not_catabolized	1695.0	9573.0	0.0	0.0	15207.0	0.0		False	False	False	False
+EX_cpd16883_e0	cpd16883	fecosterol ester, yeast-specific	True	not_catabolized	1695.0	9573.0	0.0	0.0	15207.0	0.0		False	False	False	False
+EX_cpd16884_e0	cpd16884	isobutyl acetate	True	not_catabolized	6.0	32.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd16885_e0	cpd16885	lanosterol ester, yeast-specific	True	not_catabolized	1697.0	9585.0	0.0	0.0	15226.0	0.0		False	False	False	False
+EX_cpd16888_e0	cpd16888	octadecadienoate (n-C18:2)	True	not_catabolized	18.0	100.0	0.0	0.0	159.0	0.0		False	False	False	False
+EX_cpd16896_e0	cpd16896	zymosterol ester, yeast-specific	True	not_catabolized	1694.0	9567.0	0.0	0.0	15197.5	0.0		False	False	False	False
+EX_cpd18071_e0	cpd18071	Ethylnitronate	True	not_catabolized	2.0	6.0	0.0	0.0	10.0	0.0		False	False	False	False
+EX_cpd19016_e0	cpd19016	Ornithine	True	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd22429_e0	cpd22429	beta-L-arabinopyranose	True	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd22786_e0	cpd22786	alpha-D-fructofuranose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd22787_e0	cpd22787	beta-D-fructopyranose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd22832_e0	cpd22832	gly-pro	True	optimal	7.0	28.0	10.0	1.428571	45.5	0.0		False	False	False	False
+EX_cpd23854_e0	cpd23854	met-ala	True	optimal	8.0	42.0	14.0	1.75	67.0	0.0		False	False	False	False
+EX_cpd23855_e0	cpd23855	gly-asn	True	optimal	6.0	18.0	20.0	3.333333	30.0	0.0		False	False	False	False
+EX_cpd23857_e0	cpd23857	ala-thr	True	optimal	7.0	28.0	30.5	4.357143	45.5	0.0		False	False	False	False
+EX_cpd24418_e0	cpd24418	gly-glu	True	optimal	7.0	24.0	7.0	1.0	39.5	0.0		False	False	False	False
+EX_cpd24581_e0	cpd24581	N-monomethylethanolamine	True	not_catabolized	3.0	16.0	0.0	0.0	25.5	0.0		False	False	False	False
+EX_cpd24582_e0	cpd24582	N-dimethylethanolamine	True	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd24683_e0	cpd24683	isobutanal	True	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd24695_e0	cpd24695	2-methyl-n-butanol	True	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd25323_e0	cpd25323	cetane	True	not_catabolized	16.0	98.0	0.0	0.0	155.0	0.0		False	False	False	False
+EX_cpd28353_e0	cpd28353	Xylans	True	optimal	5.0		0.0	0.0		0.0		False	False	False	False
+EX_dglc-e_e0	dglc-e	D-glucose	True	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_glucan_unit_e0	glucan_unit	cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq)	True	optimal	6.0	24.0	30.0	5.0	39.0	0.0		False	False	False	False
+EX_CELLU-e_e0	CELLU-e	cellulose	False	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_GLCe_e0	GLCe	alpha-D-glucose	False	optimal	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_GLYCODEX-e_e0	GLYCODEX-e	limited dextrin-[glycogen phosphorylase]	False	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_MANNANe_e0	MANNANe	mannans	False	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_STAR-e_e0	STAR-e	starch	False	not_catabolized	6.0		0.0	0.0		0.0		False	False	False	False
+EX_STARe_e0	STARe	starch	False	optimal	6.0		0.0	0.0		0.0		False	False	False	False
+EX_ca_unit_GFCA_e0	ca_unit_GFCA	cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide))	False	optimal	9.6	38.4	2.0	0.208333	62.4	0.0		False	False	False	False
+EX_ca_unit_SACA_e0	ca_unit_SACA	cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide))	False	optimal	10.9	43.6	2.0	0.183486	70.85	0.0		False	False	False	False
+EX_chit-e_e0	chit-e	chitin	False	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_chito-e_e0	chito-e	chitin	False	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00002_e0	cpd00002	ATP	False	not_catabolized	10.0	30.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd00003_e0	cpd00003	NAD	False	not_catabolized	21.0	72.0	0.0	0.0	120.5	0.0		False	False	False	False
+EX_cpd00004_e0	cpd00004	NADH	False	not_catabolized	21.0	74.0	0.0	0.0	123.5	0.0		False	False	False	False
+EX_cpd00005_e0	cpd00005	NADPH	False	not_catabolized	21.0	74.0	0.0	0.0	124.5	0.0		False	False	False	False
+EX_cpd00006_e0	cpd00006	NADP	False	not_catabolized	21.0	72.0	0.0	0.0	121.5	0.0		False	False	False	False
+EX_cpd00008_e0	cpd00008	ADP	False	not_catabolized	10.0	30.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00014_e0	cpd00014	UDP	False	not_catabolized	9.0	30.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd00015_e0	cpd00015	FAD	False	not_catabolized	27.0	94.0	0.0	0.0	156.5	0.0		False	False	False	False
+EX_cpd00017_e0	cpd00017	S-Adenosyl-L-methionine	False	not_catabolized	15.0	60.0	0.0	0.0	97.5	0.0		False	False	False	False
+EX_cpd00018_e0	cpd00018	AMP	False	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00019_e0	cpd00019	S-Adenosyl-homocysteine	False	not_catabolized	14.0	54.0	0.0	0.0	88.0	0.0		False	False	False	False
+EX_cpd00020_e0	cpd00020	Pyruvate	False	optimal	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00022_e0	cpd00022	Acetyl-CoA	False	not_catabolized	23.0	96.0	0.0	0.0	158.5	0.0		False	False	False	False
+EX_cpd00023_e0	cpd00023	L-Glutamate	False	optimal	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00024_e0	cpd00024	2-Oxoglutarate	False	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd00026_e0	cpd00026	UDP-glucose	False	not_catabolized	15.0	54.0	0.0	0.0	90.5	0.0		False	False	False	False
+EX_cpd00027_e0	cpd00027	D-Glucose	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False
+EX_cpd00029_e0	cpd00029	Acetate	False	not_catabolized	2.0	8.0	0.0	0.0	13.0	0.0		False	False	False	False
+EX_cpd00031_e0	cpd00031	GDP	False	not_catabolized	10.0	28.0	0.0	0.0	49.0	0.0		False	False	False	False
+EX_cpd00032_e0	cpd00032	Oxaloacetate	False	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00033_e0	cpd00033	Glycine	False	optimal	2.0	6.0	0.0	0.0	10.0	0.0		False	False	False	False
+EX_cpd00035_e0	cpd00035	L-Alanine	False	optimal	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00036_e0	cpd00036	Succinate	False	not_catabolized	4.0	14.0	0.0	0.0	23.0	0.0		False	False	False	False
+EX_cpd00037_e0	cpd00037	UDP-N-acetylglucosamine	False	not_catabolized	17.0	62.0	0.0	0.0	103.5	0.0		False	False	False	False
+EX_cpd00038_e0	cpd00038	GTP	False	not_catabolized	10.0	28.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00039_e0	cpd00039	L-Lysine	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00040_e0	cpd00040	Glyoxalate	False	not_catabolized	2.0	4.0	0.0	0.0	7.0	0.0		False	False	False	False
+EX_cpd00041_e0	cpd00041	L-Aspartate	False	optimal	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00042_e0	cpd00042	GSH	False	not_catabolized	10.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00043_e0	cpd00043	UDP-galactose	False	not_catabolized	15.0	54.0	0.0	0.0	90.5	0.0		False	False	False	False
+EX_cpd00045_e0	cpd00045	Adenosine 3-5-bisphosphate	False	not_catabolized	10.0	30.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00046_e0	cpd00046	CMP	False	not_catabolized	9.0	30.0	0.0	0.0	50.5	0.0		False	False	False	False
+EX_cpd00047_e0	cpd00047	Formate	False	not_catabolized	1.0	2.0	0.0	0.0	3.5	0.0		False	False	False	False
+EX_cpd00050_e0	cpd00050	FMN	False	optimal	17.0	64.0	0.0	0.0	105.5	0.0		False	False	False	False
+EX_cpd00051_e0	cpd00051	L-Arginine	False	optimal	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00052_e0	cpd00052	CTP	False	not_catabolized	9.0	30.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00053_e0	cpd00053	L-Glutamine	False	optimal	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00054_e0	cpd00054	L-Serine	False	optimal	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00055_e0	cpd00055	Formaldehyde	False	not_catabolized	1.0	4.0	0.0	0.0	6.5	0.0		False	False	False	False
+EX_cpd00056_e0	cpd00056	TPP	False	optimal	12.0	56.0	0.0	0.0	92.0	0.0		False	False	False	False
+EX_cpd00059_e0	cpd00059	L-Ascorbate	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00060_e0	cpd00060	L-Methionine	False	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd00061_e0	cpd00061	Phosphoenolpyruvate	False	not_catabolized	3.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00062_e0	cpd00062	UTP	False	not_catabolized	9.0	30.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00064_e0	cpd00064	Ornithine	False	optimal	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00065_e0	cpd00065	L-Tryptophan	False	not_catabolized	11.0	46.0	0.0	0.0	74.5	0.0		False	False	False	False
+EX_cpd00066_e0	cpd00066	L-Phenylalanine	False	not_catabolized	9.0	40.0	0.0	0.0	64.5	0.0		False	False	False	False
+EX_cpd00069_e0	cpd00069	L-Tyrosine	False	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd00071_e0	cpd00071	Acetaldehyde	False	not_catabolized	2.0	10.0	0.0	0.0	16.0	0.0		False	False	False	False
+EX_cpd00073_e0	cpd00073	Urea	False	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00076_e0	cpd00076	Sucrose	False	optimal	12.0	48.0	4.0	0.333333	78.0	0.0		False	False	False	False
+EX_cpd00079_e0	cpd00079	D-glucose-6-phosphate	False	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00080_e0	cpd00080	Glycerol-3-phosphate	False	not_catabolized	3.0	14.0	0.0	0.0	23.5	0.0		False	False	False	False
+EX_cpd00082_e0	cpd00082	D-Fructose	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False
+EX_cpd00083_e0	cpd00083	GDP-mannose	False	not_catabolized	16.0	52.0	0.0	0.0	88.0	0.0		False	False	False	False
+EX_cpd00084_e0	cpd00084	L-Cysteine	False	not_catabolized	3.0	18.0	0.0	0.0	28.5	0.0		False	False	False	False
+EX_cpd00085_e0	cpd00085	beta-Alanine	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00089_e0	cpd00089	Glucose-1-phosphate	False	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00091_e0	cpd00091	UMP	False	not_catabolized	9.0	30.0	0.0	0.0	50.5	0.0		False	False	False	False
+EX_cpd00092_e0	cpd00092	Uracil	False	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00093_e0	cpd00093	Anthranilate	False	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00094_e0	cpd00094	2-Oxobutyrate	False	not_catabolized	4.0	16.0	0.0	0.0	26.0	0.0		False	False	False	False
+EX_cpd00096_e0	cpd00096	CDP	False	not_catabolized	9.0	30.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd00097_e0	cpd00097	Pyrroloquinoline-quinone	False	not_catabolized	14.0	40.0	0.0	0.0	67.0	0.0		False	False	False	False
+EX_cpd00098_e0	cpd00098	Choline	False	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00100_e0	cpd00100	Glycerol	False	optimal	3.0	14.0	0.0	0.0	22.5	0.0		False	False	False	False
+EX_cpd00104_e0	cpd00104	BIOT	False	not_catabolized	10.0	50.0	0.0	0.0	80.0	0.0		False	False	False	False
+EX_cpd00105_e0	cpd00105	D-Ribose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00106_e0	cpd00106	Fumarate	False	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00107_e0	cpd00107	L-Leucine	False	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00108_e0	cpd00108	Galactose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00111_e0	cpd00111	Oxidized glutathione	False	not_catabolized	20.0	82.0	0.0	0.0	133.0	0.0		False	False	False	False
+EX_cpd00113_e0	cpd00113	Isopentenyldiphosphate	False	not_catabolized	5.0	28.0	0.0	0.0	46.5	0.0		False	False	False	False
+EX_cpd00116_e0	cpd00116	Methanol	False	not_catabolized	1.0	6.0	0.0	0.0	9.5	0.0		False	False	False	False
+EX_cpd00117_e0	cpd00117	D-Alanine	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00118_e0	cpd00118	Putrescine	False	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd00119_e0	cpd00119	L-Histidine	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00121_e0	cpd00121	L-Inositol	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00122_e0	cpd00122	N-Acetyl-D-glucosamine	False	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00123_e0	cpd00123	3-Methyl-2-oxobutanoate	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00126_e0	cpd00126	GMP	False	not_catabolized	10.0	28.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00128_e0	cpd00128	Adenine	False	not_catabolized	5.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00129_e0	cpd00129	L-Proline	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00130_e0	cpd00130	L-Malate	False	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00132_e0	cpd00132	L-Asparagine	False	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00133_e0	cpd00133	Nicotinamide	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00135_e0	cpd00135	Homocysteine	False	not_catabolized	4.0	24.0	0.0	0.0	38.0	0.0		False	False	False	False
+EX_cpd00137_e0	cpd00137	Citrate	False	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00138_e0	cpd00138	D-Mannose	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False
+EX_cpd00139_e0	cpd00139	Glycolate	False	not_catabolized	2.0	6.0	0.0	0.0	10.0	0.0		False	False	False	False
+EX_cpd00141_e0	cpd00141	Propionate	False	not_catabolized	3.0	14.0	0.0	0.0	22.5	0.0		False	False	False	False
+EX_cpd00143_e0	cpd00143	Phenylpyruvate	False	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd00146_e0	cpd00146	Carbamoylphosphate	False	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd00147_e0	cpd00147	5-Methylthioadenosine	False	not_catabolized	11.0	44.0	0.0	0.0	71.5	0.0		False	False	False	False
+EX_cpd00151_e0	cpd00151	Thymine	False	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd00152_e0	cpd00152	Agmatine	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00154_e0	cpd00154	Xylose	False	optimal	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00155_e0	cpd00155	Glycogen	False	optimal	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00156_e0	cpd00156	L-Valine	False	not_catabolized	5.0	24.0	0.0	0.0	38.5	0.0		False	False	False	False
+EX_cpd00157_e0	cpd00157	Glycerone	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00158_e0	cpd00158	CELB	False	optimal	12.0	48.0	4.0	0.333333	78.0	0.0		False	False	False	False
+EX_cpd00159_e0	cpd00159	L-Lactate	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00160_e0	cpd00160	Cholesterol	False	not_catabolized	27.0	152.0	0.0	0.0	241.5	0.0		False	False	False	False
+EX_cpd00161_e0	cpd00161	L-Threonine	False	not_catabolized	4.0	16.0	0.0	0.0	26.0	0.0		False	False	False	False
+EX_cpd00162_e0	cpd00162	Aminoethanol	False	not_catabolized	2.0	10.0	0.0	0.0	16.0	0.0		False	False	False	False
+EX_cpd00164_e0	cpd00164	Glucuronate	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00169_e0	cpd00169	3-Phosphoglycerate	False	not_catabolized	3.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00170_e0	cpd00170	Gluconolactone	False	optimal	6.0	22.0	0.666667	0.111111	36.0	0.0		False	False	False	False
+EX_cpd00179_e0	cpd00179	Maltose	False	optimal	12.0	48.0	4.0	0.333333	78.0	0.0		False	False	False	False
+EX_cpd00180_e0	cpd00180	Oxalate	False	not_catabolized	2.0	2.0	0.0	0.0	4.0	0.0		False	False	False	False
+EX_cpd00182_e0	cpd00182	Adenosine	False	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00184_e0	cpd00184	Thymidine	False	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd00185_e0	cpd00185	D-Arabinose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00190_e0	cpd00190	beta-D-Glucose	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False
+EX_cpd00193_e0	cpd00193	APS	False	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00197_e0	cpd00197	Protocatechuate	False	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00200_e0	cpd00200	4MOP	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00202_e0	cpd00202	DMAPP	False	not_catabolized	5.0	28.0	0.0	0.0	46.5	0.0		False	False	False	False
+EX_cpd00207_e0	cpd00207	Guanine	False	not_catabolized	5.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd00208_e0	cpd00208	LACT	False	optimal	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00210_e0	cpd00210	Taurine	False	not_catabolized	2.0	12.0	0.0	0.0	19.0	0.0		False	False	False	False
+EX_cpd00211_e0	cpd00211	Butyrate	False	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00212_e0	cpd00212	L-Sorbose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00214_e0	cpd00214	Palmitate	False	not_catabolized	16.0	92.0	0.0	0.0	146.0	0.0		False	False	False	False
+EX_cpd00215_e0	cpd00215	Pyridoxal	False	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00217_e0	cpd00217	Brachiose	False	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00218_e0	cpd00218	Niacin	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00219_e0	cpd00219	Prephenate	False	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd00220_e0	cpd00220	Riboflavin	False	not_catabolized	17.0	64.0	0.0	0.0	104.5	0.0		False	False	False	False
+EX_cpd00221_e0	cpd00221	D-Lactate	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00222_e0	cpd00222	GLCN	False	optimal	6.0	22.0	0.666667	0.111111	36.0	0.0		False	False	False	False
+EX_cpd00223_e0	cpd00223	Glycerate	False	not_catabolized	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00224_e0	cpd00224	L-Arabinose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00226_e0	cpd00226	HYXN	False	not_catabolized	5.0	10.0	0.0	0.0	17.5	0.0		False	False	False	False
+EX_cpd00227_e0	cpd00227	L-Homoserine	False	not_catabolized	4.0	16.0	0.0	0.0	26.0	0.0		False	False	False	False
+EX_cpd00229_e0	cpd00229	Glycolaldehyde	False	not_catabolized	2.0	8.0	0.0	0.0	13.0	0.0		False	False	False	False
+EX_cpd00236_e0	cpd00236	D-Erythrose4-phosphate	False	not_catabolized	4.0	16.0	0.0	0.0	27.0	0.0		False	False	False	False
+EX_cpd00246_e0	cpd00246	Inosine	False	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00248_e0	cpd00248	Quinate	False	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00249_e0	cpd00249	Uridine	False	not_catabolized	9.0	30.0	0.0	0.0	49.5	0.0		False	False	False	False
+EX_cpd00256_e0	cpd00256	CDPcholine	False	not_catabolized	14.0	58.0	0.0	0.0	96.0	0.0		False	False	False	False
+EX_cpd00258_e0	cpd00258	D-Ribulose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00259_e0	cpd00259	D-Lyxulose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00260_e0	cpd00260	Isocitrate	False	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00261_e0	cpd00261	L-Lyxulose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00263_e0	cpd00263	Pyridoxol	False	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00264_e0	cpd00264	Spermidine	False	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd00266_e0	cpd00266	Carnitine	False	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd00267_e0	cpd00267	Sphingoid	False	optimal	18.0	102.0	0.0	0.0	162.0	18.0	cpd00167_e0	False	False	False	False
+EX_cpd00269_e0	cpd00269	2-Oxoadipate	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00274_e0	cpd00274	Citrulline	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00276_e0	cpd00276	GLUM	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00277_e0	cpd00277	Deoxyguanosine	False	not_catabolized	10.0	30.0	0.0	0.0	50.0	0.0		False	False	False	False
+EX_cpd00280_e0	cpd00280	D-Galacturonate	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd00281_e0	cpd00281	GABA	False	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00283_e0	cpd00283	Geranyldiphosphate	False	not_catabolized	10.0	56.0	0.0	0.0	91.0	0.0		False	False	False	False
+EX_cpd00284_e0	cpd00284	6-Phospho-D-gluconate	False	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00285_e0	cpd00285	Phosphoethanolamine	False	not_catabolized	2.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00288_e0	cpd00288	D-Glucosamine phosphate	False	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00289_e0	cpd00289	Geranylgeranyl diphosphate	False	not_catabolized	20.0	112.0	0.0	0.0	180.0	0.0		False	False	False	False
+EX_cpd00294_e0	cpd00294	dAMP	False	not_catabolized	10.0	32.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd00296_e0	cpd00296	dGMP	False	not_catabolized	10.0	30.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd00297_e0	cpd00297	dTDP	False	not_catabolized	10.0	38.0	0.0	0.0	64.0	0.0		False	False	False	False
+EX_cpd00298_e0	cpd00298	dTMP	False	not_catabolized	10.0	38.0	0.0	0.0	63.0	0.0		False	False	False	False
+EX_cpd00300_e0	cpd00300	Urate	False	not_catabolized	5.0	6.0	0.0	0.0	11.5	0.0		False	False	False	False
+EX_cpd00301_e0	cpd00301	Sterol	False	not_catabolized	17.0	94.0	0.0	0.0	149.5	0.0		False	False	False	False
+EX_cpd00304_e0	cpd00304	Retinal	False	not_catabolized	20.0	106.0	0.0	0.0	169.0	0.0		False	False	False	False
+EX_cpd00305_e0	cpd00305	Thiamin	False	not_catabolized	12.0	56.0	0.0	0.0	90.0	0.0		False	False	False	False
+EX_cpd00306_e0	cpd00306	Xylitol	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00307_e0	cpd00307	Cytosine	False	not_catabolized	4.0	10.0	0.0	0.0	17.0	0.0		False	False	False	False
+EX_cpd00309_e0	cpd00309	XAN	False	not_catabolized	5.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd00311_e0	cpd00311	Guanosine	False	not_catabolized	10.0	28.0	0.0	0.0	47.0	0.0		False	False	False	False
+EX_cpd00312_e0	cpd00312	Histamine	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00314_e0	cpd00314	D-Mannitol	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00320_e0	cpd00320	D-Aspartate	False	not_catabolized	4.0	12.0	0.0	0.0	20.0	0.0		False	False	False	False
+EX_cpd00322_e0	cpd00322	L-Isoleucine	False	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd00332_e0	cpd00332	Mevalonic acid	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00335_e0	cpd00335	Dehydroascorbate	False	not_catabolized	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd00338_e0	cpd00338	5-Aminolevulinate	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00343_e0	cpd00343	N-Carbamoyl-L-aspartate	False	not_catabolized	5.0	12.0	0.0	0.0	20.5	0.0		False	False	False	False
+EX_cpd00346_e0	cpd00346	L-Aspartate4-semialdehyde	False	not_catabolized	4.0	14.0	0.0	0.0	23.0	0.0		False	False	False	False
+EX_cpd00350_e0	cpd00350	Farnesyldiphosphate	False	not_catabolized	15.0	84.0	0.0	0.0	135.5	0.0		False	False	False	False
+EX_cpd00352_e0	cpd00352	delta1-Piperideine-6-L-carboxylate	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00355_e0	cpd00355	Nicotinamide ribonucleotide	False	not_catabolized	11.0	42.0	0.0	0.0	69.5	0.0		False	False	False	False
+EX_cpd00357_e0	cpd00357	TTP	False	not_catabolized	10.0	38.0	0.0	0.0	65.0	0.0		False	False	False	False
+EX_cpd00359_e0	cpd00359	indol	False	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00360_e0	cpd00360	Purine	False	not_catabolized	5.0	12.0	0.0	0.0	20.5	0.0		False	False	False	False
+EX_cpd00361_e0	cpd00361	ACTN	False	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00362_e0	cpd00362	Estrone	False	not_catabolized	18.0	90.0	0.0	0.0	144.0	0.0		False	False	False	False
+EX_cpd00363_e0	cpd00363	Ethanol	False	not_catabolized	2.0	12.0	0.0	0.0	19.0	0.0		False	False	False	False
+EX_cpd00367_e0	cpd00367	Cytidine	False	not_catabolized	9.0	30.0	0.0	0.0	49.5	0.0		False	False	False	False
+EX_cpd00379_e0	cpd00379	Glutarate	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00380_e0	cpd00380	Itaconate	False	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00381_e0	cpd00381	L-Cystine	False	not_catabolized	6.0	34.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd00382_e0	cpd00382	Melitose	False	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd00388_e0	cpd00388	Allantoate	False	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd00393_e0	cpd00393	Folate	False	not_catabolized	19.0	62.0	0.0	0.0	102.5	0.0		False	False	False	False
+EX_cpd00397_e0	cpd00397	L-Ribulose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00404_e0	cpd00404	D-Ornithine	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00405_e0	cpd00405	Hexadecanal	False	not_catabolized	16.0	94.0	0.0	0.0	149.0	0.0		False	False	False	False
+EX_cpd00408_e0	cpd00408	Pantoate	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00412_e0	cpd00412	Deoxyuridine	False	not_catabolized	9.0	32.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00417_e0	cpd00417	L-Lyxitol	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00419_e0	cpd00419	PM	False	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00424_e0	cpd00424	Cystathionine	False	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd00428_e0	cpd00428	2-Oxopropanal	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00430_e0	cpd00430	PACT	False	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00438_e0	cpd00438	Deoxyadenosine	False	not_catabolized	10.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd00443_e0	cpd00443	ABEE	False	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00447_e0	cpd00447	Betaine aldehyde	False	not_catabolized	5.0	26.0	0.0	0.0	41.5	0.0		False	False	False	False
+EX_cpd00448_e0	cpd00448	D-Glyceraldehyde	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd00457_e0	cpd00457	Phosphocholine	False	not_catabolized	5.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00464_e0	cpd00464	alpha-Tolualdehyde	False	not_catabolized	8.0	38.0	0.0	0.0	61.0	0.0		False	False	False	False
+EX_cpd00483_e0	cpd00483	3-Hydroxyanthranilate	False	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00486_e0	cpd00486	Indoleacetaldehyde	False	not_catabolized	10.0	44.0	0.0	0.0	71.0	0.0		False	False	False	False
+EX_cpd00489_e0	cpd00489	4-Hydroxyphenylacetate	False	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd00506_e0	cpd00506	gamma-Glutamylcysteine	False	not_catabolized	8.0	36.0	0.0	0.0	58.0	0.0		False	False	False	False
+EX_cpd00507_e0	cpd00507	Glycerophosphocholine	False	not_catabolized	8.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00508_e0	cpd00508	3MOP	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00536_e0	cpd00536	Oleate	False	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd00550_e0	cpd00550	D-Serine	False	not_catabolized	3.0	10.0	0.0	0.0	16.5	0.0		False	False	False	False
+EX_cpd00551_e0	cpd00551	DTYL	False	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00557_e0	cpd00557	Siroheme	False	not_catabolized	42.0	168.0	0.0	0.0	273.0	0.0		False	False	False	False
+EX_cpd00558_e0	cpd00558	Spermine	False	not_catabolized	10.0	54.0	0.0	0.0	86.0	0.0		False	False	False	False
+EX_cpd00559_e0	cpd00559	Supraene	False	not_catabolized	30.0	170.0	0.0	0.0	270.0	0.0		False	False	False	False
+EX_cpd00567_e0	cpd00567	D-Proline	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd00586_e0	cpd00586	D-Arginine	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00588_e0	cpd00588	Sorbitol	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00597_e0	cpd00597	Valerate	False	not_catabolized	5.0	26.0	0.0	0.0	41.5	0.0		False	False	False	False
+EX_cpd00599_e0	cpd00599	SALC	False	not_catabolized	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd00623_e0	cpd00623	Sphinganine	False	not_catabolized	18.0	104.0	0.0	0.0	165.0	0.0		False	False	False	False
+EX_cpd00633_e0	cpd00633	Ethyl acetate	False	not_catabolized	4.0	20.0	0.0	0.0	32.0	0.0		False	False	False	False
+EX_cpd00637_e0	cpd00637	D-Methionine	False	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd00641_e0	cpd00641	L-Histidinol	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00644_e0	cpd00644	PAN	False	not_catabolized	9.0	40.0	0.0	0.0	64.5	0.0		False	False	False	False
+EX_cpd00653_e0	cpd00653	D-Galactonate	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd00654_e0	cpd00654	Deoxycytidine	False	not_catabolized	9.0	32.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd00655_e0	cpd00655	Dephospho-CoA	False	not_catabolized	21.0	88.0	0.0	0.0	144.5	0.0		False	False	False	False
+EX_cpd00668_e0	cpd00668	ALCTT	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00683_e0	cpd00683	Dihydropteroate	False	not_catabolized	14.0	46.0	0.0	0.0	76.0	0.0		False	False	False	False
+EX_cpd00699_e0	cpd00699	5-Dehydroquinate	False	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd00703_e0	cpd00703	Indoleacetate	False	not_catabolized	10.0	42.0	0.0	0.0	68.0	0.0		False	False	False	False
+EX_cpd00704_e0	cpd00704	Tryptophol	False	not_catabolized	10.0	46.0	0.0	0.0	74.0	0.0		False	False	False	False
+EX_cpd00705_e0	cpd00705	L-2-Aminoadipate	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00709_e0	cpd00709	beta D-Galactose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00712_e0	cpd00712	2-Dehydropantoate	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd00724_e0	cpd00724	alpha-D-Galactose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd00762_e0	cpd00762	4-Guanidinobutanoate	False	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd00764_e0	cpd00764	7-8-Diaminononanoate	False	not_catabolized	9.0	46.0	0.0	0.0	73.5	0.0		False	False	False	False
+EX_cpd00766_e0	cpd00766	Ascorbate radical	False	not_catabolized	6.0	19.0	0.0	0.0	31.5	0.0		False	False	False	False
+EX_cpd00776_e0	cpd00776	Squalene 2,3-oxide	False	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd00793_e0	cpd00793	Thiamine phosphate	False	optimal	12.0	56.0	0.0	0.0	91.0	0.0		False	False	False	False
+EX_cpd00794_e0	cpd00794	TRHL	False	optimal	12.0	48.0	4.0	0.333333	78.0	0.0		False	False	False	False
+EX_cpd00800_e0	cpd00800	8-Amino-7-oxononanoate	False	not_catabolized	9.0	44.0	0.0	0.0	70.5	0.0		False	False	False	False
+EX_cpd00801_e0	cpd00801	Cellobiose-1,5-lactone	False	not_catabolized	12.0	46.0	0.0	0.0	75.0	0.0		False	False	False	False
+EX_cpd00815_e0	cpd00815	2-Oxo-5-aminovalerate	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd00824_e0	cpd00824	Sphinganine 1-phosphate	False	not_catabolized	18.0	104.0	0.0	0.0	166.0	0.0		False	False	False	False
+EX_cpd00830_e0	cpd00830	4-Hydroxy-2-oxoglutarate	False	not_catabolized	5.0	14.0	0.0	0.0	23.5	0.0		False	False	False	False
+EX_cpd00837_e0	cpd00837	S-Adenosylmethioninamine	False	not_catabolized	14.0	60.0	0.0	0.0	97.0	0.0		False	False	False	False
+EX_cpd00854_e0	cpd00854	Homoprotocatechuate	False	not_catabolized	8.0	32.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd00856_e0	cpd00856	3-Carboxy-cis,cis-muconate	False	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd00857_e0	cpd00857	Provitamin D3	False	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd00863_e0	cpd00863	beta-D-Glucose 6-phosphate	False	not_catabolized	6.0	24.0	0.0	0.0	40.0	0.0		False	False	False	False
+EX_cpd00868_e0	cpd00868	p-hydroxyphenylpyruvate	False	not_catabolized	9.0	36.0	0.0	0.0	58.5	0.0		False	False	False	False
+EX_cpd00869_e0	cpd00869	4-methylthio 2-oxobutyrate	False	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00876_e0	cpd00876	3-Hydroxyisobutyrate	False	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd00885_e0	cpd00885	Phytate	False	not_catabolized	6.0	24.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd00902_e0	cpd00902	sn-glycero-3-Phospho-1-inositol	False	not_catabolized	9.0	38.0	0.0	0.0	62.5	0.0		False	False	False	False
+EX_cpd00908_e0	cpd00908	Glycerophosphoethanolamine	False	not_catabolized	5.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd00910_e0	cpd00910	Galactinol	False	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd00911_e0	cpd00911	6-phospho-D-glucono-1-5-lactone	False	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00919_e0	cpd00919	Homocitrate	False	not_catabolized	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd00923_e0	cpd00923	3-Hydroxy-N6,N6,N6-trimethyl-L-lysine	False	not_catabolized	9.0	44.0	0.0	0.0	70.5	0.0		False	False	False	False
+EX_cpd00930_e0	cpd00930	imidazole acetol-phosphate	False	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd00931_e0	cpd00931	5-Amino-6--5-phosphoribosylaminouracil	False	not_catabolized	9.0	26.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00957_e0	cpd00957	2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone	False	not_catabolized	9.0	26.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd00982_e0	cpd00982	FADH2	False	not_catabolized	27.0	96.0	0.0	0.0	159.5	0.0		False	False	False	False
+EX_cpd01015_e0	cpd01015	Cyanate	False	not_catabolized	1.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd01024_e0	cpd01024	Methane	False	not_catabolized	1.0	8.0	0.0	0.0	12.5	0.0		False	False	False	False
+EX_cpd01031_e0	cpd01031	Sorbose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01063_e0	cpd01063	Guaiacol	False	not_catabolized	7.0	32.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd01066_e0	cpd01066	L-Iditol	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01080_e0	cpd01080	ocdca	False	not_catabolized	18.0	104.0	0.0	0.0	165.0	0.0		False	False	False	False
+EX_cpd01088_e0	cpd01088	1-Octanal	False	not_catabolized	8.0	46.0	0.0	0.0	73.0	0.0		False	False	False	False
+EX_cpd01092_e0	cpd01092	Allantoin	False	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd01107_e0	cpd01107	Decanoate	False	not_catabolized	10.0	56.0	0.0	0.0	89.0	0.0		False	False	False	False
+EX_cpd01113_e0	cpd01113	Hexanoate	False	not_catabolized	6.0	32.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd01122_e0	cpd01122	Linoleate	False	not_catabolized	18.0	100.0	0.0	0.0	159.0	0.0		False	False	False	False
+EX_cpd01126_e0	cpd01126	Nonanoate	False	not_catabolized	9.0	50.0	0.0	0.0	79.5	0.0		False	False	False	False
+EX_cpd01133_e0	cpd01133	Stachyose	False	optimal	24.0	96.0	0.0	0.0	156.0	0.0		False	False	False	False
+EX_cpd01157_e0	cpd01157	Chitobiose	False	not_catabolized	16.0	64.0	0.0	0.0	104.0	0.0		False	False	False	False
+EX_cpd01164_e0	cpd01164	D-Rhamnose	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01170_e0	cpd01170	Ergosterol	False	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd01171_e0	cpd01171	Dulcose	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01182_e0	cpd01182	Kynurenate	False	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd01183_e0	cpd01183	Kynurenine	False	not_catabolized	10.0	40.0	0.0	0.0	65.0	0.0		False	False	False	False
+EX_cpd01187_e0	cpd01187	D-Gulitol	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01188_e0	cpd01188	Lanosterol	False	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd01217_e0	cpd01217	Xanthosine	False	not_catabolized	10.0	28.0	0.0	0.0	47.0	0.0		False	False	False	False
+EX_cpd01223_e0	cpd01223	2-Butenoate	False	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd01242_e0	cpd01242	Thyminose	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd01262_e0	cpd01262	Amylotriose	False	optimal	18.0	72.0	6.0	0.333333	117.0	0.0		False	False	False	False
+EX_cpd01307_e0	cpd01307	D-Lyxitol	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd01324_e0	cpd01324	L-Histidinal	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd01329_e0	cpd01329	Maltohexaose	False	optimal	36.0	144.0	12.0	0.333333	234.0	0.0		False	False	False	False
+EX_cpd01334_e0	cpd01334	Obtusifoliol	False	not_catabolized	30.0	168.0	0.0	0.0	267.0	0.0		False	False	False	False
+EX_cpd01367_e0	cpd01367	Acetylcholine	False	not_catabolized	7.0	36.0	0.0	0.0	57.5	0.0		False	False	False	False
+EX_cpd01391_e0	cpd01391	Glycylglycine	False	optimal	4.0	12.0	0.0	0.0	20.0	2.0		False	False	False	False
+EX_cpd01399_e0	cpd01399	Maltotetraose	False	optimal	24.0	96.0	8.0	0.333333	156.0	0.0		False	False	False	False
+EX_cpd01421_e0	cpd01421	beta-D-Fucose	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd01472_e0	cpd01472	Phenoxyacetate	False	not_catabolized	8.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd01487_e0	cpd01487	alpha-D-Xylose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd01490_e0	cpd01490	beta-D-Mannose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01499_e0	cpd01499	2-Methylbutanal	False	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd01567_e0	cpd01567	(R)-Allantoin	False	not_catabolized	4.0	4.0	0.0	0.0	8.0	0.0		False	False	False	False
+EX_cpd01628_e0	cpd01628	Vitamin E	False	not_catabolized	29.0	162.0	0.0	0.0	257.5	0.0		False	False	False	False
+EX_cpd01646_e0	cpd01646	2-Isopropylmalate	False	not_catabolized	7.0	30.0	0.0	0.0	48.5	0.0		False	False	False	False
+EX_cpd01669_e0	cpd01669	Estrone 3-sulfate	False	not_catabolized	18.0	90.0	0.0	0.0	144.0	0.0		False	False	False	False
+EX_cpd01682_e0	cpd01682	O-Acetylcarnitine	False	not_catabolized	9.0	42.0	0.0	0.0	67.5	0.0		False	False	False	False
+EX_cpd01693_e0	cpd01693	6-Phosphosucrose	False	not_catabolized	12.0	48.0	0.0	0.0	79.0	0.0		False	False	False	False
+EX_cpd01716_e0	cpd01716	3-Dehydroshikimate	False	not_catabolized	7.0	26.0	0.0	0.0	42.5	0.0		False	False	False	False
+EX_cpd01727_e0	cpd01727	Pimelate	False	not_catabolized	7.0	32.0	0.0	0.0	51.5	0.0		False	False	False	False
+EX_cpd01741_e0	cpd01741	ddca	False	not_catabolized	12.0	68.0	0.0	0.0	108.0	0.0		False	False	False	False
+EX_cpd01795_e0	cpd01795	2-Deoxy-D-gluconate	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd01804_e0	cpd01804	3-Hydroxykynurenine	False	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd01831_e0	cpd01831	4-Imidazoleacetate	False	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd01879_e0	cpd01879	3-Dehydrosphinganine	False	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd01896_e0	cpd01896	6-Aminopenicillanate	False	not_catabolized	8.0	38.0	0.0	0.0	61.0	0.0		False	False	False	False
+EX_cpd01917_e0	cpd01917	Kyotorphin	False	optimal	15.0	60.0	0.0	0.0	97.5	0.0		False	False	False	False
+EX_cpd01947_e0	cpd01947	BDOH	False	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd01973_e0	cpd01973	4-Guanidinobutanamide	False	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd01974_e0	cpd01974	4-Hydroxy-L-glutamate	False	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd02016_e0	cpd02016	N-Ribosylnicotinamide	False	not_catabolized	11.0	42.0	0.0	0.0	68.5	0.0		False	False	False	False
+EX_cpd02027_e0	cpd02027	S-Methyl-L-methionine	False	not_catabolized	6.0	36.0	0.0	0.0	57.0	0.0		False	False	False	False
+EX_cpd02069_e0	cpd02069	3-Phosphonooxypyruvate	False	not_catabolized	3.0	8.0	0.0	0.0	14.5	0.0		False	False	False	False
+EX_cpd02169_e0	cpd02169	Presqualene diphosphate	False	not_catabolized	30.0	168.0	0.0	0.0	269.0	0.0		False	False	False	False
+EX_cpd02182_e0	cpd02182	(R)-S-Lactoylglutathione	False	not_catabolized	13.0	54.0	0.0	0.0	87.5	0.0		False	False	False	False
+EX_cpd02197_e0	cpd02197	5-Formyltetrahydrofolate	False	not_catabolized	20.0	68.0	0.0	0.0	112.0	0.0		False	False	False	False
+EX_cpd02235_e0	cpd02235	1-Pyrroline-2-carboxylate	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd02311_e0	cpd02311	4-Imidazolone-5-propanoate	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd02333_e0	cpd02333	Quinolinate	False	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd02364_e0	cpd02364	2-Oxo-5-guanidinopentanoate	False	not_catabolized	6.0	20.0	0.0	0.0	33.0	0.0		False	False	False	False
+EX_cpd02374_e0	cpd02374	N6,N6,N6-Trimethyl-L-lysine	False	not_catabolized	9.0	46.0	0.0	0.0	73.5	0.0		False	False	False	False
+EX_cpd02428_e0	cpd02428	beta-L-Arabinose 1-phosphate	False	not_catabolized	5.0	20.0	0.0	0.0	33.5	0.0		False	False	False	False
+EX_cpd02431_e0	cpd02431	1-Pyrroline-5-carboxylate	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd02441_e0	cpd02441	3-Dehydro-2-deoxy-D-gluconate	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd02506_e0	cpd02506	5-Amino-4-imidazolecarboxyamide	False	not_catabolized	4.0	8.0	0.0	0.0	14.0	0.0		False	False	False	False
+EX_cpd02611_e0	cpd02611	N-Acetyl-D-glucosamine1-phosphate	False	not_catabolized	8.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd02636_e0	cpd02636	4-Methyl-5--2-hydroxyethyl-thiazole	False	not_catabolized	6.0	34.0	0.0	0.0	54.0	0.0		False	False	False	False
+EX_cpd02642_e0	cpd02642	N-5-phosphoribosyl-anthranilate	False	not_catabolized	12.0	48.0	0.0	0.0	79.0	0.0		False	False	False	False
+EX_cpd02654_e0	cpd02654	4-Methyl-5--2-phosphoethyl-thiazole	False	not_catabolized	6.0	34.0	0.0	0.0	55.0	0.0		False	False	False	False
+EX_cpd02701_e0	cpd02701	S-Adenosyl-4-methylthio-2-oxobutanoate	False	not_catabolized	15.0	58.0	0.0	0.0	94.5	0.0		False	False	False	False
+EX_cpd02740_e0	cpd02740	Guanosine 5'-triphosphate,3'-diphosphate	False	not_catabolized	10.0	28.0	0.0	0.0	52.0	0.0		False	False	False	False
+EX_cpd02755_e0	cpd02755	Fecosterol	False	optimal	28.0	156.0	0.0	0.0	248.0	0.0		False	False	False	False
+EX_cpd02772_e0	cpd02772	4-Carboxy-2,5-dihydro-2-oxofuran-5-acetate	False	not_catabolized	7.0	22.0	0.0	0.0	36.5	0.0		False	False	False	False
+EX_cpd02780_e0	cpd02780	Inositol 1,2,4,5,6-pentakisphosphate	False	not_catabolized	6.0	24.0	0.0	0.0	44.0	0.0		False	False	False	False
+EX_cpd02843_e0	cpd02843	D-erythro-imidazol-glycerol-phosphate	False	not_catabolized	6.0	22.0	0.0	0.0	37.0	0.0		False	False	False	False
+EX_cpd02893_e0	cpd02893	5'-Phosphoribosyl-4-carboxy-5-aminoimidazole	False	not_catabolized	9.0	28.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd02939_e0	cpd02939	3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate	False	not_catabolized	29.0	158.0	0.0	0.0	251.5	0.0		False	False	False	False
+EX_cpd03014_e0	cpd03014	Fructose(pyranose)	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd03052_e0	cpd03052	Imidazole acetaldehyde	False	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd03195_e0	cpd03195	Melibiitol	False	not_catabolized	12.0	50.0	0.0	0.0	81.0	0.0		False	False	False	False
+EX_cpd03196_e0	cpd03196	Epimelibiose	False	not_catabolized	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd03197_e0	cpd03197	Galactosylglycerol	False	not_catabolized	9.0	38.0	0.0	0.0	61.5	0.0		False	False	False	False
+EX_cpd03198_e0	cpd03198	Melibiose	False	optimal	12.0	48.0	0.0	0.0	78.0	0.0		False	False	False	False
+EX_cpd03221_e0	cpd03221	Zymosterol	False	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd03223_e0	cpd03223	5,7,22,24(28)-Ergostatetraenol	False	not_catabolized	28.0	152.0	0.0	0.0	242.0	0.0		False	False	False	False
+EX_cpd03224_e0	cpd03224	Vitamin D2	False	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd03226_e0	cpd03226	Vitamin D3	False	not_catabolized	27.0	150.0	0.0	0.0	238.5	0.0		False	False	False	False
+EX_cpd03279_e0	cpd03279	Deoxyinosine	False	not_catabolized	10.0	32.0	0.0	0.0	53.0	0.0		False	False	False	False
+EX_cpd03292_e0	cpd03292	Penicillin G	False	not_catabolized	16.0	74.0	0.0	0.0	119.0	0.0		False	False	False	False
+EX_cpd03295_e0	cpd03295	ACV	False	not_catabolized	14.0	66.0	0.0	0.0	106.0	0.0		False	False	False	False
+EX_cpd03296_e0	cpd03296	Isopenicillin N	False	not_catabolized	14.0	62.0	0.0	0.0	100.0	0.0		False	False	False	False
+EX_cpd03303_e0	cpd03303	4-Oxoglutaramate	False	not_catabolized	5.0	16.0	0.0	0.0	26.5	0.0		False	False	False	False
+EX_cpd03314_e0	cpd03314	Vanillylmandelic acid	False	not_catabolized	9.0	36.0	0.0	0.0	58.5	0.0		False	False	False	False
+EX_cpd03372_e0	cpd03372	Homoisocitrate	False	not_catabolized	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd03389_e0	cpd03389	Selenocysteine	False	not_catabolized	3.0	12.0	0.0	0.0	19.5	0.0		False	False	False	False
+EX_cpd03409_e0	cpd03409	4-Amino-4-cyanobutanoic acid	False	not_catabolized	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd03426_e0	cpd03426	Sirohydrochlorin	False	not_catabolized	42.0	170.0	0.0	0.0	276.0	0.0		False	False	False	False
+EX_cpd03458_e0	cpd03458	Methylimidazoleacetaldehyde	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd03459_e0	cpd03459	Methylimidazoleacetate	False	not_catabolized	6.0	22.0	0.0	0.0	36.0	0.0		False	False	False	False
+EX_cpd03471_e0	cpd03471	Nicotinate D-ribonucleoside	False	not_catabolized	11.0	42.0	0.0	0.0	68.5	0.0		False	False	False	False
+EX_cpd03481_e0	cpd03481	2-phenylethanol	False	not_catabolized	8.0	40.0	0.0	0.0	64.0	0.0		False	False	False	False
+EX_cpd03561_e0	cpd03561	2-Hydroxybutyrate	False	not_catabolized	4.0	18.0	0.0	0.0	29.0	0.0		False	False	False	False
+EX_cpd03640_e0	cpd03640	6-Oxohexanoate	False	not_catabolized	6.0	28.0	0.0	0.0	45.0	0.0		False	False	False	False
+EX_cpd03641_e0	cpd03641	6-Hydroxyhexanoate	False	not_catabolized	6.0	30.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd03642_e0	cpd03642	Adipate	False	not_catabolized	6.0	26.0	0.0	0.0	42.0	0.0		False	False	False	False
+EX_cpd03651_e0	cpd03651	Sphingosine 1-phosphate	False	not_catabolized	18.0	102.0	0.0	0.0	163.0	0.0		False	False	False	False
+EX_cpd03721_e0	cpd03721	Cellotriose	False	optimal	18.0	72.0	2.0	0.111111	117.0	12.0	DGLCe_e0	False	False	False	False
+EX_cpd03846_e0	cpd03846	octanoate	False	not_catabolized	8.0	44.0	0.0	0.0	70.0	0.0		False	False	False	False
+EX_cpd03847_e0	cpd03847	Myristic acid	False	not_catabolized	14.0	80.0	0.0	0.0	127.0	0.0		False	False	False	False
+EX_cpd03848_e0	cpd03848	Arachidic acid	False	not_catabolized	20.0	116.0	0.0	0.0	184.0	0.0		False	False	False	False
+EX_cpd04382_e0	cpd04382	Tamoxifen	False	not_catabolized	26.0	128.0	0.0	0.0	205.0	0.0		False	False	False	False
+EX_cpd04533_e0	cpd04533	Isoamyl alcohol	False	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd04534_e0	cpd04534	3-Methylbutanal	False	not_catabolized	5.0	28.0	0.0	0.0	44.5	0.0		False	False	False	False
+EX_cpd05095_e0	cpd05095	Penicillin V	False	not_catabolized	16.0	72.0	0.0	0.0	116.0	0.0		False	False	False	False
+EX_cpd05161_e0	cpd05161	Melezitose	False	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd05191_e0	cpd05191	3-Methylthiopropionate	False	not_catabolized	4.0	26.0	0.0	0.0	41.0	0.0		False	False	False	False
+EX_cpd05235_e0	cpd05235	tetracosanoate	False	not_catabolized	24.0	140.0	0.0	0.0	222.0	0.0		False	False	False	False
+EX_cpd05267_e0	cpd05267	Ribose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd05274_e0	cpd05274	Palmitoleic acid	False	not_catabolized	16.0	90.0	0.0	0.0	143.0	0.0		False	False	False	False
+EX_cpd05286_e0	cpd05286	Dodecane	False	not_catabolized	12.0	74.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd06706_e0	cpd06706	Cyanobenzene	False	not_catabolized	7.0	30.0	0.0	0.0	48.5	0.0		False	False	False	False
+EX_cpd06845_e0	cpd06845	Ochratoxin A	False	not_catabolized	20.0	83.0	0.0	0.0	134.5	0.0		False	False	False	False
+EX_cpd08210_e0	cpd08210	ADC	False	not_catabolized	10.0	38.0	0.0	0.0	62.0	0.0		False	False	False	False
+EX_cpd08302_e0	cpd08302	4,4-Dimethyl-5alpha-cholesta-8,14,24-trien-3beta-ol	False	not_catabolized	29.0	160.0	0.0	0.0	254.5	0.0		False	False	False	False
+EX_cpd08523_e0	cpd08523	2-Naphthol	False	not_catabolized	10.0	46.0	0.0	0.0	74.0	0.0		False	False	False	False
+EX_cpd08625_e0	cpd08625	5-Hydroxyisourate	False	not_catabolized	5.0	4.0	0.0	0.0	8.5	0.0		False	False	False	False
+EX_cpd08926_e0	cpd08926	Phytosphingosine	False	optimal	18.0	102.0	0.0	0.0	162.0	18.0	cpd08927_e0	False	False	False	False
+EX_cpd09068_e0	cpd09068	Isoamyl acetate	False	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd09075_e0	cpd09075	Phenethyl acetate	False	not_catabolized	10.0	48.0	0.0	0.0	77.0	0.0		False	False	False	False
+EX_cpd10408_e0	cpd10408	Isobutyl alcohol	False	not_catabolized	4.0	24.0	0.0	0.0	38.0	0.0		False	False	False	False
+EX_cpd11230_e0	cpd11230	Benzylamine	False	not_catabolized	7.0	34.0	0.0	0.0	54.5	0.0		False	False	False	False
+EX_cpd11580_e0	cpd11580	Gly-Gln	False	optimal	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd11583_e0	cpd11583	Ala-Leu	False	optimal	9.0	42.0	0.0	0.0	67.5	0.0		False	False	False	False
+EX_cpd11584_e0	cpd11584	Ala-His	False	optimal	9.0	32.0	0.0	0.0	52.5	0.0		False	False	False	False
+EX_cpd11585_e0	cpd11585	L-alanylglycine	False	optimal	5.0	18.0	0.0	0.0	29.5	0.0		False	False	False	False
+EX_cpd11587_e0	cpd11587	Ala-Gln	False	optimal	8.0	30.0	0.0	0.0	49.0	0.0		False	False	False	False
+EX_cpd11589_e0	cpd11589	gly-asp-L	False	optimal	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd11591_e0	cpd11591	Gly-Met	False	optimal	7.0	36.0	0.0	0.0	57.5	0.0		False	False	False	False
+EX_cpd11593_e0	cpd11593	ala-L-asp-L	False	optimal	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd11601_e0	cpd11601	Pectin	False	not_catabolized	26.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11619_e0	cpd11619	Dolichyl phosphate	False	not_catabolized	25.0	142.0	0.0	0.0	226.5	0.0		False	False	False	False
+EX_cpd11657_e0	cpd11657	Starch	False	optimal	6.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11683_e0	cpd11683	Chitin	False	not_catabolized	8.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11685_e0	cpd11685	Mannan	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False
+EX_cpd11686_e0	cpd11686	Pectate	False	not_catabolized	18.0	60.0	0.0	0.0	99.0	0.0		False	False	False	False
+EX_cpd11732_e0	cpd11732	Xylan	False	optimal	5.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd11741_e0	cpd11741	Chitosan	False	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd11746_e0	cpd11746	Cellulose	False	optimal	6.0		1.333333	0.222222		2.0	DGLCe_e0	False	False	False	False
+EX_cpd11791_e0	cpd11791	1,3-beta-Glucan	False	optimal	6.0		2.0	0.333333		0.0		False	False	False	False
+EX_cpd11831_e0	cpd11831	Dolichyl beta-D-glucosyl phosphate	False	not_catabolized	31.0	166.0	0.0	0.0	265.5	0.0		False	False	False	False
+EX_cpd12115_e0	cpd12115	Arabinan	False	not_catabolized	15.0		0.0	0.0		0.0		False	False	False	False
+EX_cpd12790_e0	cpd12790	Man-alpha1->3Man-beta1->4GlcNAc-beta1->4GlcNAc-PP-Dol	False	not_catabolized	53.0	254.0	0.0	0.0	409.5	0.0		False	False	False	False
+EX_cpd12811_e0	cpd12811	D-Glucosaminide	False	not_catabolized	18.0	72.0	0.0	0.0	117.0	0.0		False	False	False	False
+EX_cpd14514_e0	cpd14514	Episterol	False	optimal	28.0	156.0	0.0	0.0	248.0	0.0		False	False	False	False
+EX_cpd14544_e0	cpd14544	4alpha-Methylzymosterol-4-carboxylate	False	not_catabolized	29.0	156.0	0.0	0.0	248.5	0.0		False	False	False	False
+EX_cpd14552_e0	cpd14552	3-Keto-4-methylzymosterol	False	not_catabolized	28.0	154.0	0.0	0.0	245.0	0.0		False	False	False	False
+EX_cpd15210_e0	cpd15210	4,4-dimethylzymosterol	False	not_catabolized	29.0	162.0	0.0	0.0	257.5	0.0		False	False	False	False
+EX_cpd15237_e0	cpd15237	hexadecenoate	False	not_catabolized	16.0	90.0	0.0	0.0	143.0	0.0		False	False	False	False
+EX_cpd15240_e0	cpd15240	hexacosanoate	False	not_catabolized	26.0	152.0	0.0	0.0	241.0	0.0		False	False	False	False
+EX_cpd15269_e0	cpd15269	octadecenoate	False	not_catabolized	18.0	102.0	0.0	0.0	162.0	0.0		False	False	False	False
+EX_cpd15388_e0	cpd15388	L-alanine-L-glutamate	False	optimal	8.0	30.0	0.0	0.0	49.0	0.0		False	False	False	False
+EX_cpd15495_e0	cpd15495	Maltopentaose	False	optimal	30.0	120.0	10.0	0.333333	195.0	0.0		False	False	False	False
+EX_cpd15608_e0	cpd15608	HPA	False	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd16351_e0	cpd16351	Pentadecylic acid	False	not_catabolized	15.0	86.0	0.0	0.0	136.5	0.0		False	False	False	False
+EX_cpd16359_e0	cpd16359	Tamoxifen N-oxide	False	not_catabolized	26.0	126.0	0.0	0.0	202.0	0.0		False	False	False	False
+EX_cpd16437_e0	cpd16437	5-Fluorouridine	False	not_catabolized	9.0	29.0	0.0	0.0	48.0	0.0		False	False	False	False
+EX_cpd16443_e0	cpd16443	beta-D-Ribofuranose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd16471_e0	cpd16471	Benzylpenicilloic acid	False	not_catabolized	16.0	74.0	0.0	0.0	119.0	0.0		False	False	False	False
+EX_cpd16872_e0	cpd16872	2-methylbutyl acetate	False	not_catabolized	7.0	38.0	0.0	0.0	60.5	0.0		False	False	False	False
+EX_cpd16873_e0	cpd16873	2-methyl-1-butanol	False	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd16874_e0	cpd16874	2-methylpropanal	False	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd16877_e0	cpd16877	N,N-bisformyl-dityrosine	False	not_catabolized	20.0	82.0	0.0	0.0	133.0	0.0		False	False	False	False
+EX_cpd16880_e0	cpd16880	episterol ester, yeast-specific	False	not_catabolized	1695.0	9573.0	0.0	0.0	15207.0	0.0		False	False	False	False
+EX_cpd16883_e0	cpd16883	fecosterol ester, yeast-specific	False	not_catabolized	1695.0	9573.0	0.0	0.0	15207.0	0.0		False	False	False	False
+EX_cpd16884_e0	cpd16884	isobutyl acetate	False	not_catabolized	6.0	32.0	0.0	0.0	51.0	0.0		False	False	False	False
+EX_cpd16885_e0	cpd16885	lanosterol ester, yeast-specific	False	not_catabolized	1697.0	9585.0	0.0	0.0	15226.0	0.0		False	False	False	False
+EX_cpd16888_e0	cpd16888	octadecadienoate (n-C18:2)	False	not_catabolized	18.0	100.0	0.0	0.0	159.0	0.0		False	False	False	False
+EX_cpd16896_e0	cpd16896	zymosterol ester, yeast-specific	False	not_catabolized	1694.0	9567.0	0.0	0.0	15197.5	0.0		False	False	False	False
+EX_cpd18071_e0	cpd18071	Ethylnitronate	False	not_catabolized	2.0	6.0	0.0	0.0	10.0	0.0		False	False	False	False
+EX_cpd19016_e0	cpd19016	Ornithine	False	not_catabolized	5.0	22.0	0.0	0.0	35.5	0.0		False	False	False	False
+EX_cpd22429_e0	cpd22429	beta-L-arabinopyranose	False	not_catabolized	5.0	20.0	0.0	0.0	32.5	0.0		False	False	False	False
+EX_cpd22786_e0	cpd22786	alpha-D-fructofuranose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd22787_e0	cpd22787	beta-D-fructopyranose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_cpd22832_e0	cpd22832	gly-pro	False	optimal	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd23854_e0	cpd23854	met-ala	False	optimal	8.0	42.0	0.0	0.0	67.0	0.0		False	False	False	False
+EX_cpd23855_e0	cpd23855	gly-asn	False	optimal	6.0	18.0	0.0	0.0	30.0	0.0		False	False	False	False
+EX_cpd23857_e0	cpd23857	ala-thr	False	optimal	7.0	28.0	0.0	0.0	45.5	0.0		False	False	False	False
+EX_cpd24418_e0	cpd24418	gly-glu	False	optimal	7.0	24.0	0.0	0.0	39.5	0.0		False	False	False	False
+EX_cpd24581_e0	cpd24581	N-monomethylethanolamine	False	not_catabolized	3.0	16.0	0.0	0.0	25.5	0.0		False	False	False	False
+EX_cpd24582_e0	cpd24582	N-dimethylethanolamine	False	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd24683_e0	cpd24683	isobutanal	False	not_catabolized	4.0	22.0	0.0	0.0	35.0	0.0		False	False	False	False
+EX_cpd24695_e0	cpd24695	2-methyl-n-butanol	False	not_catabolized	5.0	30.0	0.0	0.0	47.5	0.0		False	False	False	False
+EX_cpd25323_e0	cpd25323	cetane	False	not_catabolized	16.0	98.0	0.0	0.0	155.0	0.0		False	False	False	False
+EX_cpd28353_e0	cpd28353	Xylans	False	optimal	5.0		0.0	0.0		0.0		False	False	False	False
+EX_dglc-e_e0	dglc-e	D-glucose	False	not_catabolized	6.0	24.0	0.0	0.0	39.0	0.0		False	False	False	False
+EX_glucan_unit_e0	glucan_unit	cellulose anhydroglucose unit (pseudo-compound, 1 glc-eq)	False	optimal	6.0	24.0	2.0	0.333333	39.0	0.0		False	False	False	False

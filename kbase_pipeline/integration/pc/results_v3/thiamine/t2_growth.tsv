@@ -1,0 +1,5 @@
+medium	condition	closed	growth
+KirkDefined_aerobic	as_medium		1.199399
+KirkDefined_aerobic	thiamine_family_uptake_closed	cpd00056;cpd00305;cpd00793;cpd02654;cpd02636;s-1364;s-1366;s-1369	1.199177
+MaltExtract_aerobic	as_medium		1.595371
+MaltExtract_aerobic	thiamine_family_uptake_closed	cpd00056;cpd00305;cpd00793;cpd02654;cpd02636;s-1364;s-1366;s-1369	1.595367

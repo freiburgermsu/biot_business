@@ -1,0 +1,241 @@
+{
+ "A1_aa_cases_defined_medium": {
+  "NAD_from_Trp": "2.362205: de novo needs 1 gapfilled reaction(s) (gene-less in the model GPR)",
+  "aa_Arg": "9.246231: de novo via A1 additions (s4) + draft reactions",
+  "aa_Glu": "12.20339: de novo via A1 additions (s4) + draft reactions",
+  "aa_His": "8.869565: de novo via A1 additions (s4) + draft reactions",
+  "aa_Ile": "8.0: de novo via A1 additions (s4) + draft reactions",
+  "aa_Lys": "7.826087: de novo via A1 additions (s4) + draft reactions",
+  "aa_Met": "6.967742: de novo via A1 additions (s4) + draft reactions",
+  "aa_Phe": "5.769231: de novo via A1 additions (s4) + draft reactions",
+  "aa_Pro": "10.549451: de novo via A1 additions (s4) + draft reactions",
+  "aa_Trp": "4.740741: de novo via A1 additions (s4) + draft reactions",
+  "aa_Tyr": "5.940594: de novo via A1 additions (s4) + draft reactions",
+  "aa_chorismate": "5.940594: de novo via A1 additions (s4) + draft reactions"
+ },
+ "C_residual_gapfill_medium": 0.0871,
+ "C_residual_simulation_medium": 0.0625,
+ "D1_gene_10045_reactions": [
+  "rxn02228_c0"
+ ],
+ "D1_rxn00499_present": [],
+ "D2_bio1_glycogen_coefficient": 1.4301037292198797,
+ "D2_glycogen_species": [
+  "cpd00155_c0:C6H10O5",
+  "cpd00155_e0:C6H10O5",
+  "cpd00155_v0:C6H10O5",
+  "cpd00155_z0:C6H10O5"
+ ],
+ "D2_polymer_reactions_with_open_C_creating_direction": [
+  "r__DASH__0007_c0",
+  "rxn06151_c0"
+ ],
+ "D2_strict_carbon[KirkDefined_aerobic]": {
+  "C_biomass": 41.514204,
+  "C_created_pct_of_uptake": 0.0,
+  "C_in": 60.012707,
+  "C_out": 18.449399,
+  "C_residual_strict": 0.049104,
+  "growth": 1.199399,
+  "strict_carbon_creation_LP_max": 0.0
+ },
+ "D2_strict_carbon[MaltExtract_aerobic]": {
+  "C_biomass": 55.219772,
+  "C_created_pct_of_uptake": 0.0,
+  "C_in": 78.503233,
+  "C_out": 23.22092,
+  "C_residual_strict": 0.06254,
+  "growth": 1.595371,
+  "strict_carbon_creation_LP_max": -0.0
+ },
+ "atp_from_nothing_compartments": [
+  "c0",
+  "e0",
+  "g0",
+  "m0",
+  "n0",
+  "r0",
+  "v0",
+  "x0",
+  "z0"
+ ],
+ "atp_from_nothing_fail": [],
+ "db_direction_violations": [
+  "rxn09417_m0"
+ ],
+ "diagnostics_final_model": [
+  {
+   "glc_aer_AOX_CIIIko(12)": 12.0,
+   "glc_aer_CI(30)": 30.0,
+   "glc_aer_noCI(22)": 22.0,
+   "glc_aer_noCI_AOX_CIIIko(4)": 4.0,
+   "glc_anaer_CI(2)": 2.0,
+   "stage": "s8_diag_round2_a2"
+  },
+  {
+   "glc_aer_AOX_CIIIko(12)": 12.0,
+   "glc_aer_CI(30)": 30.0,
+   "glc_aer_noCI(22)": 22.0,
+   "glc_aer_noCI_AOX_CIIIko(4)": 4.0,
+   "glc_anaer_CI(2)": 2.0,
+   "stage": "s8_diag_cyb2_closed"
+  },
+  {
+   "glc_aer_AOX_CIIIko(12)": 12.0,
+   "glc_aer_CI(30)": 30.0,
+   "glc_aer_noCI(22)": 22.0,
+   "glc_aer_noCI_AOX_CIIIko(4)": 4.0,
+   "glc_anaer_CI(2)": 2.0,
+   "stage": "s8_diag_mpc_kofam_cyb2_reversible"
+  },
+  {
+   "glc_aer_AOX_CIIIko(12)": 12.0,
+   "glc_aer_CI(30)": 30.0,
+   "glc_aer_noCI(22)": 22.0,
+   "glc_aer_noCI_AOX_CIIIko(4)": 4.0,
+   "glc_anaer_CI(2)": 2.0,
+   "stage": "s8_diag_mpc_kofam_cyb2_forward"
+  }
+ ],
+ "growth_KirkDefined_aerobic_thiamine_closed": 1.199177,
+ "growth_KirkDefined_aerobic_thiamine_offered": 1.199399,
+ "growth_gapfill_medium": 1.6098743093977497,
+ "growth_simulation_medium": 1.5953711365464491,
+ "growth_without_carbon": 0.0,
+ "joint_screens": {
+  "aerobic": {
+   "atp_excess": 0.0,
+   "carbon_excess": 0.0
+  },
+  "anaerobic": {
+   "atp_excess": 0.0,
+   "carbon_excess": -0.0
+  }
+ },
+ "n_o2_h2o2_tests": 30,
+ "n_redox_tests": 96,
+ "o2_h2o2_fail": [],
+ "o2_open_simulation_medium": [
+  {
+   "pass": true,
+   "test": "structural_open_oxidant_forming_directions",
+   "value": 0
+  },
+  {
+   "pass": true,
+   "test": "max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_open]",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_blocked]",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_b0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_c0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_e0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_m0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_p0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_r0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_x0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_z0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_c0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_e0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_m0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_n0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_p0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_x0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_z0",
+   "value": 0.0
+  },
+  {
+   "pass": true,
+   "test": "pfba_growth[MaltExtract_aerobic]: reactions in an oxidant-forming direction",
+   "value": 0
+  },
+  {
+   "pass": true,
+   "test": "pfba_growth: catalase/SOD fluxes",
+   "value": 1
+  },
+  {
+   "pass": true,
+   "test": "pfba_growth: H2O2-forming fluxes (non-dismutase, mmol H2O2/gDW/h)",
+   "value": 2
+  }
+ ],
+ "po_NADH_m0_final": 3.0,
+ "po_e_used": 1.5,
+ "redox_creation_fail": [],
+ "scan_flag_gt5.5_within_ceiling": [],
+ "scan_negative_C_balance": [],
+ "scan_rows": 976,
+ "scan_violations": [],
+ "v3_geneless_closed": 0,
+ "v3_geneless_open_by_category": {
+  "biomass/pseudo": 4,
+  "exchange/sink/demand": 699,
+  "gapfilled": 16,
+  "spontaneous": 4,
+  "transport": 7
+ },
+ "v3_geneless_open_with_ec_exact_gene": []
+}

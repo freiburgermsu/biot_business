@@ -1,0 +1,5 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+Set parameter Threads to value 8
+Read parameters from file gurobi.env
+0 gene-less reactions with a rank-1 KOfam gene for their EC; 0 without a gene-carrying copy; 0 of those carry flux at the optimum

@@ -1,0 +1,8 @@
+model	growth	reactions_total	boundary(exchange/sink/demand/token)	closed_(0,0)	with_GPR	with_GPR_open	genes_in_GPRs	GPR:KOfam-assigned: EC-exact attachment (Cc v2 C-4b / Pc v3 T3)	GPR:KOfam-assigned: KEGG-module / vitamin / curated KOfam pass	GPR:Track A propagation (draft GPR)	GPR:CFCMM / Track B (ETC graft GPRs, RBH)	GPR:Piromyces anchor (C3 hydrogenosome evidence GPR)	GPR:Pfam / dbCAN domain only	GPR:other (unclassified)	without_GPR	no_GPR_open:exchange/sink/demand	no_GPR_open:biomass/pseudo	no_GPR_open:spontaneous	no_GPR_open:transport	no_GPR_open:gapfilled	no_GPR_open:other	no_GPR_closed_(0,0)	no_GPR_open_with_EC_exact_assigned_gene	no_GPR_open_enzymatic_remaining	no_GPR_open_carrying_flux
+Phchr4_2_v2(276551/42/2)	1.595371	2062	702	34	1323	1289	832	0	97	1192	9	0	25	0	739	699	4	4	7	25	0	0	9	25	38
+Phchr4_2_v3	1.595371	2062	702	34	1332	1298	843	9	97	1192	9	0	25	0	730	699	4	4	7	16	0	0	0	16	29
+Caecom1_v2_bio1_nosterol_noheme	0.453057	1717	703	31	936	907	578	10	71	822	0	20	13	0	781	700	8	2	37	32	0	2	0	32	70
+Caecom1_v2_bio1_nosterol_hemin	0.451941	1716	703	31	936	907	578	10	71	822	0	20	13	0	780	700	8	2	37	31	0	2	0	31	70
+Caecom1_v2_bio1_ergosterol_noheme	0.453057	1717	703	31	936	907	578	10	71	822	0	20	13	0	781	700	8	2	37	32	0	2	0	32	71
+Caecom1_v2_bio1_ergosterol_hemin	0.451941	1716	703	31	936	907	578	10	71	822	0	20	13	0	780	700	8	2	37	31	0	2	0	31	71
+Caecom1_v2_bio1_tetrahymanol_hemin	0.450543	1717	703	31	936	907	578	10	71	822	0	20	13	0	781	700	8	2	38	31	0	2	0	31	71

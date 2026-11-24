@@ -1,0 +1,9 @@
+medium	r-14-hm_c0_blocked	thiamine_uptake_lb	growth	bio1_TPP_coef_mmol_per_gDW	thiamine_needed_at_growth
+KirkDefined_aerobic	False	-0.00105892	1.199399	0.004897	0.00587328
+KirkDefined_aerobic	False	-1.0	1.201056	0.004897	0.0058814
+KirkDefined_aerobic	True	-0.00105892	0.216245	0.004897	0.00105892
+KirkDefined_aerobic	True	-1.0	1.200411	0.004897	0.00587824
+MaltExtract_aerobic	False	-2.09568e-05	1.595371	0.004897	0.0078123
+MaltExtract_aerobic	False	-1.0	1.597868	0.004897	0.00782452
+MaltExtract_aerobic	True	-2.09568e-05	0.00428	0.004897	2.096e-05
+MaltExtract_aerobic	True	-1.0	1.597009	0.004897	0.00782032

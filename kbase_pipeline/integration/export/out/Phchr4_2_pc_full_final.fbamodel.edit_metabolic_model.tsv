@@ -60,7 +60,7 @@ reactions_to_add		rxn00190	c0	Deamido-NAD+:L-glutamine amido-ligase (AMP-forming
 reactions_to_add		rxn00202	c0	acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hydrolysing, carboxymethyl forming) [c0]	<	gene_9177																			
 reactions_to_add		rxn00224	c0	protoheme ferro-lyase (protoporphyrin-forming)	>																				
 reactions_to_add		rxn00239	c0	ATP:GMP phosphotransferase [c0]	=	gene_3671																			
-reactions_to_add		rxn00290	c0	succinyl-CoA:acetoacetate CoA-transferase	<																				
+reactions_to_add		rxn00290	c0	succinyl-CoA:acetoacetate CoA-transferase	<	gene_1961 or gene_1962																			
 reactions_to_add		rxn00333	c0	Glycolate:oxygen 2-oxidoreductase	>																				
 reactions_to_add		rxn00346	c0	L-aspartate 1-carboxy-lyase (beta-alanine-forming) [c0]	>	gene_2242																			
 reactions_to_add		rxn00437	c0	ATP:thiamine-diphosphate phosphotransferase [c0]	=	gene_9532																			
@@ -84,7 +84,7 @@ reactions_to_add		rxn00952	c0	O-acetyl-L-homoserine:hydrogen sulfide S-(3-amino-
 reactions_to_add		rxn00966	c0	chorismate pyruvate-lyase (4-hydroxybenzoate-forming)	<																				
 reactions_to_add		rxn00973	c0	citrate hydroxymutase [c0]	>	gene_6059																			
 reactions_to_add		rxn00979	c0	glycolaldehyde:NAD+ oxidoreductase	>																				
-reactions_to_add		rxn00991	c0	(S)-3-hydroxy-3-methylglutaryl-CoA acetoacetate-lyase (acetyl-CoA-forming)	<																				
+reactions_to_add		rxn00991	c0	(S)-3-hydroxy-3-methylglutaryl-CoA acetoacetate-lyase (acetyl-CoA-forming)	<	gene_10121																			
 reactions_to_add		rxn01019	c0	Carbamoyl-phosphate:L-ornithine carbamoyltransferase [c0]	>	gene_2799																			
 reactions_to_add		rxn01022	c0	S-methyl-5'-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase [c0]	>	gene_82 or gene_8348																			
 reactions_to_add		rxn01249	c0	Pyridoxine:NADP+ 4-oxidoreductase [c0]	=	gene_11465 or gene_11798 or gene_4502 or gene_4518 or gene_4519 or gene_9095																			
@@ -99,11 +99,11 @@ reactions_to_add		rxn01423	c0	L-2-aminoadipate:2-oxoglutarate aminotransferase [
 reactions_to_add		rxn01434	c0	L-Citrulline:L-aspartate ligase (AMP-forming) [c0]	=	gene_3474																			
 reactions_to_add		rxn01437	c0	N-Formyl-L-kynurenine amidohydrolase [c0]	>	gene_7073 or gene_7074																			
 reactions_to_add		rxn01438	c0	L-Kynurenine,NADPH:oxygen oxidoreductase (3-hydroxylating) [c0]	>	gene_1856																			
-reactions_to_add		rxn01454	c0	acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming)	<																				
+reactions_to_add		rxn01454	c0	acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming)	<	gene_3385																			
 reactions_to_add		rxn01537	c0	Thiamin hydrolase [c0]	>	gene_2660																			
 reactions_to_add		rxn01539	c0	thiamin monophosphate phosphohydrolase [c0]	<	gene_10103 or gene_5655 or gene_9580																			
 reactions_to_add		rxn01602	c0	dihydrofolate:NADP+ oxidoreductase [c0]	=	gene_5574																			
-reactions_to_add		rxn01607	c0	ATP:(R)-mevalonate 5-phosphotransferase	>																				
+reactions_to_add		rxn01607	c0	ATP:(R)-mevalonate 5-phosphotransferase	>	gene_9477																			
 reactions_to_add		rxn01613	c0	trans-Cinnamate:CoA ligase (AMP-forming) [c0]	=	gene_5828 or gene_5829 or gene_7079 or gene_7224																			
 reactions_to_add		rxn01647	c0	Nicotinate D-ribonucleoside:orthophosphate ribosyltransferase [c0]	=	gene_9750																			
 reactions_to_add		rxn01653	c0	5-Formyltetrahydrofolate cyclo-ligase (ADP-forming) [c0]	>	gene_9213																			
@@ -124,7 +124,7 @@ reactions_to_add		rxn02200	c0	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteri
 reactions_to_add		rxn02201	c0	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine-diphosphate:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase [c0]	>	gene_10040																			
 reactions_to_add		rxn02261	c0	R03158 [c0]	<	gene_2107																			
 reactions_to_add		rxn02277	c0	7,8-Diaminononanoate:carbon-dioxide cyclo-ligase [c0]	>	gene_9415																			
-reactions_to_add		rxn02304	c0	protoporphyrinogen-IX:oxygen oxidoreductase	>																				
+reactions_to_add		rxn02304	c0	protoporphyrinogen-IX:oxygen oxidoreductase	>	gene_8881																			
 reactions_to_add		rxn02305	c0	2-methyl-4-amino-5-hydroxymethylpyrimidine-diphosphate:4-methyl-5-(2-phosphoethyl)-thiazole 2-methyl-4-aminopyridine-5-methenyltransferase [c0]	=	gene_4771																			
 reactions_to_add		rxn02341	c0	N-[(R)-4'-Phosphopantothenoyl]-L-cysteine carboxy-lyase [c0]	>	gene_4835																			
 reactions_to_add		rxn02374	c0	R03314 [c0]	>																				
@@ -145,10 +145,10 @@ reactions_to_add		rxn03224	c0	S-adenosyl-L-methionine:3-hexaprenyl-4,5-dihydroxy
 reactions_to_add		rxn03437	c0	(R)-2,3-Dihydroxy-3-methylpentanoate hydro-lyase [c0]	>	gene_4696 or gene_8075																			
 reactions_to_add		rxn03445	c0	O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase [c0]	=	gene_1928																			
 reactions_to_add		rxn03796	c0	R05506 [c0]	=	gene_4084 or gene_5511 or gene_5854																			
-reactions_to_add		rxn03894	c0	R05616	>																				
+reactions_to_add		rxn03894	c0	R05616	>	gene_1004 or gene_1258 or gene_1261 or gene_9094																			
 reactions_to_add		rxn03911	c0	4,4-dimethyl-5a-cholesta-8,24-dien-3b-ol:NADP+ D14-oxidoreductase	<																				
-reactions_to_add		rxn03913	c0	ergosterol:NADP+ Delta24(24(1))-oxidoreductase	<																				
-reactions_to_add		rxn04147	c0	squalene synthase	>																				
+reactions_to_add		rxn03913	c0	ergosterol:NADP+ Delta24(24(1))-oxidoreductase	<	gene_3563																			
+reactions_to_add		rxn04147	c0	squalene synthase	>	gene_3828																			
 reactions_to_add		rxn04680	c0	R06866	>																				
 reactions_to_add		rxn04954	c0	5-methyltetrahydrofolate:NAD+ oxidoreductase [c0]	=	gene_2154 or gene_3800																			
 reactions_to_add		rxn05039	c0	R07280	>																				
@@ -170,7 +170,7 @@ reactions_to_add		rxn05645	c0	riboflavin transport in via proton symport	>
 reactions_to_add		rxn06023	c0	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase [c0]	=	gene_660 or gene_9438																			
 reactions_to_add		rxn06864	c0	Biotinyl-5'-AMP:apo-[carboxylase] ligase (AMP-forming) [c0]	=	gene_10388																			
 reactions_to_add		rxn07292	c0	L-cysteine:[ThiI] sulfurtransferase [c0]	=	gene_2104																			
-reactions_to_add		rxn07325	c0	R07494	>																				
+reactions_to_add		rxn07325	c0	R07494	>	gene_1290 or gene_8317																			
 reactions_to_add		rxn08043	c0	pyruvate:2-oxobutanoate acetaldehydetransferase (decarboxylating) [c0]	=	gene_1706 or gene_4901																			
 reactions_to_add		rxn08173	m0	F(1)-ATPase	>	(gene_3270 and gene_4834 and gene_9868) or gene_8653																			
 reactions_to_add		rxn08473	c0	Transport of Fe2+ [Nramp Fe2+/H+ symporter (Nramp also carries Fe2+)]	>	gene_12173 or gene_5883																			

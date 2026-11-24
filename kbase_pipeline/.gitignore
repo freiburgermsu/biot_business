@@ -18,3 +18,5 @@ integration/verify/**/*.json
 research/sterol/lit/
 # raw KEGG REST downloads (re-fetched by make_kegg_aa_table.py; not redistributed)
 integration/pc/inputs/kegg_raw_aa/
+# raw KEGG REST link table (rest.kegg.jp/link/ko/reaction, fetched 2026-11-24; md5 in reports/gene_mapping_status.md; not redistributed)
+integration/verify/v3/kegg_raw/

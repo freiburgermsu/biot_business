@@ -1,0 +1,6 @@
+metabolite	name	coef	cofactor	n_other_reactions	other_reactions	same_species_other_compartments
+cpd00003_c0	NAD	1.0	True	74	74 (cofactor)	cpd00003_e0:1 rxns;cpd00003_m0:30 rxns;cpd00003_n0:0 rxns;cpd00003_p0:0 rxns;cpd00003_r0:0 rxns;cpd00003_x0:9 rxns;cpd00003_z0:0 rxns
+cpd00004_c0	NADH	-1.0	True	69	69 (cofactor)	cpd00004_e0:1 rxns;cpd00004_m0:29 rxns;cpd00004_p0:0 rxns;cpd00004_r0:0 rxns;cpd00004_x0:9 rxns;cpd00004_z0:0 rxns
+cpd00067_c0	H+	-1.0	True	525	525 (cofactor)	cpd00067_b0:0 rxns;cpd00067_e0:56 rxns;cpd00067_g0:0 rxns;cpd00067_m0:80 rxns;cpd00067_n0:0 rxns;cpd00067_r0:0 rxns;cpd00067_v0:1 rxns;cpd00067_x0:17 rxns;cpd00067_z0:0 rxns
+cpd00706_c0	Mercaptopyruvate	-1.0	False	0		cpd00706_m0:0 rxns;cpd00706_z0:0 rxns
+cpd03455_c0	3-Mercaptolactate	1.0	False	0		

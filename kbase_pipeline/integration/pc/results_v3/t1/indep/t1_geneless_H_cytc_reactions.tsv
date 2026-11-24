@@ -1,0 +1,12 @@
+reaction	bounds	cytc_oxidising_direction_open	gpr	eq
+R1461046246245RXN45L2R91CCO_h4104cc9e_c0	(0.0, 0.0)	False	gene_2252	2.0 H+ + 2.0 Cytochrome c3+ + ubiquinol(9) --> 2.0 a reduced cytochrome c + 4.0 H+ + Ubiquinone-9
+RCYTOCHROME45C45OXIDASE45RXN45L_he4cb8dbf_m0	(0.0, 0.0)	False	gene_9635	4.0 a reduced cytochrome c + O2 + 8.0 H+ --> 2.0 H2O + 4.0 H+ + 4.0 Cytochrome c3+
+frxn35348_m0	(0.0, 1000.0)	False	gene_11254 and gene_2252 and gene_3622 and gene_5436 and gen	2 H+ + 2 Cytochrome c3+ + Ubiquinol-6 --> 4 H+ + 2 Cytochrome c2+ + Ubiquinone-6
+q__DASH__cyto__DASH__c_m0	(0.0, 0.0)	False	gene_10838 or gene_3622	2.0 H+ + 2.0 Cytochrome c3+ + Ubiquinol-6 --> 4.0 H+ + 2.0 Cytochrome c2+ + Ubiquinone-6
+r0826_m0	(0.0, 0.0)	False	gene_8372	NADPH + 2.0 Cytochrome c3+ --> NADP + H+ + 2.0 Cytochrome c2+
+r253_c0	(0.0, 0.0)	False	gene_2581	4.0 H(+) + 0.5 O2 + 2.0 Cytochrome c2+ --> 4.0 H(+) + H2O + 2.0 Cytochrome c3+
+r963_m0	(-1000.0, 1000.0)	True	gene_3686	Heme <=> Cytochrome c3+
+r__DASH__0470_m0	(0.0, 0.0)	False	gene_9359 or gene_5767	O2 + 2.0 H+ + 4.0 Cytochrome c2+ --> 2.0 H2O + 2.0 H+ + 4.0 Cytochrome c3+
+r__DASH__0471_m0	(0.0, 0.0)	False	gene_938	1.5 H+ + 2.0 Cytochrome c3+ + Ubiquinol-6 --> 1.5 H+ + 2.0 Cytochrome c2+ + Ubiquinone-6
+rxn00145_m0	(0.0, 1000.0)	False	gene_7290	2.0 Cytochrome c3+ + L-Lactate --> Pyruvate + 2.0 H+ + 2.0 Cytochrome c2+
+rxn35347_m0	(0.0, 1000.0)	True	gene_5767 and gene_6694 and gene_9635	O2 + 8 H+ + 4 Cytochrome c2+ --> 2 H2O + 4 H+ + 4 Cytochrome c3+

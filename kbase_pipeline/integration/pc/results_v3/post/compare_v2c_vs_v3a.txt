@@ -1,0 +1,26 @@
+MISSING_IN_B A1_why_not_captured.tsv
+MISSING_IN_B A1_why_not_captured_summary.json
+DIFF_JSON pc_full_meta.json
+DIFF_COLS s6_gapfill_rounds.tsv ['seconds']
+DIFF_COLS s7_V1_vitamin_cases.tsv ['case', 'essential_s4_gene_supported_reactions', 'growth_simulation_medium_uptake_closed']
+DIFF_COLS s7_V1_vitamin_cases_annotated.tsv ['case', 'case_refined', 'essential_gapfilled_posthoc_evidence(not in GPR)', 'essential_s4_gene_supported_reactions', 'growth_simulation_medium_uptake_closed']
+DIFF_COLS s7_gapfill_rounds.tsv ['seconds']
+DIFF_JSON s8_0_audit_summary.json
+DIFF_JSON s9_E1_coverage.json
+DIFF_COLS s9_eflux_shared_fva_agreement.tsv ['frac_high_blocked', 'frac_low_required', 'median_score_by_class', 'n_de_direction_agree', 'n_de_flux_changed', 'n_de_reactions', 'n_de_up', 'n_high', 'n_required', 'n_scored_internal', 'objective', 'onoff_concordance_determined', 'share_direction_agree_of_changed', 'share_direction_agree_of_de', 'spearman_absmax', 'spearman_absmin', 'threshold']
+DIFF_COLS s9_eflux_shared_pfba_agreement.tsv ['CBH_e0', 'EG_e0', 'EX_cpd00027_e0', 'at_cap_extracellular', 'frac_high_active', 'frac_low_inactive', 'n_active_all', 'n_at_cap', 'n_de_direction_agree', 'n_de_flux_changed', 'n_de_reactions', 'n_de_up', 'n_high', 'n_scored_active', 'n_scored_internal', 'objective', 'onoff_concordance', 'share_direction_agree_of_changed', 'share_direction_agree_of_de', 'spearman_active', 'spearman_all', 'sum_abs_flux', 'threshold']
+DIFF_COLS s9_gimme.tsv ['inconsistency_score', 'n_active', 'n_penalised', 'n_penalised_active', 'n_required_penalised', 'n_scored_active', 'n_scored_internal', 'required_penalised', 'sum_abs_flux', 'threshold']
+DIFF_JSON s9_shared_normaliser.json
+DIFF_COLS stage_table.tsv ['n_genes', 'n_open_geneless']
+tables: 150 identical, 12 differ
+MODEL_DIFF Phchr4_2_pc_full_final.json only_A [] only_B [] changed 9 ['rxn00290_c0', 'rxn00991_c0', 'rxn01454_c0', 'rxn01607_c0', 'rxn02304_c0', 'rxn03894_c0', 'rxn03913_c0', 'rxn04147_c0', 'rxn07325_c0'] mets_same True genes_same False
+MODEL_SAME pc_full_s0.json
+MODEL_SAME pc_full_s1.json
+MODEL_SAME pc_full_s2.json
+MODEL_SAME pc_full_s3.json
+MODEL_SAME pc_full_s4.json
+MODEL_SAME pc_full_s5.json
+MODEL_SAME pc_full_s6.json
+MODEL_DIFF pc_full_s7.json only_A [] only_B [] changed 9 ['rxn00290_c0', 'rxn00991_c0', 'rxn01454_c0', 'rxn01607_c0', 'rxn02304_c0', 'rxn03894_c0', 'rxn03913_c0', 'rxn04147_c0', 'rxn07325_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s8.json only_A [] only_B [] changed 9 ['rxn00290_c0', 'rxn00991_c0', 'rxn01454_c0', 'rxn01607_c0', 'rxn02304_c0', 'rxn03894_c0', 'rxn03913_c0', 'rxn04147_c0', 'rxn07325_c0'] mets_same True genes_same False
+MODEL_DIFF pc_full_s9.json only_A [] only_B [] changed 9 ['rxn00290_c0', 'rxn00991_c0', 'rxn01454_c0', 'rxn01607_c0', 'rxn02304_c0', 'rxn03894_c0', 'rxn03913_c0', 'rxn04147_c0', 'rxn07325_c0'] mets_same True genes_same False

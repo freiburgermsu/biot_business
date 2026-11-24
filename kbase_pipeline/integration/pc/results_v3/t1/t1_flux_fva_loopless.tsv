@@ -1,0 +1,12 @@
+medium	thiamine	variant	growth_FBA	rxn02228_pFBA_flux	rxn02228_loopless_flux	growth_loopless(CycleFreeFlux)	FVA@1.0	FVA@0.0	loopless_FVA@0	FVA@0
+MaltExtract_aerobic	as_medium	v2_gene_on	1.595371	0.0	0.0	1.595371	[0, 0]	[0, 0]	[0, 0]	
+MaltExtract_aerobic	as_medium	geneless	1.595371	0.0	0.0	1.595371	[0, 0]	[0, 0]	[0, 0]	
+MaltExtract_aerobic	as_medium	deleted	1.595371			1.595371				
+KirkDefined_aerobic	offered	v2_gene_on	1.199399	0.0	0.0	1.199399	[0, 0]	[0, 0]	[0, 0]	
+KirkDefined_aerobic	thiamine_closed	v2_gene_on	1.199177	0.0	0.0	1.199177	[0, 0]	[0, 0]	[0, 0]	
+KirkDefined_aerobic	offered	geneless	1.199399	0.0	0.0	1.199399	[0, 0]	[0, 0]	[0, 0]	
+KirkDefined_aerobic	thiamine_closed	geneless	1.199177	0.0	0.0	1.199177	[0, 0]	[0, 0]	[0, 0]	
+KirkDefined_aerobic	offered	deleted	1.199399			1.199399				
+KirkDefined_aerobic	thiamine_closed	deleted	1.199177			1.199177				
+all_exchanges_closed		v2_gene_on							[0, 0]	[0, 0]
+all_exchanges_open		v2_gene_on							[0, 0]	[0, 0]

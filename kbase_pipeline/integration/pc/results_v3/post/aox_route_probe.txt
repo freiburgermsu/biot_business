@@ -1,0 +1,13 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+Set parameter Threads to value 8
+Read parameters from file gurobi.env
+CIII-like: ['frxn35348_m0', 'q__DASH__cyto__DASH__c_m0', 'r__DASH__0471_m0']
+full ATP 30.0
+CIII_KO ATP 12.0
+   rxf10424_m0 2.0 (0.0, 1000.0) GPR: gene_5568 and gene_8085 | Pyruvate + H+ --> Pyruvate + H+ | pc_full s3 (F5 verifier fix: mitochondrial pyruvate carrier)
+   rxn00154_m0 2.0 (0.0, 1000.0) GPR: gene_11601 | NAD + CoA + Pyruvate --> NADH + CO2 + Acetyl-CoA | 
+CIII_KO+Cyb2_KO ATP 12.0
+rxn09566_c0 (-1000.0, 0.0) gene_8343 2.0 H2O + 0.5 O2 + NH3 + Pyridoxal <-- 2.0 H2O2 + PM {'db_direction_enforcement': "s1: DB direction '<' enforced (-1000.0, 1000.0)->(-1000.0, 0.0)", 'kbase_direction': '=', 'kbase_id': 'rxn09566_c0', 'modelseed_complex': '', 'ms_probability': '1.0'}
+rxn01360_c0 (0.0, 1000.0) gene_4072 O2 + S-Dihydroorotate --> H2O2 + Orotate {'kbase_direction': '<=>', 'kbase_id': 'rxn01360_c0', 'modelseed_complex': '', 'ms_probability': '1.0'}
+rxn00333_c0 (0.0, 1000.0)  O2 + Glycolate --> H2O2 + Glyoxalate {'gapfilled': 'pc_full_s6_MaltExtract_aerobic_gapfill', 'gf_direction': '>', 'gf_kind': 'new'}

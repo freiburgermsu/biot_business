@@ -32,6 +32,14 @@ Version 2 (2026-11-20, user decisions D1-D3; v2_fixes.py, aa_pass.py):
       (0.347863 mmol C24H42O21 = 231.88 mg/gDW = 1.430104 mmol C6H10O5); s8: strict carbon balance
   D3  s1: amino-acid route namespace bridge (custom L-2-aminoadipate s-0861 -> cpd00705); s4: A1 amino-acid pass;
       s7/s8: prototrophy on the amino-acid-free defined medium KirkDefined_aerobic (media/scripts/build_defined_media.py)
+
+Version 3 (2026-11-24, task T3; v3_gpr.py):
+  s7  after the s7 gapfill and audits: every open gene-less reaction (gapfilled or not; transports only through a
+      transporter KO; never exchanges, biomass, pseudo tokens or spontaneous steps) gets GPR = OR(genes KOfam-ASSIGNED,
+      score/threshold >= 1, any rank, to a KO whose EC equals one of its full ModelSEED-DB ECs) - the Caecom1 v2 C-4b
+      rule; gpr_status 'kofam_gene(EC-exact)', 'secondary_ec' flag for a subset match on a multi-EC DB record.
+      GPRs only: no bound, stoichiometry or reaction changes (s7_v3_kofam_gpr_attachments.tsv)
+  s8  census of every reaction without a GPR (category, EC-exact genes, best sub-threshold KOfam hit, flux)
 """
 import argparse
 import collections
@@ -64,6 +72,7 @@ import media_connect as mc  # noqa: E402
 import evidence as ev  # noqa: E402
 import aa_pass as aa  # noqa: E402
 import v2_fixes as v2  # noqa: E402
+import v3_gpr as v3g  # noqa: E402
 
 for _n in ("cobra", "modelseedpy", "cobrakbase", "optlang", "gurobipy", "biot_model_tools", "atp_safe_gapfill",
            "extracellular_gapfill_pc"):
@@ -1324,6 +1333,7 @@ def vitamin_cases(m):
             m.objective = "bio1"
             gclosed = m.slim_optimize(error_value=float("nan"))
         geneless = [rid for rid in ess_gf if not m.reactions.get_by_id(rid).gene_reaction_rule]
+        kofam_gpr = [rid for rid in ess_gf if m.reactions.get_by_id(rid).notes.get("gpr_status") == v3g.STATUS]
         posthoc = []
         for rid in geneless:
             ecs = [e for e in (db.get(rid.rsplit("_", 1)[0], {}).get("ec_numbers", "") or "").split("|") if e]
@@ -1337,9 +1347,9 @@ def vitamin_cases(m):
             case = "uptake only (no de novo route in the final model)"
         elif ess_gf:
             nev = sum(1 for x in posthoc if not x.endswith("no KOfam gene"))
-            case = (f"de novo needs {len(ess_gf)} gapfilled reaction(s) that are gene-less in the model GPR (s6: {n6}, "
-                    f"s7: {n7}); {nev} of them have post-hoc KOfam-EC candidate genes (not assigned)"
-                    + (f"; plus {len(ess_v1)} s4 gene-supported addition(s)" if ess_v1 else ""))
+            case = (f"de novo needs {len(ess_gf)} gapfilled reaction(s) (s6: {n6}, s7: {n7}): {len(kofam_gpr)} with a v3 "
+                    f"KOfam EC-exact GPR, {len(geneless)} gene-less in the model GPR ({nev} of those with sub-rule KOfam-EC "
+                    "candidates)" + (f"; plus {len(ess_v1)} s4 gene-supported addition(s)" if ess_v1 else ""))
         elif ess_v1:
             case = "de novo via gene-supported reactions added in s4 (propagation gap closed; genes in the model GPRs)"
         else:
@@ -1350,6 +1360,7 @@ def vitamin_cases(m):
                      "n_essential_s4_gene_supported": len(ess_v1),
                      "essential_gapfilled_reactions": ";".join(f"{x}({stage_of[x]})" for x in ess_gf),
                      "essential_gapfilled_geneless_posthoc_kofam_ec": " | ".join(posthoc),
+                     "essential_gapfilled_with_v3_kofam_gpr": ";".join(kofam_gpr),
                      "essential_s4_gene_supported_reactions": ";".join(ess_v1),
                      "growth_simulation_medium_uptake_closed": None if gclosed != gclosed else round(gclosed, 6)})
     return rows
@@ -1377,9 +1388,32 @@ def defined_medium_checks(m, tag):
     return out_
 
 
+V3_KW = dict(msdb_dir=os.environ.get("BIOT_MSDB_DIR") or os.path.join(PIPE, "atp_harness", "cache",
+                                                                       "ModelSEEDDatabase_5389554a", "Biochemistry"),
+             gene_ko_tsv=ev.KO_TSV, template_json=os.path.join(PIPE, "atp_harness", "cache", "12998_5_7.json"))
+
+
+def gapfilled_ids(m):
+    return {rid for st in ("s6", "s7") for rid in notes(m).get("gapfilled", {}).get(st, [])}
+
+
+def v3_kofam_gprs(m, stage="s7_v3"):
+    """v3 (T3): EC-exact KOfam GPRs on every eligible open gene-less reaction (v3_gpr.attach_kofam_gprs). GPR strings
+    and reaction notes only; no bound or stoichiometry changes, so no flux result can change."""
+    def note_fn(r, text):
+        r.notes["gpr_attached"] = text
+    rows = v3g.attach_kofam_gprs(m, stage=stage, org=ev.ORG, gapfilled_ids=gapfilled_ids(m), note_fn=note_fn, **V3_KW)
+    wtsv(rows, "s7_v3_kofam_gpr_attachments.tsv")
+    att = [r for r in rows if r["action"] == "GPR_attached"]
+    notes(m)["v3_kofam_gpr"] = sorted(r["reaction"] for r in att)
+    return {"v3_kofam_gpr_attached": [f'{r["reaction"]}[{r["ec_match"]}]={r["gpr_after"]}' for r in att],
+            "v3_kofam_gpr_actions": dict(collections.Counter(r["action"] for r in rows))}
+
+
 def stage_s7(m, min_growth):
     info = _gapfill(m, "MaltExtract_aerobic", "s7", min_growth, prep=False)
     info["audit_fixes"] = full_audit(m, "s7")
+    info.update(v3_kofam_gprs(m))                      # v3 T3: after the last model-changing step that reads GPRs
     vc = vitamin_cases(m)
     wtsv(vc, "s7_V1_vitamin_cases.tsv")
     info["vitamin_cases"] = {r["vitamin"]: r["case"] for r in vc}
@@ -1525,6 +1559,21 @@ def v2_acceptance(m):
     return out_
 
 
+def v3_census(m):
+    """v3 (T3): every reaction without a GPR on the final model (v3_gpr.census), flux at the simulation-medium optimum."""
+    with m:
+        apply_media_json(m, load_media_json("MaltExtract_aerobic"))
+        m.objective = "bio1"
+        fl = cobra.flux_analysis.pfba(m).fluxes
+    rows = v3g.census(m, kofam_hits_gz=os.path.join(ev.PFK, "results", f"kofam_hits_{ev.ORG}.tsv.gz"),
+                      ko_list_tsv=ev.KO_LIST, org=ev.ORG, gapfilled_ids=gapfilled_ids(m), fluxes=fl, **V3_KW)
+    wtsv(rows, "s8_v3_geneless_census.tsv")
+    op = [r for r in rows if not r["closed_0_0"]]
+    return {"v3_geneless_open_by_category": dict(sorted(collections.Counter(r["category"] for r in op).items())),
+            "v3_geneless_closed": len(rows) - len(op),
+            "v3_geneless_open_with_ec_exact_gene": [r["reaction"] for r in op if r["ec_exact_assigned_genes"]]}
+
+
 def stage_s8(m):
     po = bt.nadh_po(m, "m0")
     if po == po:
@@ -1540,6 +1589,7 @@ def stage_s8(m):
     summ["o2_open_simulation_medium"] = [{k: x.get(k) for k in ("test", "value", "pass")} for x in o2o]
     summ["db_direction_violations"] = bt.db_violations(m, whitelist=PC_DB_WHITELIST)
     summ.update(v2_acceptance(m))
+    summ.update(v3_census(m))
     summ["diagnostics_final_model"] = diagnostics_s2(m, DIAG_ROWS, pre="s8")
     with open(out("s8_0_audit_summary.json"), "w") as fh:
         json.dump(summ, fh, indent=1, default=str, sort_keys=True)

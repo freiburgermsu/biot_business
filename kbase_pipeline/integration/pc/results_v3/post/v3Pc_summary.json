@@ -1,0 +1,26 @@
+{
+ "dry_run_actions": {
+  "no_EC_exact_assigned_KOfam_gene": 12,
+  "no_full_DB_EC": 11,
+  "not_eligible(biomass/pseudo)": 4,
+  "not_eligible(exchange/sink/demand)": 699,
+  "not_eligible(spontaneous)": 4
+ },
+ "dry_run_attached": [],
+ "ec_exact_closed": [],
+ "ec_exact_open": [],
+ "geneless_by_category_closed": {},
+ "geneless_by_category_open": {
+  "biomass/pseudo": 4,
+  "exchange/sink/demand": 699,
+  "gapfilled": 16,
+  "spontaneous": 4,
+  "transport": 7
+ },
+ "growth": 1.595371,
+ "model": "/scratch/afreiburger/biot_poplar/integration/pc_v3a/models/Phchr4_2_pc_full_final.json",
+ "n_geneless": 730,
+ "n_reactions": 2062,
+ "n_with_gpr": 1332,
+ "org": "Phchr4_2"
+}

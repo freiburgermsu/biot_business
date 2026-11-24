@@ -1,0 +1,76 @@
+group	module	order	rn	step	kos	genes	gene_kos	coverage	c0_closed_in_biosynthetic_direction	modelseed_rxns	template_c_picked	decision
+aa_Glu	M00010	1	R00351	2-methylcitrate synthase; citrate (Re)-synthase; citrate synthase	K01647;K01659;K05942	gene_9355 or gene_9701	gene_9355:K01647(1.03,rank1);gene_9701:K01647(1.02,rank1)	c0:rxn19316_c0; m0:rxn19316_m0	rxn00257_c0	rxn00256;rxn19316;rxn27765;rxn32388;rxn34204		covered
+aa_Glu	M00010	2	R01325 R01900 R01324	aconitate hydratase	K01681;K01682;K27802			c0:rxn00973_c0; m0:rxn00973_m0		rxn00973;rxn00974;rxn01388;rxn15171;rxn15172;rxn15280;rxn15281;rxn19039;rxn19040;rxn30082;rxn30619;rxn30620;rxn31222;rxn31223;rxn31226;rxn32587;rxn32588;rxn32589;rxn33227;rxn33231;rxn34190;rxn34304;rxn35518		covered
+aa_Glu	M00010	3	R01899 R00268 R00267 R00709	isocitrate dehydrogenase	K00030;K00031	gene_406 or gene_1085 or gene_9882	gene_406:K00030(1.35,rank1);gene_1085:K00030(1.33,rank1);gene_9882:K00031(6.96,rank1)	c0:rxn00198_c0; m0:rxn00198_m0,rxn00505_m0		rxn00198;rxn00199;rxn00505;rxn01387;rxn15022;rxn15023;rxn15056;rxn15057;rxn15278;rxn15279;rxn19942;rxn19943;rxn25050;rxn25051;rxn25947;rxn25948;rxn27955;rxn30141;rxn30142;rxn30399;rxn30400;rxn31392;rxn32167;rxn32171;rxn33806		covered
+aa_Pro	M00015	1	R00239	delta-1-pyrroline-5-carboxylate synthetase; glutamate 5-kinase	K00931;K12657	gene_2586	gene_2586:K00931(1.93,rank1)	c0:rxn00179_c0	rxn00183_c0;rxn00503_c0	rxn00179;rxn31391;rxn38122;rxn38123		covered
+aa_Pro	M00015	2	R03313	delta-1-pyrroline-5-carboxylate synthetase; glutamate-5-semialdehyde dehydrogenase	K00147;K12657	gene_3968	gene_3968:K00147(1.09,rank1)	c0:rxn09412_c0,rxn32479_c0	rxn00183_c0;rxn00503_c0	rxn02373;rxn32479;rxn34566;rxn34567		covered
+aa_Pro	M00015	3	R03314	(no KO: spontaneous)				c0:rxn02374_c0	rxn00503_c0	rxn02374;rxn30382		covered
+aa_Pro	M00015	4	R01251	pyrroline-5-carboxylate reductase	K00286	gene_1915	gene_1915:K00286(2.27,rank1)	c0:rxn00931_c0(rev)		rxn00931;rxn28114;rxn38909		covered
+aa_chorismate	M00022	1	R01826	3-deoxy-7-phosphoheptulonate synthase	K01626;K03856;K13853	gene_1421 or gene_8410 or gene_10544	gene_1421:K01626(11.78,rank1);gene_8410:K01626(7.46,rank1);gene_10544:K01626(7.45,rank1)	c0:rxn01332_c0		rxn01332;rxn30366;rxn30649;rxn32105;rxn38069		covered
+aa_chorismate	M00022	2	R03083	3-dehydroquinate synthase	K01735;K13829;K13830	gene_7593	gene_7593:K13830(2.54,rank2)	c0:rxn02212_c0		rxn02212;rxn32559		covered
+aa_chorismate	M00022	3	R03084	3-dehydroquinate dehydratase	K03785;K03786;K13830;K13832	gene_7593	gene_7593:K13830(2.54,rank2)	c0:rxn02213_c0		rxn02213;rxn17751;rxn17752;rxn30580		covered
+aa_chorismate	M00022	4	R02413	shikimate 5-dehydrogenase	K00014;K13830;K13832	gene_7593	gene_7593:K13830(2.54,rank2)	c0:rxn01740_c0		rxn01740;rxn27110		covered
+aa_chorismate	M00022	5	R02412	shikimate kinase	K00891;K13829;K13830	gene_7593	gene_7593:K13830(2.54,rank2)	c0:rxn01739_c0		rxn01739;rxn32794;rxn38708;rxn38709;rxn38710		covered
+aa_chorismate	M00022	6	R03460	3-phosphoshikimate 1-carboxyvinyltransferase	K00800;K13830;K24018	gene_7593	gene_7593:K00800(3.58,rank1)	c0:rxn02476_c0		rxn02476;rxn33166		covered
+aa_chorismate	M00022	7	R01714	chorismate synthase	K01736	gene_4333	gene_4333:K01736(4.12,rank1)	c0:rxn01255_c0		rxn01255;rxn32460		covered
+aa_Trp	M00023	1	R00985 R00986	anthranilate synthase	K01656;K01657;K01658;K13497;K13501;K13503	gene_2202 or gene_7155	gene_2202:K01657(1.41,rank1);gene_7155:K13501(1.22,rank1)	c0:rxn00727_c0		rxn00726;rxn00727;rxn27709;rxn32242;rxn35359;rxn38042;rxn38043		covered
+aa_Trp	M00023	2	R01073	anthranilate phosphoribosyltransferase	K00766;K13497	gene_8722	gene_8722:K00766(4.08,rank1)	c0:rxn00791_c0		rxn00791;rxn28101;rxn38274		covered
+aa_Trp	M00023	3	R03509	phosphoribosylanthranilate isomerase	K01817;K13498;K13501;K24017	gene_7155	gene_7155:K13501(1.22,rank1)	c0:rxn02508_c0		rxn02508;rxn28082		covered
+aa_Trp	M00023	4	R03508	indole-3-glycerol phosphate synthase	K01609;K01656;K13498;K13501	gene_7155	gene_7155:K13501(1.22,rank1)	c0:rxn02507_c0		rxn02507;rxn33706		covered
+aa_Trp	M00023	5	R02722	tryptophan synthase	K01694;K01695;K01696;K06001	gene_1494	gene_1494:K01695(3.62,rank1)	c0:rxn01964_c0		rxn01964;rxn29936;rxn31096;rxn33994		covered
+aa_Phe	M00024	1	R01715	chorismate mutase	K01850;K04092;K04093;K04516;K06208;K06209;K14170;K14187	gene_6649 or gene_8070	gene_6649:K01850(1.02,rank1);gene_8070:K01850(3.29,rank1)	c0:rxn01256_c0		rxn01256;rxn19309;rxn33299		covered
+aa_Phe	M00024	2	R01373	prephenate dehydratase	K01713;K04518;K05359;K14170			c0:rxn01000_c0		rxn01000;rxn28085;rxn33346		covered
+aa_Phe	M00024	3	R00694	aromatic-amino-acid transaminase	K00832;K00838	gene_618 or gene_1558	gene_618:K00838(1.51,rank1);gene_1558:K00838(1.20,rank1)	c0:rxn00493_c0(rev),rxn38254_c0; m0:rxn38254_m0		rxn00493;rxn21134;rxn28060;rxn38254		covered
+aa_Tyr	M00025	1	R01715	chorismate mutase	K01850;K04092;K04093;K04516;K06208;K06209;K14170;K14187	gene_6649 or gene_8070	gene_6649:K01850(1.02,rank1);gene_8070:K01850(3.29,rank1)	c0:rxn01256_c0		rxn01256;rxn19309;rxn33299		covered
+aa_Tyr	M00025	2	R01728 R01730	prephenate dehydrogenase; prephenate dehydrogenase (NADP+)	K00211;K04517;K14187	gene_1705	gene_1705:K00211(1.67,rank1)	c0:rxn01269_c0		rxn01268;rxn01269;rxn28086;rxn31750;rxn33078		covered
+aa_Tyr	M00025	3	R00734	aromatic-amino-acid transaminase	K00832;K00838	gene_618 or gene_1558	gene_618:K00838(1.51,rank1);gene_1558:K00838(1.20,rank1)	c0:rxn00527_c0(rev)	RXN2T__DASH__45__DASH__450__DASH__45__DASH__L2R_c0	rxn00527;rxn27524;rxn30444;rxn30445;rxn37937		covered
+aa_His	M00026	1	R01071	ATP phosphoribosyltransferase	K00765;K02502	gene_8706	gene_8706:K00765(6.18,rank1)	c0:rxn00789_c0		rxn00789;rxn19213		covered
+aa_His	M00026	2	R04035	phosphoribosyl-ATP pyrophosphohydrolase	K01523;K11755;K14152	gene_404	gene_404:K14152(1.26,rank1)	c0:rxn02834_c0		rxn02834;rxn19898		covered
+aa_His	M00026	3	R04037	phosphoribosyl-AMP cyclohydrolase	K01496;K11755;K14152	gene_404	gene_404:K14152(1.26,rank1)	c0:rxn02835_c0		rxn02835;rxn19893;rxn30697		covered
+aa_His	M00026	4	R04640	phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase	K01814;K24017	gene_1081	gene_1081:K01814(1.23,rank1)	c0:rxn03175_c0		rxn03175;rxn20608		covered
+aa_His	M00026	5	R04558	imidazole glycerol-phosphate synthase	K01663;K02500;K02501	gene_5629	gene_5629:K01663(2.58,rank1)	c0:rxn19830_c0		rxn03135;rxn19830		covered
+aa_His	M00026	6	R03457	imidazoleglycerol-phosphate dehydratase; imidazoleglycerol-phosphate dehydratase / histidi	K01089;K01693	gene_1941	gene_1941:K01693(1.04,rank1)	c0:rxn02473_c0		rxn02473;rxn19924;rxn30708		covered
+aa_His	M00026	7	R03243	histidinol-phosphate aminotransferase	K00817	gene_10065	gene_10065:K00817(1.31,rank1)	c0:rxn27926_c0		rxn02320;rxn27926;rxn33284;rxn38148		covered
+aa_His	M00026	8	R03013	histidinol-phosphatase; imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase	K01089;K04486;K05602;K18649;K28842	gene_10155	gene_10155:K04486(2.31,rank1)	c0:rxn02160_c0		rxn02160;rxn27927;rxn30698		covered
+aa_His	M00026	9	R03012	histidinol dehydrogenase	K00013;K14152	gene_404	gene_404:K14152(1.26,rank1)	c0:rxn00859_c0[lump],rxn02159_c0		rxn02159;rxn19896		covered
+aa_His	M00026	10	R01163	histidinol dehydrogenase	K00013;K14152	gene_404	gene_404:K14152(1.26,rank1)	c0:rxn00859_c0[lump],rxn00863_c0		rxn00863;rxn19892		covered
+aa_Arg	M00028	1	R00259	amino-acid N-acetyltransferase; bifunctional N-acetylglutamate synthase/kinase; glutamate 	K00618;K00619;K00620;K14681;K14682;K22477;K22478	gene_3957 or gene_5648	gene_3957:K00620(2.98,rank1);gene_5648:K00618(1.49,rank1)	c0:rxn00192_c0,rxn01636_c0		rxn00192;rxn30107;rxn33610		covered
+aa_Arg	M00028	2	R02649	N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase; acetylglutamate kina	K00930;K12659;K22478	gene_7558	gene_7558:K12659(1.94,rank1)	c0:rxn01917_c0; m0:rxn01917_m0		rxn01917;rxn27669;rxn30332		covered
+aa_Arg	M00028	3	R03443	N-acetyl-gamma-glutamyl-phosphate reductase; N-acetyl-gamma-glutamyl-phosphate reductase /	K00145;K12659	gene_7558	gene_7558:K12659(1.94,rank1)	c0:rxn02465_c0(rev); m0:rxn30339_m0		rxn02465;rxn28002;rxn30339		covered
+aa_Arg	M00028	4	R02283	acetylornithine aminotransferase	K00818;K00821	gene_948	gene_948:K00818(1.18,rank1)	c0:rxn01637_c0; m0:rxn01637_m0		rxn01637;rxn27671;rxn30089		covered
+aa_Arg	M00028	5	R00669 R02282	acetylornithine deacetylase; aminoacylase; glutamate N-acetyltransferase / amino-acid N-ac	K00620;K01438;K14677	gene_3957	gene_3957:K00620(2.98,rank1)	c0:rxn01636_c0		rxn00469;rxn01636;rxn27670;rxn30596;rxn38121		covered
+aa_Lys	M00030	1	R00271	homocitrate synthase	K01655	gene_9177	gene_9177:K01655(2.06,rank1)	c0:rxn00202_c0(rev)		rxn00202;rxn30154;rxn30391		covered
+aa_Lys	M00030	2	R03444	homoaconitase	K17450	gene_6059	gene_6059:K17450(1.13,rank1)	c0:rxn02466_c0		rxn02466		covered
+aa_Lys	M00030	3	R04371	homoaconitate hydratase	K01705	gene_6826	gene_6826:K01705(2.35,rank1)	c0:rxn03034_c0(rev); m0:rxn03034_m0		rxn03034		covered
+aa_Lys	M00030	4	R01934	homoisocitrate dehydrogenase	K05824	gene_943	gene_943:K05824(1.29,rank1)	c0:rxn01419_c0; m0:rxn01419_m0(rev)		rxn01419;rxn30153		covered
+aa_Lys	M00030	5	R01939	2-aminoadipate transaminase	K00838	gene_618 or gene_1558	gene_618:K00838(1.51,rank1);gene_1558:K00838(1.20,rank1)	c0:rxn01423_c0(rev)		rxn01423;rxn17384		covered
+aa_Lys	M00030	6	R03098	L-2-aminoadipate reductase	K00143	gene_10117	gene_10117:K00143(2.21,rank1)	c0:r__DASH__0650_c0[lump],r__DASH__0651_c0[lump]; m0:rxn02226_m0[lump],rxn02227_m0[lump]	rxn02224_c0	rxn02224		covered
+aa_Lys	M00030	7	R04863	L-2-aminoadipate reductase	K00143	gene_10117	gene_10117:K00143(2.21,rank1)	c0:r__DASH__0650_c0[lump],r__DASH__0651_c0[lump]; m0:rxn02226_m0[lump],rxn02227_m0[lump]		rxn06802		covered
+aa_Lys	M00030	8	R04390	L-2-aminoadipate reductase	K00143	gene_10117	gene_10117:K00143(2.21,rank1)	c0:r__DASH__0650_c0[lump],r__DASH__0651_c0[lump]; m0:rxn02226_m0[lump],rxn02227_m0[lump]		rxn06675		covered
+aa_Lys	M00030	9	R02315	saccharopine dehydrogenase (NADP+, L-glutamate forming)	K00293;K24034	gene_10427 or gene_10444	gene_10427:K24034(1.42,rank2);gene_10444:K24034(1.10,rank2)	c0:rxn01663_c0(rev)		rxn01663		covered
+aa_Lys	M00030	10	R00715	saccharopine dehydrogenase, L-lysine forming	K00290	gene_6044	gene_6044:K00290(2.83,rank1)	c0:rxn00510_c0; m0:rxn00510_m0		rxn00510		covered
+aa_Lys	M00433	1	R00271	homocitrate synthase	K01655	gene_9177	gene_9177:K01655(2.06,rank1)	c0:rxn00202_c0(rev)		rxn00202;rxn30154;rxn30391		covered
+aa_Lys	M00433	2	R03444	homoaconitase	K01705;K16792;K16793;K17450	gene_6059 or gene_6826	gene_6059:K17450(1.13,rank1);gene_6826:K01705(2.35,rank1)	c0:rxn02466_c0		rxn02466		covered
+aa_Lys	M00433	3	R04371	homoaconitase	K01705;K16792;K16793;K17450	gene_6059 or gene_6826	gene_6059:K17450(1.13,rank1);gene_6826:K01705(2.35,rank1)	c0:rxn03034_c0(rev); m0:rxn03034_m0		rxn03034		covered
+aa_Lys	M00433	4	R09720	homoaconitase	K01705;K16792;K16793;K17450	gene_6059 or gene_6826	gene_6059:K17450(1.13,rank1);gene_6826:K01705(2.35,rank1)			rxn16566		missing_not_in_template
+aa_Lys	M00433	5	R01934	homoisocitrate dehydrogenase	K05824	gene_943	gene_943:K05824(1.29,rank1)	c0:rxn01419_c0; m0:rxn01419_m0(rev)		rxn01419;rxn30153		covered
+aa_Ile	M00570	1	R00996	threonine dehydratase	K01754;K17989	gene_1280 or gene_2244 or gene_5192	gene_1280:K01754(1.42,rank1);gene_2244:K17989(1.20,rank1);gene_5192:K01754(1.91,rank1)	c0:rxn00737_c0; m0:rxn00737_m0		rxn00737;rxn29011;rxn30064;rxn30143;rxn30440;rxn35533		covered
+aa_Ile	M00570	2	R08648	acetolactate synthase	K01652;K01653;K11258	gene_1706 or gene_4901	gene_1706:K01652(1.45,rank1);gene_4901:K01653(5.36,rank1)	c0:rxn08043_c0; m0:rxn08043_m0,rxn30333_m0		rxn08043;rxn19030;rxn27667;rxn30333		covered
+aa_Ile	M00570	3	R05069	ketol-acid reductoisomerase	K00053	gene_2386 or gene_5588	gene_2386:K00053(8.01,rank1);gene_5588:K00053(3.55,rank1)	c0:rxn08764_c0[lump]		rxn03436;rxn32760;rxn32797;rxn32798;rxn35529		covered
+aa_Ile	M00570	4	R05068	ketol-acid reductoisomerase	K00053	gene_2386 or gene_5588	gene_2386:K00053(8.01,rank1);gene_5588:K00053(3.55,rank1)	c0:rxn08764_c0[lump]		rxn03435;rxn31980;rxn31981;rxn31982;rxn35531		covered
+aa_Ile	M00570	5	R05070	dihydroxy-acid dehydratase	K01687	gene_4696 or gene_8075	gene_4696:K01687(1.48,rank1);gene_8075:K01687(1.58,rank1)	c0:rxn03437_c0; m0:rxn03437_m0		rxn03437;rxn19545;rxn27818;rxn30145;rxn30658;rxn35528		covered
+aa_Ile	M00570	6	R02199	branched-chain amino acid aminotransferase	K00826	gene_5969 or gene_11116	gene_5969:K00826(2.59,rank1);gene_11116:K00826(2.20,rank1)	c0:rxn01575_c0		rxn01575;rxn19240;rxn27737;rxn38053		covered
+aa_Arg	M00844	1	R01398	ornithine carbamoyltransferase	K00611	gene_2799	gene_2799:K00611(1.59,rank1)	c0:rxn01019_c0; m0:rxn01019_m0		rxn01019;rxn20493;rxn28051		covered
+aa_Arg	M00844	2	R01954	argininosuccinate synthase	K01940	gene_3474	gene_3474:K01940(5.17,rank1)	c0:rxn01434_c0		rxn01434;rxn27717		covered
+aa_Arg	M00844	3	R01086	argininosuccinate lyase	K01755;K14681	gene_1789	gene_1789:K01755(4.17,rank1)	c0:rxn00802_c0		rxn00802;rxn27716		covered
+aa_Arg	M00845	1	R00259	K22478; bifunctional N-acetylglutamate synthase/kinase	K22478			c0:rxn00192_c0,rxn01636_c0		rxn00192;rxn30107;rxn33610		covered
+aa_Arg	M00845	2	R02649	K22478; bifunctional N-acetylglutamate synthase/kinase	K22478			c0:rxn01917_c0; m0:rxn01917_m0		rxn01917;rxn27669;rxn30332		covered
+aa_Arg	M00845	3	R03443	argC; N-acetyl-gamma-glutamyl-phosphate reductase	K00145	gene_7558	gene_7558:K00145(1.48,rank2)	c0:rxn02465_c0(rev); m0:rxn30339_m0		rxn02465;rxn28002;rxn30339		covered
+aa_Arg	M00845	4	R02283	argD; acetylornithine aminotransferase	K00821	gene_948	gene_948:K00821(1.04,rank2)	c0:rxn01637_c0; m0:rxn01637_m0		rxn01637;rxn27671;rxn30089		covered
+aa_Arg	M00845	5	R07245	argF; N-acetylornithine carbamoyltransferase	K09065					rxn05012		missing_no_gene
+aa_Arg	M00845	6	R09107	argE; acetylornithine deacetylase	K01438					rxn15972;rxn28377		missing_no_gene
+aa_Arg	M00845	7	R01954	argG; argininosuccinate synthase	K01940	gene_3474	gene_3474:K01940(5.17,rank1)	c0:rxn01434_c0		rxn01434;rxn27717		covered
+aa_Arg	M00845	8	R01086	argH; argininosuccinate lyase	K01755	gene_1789	gene_1789:K01755(4.17,rank1)	c0:rxn00802_c0		rxn00802;rxn27716		covered
+aa_Arg	map00220_CPSA	1	R00575	carbamoyl-phosphate synthase large subunit (CPA2); carbamoyl-phosphate synthase small subu	K01955;K01956	gene_2833 or gene_5074 or gene_7251	gene_2833:K01955(1.01,rank3);gene_5074:K01956(1.01,rank1);gene_7251:K01955(1.04,rank1)	c0:rxn00414_c0; e0:r612_e0; m0:rxn00414_m0		rxn00414;rxn27743;rxn30627;rxn31216;rxn38060		covered
+aa_Glu	map00250_GDH	1	R00248 R00243	glutamate dehydrogenase; glutamate dehydrogenase (NAD(P)+); glutamate dehydrogenase (NADP+	K00261;K00262;K15371	gene_8581 or gene_12252	gene_8581:K15371(2.47,rank1);gene_12252:K00262(1.45,rank1)	c0:rxn00069_c0,rxn00182_c0(rev),rxn00184_c0(rev),rxn00191_c0; m0:rxn00260_m0(rev),rxn01637_m0(rev),rxn38254_m0(rev)		rxn00182;rxn00184;rxn19827;rxn27887;rxn30023;rxn30075;rxn30679;rxn33943;rxn34790;rxn34793;rxn34794		covered
+aa_Met	map00670_MTHFR	1	R07168	methylenetetrahydrofolate reductase (NADH) (fungal MET12/MET13)	K00297	gene_2154 or gene_3800	gene_2154:K00297(1.97,rank1);gene_3800:K00297(1.95,rank1)	c0:rxn04954_c0(rev); m0:rxn31870_m0		rxn04954;rxn17243;rxn35346		covered

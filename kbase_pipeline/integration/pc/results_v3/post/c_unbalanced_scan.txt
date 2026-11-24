@@ -1,0 +1,16 @@
+Set parameter TSPort to value 27070
+Set parameter TokenServer to value "lic-vmw-01.cels.anl.gov"
+Set parameter Threads to value 8
+Read parameters from file gurobi.env
+CADEAC_GFCA_e0	(0.0, 1000.0)	C_imb_fwd=0.6	C-creating_dir_open=fwd	gpr=gene_2190 or gene_4994 or gene	cellulose acetate anhydroglucose unit, DS=1.8 (GFCA; PLACEHOLDER DS (not measured; collaborator to provide)) + 1.8 H2O -
+CADEAC_SACA_e0	(0.0, 1000.0)	C_imb_fwd=0.9	C-creating_dir_open=fwd	gpr=gene_2190 or gene_4994 or gene	cellulose acetate anhydroglucose unit, DS=2.45 (SACA; PLACEHOLDER DS (not measured; collaborator to provide)) + 2.45 H2O
+R3464461346545RXN45GLYCYLGLYC_hbd9adead_e0	(0.0, 1000.0)	C_imb_fwd=-2	C-creating_dir_open=-	gpr=gene_7963	H2O + Glycylglycine --> Glycine
+RXN2T__DASH__45__DASH__54__DASH__45__DASH__L2R_c0	(0.0, 1000.0)	C_imb_fwd=-12	C-creating_dir_open=-	gpr=gene_8759	H2O + 3.0 UDP-glucose --> 3.0 UDP + 3.0 H+ + 1,3-beta-Glucan
+r0442_e0	(0.0, 1000.0)	C_imb_fwd=-6	C-creating_dir_open=-	gpr=gene_7884	H2O + Starch --> D-glucose
+r1050_e0	(0.0, 1000.0)	C_imb_fwd=-12	C-creating_dir_open=-	gpr=gene_9133	H2O + Mannan --> D-Mannose
+r1070_c0	(-1000.0, 1000.0)	C_imb_fwd=-1	C-creating_dir_open=rev	gpr=gene_7432 or gene_8198	NADPH + H+ + anthra[2,3-b]furo[3,2-d]furan-5,10-dione, 3a,12a-dihydro-4,6,8-trihydroxy-, (3aS-cis)- <=> NADP + 6-Demethy
+r1076_c0	(0.0, 1000.0)	C_imb_fwd=2	C-creating_dir_open=fwd	gpr=gene_11409	NADPH + O2 + 3.0 H+ + O-Methylsterigmatocystin --> NADP + Ethanol + Aflatoxin G1
+r1079_c0	(-1000.0, 1000.0)	C_imb_fwd=-1	C-creating_dir_open=rev	gpr=gene_7432 or gene_8198	NADPH + H+ + Versicolorin C <=> H2O + NADP + dihydrodemethylsterigmatocystin
+r__DASH__0007_c0	(-1000.0, 1000.0)	C_imb_fwd=12	C-creating_dir_open=fwd	gpr=gene_12376	UDP-glucose <=> UDP + H+ + 1,6-beta-D-Glucan
+rxn05913_c0	(0.0, 1000.0)	C_imb_fwd=-55	C-creating_dir_open=-	gpr=gene_6123	H2O + Dolichyl diphosphate --> Phosphate + 2.0 H+ + Dolichyl phosphate
+rxn06151_c0	(0.0, 1000.0)	C_imb_fwd=12	C-creating_dir_open=fwd	gpr=gene_7793	H2O + Chitin --> Acetate + H+ + Chitosan

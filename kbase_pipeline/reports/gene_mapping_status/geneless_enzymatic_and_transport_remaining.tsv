@@ -1,0 +1,367 @@
+model	reaction	name	category	db_ec	best_subthreshold_kofam	kegg_rn	kegg_rn_linked_assigned_genes(not EC-exact; not attached)	flux_at_optimum	equation
+Phchr4_2_v3	CO2tm_m0	Carbon dioxide transporter_m0	transport					-22.27973818	CO2 <=> CO2
+Phchr4_2_v3	H2Otm_c0	TRANS-RXNBWI-115401.ce.maizeexp.OH_OH_m0	transport					0.0	H2O <=> H2O
+Phchr4_2_v3	O2tm_m0	Oxygen transport_m0	transport					21.32091017	O2 <=> O2
+Phchr4_2_v3	rxf00176_c0	rxf00176_c	gapfilled					0.09234665	3 NADPH + 3 O2 + 3 H+ + 4-methylzymosterol --> 4 H2O + 3 NADP + CO2 + Zymosterol
+Phchr4_2_v3	rxf10325_m0	rxf10325_m	transport					0.01560897	S-Adenosyl-homocysteine --> S-Adenosyl-homocysteine
+Phchr4_2_v3	rxf10913_m0	rxf10913_m	transport					0.00780449	2-Hexaprenyl-6-methoxyphenol --> 2-Hexaprenyl-6-methoxyphenol
+Phchr4_2_v3	rxn00224_c0	protoheme ferro-lyase (protoporphyrin-forming)	gapfilled	4.99.1.1		R00310	gene_4930:K01772@8.632(rank1; protoporphyrin/coproporphyrin ferrochelatase [EC:4)	0.00780449	Protoporphyrin + Fe2+ --> Heme + 2 H+
+Phchr4_2_v3	rxn00333_c0	Glycolate:oxygen 2-oxidoreductase	gapfilled	1.1.3.15	gene_7293:K11517@0.931(EC 1.1.3.15)	R00475		0.02341346	O2 + Glycolate --> H2O2 + Glyoxalate
+Phchr4_2_v3	rxn00966_c0	chorismate pyruvate-lyase (4-hydroxybenzoate-forming)	gapfilled	4.1.3.40	gene_9084:K18240@0.093(EC 4.1.3.40)	R01302		-0.00780449	Pyruvate + 4-Hydroxybenzoate <-- Chorismate
+Phchr4_2_v3	rxn00979_c0	glycolaldehyde:NAD+ oxidoreductase	gapfilled	1.2.1.21	gene_4755:K07248@0.85(EC 1.2.1.21)	R01333		0.02341346	H2O + NAD + Glycolaldehyde --> NADH + 2 H+ + Glycolate
+Phchr4_2_v3	rxn02063_c0	squalene,NADPH:oxygen oxidoreductase (2,3-epoxidizing)	gapfilled	1.14.13.132|1.14.99.7		R02874	gene_2935:K00511@3.609(rank1; squalene monooxygenase [EC:1.14.14.17])	0.11543331	NADPH + O2 + H+ + Supraene --> H2O + NADP + Squalene 2,3-oxide
+Phchr4_2_v3	rxn02175_c0	ATP:pantetheine-4'-phosphate adenylyltransferase	gapfilled	2.7.7.3	gene_1638:K02201@0.962(EC 2.7.7.3)	R03035		0.01560897	ATP + Phosphopantetheine --> PPi + Dephospho-CoA
+Phchr4_2_v3	rxn03224_c0	S-adenosyl-L-methionine:3-hexaprenyl-4,5-dihydroxylate O-met	gapfilled	2.1.1.114	gene_3575:K00591@0.958(EC 2.1.1.114)	R04711		0.00780449	S-Adenosyl-L-methionine + 3-Hexaprenyl-4,5-dihydroxybenzoate --> S-Adenosyl-homocysteine + H+ + 3-Hexaprenyl-4-hydroxy-5-methoxybenzoate
+Phchr4_2_v3	rxn03911_c0	4,4-dimethyl-5a-cholesta-8,24-dien-3b-ol:NADP+ D14-oxidoredu	gapfilled	1.3.1.70	gene_8262:K00222@0.881(EC 1.3.1.70)	R05639		-0.09234665	NADP + 14-Demethyllanosterol <-- NADPH + H+ + 4,4-Dimethyl-5alpha-cholesta-8,14,24-trien-3beta-ol
+Phchr4_2_v3	rxn04680_c0	R06866	gapfilled	4.1.1.-		R06866	gene_6669:K18586@8.119(rank1; 4-hydroxy-3-methoxy-5-polyprenylbenzoate decarboxy)	0.00780449	H+ + 3-Hexaprenyl-4-hydroxy-5-methoxybenzoate --> CO2 + 2-Hexaprenyl-6-methoxyphenol
+Phchr4_2_v3	rxn05039_c0	R07280	gapfilled	3.1.3.-|3.1.3.104	gene_4535:K20862@0.673(EC 3.1.3.104)	R07280		0.01560405	H2O + 5-Amino-6--5-phosphoribitylaminouracil --> Phosphate + 4--1-D-Ribitylamino-5-aminouracil
+Phchr4_2_v3	rxn05104_c0	S-methyl-5-thio-D-ribulose-1-phosphate hydro-lyase	gapfilled	4.2.1.109		R07392		0.00780449	methylthioribulose-1-phosphate --> H2O + 2,3-diketo5-methylthio-1-phosphopentane
+Phchr4_2_v3	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00780449	Ca2+ + H+ <-- Ca2+ + H+
+Phchr4_2_v3	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Phchr4_2_v3	rxn11683_c0	R07509	gapfilled	1.14.13.72		R07509	gene_2827:K07750@1.333(rank1; methylsterol monooxygenase [EC:1.14.18.9])	0.09234665	3 NADPH + 3 O2 + 2 H+ + 14-Demethyllanosterol --> 4 H2O + 3 NADP + 4alpha-Methylzymosterol-4-carboxylate
+Phchr4_2_v3	rxn12510_c0	ATP:pantothenate 4'-phosphotransferase	gapfilled	2.7.1.33	gene_6220:K09680@0.967(EC 2.7.1.33)	R03018		0.01560897	ATP + PAN --> ADP + H+ + 4-phosphopantothenate
+Phchr4_2_v3	rxn13204_c0	3-Hexaprenyl-4,5-dihydroxybenzoate hydroxylase, mitochondria	gapfilled	null				0.00780449	0.5 O2 + 3-Hexaprenyl-4-hydroxybenzoate --> 3-Hexaprenyl-4,5-dihydroxybenzoate
+Phchr4_2_v3	rxn13234_c0	C-22 sterol desaturase (NAD)	gapfilled	null				0.02308666	NADH + O2 + 5,7,24(28)-Ergostatrienol --> 2 H2O + NAD + 5,7,22,24(28)-Ergostatetraenol
+Caecom1_v2_bio1_nosterol_noheme	rxf00076_c0	rxf00076_c	gapfilled					0.00219538	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxf00235_c0	rxf00235_c	gapfilled					0.00219538	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+Caecom1_v2_bio1_nosterol_noheme	rxf11419_c0	rxf11419_c	transport					-0.00219538	NH4+ <-- NH4+ [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn00015_c0	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	gapfilled	2.5.1.44		R00018		0.00221633	2 Putrescine --> NH3 + Homospermidine [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn00029_c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 	gapfilled	4.2.1.24		R00036		0.00886534	2 5-Aminolevulinate [c0] --> 2 H2O + H+ + Porphobilinogen [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn00048_c0	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	gapfilled	2.5.1.9		R00066		0.00442774	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn00060_c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-	gapfilled	2.5.1.61|4.3.1.8	gene_102:K01749@0.118(EC 2.5.1.61)	R00084		0.00221633	H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn00196_c0	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	gapfilled	1.2.1.26|1.2.1.3	gene_5496:K28615@0.559(EC 1.2.1.3); gene_2630:K19588@0.327(EC 1.2.1.26)	R00264		0.00664691	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+Caecom1_v2_bio1_nosterol_noheme	rxn00339_c0	L-Aspartate:ammonia ligase (ADP-forming)	gapfilled	6.3.1.4		R00482		0.076734	ATP + NH3 + L-Aspartate --> ADP + Phosphate + H+ + L-Asparagine
+Caecom1_v2_bio1_nosterol_noheme	rxn00438_c0	ATP:thiamin-phosphate phosphotransferase	gapfilled	2.7.4.16	gene_6229:K00946@0.25(EC 2.7.4.16)	R00617		0.00219538	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+Caecom1_v2_bio1_nosterol_noheme	rxn00509_c0	Succinate-semialdehyde:NADP+ oxidoreductase	gapfilled	1.2.1.16|1.2.1.79	gene_2630:K00135@0.458(EC 1.2.1.16); gene_2630:K00135@0.458(EC 1.2.1.79)	R00714		0.00219538	H2O + NADP + 4-Oxobutanoate [c0] --> NADPH + Succinate + 2 H+
+Caecom1_v2_bio1_nosterol_noheme	rxn00599_c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	gapfilled	2.3.1.37	gene_6346:K00643@0.525(EC 2.3.1.37)	R00830		0.01773068	Glycine + H+ + Succinyl-CoA [c0] --> CoA + CO2 + 5-Aminolevulinate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn00800_c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R01083		0.05918589	Adenylosuccinate --> AMP + Fumarate
+Caecom1_v2_bio1_nosterol_noheme	rxn00910_c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	gapfilled	1.5.1.20	gene_1119:K25009@0.374(EC 1.5.1.20)	R01224	gene_1119:K25004@1.061(rank2; methylenetetrahydrofolate reductase (NADPH) [EC:1.)	-0.00221633	NADP + 5-Methyltetrahydrofolate <-- NADPH + H+ + 5-10-Methylenetetrahydrofolate
+Caecom1_v2_bio1_nosterol_noheme	rxn00974_c0	citrate hydro-lyase (cis-aconitate-forming)	gapfilled	4.2.1.3|4.2.1.4	gene_15839:K01681@0.767(EC 4.2.1.3)	R01325		0.30729799	Citrate_c0 --> H2O + cis-Aconitate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn01204_c0	4-aminobutanoate:2-oxoglutarate aminotransferase	gapfilled	2.6.1.19	gene_3261:K00823@0.68(EC 2.6.1.19)	R01648		0.00219538	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn01257_c0	chorismate:L-glutamine aminotransferase	gapfilled	2.6.1.85	gene_2301:K01664@0.895(EC 2.6.1.85)	R01716		0.00664691	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn01307_c0	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	gapfilled	4.1.2.18|4.1.2.28		R01784		-0.00664691	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn01361_c0	(S)-dihydroorotate:NAD+ oxidoreductase	gapfilled	1.3.1.14|1.3.3.2	gene_2837:K17828@0.541(EC 1.3.1.14)	R01869		0.03261852	NAD + S-Dihydroorotate --> NADH + H+ + Orotate
+Caecom1_v2_bio1_nosterol_noheme	rxn01388_c0	isocitrate hydro-lyase (cis-aconitate-forming)	gapfilled	4.2.1.3	gene_15839:K01681@0.767(EC 4.2.1.3)	R01900		-0.30729799	Isocitrate <-- H2O + cis-Aconitate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn01405_c0	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	gapfilled	2.5.1.44|2.5.1.45		R01919		-0.00221633	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn01633_c0	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	gapfilled	4.2.1.141|4.2.1.43	gene_1794:K14259@0.196(EC 4.2.1.141)	R02278		0.00664691	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn02264_c0	Hydroxymethylbilane hydro-lyase(cyclizing)	gapfilled	4.2.1.75	gene_10745:K13543@0.036(EC 4.2.1.75)	R03165		0.00221633	Hydroxymethylbilane [c0] --> H2O + UroporphyrinogenIII [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn02287_c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	gapfilled	2.1.1.107	gene_9594:K02496@0.31(EC 2.1.1.107)	R03194		0.00221633	2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn02475_c0	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	gapfilled	3.5.4.26	gene_9392:K11752@0.712(EC 3.5.4.26)	R03459		0.00442774	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+Caecom1_v2_bio1_nosterol_noheme	rxn03136_c0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R04559		0.05085949	SAICAR --> H+ + Fumarate + AICAR
+Caecom1_v2_bio1_nosterol_noheme	rxn03841_c0	4-amino-4-deoxychorismate pyruvate-lyase	gapfilled	4.1.3.38	gene_2300:K03342@0.512(EC 4.1.3.38)	R05553		0.00664691	ADC [c0] --> Pyruvate + H+ + ABEE_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn04786_c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	gapfilled	2.6.1.-|2.6.1.76	gene_3261:K00836@0.673(EC 2.6.1.76)	R06977		0.00221633	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn05040_c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	gapfilled	4.1.99.12	gene_9752:K14652@0.563(EC 4.1.99.12)	R07281		0.00885549	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn05148_c0	heme transport (Fungi template rxn05148)	transport	null				0.0	H2O + ATP + Heme_e0 --> ADP + Phosphate + Heme + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05150_c0	zinc transport via ABC system	transport	3.A.1.15.-|7.2.2.s				0.00221633	H2O + ATP + Zn2+ [e0] --> ADP + Phosphate + Zn2+_c0 + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05219_c0	nonpolar-amino-acid-transporting ATPase	transport	3.6.3.22				0.02905662	H2O + ATP + L-Methionine --> ADP + Phosphate + L-Methionine + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05221_c0	Na+/Proline-L symporter	transport	null				0.0575505	L-Proline + Na+ --> L-Proline + Na+
+Caecom1_v2_bio1_nosterol_noheme	rxn05237_c0	ATP phosphohydrolase (polar-amino-acid-importing)	transport	3.6.3.21				0.02359521	H2O + ATP + L-Cysteine --> ADP + Phosphate + H+ + L-Cysteine
+Caecom1_v2_bio1_nosterol_noheme	rxn05243_c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	transport	null				0.11203809	H+ + L-Leucine --> H+ + L-Leucine
+Caecom1_v2_bio1_nosterol_noheme	rxn05255_c0	folate transport via proton simport	transport	null				2.1e-06	H+ + Folate --> H+ + Folate_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn05292_c0	TRANS-RXNBWI-115528.ce	transport	null				0.00221633	fe3 --> fe3
+Caecom1_v2_bio1_nosterol_noheme	rxn05313_c0	phosphate transport in/out via three Na+ symporter	transport	2.A.58.-.-				0.0945667	Phosphate + 3 Na+ --> Phosphate + 3 Na+
+Caecom1_v2_bio1_nosterol_noheme	rxn05467_m0	cpd00011 diffusion m0<->c0	transport	null				-30.7831138	CO2 <=> CO2
+Caecom1_v2_bio1_nosterol_noheme	rxn05488_c0	acetate/H+ symport e0<->c0	transport	2.A.1.13.-				-15.41891584	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05488_m0	acetate/H+ symport c0<->m0	transport	2.A.1.13.-				-15.41672047	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00221633	Ca2+ + H+ <-- Ca2+ + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05555_c0	iron (II) transport via ABC system	transport	null				0.00443267	H2O + ATP + Fe2+ --> ADP + Phosphate + H+ + Fe2+
+Caecom1_v2_bio1_nosterol_noheme	rxn05559_c0	formate/H+ symport e0<->c0	transport	null				-0.06331056	Formate + H+ <=> Formate + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05559_m0	formate/H+ symport c0<->m0	transport	null				-0.05032713	Formate + H+ <=> Formate_m0 + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05596_c0	TRANS-RXNBWI-115525.ce.maizeexp.K+_K+	transport	2.A.37.-.-				-0.00221633	H+ + K+ <-- H+ + K+
+Caecom1_v2_bio1_nosterol_noheme	rxn05616_c0	TRANS-RXN-141.ce	transport	1.A.35.-.-				-0.00221633	Mg_c0 <-- Mg
+Caecom1_v2_bio1_nosterol_noheme	rxn05618_c0	manganese transport in via proton symport	transport	2.A.55.-.-				0.00221633	Mn2+ [e0] + H+ --> Mn2+_c0 + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Caecom1_v2_bio1_nosterol_noheme	rxn05654_c0	succinate/H+ symport e0<->c0	transport	2.A.56.-.-				-0.0392245	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn05654_m0	succinate/H+ symport c0<->m0	transport	2.A.56.-.-				0.0	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn07465_c0	L-2,4-diaminobutanoate carboxy-lyase	gapfilled	4.1.1.86	gene_7666:K13745@0.597(EC 4.1.1.86)	R07650		0.00221633	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+Caecom1_v2_bio1_nosterol_noheme	rxn08131_c0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase	gapfilled	null				0.00219538	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+Caecom1_v2_bio1_nosterol_noheme	rxn08350_c0	D-lactate/H+ symport e0<->c0	transport	null				0.0	H+ + D-Lactate <=> H+ + D-Lactate
+Caecom1_v2_bio1_nosterol_noheme	rxn08427_c0	ethanol/H+ symport e0<->c0	transport	null				0.0	H+ + Ethanol <=> H+ + Ethanol
+Caecom1_v2_bio1_nosterol_noheme	rxn08691_c0	H2 diffusion c0<->e0	transport	null				30.73278667	H2_c0 <=> H2_e0
+Caecom1_v2_bio1_nosterol_noheme	rxn08691_m0	H2 diffusion c0<->m0	transport	null				30.73278667	H2_m0 <=> H2_c0
+Caecom1_v2_bio1_nosterol_noheme	rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	transport	null				-46.2501614	H+ <=> H+
+Caecom1_v2_bio1_nosterol_noheme	rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	transport	null				30.83344093	Phosphate <=> Phosphate
+Caecom1_v2_bio1_nosterol_noheme	rxn09646_c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn0	transport	null				0.0	Ergosterol <=> Ergosterol
+Caecom1_v2_bio1_nosterol_noheme	rxn09657_c0	Thiamine transporter	transport	null				2.096e-05	H+ + Thiamin --> H+ + Thiamin
+Caecom1_v2_bio1_nosterol_noheme	rxn09674_c0	TRANS-RXN-58.cp	transport	null				0.10720192	L-Lysine + H+ --> L-Lysine + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn09739_c0	malate/Pi antiport c0<->m0 (only added if the draft has no m	transport	null				15.41672047	Phosphate + L-Malate <=> Phosphate + L-Malate
+Caecom1_v2_bio1_nosterol_noheme	rxn10473_c0	chloride (Cl-1) transport via diffusion (extracellular to pe	transport	null				-0.00221633	Cl- <-- Cl-
+Caecom1_v2_bio1_nosterol_noheme	rxn10474_c0	cobalt (Co+2) transport via diffusion (extracellular to peri	transport	null				-0.00221633	Co2+_c0 <-- Co2+ [e0]
+Caecom1_v2_bio1_nosterol_noheme	rxn10481_c0	Copper transport via ABC system	transport	null				0.00221633	H2O + ATP + Cu2+ --> ADP + Phosphate + Cu2+ + H+
+Caecom1_v2_bio1_nosterol_noheme	rxn10621_c0	sirohydrochlorin dehydrogenase (NAD)	gapfilled	null				0.00221633	NAD + Precorrin 2 [c0] --> NADH + 2 H+ + sirohydrochlorin 2 [c0]
+Caecom1_v2_bio1_nosterol_noheme	rxn10623_c0	sirohydrochlorin ferrochetalase	gapfilled	null				0.00221633	Fe2+ + sirohydrochlorin 2 [c0] --> 2 H+ + Siroheme
+Caecom1_v2_bio1_nosterol_noheme	rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	transport	null				15.41672047	ATP + ADP <=> ATP + ADP
+Caecom1_v2_bio1_nosterol_hemin	rxf00076_c0	rxf00076_c	gapfilled					0.00218992	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxf00235_c0	rxf00235_c	gapfilled					0.00218992	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+Caecom1_v2_bio1_nosterol_hemin	rxf11419_c0	rxf11419_c	transport					-0.00218992	NH4+ <-- NH4+ [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn00015_c0	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	gapfilled	2.5.1.44		R00018		0.00221087	2 Putrescine --> NH3 + Homospermidine [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn00029_c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 	gapfilled	4.2.1.24		R00036		0.0088435	2 5-Aminolevulinate [c0] --> 2 H2O + H+ + Porphobilinogen [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn00048_c0	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	gapfilled	2.5.1.9		R00066		0.00441682	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn00060_c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-	gapfilled	2.5.1.61|4.3.1.8	gene_102:K01749@0.118(EC 2.5.1.61)	R00084		0.00221087	H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn00196_c0	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	gapfilled	1.2.1.26|1.2.1.3	gene_5496:K28615@0.559(EC 1.2.1.3); gene_2630:K19588@0.327(EC 1.2.1.26)	R00264		0.00663053	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+Caecom1_v2_bio1_nosterol_hemin	rxn00339_c0	L-Aspartate:ammonia ligase (ADP-forming)	gapfilled	6.3.1.4		R00482		0.07654495	ATP + NH3 + L-Aspartate --> ADP + Phosphate + H+ + L-Asparagine
+Caecom1_v2_bio1_nosterol_hemin	rxn00438_c0	ATP:thiamin-phosphate phosphotransferase	gapfilled	2.7.4.16	gene_6229:K00946@0.25(EC 2.7.4.16)	R00617		0.00218992	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+Caecom1_v2_bio1_nosterol_hemin	rxn00509_c0	Succinate-semialdehyde:NADP+ oxidoreductase	gapfilled	1.2.1.16|1.2.1.79	gene_2630:K00135@0.458(EC 1.2.1.16); gene_2630:K00135@0.458(EC 1.2.1.79)	R00714		0.00218992	H2O + NADP + 4-Oxobutanoate [c0] --> NADPH + Succinate + 2 H+
+Caecom1_v2_bio1_nosterol_hemin	rxn00599_c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	gapfilled	2.3.1.37	gene_6346:K00643@0.525(EC 2.3.1.37)	R00830		0.01768699	Glycine + H+ + Succinyl-CoA [c0] --> CoA + CO2 + 5-Aminolevulinate [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn00800_c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R01083		0.05904006	Adenylosuccinate --> AMP + Fumarate
+Caecom1_v2_bio1_nosterol_hemin	rxn00910_c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	gapfilled	1.5.1.20	gene_1119:K25009@0.374(EC 1.5.1.20)	R01224	gene_1119:K25004@1.061(rank2; methylenetetrahydrofolate reductase (NADPH) [EC:1.)	-0.00221087	NADP + 5-Methyltetrahydrofolate <-- NADPH + H+ + 5-10-Methylenetetrahydrofolate
+Caecom1_v2_bio1_nosterol_hemin	rxn00973_c0	citrate hydroxymutase	gapfilled	4.2.1.3	gene_15839:K01681@0.767(EC 4.2.1.3)	R01324		0.30654087	Citrate_c0 --> Isocitrate
+Caecom1_v2_bio1_nosterol_hemin	rxn01204_c0	4-aminobutanoate:2-oxoglutarate aminotransferase	gapfilled	2.6.1.19	gene_3261:K00823@0.68(EC 2.6.1.19)	R01648		0.00218992	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn01257_c0	chorismate:L-glutamine aminotransferase	gapfilled	2.6.1.85	gene_2301:K01664@0.895(EC 2.6.1.85)	R01716		0.00663053	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn01307_c0	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	gapfilled	4.1.2.18|4.1.2.28		R01784		-0.00663053	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn01361_c0	(S)-dihydroorotate:NAD+ oxidoreductase	gapfilled	1.3.1.14|1.3.3.2	gene_2837:K17828@0.541(EC 1.3.1.14)	R01869		0.03253815	NAD + S-Dihydroorotate --> NADH + H+ + Orotate
+Caecom1_v2_bio1_nosterol_hemin	rxn01405_c0	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	gapfilled	2.5.1.44|2.5.1.45		R01919		-0.00221087	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn01633_c0	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	gapfilled	4.2.1.141|4.2.1.43	gene_1794:K14259@0.196(EC 4.2.1.141)	R02278		0.00663053	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn02264_c0	Hydroxymethylbilane hydro-lyase(cyclizing)	gapfilled	4.2.1.75	gene_10745:K13543@0.036(EC 4.2.1.75)	R03165		0.00221087	Hydroxymethylbilane [c0] --> H2O + UroporphyrinogenIII [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn02287_c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	gapfilled	2.1.1.107	gene_9594:K02496@0.31(EC 2.1.1.107)	R03194		0.00221087	2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn02475_c0	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	gapfilled	3.5.4.26	gene_9392:K11752@0.712(EC 3.5.4.26)	R03459		0.00441682	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+Caecom1_v2_bio1_nosterol_hemin	rxn03136_c0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R04559		0.05073416	SAICAR --> H+ + Fumarate + AICAR
+Caecom1_v2_bio1_nosterol_hemin	rxn03841_c0	4-amino-4-deoxychorismate pyruvate-lyase	gapfilled	4.1.3.38	gene_2300:K03342@0.512(EC 4.1.3.38)	R05553		0.00663053	ADC [c0] --> Pyruvate + H+ + ABEE_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn04786_c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	gapfilled	2.6.1.-|2.6.1.76	gene_3261:K00836@0.673(EC 2.6.1.76)	R06977		0.00221087	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn05040_c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	gapfilled	4.1.99.12	gene_9752:K14652@0.563(EC 4.1.99.12)	R07281		0.00883365	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn05145_c0	phosphate-transporting ATPase	transport	3.6.3.27|3.A.1.7.-|7.3.2.1	gene_3576:K02036@0.638(EC 7.3.2.1)			0.09433371	H2O + ATP + Phosphate --> ADP + 2 Phosphate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05148_c0	heme transport (Fungi template rxn05148)	transport	null				0.00221087	H2O + ATP + Heme_e0 --> ADP + Phosphate + Heme + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05150_c0	zinc transport via ABC system	transport	3.A.1.15.-|7.2.2.s				0.00221087	H2O + ATP + Zn2+ [e0] --> ADP + Phosphate + Zn2+_c0 + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05219_c0	nonpolar-amino-acid-transporting ATPase	transport	3.6.3.22				0.02898503	H2O + ATP + L-Methionine --> ADP + Phosphate + L-Methionine + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05221_c0	Na+/Proline-L symporter	transport	null				0.05740871	L-Proline + Na+ --> L-Proline + Na+
+Caecom1_v2_bio1_nosterol_hemin	rxn05237_c0	ATP phosphohydrolase (polar-amino-acid-importing)	transport	3.6.3.21				0.02353703	H2O + ATP + L-Cysteine --> ADP + Phosphate + H+ + L-Cysteine
+Caecom1_v2_bio1_nosterol_hemin	rxn05243_c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	transport	null				0.11176205	H+ + L-Leucine --> H+ + L-Leucine
+Caecom1_v2_bio1_nosterol_hemin	rxn05255_c0	folate transport via proton simport	transport	null				2.1e-06	H+ + Folate --> H+ + Folate_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn05292_c0	TRANS-RXNBWI-115528.ce	transport	null				0.00221087	fe3 --> fe3
+Caecom1_v2_bio1_nosterol_hemin	rxn05305_c0	L-lysine transport out via proton antiport reversible	transport	null				-0.10693779	L-Lysine + H+ <-- L-Lysine + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05467_m0	cpd00011 diffusion m0<->c0	transport	null				-30.80362083	CO2 <=> CO2
+Caecom1_v2_bio1_nosterol_hemin	rxn05488_c0	acetate/H+ symport e0<->c0	transport	2.A.1.13.-				-15.42915025	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05488_m0	acetate/H+ symport c0<->m0	transport	2.A.1.13.-				-15.42696033	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00221087	Ca2+ + H+ <-- Ca2+ + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05555_c0	iron (II) transport via ABC system	transport	null				0.00442175	H2O + ATP + Fe2+ --> ADP + Phosphate + H+ + Fe2+
+Caecom1_v2_bio1_nosterol_hemin	rxn05559_c0	formate/H+ symport e0<->c0	transport	null				-0.06325123	Formate + H+ <=> Formate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05559_m0	formate/H+ symport c0<->m0	transport	null				-0.05029983	Formate + H+ <=> Formate_m0 + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05596_c0	TRANS-RXNBWI-115525.ce.maizeexp.K+_K+	transport	2.A.37.-.-				-0.00221087	H+ + K+ <-- H+ + K+
+Caecom1_v2_bio1_nosterol_hemin	rxn05616_c0	TRANS-RXN-141.ce	transport	1.A.35.-.-				-0.00221087	Mg_c0 <-- Mg
+Caecom1_v2_bio1_nosterol_hemin	rxn05618_c0	manganese transport in via proton symport	transport	2.A.55.-.-				0.00221087	Mn2+ [e0] + H+ --> Mn2+_c0 + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Caecom1_v2_bio1_nosterol_hemin	rxn05654_c0	succinate/H+ symport e0<->c0	transport	2.A.56.-.-				-0.0392245	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn05654_m0	succinate/H+ symport c0<->m0	transport	2.A.56.-.-				0.0	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn07465_c0	L-2,4-diaminobutanoate carboxy-lyase	gapfilled	4.1.1.86	gene_7666:K13745@0.597(EC 4.1.1.86)	R07650		0.00221087	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+Caecom1_v2_bio1_nosterol_hemin	rxn08131_c0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase	gapfilled	null				0.00218992	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+Caecom1_v2_bio1_nosterol_hemin	rxn08350_c0	D-lactate/H+ symport e0<->c0	transport	null				0.0	H+ + D-Lactate <=> H+ + D-Lactate
+Caecom1_v2_bio1_nosterol_hemin	rxn08427_c0	ethanol/H+ symport e0<->c0	transport	null				0.0	H+ + Ethanol <=> H+ + Ethanol
+Caecom1_v2_bio1_nosterol_hemin	rxn08691_c0	H2 diffusion c0<->e0	transport	null				30.753321	H2_c0 <=> H2_e0
+Caecom1_v2_bio1_nosterol_hemin	rxn08691_m0	H2 diffusion c0<->m0	transport	null				30.753321	H2_m0 <=> H2_c0
+Caecom1_v2_bio1_nosterol_hemin	rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	transport	null				-46.28088099	H+ <=> H+
+Caecom1_v2_bio1_nosterol_hemin	rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	transport	null				30.85392066	Phosphate <=> Phosphate
+Caecom1_v2_bio1_nosterol_hemin	rxn09646_c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn0	transport	null				0.0	Ergosterol <=> Ergosterol
+Caecom1_v2_bio1_nosterol_hemin	rxn09657_c0	Thiamine transporter	transport	null				2.096e-05	H+ + Thiamin --> H+ + Thiamin
+Caecom1_v2_bio1_nosterol_hemin	rxn09739_c0	malate/Pi antiport c0<->m0 (only added if the draft has no m	transport	null				15.42696033	Phosphate + L-Malate <=> Phosphate + L-Malate
+Caecom1_v2_bio1_nosterol_hemin	rxn10473_c0	chloride (Cl-1) transport via diffusion (extracellular to pe	transport	null				-0.00221087	Cl- <-- Cl-
+Caecom1_v2_bio1_nosterol_hemin	rxn10474_c0	cobalt (Co+2) transport via diffusion (extracellular to peri	transport	null				-0.00221087	Co2+_c0 <-- Co2+ [e0]
+Caecom1_v2_bio1_nosterol_hemin	rxn10481_c0	Copper transport via ABC system	transport	null				0.00221087	H2O + ATP + Cu2+ --> ADP + Phosphate + Cu2+ + H+
+Caecom1_v2_bio1_nosterol_hemin	rxn10621_c0	sirohydrochlorin dehydrogenase (NAD)	gapfilled	null				0.00221087	NAD + Precorrin 2 [c0] --> NADH + 2 H+ + sirohydrochlorin 2 [c0]
+Caecom1_v2_bio1_nosterol_hemin	rxn10623_c0	sirohydrochlorin ferrochetalase	gapfilled	null				0.00221087	Fe2+ + sirohydrochlorin 2 [c0] --> 2 H+ + Siroheme
+Caecom1_v2_bio1_nosterol_hemin	rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	transport	null				15.42696033	ATP + ADP <=> ATP + ADP
+Caecom1_v2_bio1_ergosterol_noheme	rxf00076_c0	rxf00076_c	gapfilled					0.00219538	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxf00235_c0	rxf00235_c	gapfilled					0.00219538	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+Caecom1_v2_bio1_ergosterol_noheme	rxf11419_c0	rxf11419_c	transport					-0.00219538	NH4+ <-- NH4+ [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn00015_c0	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	gapfilled	2.5.1.44		R00018		0.00221633	2 Putrescine --> NH3 + Homospermidine [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn00029_c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 	gapfilled	4.2.1.24		R00036		0.00886534	2 5-Aminolevulinate [c0] --> 2 H2O + H+ + Porphobilinogen [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn00048_c0	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	gapfilled	2.5.1.9		R00066		0.00442774	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn00060_c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-	gapfilled	2.5.1.61|4.3.1.8	gene_102:K01749@0.118(EC 2.5.1.61)	R00084		0.00221633	H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn00196_c0	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	gapfilled	1.2.1.26|1.2.1.3	gene_5496:K28615@0.559(EC 1.2.1.3); gene_2630:K19588@0.327(EC 1.2.1.26)	R00264		0.00664691	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn00339_c0	L-Aspartate:ammonia ligase (ADP-forming)	gapfilled	6.3.1.4		R00482		0.076734	ATP + NH3 + L-Aspartate --> ADP + Phosphate + H+ + L-Asparagine
+Caecom1_v2_bio1_ergosterol_noheme	rxn00438_c0	ATP:thiamin-phosphate phosphotransferase	gapfilled	2.7.4.16	gene_6229:K00946@0.25(EC 2.7.4.16)	R00617		0.00219538	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+Caecom1_v2_bio1_ergosterol_noheme	rxn00508_c0	Succinate-semialdehyde:NAD+ oxidoreductase	gapfilled	1.2.1.16|1.2.1.24	gene_2630:K00135@0.458(EC 1.2.1.16); gene_2630:K08324@0.269(EC 1.2.1.24)	R00713		0.00219538	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn00599_c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	gapfilled	2.3.1.37	gene_6346:K00643@0.525(EC 2.3.1.37)	R00830		0.01773068	Glycine + H+ + Succinyl-CoA [c0] --> CoA + CO2 + 5-Aminolevulinate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn00800_c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R01083		0.05918589	Adenylosuccinate --> AMP + Fumarate
+Caecom1_v2_bio1_ergosterol_noheme	rxn00974_c0	citrate hydro-lyase (cis-aconitate-forming)	gapfilled	4.2.1.3|4.2.1.4	gene_15839:K01681@0.767(EC 4.2.1.3)	R01325		0.30729799	Citrate_c0 --> H2O + cis-Aconitate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn01204_c0	4-aminobutanoate:2-oxoglutarate aminotransferase	gapfilled	2.6.1.19	gene_3261:K00823@0.68(EC 2.6.1.19)	R01648		0.00219538	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn01257_c0	chorismate:L-glutamine aminotransferase	gapfilled	2.6.1.85	gene_2301:K01664@0.895(EC 2.6.1.85)	R01716		0.00664691	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn01307_c0	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	gapfilled	4.1.2.18|4.1.2.28		R01784		-0.00664691	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn01361_c0	(S)-dihydroorotate:NAD+ oxidoreductase	gapfilled	1.3.1.14|1.3.3.2	gene_2837:K17828@0.541(EC 1.3.1.14)	R01869		0.03261852	NAD + S-Dihydroorotate --> NADH + H+ + Orotate
+Caecom1_v2_bio1_ergosterol_noheme	rxn01388_c0	isocitrate hydro-lyase (cis-aconitate-forming)	gapfilled	4.2.1.3	gene_15839:K01681@0.767(EC 4.2.1.3)	R01900		-0.30729799	Isocitrate <-- H2O + cis-Aconitate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn01405_c0	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	gapfilled	2.5.1.44|2.5.1.45		R01919		-0.00221633	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn01633_c0	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	gapfilled	4.2.1.141|4.2.1.43	gene_1794:K14259@0.196(EC 4.2.1.141)	R02278		0.00664691	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn02264_c0	Hydroxymethylbilane hydro-lyase(cyclizing)	gapfilled	4.2.1.75	gene_10745:K13543@0.036(EC 4.2.1.75)	R03165		0.00221633	Hydroxymethylbilane [c0] --> H2O + UroporphyrinogenIII [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn02287_c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	gapfilled	2.1.1.107	gene_9594:K02496@0.31(EC 2.1.1.107)	R03194		0.00221633	2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn02475_c0	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	gapfilled	3.5.4.26	gene_9392:K11752@0.712(EC 3.5.4.26)	R03459		0.00442774	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+Caecom1_v2_bio1_ergosterol_noheme	rxn03136_c0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R04559		0.05085949	SAICAR --> H+ + Fumarate + AICAR
+Caecom1_v2_bio1_ergosterol_noheme	rxn03841_c0	4-amino-4-deoxychorismate pyruvate-lyase	gapfilled	4.1.3.38	gene_2300:K03342@0.512(EC 4.1.3.38)	R05553		0.00664691	ADC [c0] --> Pyruvate + H+ + ABEE_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn04786_c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	gapfilled	2.6.1.-|2.6.1.76	gene_3261:K00836@0.673(EC 2.6.1.76)	R06977		0.00221633	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn04954_c0	5-methyltetrahydrofolate:NAD+ oxidoreductase	gapfilled	1.5.1.20	gene_1119:K25009@0.374(EC 1.5.1.20)	R07168	gene_1119:K00297@2.080(rank1; methylenetetrahydrofolate reductase (NADH) [EC:1.5)	-0.00221633	NAD + 5-Methyltetrahydrofolate <-- NADH + H+ + 5-10-Methylenetetrahydrofolate
+Caecom1_v2_bio1_ergosterol_noheme	rxn05040_c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	gapfilled	4.1.99.12	gene_9752:K14652@0.563(EC 4.1.99.12)	R07281		0.00885549	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn05148_c0	heme transport (Fungi template rxn05148)	transport	null				0.0	H2O + ATP + Heme_e0 --> ADP + Phosphate + Heme + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05150_c0	zinc transport via ABC system	transport	3.A.1.15.-|7.2.2.s				0.00221633	H2O + ATP + Zn2+ [e0] --> ADP + Phosphate + Zn2+_c0 + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05219_c0	nonpolar-amino-acid-transporting ATPase	transport	3.6.3.22				0.02905662	H2O + ATP + L-Methionine --> ADP + Phosphate + L-Methionine + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05237_c0	ATP phosphohydrolase (polar-amino-acid-importing)	transport	3.6.3.21				0.02359521	H2O + ATP + L-Cysteine --> ADP + Phosphate + H+ + L-Cysteine
+Caecom1_v2_bio1_ergosterol_noheme	rxn05243_c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	transport	null				0.11203809	H+ + L-Leucine --> H+ + L-Leucine
+Caecom1_v2_bio1_ergosterol_noheme	rxn05255_c0	folate transport via proton simport	transport	null				2.1e-06	H+ + Folate --> H+ + Folate_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn05292_c0	TRANS-RXNBWI-115528.ce	transport	null				0.00221633	fe3 --> fe3
+Caecom1_v2_bio1_ergosterol_noheme	rxn05305_c0	L-lysine transport out via proton antiport reversible	transport	null				-0.10720192	L-Lysine + H+ <-- L-Lysine + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05313_c0	phosphate transport in/out via three Na+ symporter	transport	2.A.58.-.-				0.0945667	Phosphate + 3 Na+ --> Phosphate + 3 Na+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05467_m0	cpd00011 diffusion m0<->c0	transport	null				-30.7831138	CO2 <=> CO2
+Caecom1_v2_bio1_ergosterol_noheme	rxn05488_c0	acetate/H+ symport e0<->c0	transport	2.A.1.13.-				-15.41891584	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05488_m0	acetate/H+ symport c0<->m0	transport	2.A.1.13.-				-15.41672047	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00221633	Ca2+ + H+ <-- Ca2+ + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05555_c0	iron (II) transport via ABC system	transport	null				0.00443267	H2O + ATP + Fe2+ --> ADP + Phosphate + H+ + Fe2+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05559_c0	formate/H+ symport e0<->c0	transport	null				-0.06331056	Formate + H+ <=> Formate + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05559_m0	formate/H+ symport c0<->m0	transport	null				-0.05032713	Formate + H+ <=> Formate_m0 + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05596_c0	TRANS-RXNBWI-115525.ce.maizeexp.K+_K+	transport	2.A.37.-.-				-0.00221633	H+ + K+ <-- H+ + K+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05616_c0	TRANS-RXN-141.ce	transport	1.A.35.-.-				-0.00221633	Mg_c0 <-- Mg
+Caecom1_v2_bio1_ergosterol_noheme	rxn05618_c0	manganese transport in via proton symport	transport	2.A.55.-.-				0.00221633	Mn2+ [e0] + H+ --> Mn2+_c0 + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05638_c0	TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO	transport	null				0.0575505	H+ + L-Proline --> H+ + L-Proline
+Caecom1_v2_bio1_ergosterol_noheme	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Caecom1_v2_bio1_ergosterol_noheme	rxn05654_c0	succinate/H+ symport e0<->c0	transport	2.A.56.-.-				-0.0392245	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn05654_m0	succinate/H+ symport c0<->m0	transport	2.A.56.-.-				0.0	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn07465_c0	L-2,4-diaminobutanoate carboxy-lyase	gapfilled	4.1.1.86	gene_7666:K13745@0.597(EC 4.1.1.86)	R07650		0.00221633	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+Caecom1_v2_bio1_ergosterol_noheme	rxn08131_c0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase	gapfilled	null				0.00219538	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+Caecom1_v2_bio1_ergosterol_noheme	rxn08350_c0	D-lactate/H+ symport e0<->c0	transport	null				0.0	H+ + D-Lactate <=> H+ + D-Lactate
+Caecom1_v2_bio1_ergosterol_noheme	rxn08427_c0	ethanol/H+ symport e0<->c0	transport	null				0.0	H+ + Ethanol <=> H+ + Ethanol
+Caecom1_v2_bio1_ergosterol_noheme	rxn08691_c0	H2 diffusion c0<->e0	transport	null				30.73278667	H2_c0 <=> H2_e0
+Caecom1_v2_bio1_ergosterol_noheme	rxn08691_m0	H2 diffusion c0<->m0	transport	null				30.73278667	H2_m0 <=> H2_c0
+Caecom1_v2_bio1_ergosterol_noheme	rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	transport	null				-46.2501614	H+ <=> H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	transport	null				30.83344093	Phosphate <=> Phosphate
+Caecom1_v2_bio1_ergosterol_noheme	rxn09646_c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn0	transport	null				0.03278099	Ergosterol <=> Ergosterol
+Caecom1_v2_bio1_ergosterol_noheme	rxn09657_c0	Thiamine transporter	transport	null				2.096e-05	H+ + Thiamin --> H+ + Thiamin
+Caecom1_v2_bio1_ergosterol_noheme	rxn09739_c0	malate/Pi antiport c0<->m0 (only added if the draft has no m	transport	null				15.41672047	Phosphate + L-Malate <=> Phosphate + L-Malate
+Caecom1_v2_bio1_ergosterol_noheme	rxn10473_c0	chloride (Cl-1) transport via diffusion (extracellular to pe	transport	null				-0.00221633	Cl- <-- Cl-
+Caecom1_v2_bio1_ergosterol_noheme	rxn10474_c0	cobalt (Co+2) transport via diffusion (extracellular to peri	transport	null				-0.00221633	Co2+_c0 <-- Co2+ [e0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn10481_c0	Copper transport via ABC system	transport	null				0.00221633	H2O + ATP + Cu2+ --> ADP + Phosphate + Cu2+ + H+
+Caecom1_v2_bio1_ergosterol_noheme	rxn10621_c0	sirohydrochlorin dehydrogenase (NAD)	gapfilled	null				0.00221633	NAD + Precorrin 2 [c0] --> NADH + 2 H+ + sirohydrochlorin 2 [c0]
+Caecom1_v2_bio1_ergosterol_noheme	rxn10623_c0	sirohydrochlorin ferrochetalase	gapfilled	null				0.00221633	Fe2+ + sirohydrochlorin 2 [c0] --> 2 H+ + Siroheme
+Caecom1_v2_bio1_ergosterol_noheme	rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	transport	null				15.41672047	ATP + ADP <=> ATP + ADP
+Caecom1_v2_bio1_ergosterol_hemin	rxf00076_c0	rxf00076_c	gapfilled					0.00218992	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxf00235_c0	rxf00235_c	gapfilled					0.00218992	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+Caecom1_v2_bio1_ergosterol_hemin	rxf11419_c0	rxf11419_c	transport					-0.00218992	NH4+ <-- NH4+ [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn00015_c0	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	gapfilled	2.5.1.44		R00018		0.00221087	2 Putrescine --> NH3 + Homospermidine [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn00029_c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 	gapfilled	4.2.1.24		R00036		0.0088435	2 5-Aminolevulinate [c0] --> 2 H2O + H+ + Porphobilinogen [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn00048_c0	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	gapfilled	2.5.1.9		R00066		0.00441682	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn00060_c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-	gapfilled	2.5.1.61|4.3.1.8	gene_102:K01749@0.118(EC 2.5.1.61)	R00084		0.00221087	H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn00196_c0	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	gapfilled	1.2.1.26|1.2.1.3	gene_5496:K28615@0.559(EC 1.2.1.3); gene_2630:K19588@0.327(EC 1.2.1.26)	R00264		0.00663053	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn00339_c0	L-Aspartate:ammonia ligase (ADP-forming)	gapfilled	6.3.1.4		R00482		0.07654495	ATP + NH3 + L-Aspartate --> ADP + Phosphate + H+ + L-Asparagine
+Caecom1_v2_bio1_ergosterol_hemin	rxn00438_c0	ATP:thiamin-phosphate phosphotransferase	gapfilled	2.7.4.16	gene_6229:K00946@0.25(EC 2.7.4.16)	R00617		0.00218992	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+Caecom1_v2_bio1_ergosterol_hemin	rxn00508_c0	Succinate-semialdehyde:NAD+ oxidoreductase	gapfilled	1.2.1.16|1.2.1.24	gene_2630:K00135@0.458(EC 1.2.1.16); gene_2630:K08324@0.269(EC 1.2.1.24)	R00713		0.00218992	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn00599_c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	gapfilled	2.3.1.37	gene_6346:K00643@0.525(EC 2.3.1.37)	R00830		0.01768699	Glycine + H+ + Succinyl-CoA [c0] --> CoA + CO2 + 5-Aminolevulinate [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn00800_c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R01083		0.05904006	Adenylosuccinate --> AMP + Fumarate
+Caecom1_v2_bio1_ergosterol_hemin	rxn00910_c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	gapfilled	1.5.1.20	gene_1119:K25009@0.374(EC 1.5.1.20)	R01224	gene_1119:K25004@1.061(rank2; methylenetetrahydrofolate reductase (NADPH) [EC:1.)	-0.00221087	NADP + 5-Methyltetrahydrofolate <-- NADPH + H+ + 5-10-Methylenetetrahydrofolate
+Caecom1_v2_bio1_ergosterol_hemin	rxn00973_c0	citrate hydroxymutase	gapfilled	4.2.1.3	gene_15839:K01681@0.767(EC 4.2.1.3)	R01324		0.30654087	Citrate_c0 --> Isocitrate
+Caecom1_v2_bio1_ergosterol_hemin	rxn01204_c0	4-aminobutanoate:2-oxoglutarate aminotransferase	gapfilled	2.6.1.19	gene_3261:K00823@0.68(EC 2.6.1.19)	R01648		0.00218992	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn01257_c0	chorismate:L-glutamine aminotransferase	gapfilled	2.6.1.85	gene_2301:K01664@0.895(EC 2.6.1.85)	R01716		0.00663053	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn01307_c0	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	gapfilled	4.1.2.18|4.1.2.28		R01784		-0.00663053	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn01361_c0	(S)-dihydroorotate:NAD+ oxidoreductase	gapfilled	1.3.1.14|1.3.3.2	gene_2837:K17828@0.541(EC 1.3.1.14)	R01869		0.03253815	NAD + S-Dihydroorotate --> NADH + H+ + Orotate
+Caecom1_v2_bio1_ergosterol_hemin	rxn01405_c0	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	gapfilled	2.5.1.44|2.5.1.45		R01919		-0.00221087	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn01633_c0	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	gapfilled	4.2.1.141|4.2.1.43	gene_1794:K14259@0.196(EC 4.2.1.141)	R02278		0.00663053	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn02264_c0	Hydroxymethylbilane hydro-lyase(cyclizing)	gapfilled	4.2.1.75	gene_10745:K13543@0.036(EC 4.2.1.75)	R03165		0.00221087	Hydroxymethylbilane [c0] --> H2O + UroporphyrinogenIII [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn02287_c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	gapfilled	2.1.1.107	gene_9594:K02496@0.31(EC 2.1.1.107)	R03194		0.00221087	2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn02475_c0	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	gapfilled	3.5.4.26	gene_9392:K11752@0.712(EC 3.5.4.26)	R03459		0.00441682	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+Caecom1_v2_bio1_ergosterol_hemin	rxn03136_c0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R04559		0.05073416	SAICAR --> H+ + Fumarate + AICAR
+Caecom1_v2_bio1_ergosterol_hemin	rxn03841_c0	4-amino-4-deoxychorismate pyruvate-lyase	gapfilled	4.1.3.38	gene_2300:K03342@0.512(EC 4.1.3.38)	R05553		0.00663053	ADC [c0] --> Pyruvate + H+ + ABEE_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn04786_c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	gapfilled	2.6.1.-|2.6.1.76	gene_3261:K00836@0.673(EC 2.6.1.76)	R06977		0.00221087	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn05040_c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	gapfilled	4.1.99.12	gene_9752:K14652@0.563(EC 4.1.99.12)	R07281		0.00883365	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn05145_c0	phosphate-transporting ATPase	transport	3.6.3.27|3.A.1.7.-|7.3.2.1	gene_3576:K02036@0.638(EC 7.3.2.1)			0.09433371	H2O + ATP + Phosphate --> ADP + 2 Phosphate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05148_c0	heme transport (Fungi template rxn05148)	transport	null				0.00221087	H2O + ATP + Heme_e0 --> ADP + Phosphate + Heme + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05150_c0	zinc transport via ABC system	transport	3.A.1.15.-|7.2.2.s				0.00221087	H2O + ATP + Zn2+ [e0] --> ADP + Phosphate + Zn2+_c0 + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05219_c0	nonpolar-amino-acid-transporting ATPase	transport	3.6.3.22				0.02898503	H2O + ATP + L-Methionine --> ADP + Phosphate + L-Methionine + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05237_c0	ATP phosphohydrolase (polar-amino-acid-importing)	transport	3.6.3.21				0.02353703	H2O + ATP + L-Cysteine --> ADP + Phosphate + H+ + L-Cysteine
+Caecom1_v2_bio1_ergosterol_hemin	rxn05243_c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	transport	null				0.11176205	H+ + L-Leucine --> H+ + L-Leucine
+Caecom1_v2_bio1_ergosterol_hemin	rxn05255_c0	folate transport via proton simport	transport	null				2.1e-06	H+ + Folate --> H+ + Folate_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn05292_c0	TRANS-RXNBWI-115528.ce	transport	null				0.00221087	fe3 --> fe3
+Caecom1_v2_bio1_ergosterol_hemin	rxn05467_m0	cpd00011 diffusion m0<->c0	transport	null				-30.80362083	CO2 <=> CO2
+Caecom1_v2_bio1_ergosterol_hemin	rxn05488_c0	acetate/H+ symport e0<->c0	transport	2.A.1.13.-				-15.42915025	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05488_m0	acetate/H+ symport c0<->m0	transport	2.A.1.13.-				-15.42696033	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00221087	Ca2+ + H+ <-- Ca2+ + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05555_c0	iron (II) transport via ABC system	transport	null				0.00442175	H2O + ATP + Fe2+ --> ADP + Phosphate + H+ + Fe2+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05559_c0	formate/H+ symport e0<->c0	transport	null				-0.06325123	Formate + H+ <=> Formate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05559_m0	formate/H+ symport c0<->m0	transport	null				-0.05029983	Formate + H+ <=> Formate_m0 + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05616_c0	TRANS-RXN-141.ce	transport	1.A.35.-.-				-0.00221087	Mg_c0 <-- Mg
+Caecom1_v2_bio1_ergosterol_hemin	rxn05618_c0	manganese transport in via proton symport	transport	2.A.55.-.-				0.00221087	Mn2+ [e0] + H+ --> Mn2+_c0 + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05638_c0	TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO	transport	null				0.05740871	H+ + L-Proline --> H+ + L-Proline
+Caecom1_v2_bio1_ergosterol_hemin	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Caecom1_v2_bio1_ergosterol_hemin	rxn05654_c0	succinate/H+ symport e0<->c0	transport	2.A.56.-.-				-0.0392245	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn05654_m0	succinate/H+ symport c0<->m0	transport	2.A.56.-.-				0.0	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn07465_c0	L-2,4-diaminobutanoate carboxy-lyase	gapfilled	4.1.1.86	gene_7666:K13745@0.597(EC 4.1.1.86)	R07650		0.00221087	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+Caecom1_v2_bio1_ergosterol_hemin	rxn08131_c0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase	gapfilled	null				0.00218992	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+Caecom1_v2_bio1_ergosterol_hemin	rxn08350_c0	D-lactate/H+ symport e0<->c0	transport	null				0.0	H+ + D-Lactate <=> H+ + D-Lactate
+Caecom1_v2_bio1_ergosterol_hemin	rxn08427_c0	ethanol/H+ symport e0<->c0	transport	null				0.0	H+ + Ethanol <=> H+ + Ethanol
+Caecom1_v2_bio1_ergosterol_hemin	rxn08691_c0	H2 diffusion c0<->e0	transport	null				30.753321	H2_c0 <=> H2_e0
+Caecom1_v2_bio1_ergosterol_hemin	rxn08691_m0	H2 diffusion c0<->m0	transport	null				30.753321	H2_m0 <=> H2_c0
+Caecom1_v2_bio1_ergosterol_hemin	rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	transport	null				-46.28088099	H+ <=> H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	transport	null				30.85392066	Phosphate <=> Phosphate
+Caecom1_v2_bio1_ergosterol_hemin	rxn09646_c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn0	transport	null				0.03270023	Ergosterol <=> Ergosterol
+Caecom1_v2_bio1_ergosterol_hemin	rxn09657_c0	Thiamine transporter	transport	null				2.096e-05	H+ + Thiamin --> H+ + Thiamin
+Caecom1_v2_bio1_ergosterol_hemin	rxn09674_c0	TRANS-RXN-58.cp	transport	null				0.10693779	L-Lysine + H+ --> L-Lysine + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn09739_c0	malate/Pi antiport c0<->m0 (only added if the draft has no m	transport	null				15.42696033	Phosphate + L-Malate <=> Phosphate + L-Malate
+Caecom1_v2_bio1_ergosterol_hemin	rxn10473_c0	chloride (Cl-1) transport via diffusion (extracellular to pe	transport	null				-0.00221087	Cl- <-- Cl-
+Caecom1_v2_bio1_ergosterol_hemin	rxn10474_c0	cobalt (Co+2) transport via diffusion (extracellular to peri	transport	null				-0.00221087	Co2+_c0 <-- Co2+ [e0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn10481_c0	Copper transport via ABC system	transport	null				0.00221087	H2O + ATP + Cu2+ --> ADP + Phosphate + Cu2+ + H+
+Caecom1_v2_bio1_ergosterol_hemin	rxn10621_c0	sirohydrochlorin dehydrogenase (NAD)	gapfilled	null				0.00221087	NAD + Precorrin 2 [c0] --> NADH + 2 H+ + sirohydrochlorin 2 [c0]
+Caecom1_v2_bio1_ergosterol_hemin	rxn10623_c0	sirohydrochlorin ferrochetalase	gapfilled	null				0.00221087	Fe2+ + sirohydrochlorin 2 [c0] --> 2 H+ + Siroheme
+Caecom1_v2_bio1_ergosterol_hemin	rxn10868_c0	ammonium transport out via K+ antiport	transport	null				-0.00221087	NH3 + K+ <-- NH3 + K+
+Caecom1_v2_bio1_ergosterol_hemin	rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	transport	null				15.42696033	ATP + ADP <=> ATP + ADP
+Caecom1_v2_bio1_tetrahymanol_hemin	rxf00076_c0	rxf00076_c	gapfilled					0.00218308	Glycine + H+ + L-Cysteine + D-Xylulose5-phosphate + O-Acetyl-L-homoserine --> 3 H2O + CO2 + Pyruvate + Acetate + GABA + 4-Methyl-5--2-phosphoethyl-thiazole_c0 + NH4+ [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxf00235_c0	rxf00235_c	gapfilled					0.00218308	2 ATP + Toxopyrimidine_c0 --> 2 ADP + 4-Amino-2-methyl-5-diphosphomethylpyrimidine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxf11419_c0	rxf11419_c	transport					-0.00218308	NH4+ <-- NH4+ [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00015_c0	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi	gapfilled	2.5.1.44		R00018		0.00220404	2 Putrescine --> NH3 + Homospermidine [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00029_c0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 	gapfilled	4.2.1.24		R00036		0.00881615	2 5-Aminolevulinate [c0] --> 2 H2O + H+ + Porphobilinogen [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00048_c0	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib	gapfilled	2.5.1.9		R00066		0.00440315	H+ + 2 6-7-Dimethyl-8--1-D-ribityllumazine_c0 --> Riboflavin + 4--1-D-Ribitylamino-5-aminouracil_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00060_c0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-	gapfilled	2.5.1.61|4.3.1.8	gene_102:K01749@0.118(EC 2.5.1.61)	R00084		0.00220404	H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00196_c0	2,5-dioxopentanoate:NADP+ 5-oxidoreductase	gapfilled	1.2.1.26|1.2.1.3	gene_5496:K28615@0.559(EC 1.2.1.3); gene_2630:K19588@0.327(EC 1.2.1.26)	R00264		0.00661001	H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00339_c0	L-Aspartate:ammonia ligase (ADP-forming)	gapfilled	6.3.1.4		R00482		0.07630822	ATP + NH3 + L-Aspartate --> ADP + Phosphate + H+ + L-Asparagine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00438_c0	ATP:thiamin-phosphate phosphotransferase	gapfilled	2.7.4.16	gene_6229:K00946@0.25(EC 2.7.4.16)	R00617		0.00218308	ATP + H+ + Thiamine phosphate_c0 --> ADP + TPP
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00508_c0	Succinate-semialdehyde:NAD+ oxidoreductase	gapfilled	1.2.1.16|1.2.1.24	gene_2630:K00135@0.458(EC 1.2.1.16); gene_2630:K08324@0.269(EC 1.2.1.24)	R00713		0.00218308	H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00599_c0	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)	gapfilled	2.3.1.37	gene_6346:K00643@0.525(EC 2.3.1.37)	R00830		0.01763229	Glycine + H+ + Succinyl-CoA [c0] --> CoA + CO2 + 5-Aminolevulinate [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00800_c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R01083		0.05885747	Adenylosuccinate --> AMP + Fumarate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00910_c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	gapfilled	1.5.1.20	gene_1119:K25009@0.374(EC 1.5.1.20)	R01224	gene_1119:K25004@1.061(rank2; methylenetetrahydrofolate reductase (NADPH) [EC:1.)	-0.00220404	NADP + 5-Methyltetrahydrofolate <-- NADPH + H+ + 5-10-Methylenetetrahydrofolate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn00973_c0	citrate hydroxymutase	gapfilled	4.2.1.3	gene_15839:K01681@0.767(EC 4.2.1.3)	R01324		0.30559283	Citrate_c0 --> Isocitrate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01204_c0	4-aminobutanoate:2-oxoglutarate aminotransferase	gapfilled	2.6.1.19	gene_3261:K00823@0.68(EC 2.6.1.19)	R01648		0.00218308	2-Oxoglutarate + GABA --> L-Glutamate + 4-Oxobutanoate [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01257_c0	chorismate:L-glutamine aminotransferase	gapfilled	2.6.1.85	gene_2301:K01664@0.895(EC 2.6.1.85)	R01716		0.00661001	L-Glutamine + Chorismate --> L-Glutamate + ADC [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01307_c0	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate	gapfilled	4.1.2.18|4.1.2.28		R01784		-0.00661001	2-Dehydro-3-deoxy-L-pentonate [c0] <-- Pyruvate + Glycolaldehyde_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01361_c0	(S)-dihydroorotate:NAD+ oxidoreductase	gapfilled	1.3.1.14|1.3.3.2	gene_2837:K17828@0.541(EC 1.3.1.14)	R01869		0.03243752	NAD + S-Dihydroorotate --> NADH + H+ + Orotate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01405_c0	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d	gapfilled	2.5.1.44|2.5.1.45		R01919		-0.00220404	Putrescine + Spermidine <-- 1,3-Propanediamine + Homospermidine [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn01633_c0	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase	gapfilled	4.2.1.141|4.2.1.43	gene_1794:K14259@0.196(EC 4.2.1.141)	R02278		0.00661001	2-Dehydro-3-deoxy-L-pentonate [c0] --> H2O + 2,5-Dioxopentanoate [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn02264_c0	Hydroxymethylbilane hydro-lyase(cyclizing)	gapfilled	4.2.1.75	gene_10745:K13543@0.036(EC 4.2.1.75)	R03165		0.00220404	Hydroxymethylbilane [c0] --> H2O + UroporphyrinogenIII [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn02287_c0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase	gapfilled	2.1.1.107	gene_9594:K02496@0.31(EC 2.1.1.107)	R03194		0.00220404	2 S-Adenosyl-L-methionine + UroporphyrinogenIII [c0] --> 2 S-Adenosyl-homocysteine + H+ + Precorrin 2 [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn02475_c0	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2	gapfilled	3.5.4.26	gene_9392:K11752@0.712(EC 3.5.4.26)	R03459		0.00440315	H2O + H+ + 2,5-Diamino-6-(5'-phosphoribosylamino)-4-pyrimidineone --> NH3 + 5-Amino-6--5-phosphoribosylaminouracil
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn03136_c0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida	gapfilled	4.3.2.2	gene_1426:K01756@0.23(EC 4.3.2.2)	R04559		0.05057724	SAICAR --> H+ + Fumarate + AICAR
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn03841_c0	4-amino-4-deoxychorismate pyruvate-lyase	gapfilled	4.1.3.38	gene_2300:K03342@0.512(EC 4.1.3.38)	R05553		0.00661001	ADC [c0] --> Pyruvate + H+ + ABEE_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn04786_c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	gapfilled	2.6.1.-|2.6.1.76	gene_3261:K00836@0.673(EC 2.6.1.76)	R06977		0.00220404	L-Glutamate + L-Aspartate4-semialdehyde --> 2-Oxoglutarate + L-2,4-Diaminobutyrate [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05040_c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2	gapfilled	4.1.99.12	gene_9752:K14652@0.563(EC 4.1.99.12)	R07281		0.0088063	D-Ribulose5-phosphate --> Formate + H+ + 3-4-dihydroxy-2-butanone4-phosphate_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05145_c0	phosphate-transporting ATPase	transport	3.6.3.27|3.A.1.7.-|7.3.2.1	gene_3576:K02036@0.638(EC 7.3.2.1)			0.09404196	H2O + ATP + Phosphate --> ADP + 2 Phosphate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05148_c0	heme transport (Fungi template rxn05148)	transport	null				0.00220404	H2O + ATP + Heme_e0 --> ADP + Phosphate + Heme + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05150_c0	zinc transport via ABC system	transport	3.A.1.15.-|7.2.2.s				0.00220404	H2O + ATP + Zn2+ [e0] --> ADP + Phosphate + Zn2+_c0 + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05219_c0	nonpolar-amino-acid-transporting ATPase	transport	3.6.3.22				0.02889539	H2O + ATP + L-Methionine --> ADP + Phosphate + L-Methionine + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05237_c0	ATP phosphohydrolase (polar-amino-acid-importing)	transport	3.6.3.21				0.02346417	H2O + ATP + L-Cysteine --> ADP + Phosphate + H+ + L-Cysteine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05243_c0	TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU	transport	null				0.11141641	H+ + L-Leucine --> H+ + L-Leucine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05255_c0	folate transport via proton simport	transport	null				2.1e-06	H+ + Folate --> H+ + Folate_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05292_c0	TRANS-RXNBWI-115528.ce	transport	null				0.00220404	fe3 --> fe3
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05467_m0	cpd00011 diffusion m0<->c0	transport	null				-30.75420285	CO2 <=> CO2
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05488_c0	acetate/H+ symport e0<->c0	transport	2.A.1.13.-				-15.40441749	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05488_m0	acetate/H+ symport c0<->m0	transport	2.A.1.13.-				-15.40223441	Acetate + H+ <=> Acetate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05514_c0	calcium transport in/out via proton antiporter	transport	2.A.19.-.-				-0.00220404	Ca2+ + H+ <-- Ca2+ + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05555_c0	iron (II) transport via ABC system	transport	null				0.00440807	H2O + ATP + Fe2+ --> ADP + Phosphate + H+ + Fe2+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05559_c0	formate/H+ symport e0<->c0	transport	null				-0.09801722	Formate + H+ <=> Formate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05559_m0	formate/H+ symport c0<->m0	transport	null				-0.05026598	Formate + H+ <=> Formate_m0 + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05616_c0	TRANS-RXN-141.ce	transport	1.A.35.-.-				-0.00220404	Mg_c0 <-- Mg
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05618_c0	manganese transport in via proton symport	transport	2.A.55.-.-				0.00220404	Mn2+ [e0] + H+ --> Mn2+_c0 + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05638_c0	TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO	transport	null				0.05723116	H+ + L-Proline --> H+ + L-Proline
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05645_c0	riboflavin transport in via proton symport	transport	null				4.92e-06	H+ + Riboflavin --> H+ + Riboflavin
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05654_c0	succinate/H+ symport e0<->c0	transport	2.A.56.-.-				-0.03922484	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn05654_m0	succinate/H+ symport c0<->m0	transport	2.A.56.-.-				0.0	Succinate + H+ <=> Succinate + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn07465_c0	L-2,4-diaminobutanoate carboxy-lyase	gapfilled	4.1.1.86	gene_7666:K13745@0.597(EC 4.1.1.86)	R07650		0.00220404	H+ + L-2,4-Diaminobutyrate [c0] --> CO2 + 1,3-Propanediamine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08131_c0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase	gapfilled	null				0.00218308	H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08350_c0	D-lactate/H+ symport e0<->c0	transport	null				0.0	H+ + D-Lactate <=> H+ + D-Lactate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08427_c0	ethanol/H+ symport e0<->c0	transport	null				0.0	H+ + Ethanol <=> H+ + Ethanol
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08691_c0	H2 diffusion c0<->e0	transport	null				30.70393687	H2_c0 <=> H2_e0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08691_m0	H2 diffusion c0<->m0	transport	null				30.70393687	H2_m0 <=> H2_c0
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn08730_m0	H+ diffusion c0<->m0 (hydrogenases consume 2-3 matrix H+ per	transport	null				-46.20670324	H+ <=> H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn09121_c0	phosphate c0<->m0 (uncoupled; SCS needs Pi in m0)	transport	null				30.80446883	Phosphate <=> Phosphate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn09646_c0	ergosterol uptake (rxn09646 = non-obsolete link of AUS1 rxn0	transport	null				0.0	Ergosterol <=> Ergosterol
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn09657_c0	Thiamine transporter	transport	null				2.096e-05	H+ + Thiamin --> H+ + Thiamin
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn09674_c0	TRANS-RXN-58.cp	transport	null				0.10660707	L-Lysine + H+ --> L-Lysine + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn09739_c0	malate/Pi antiport c0<->m0 (only added if the draft has no m	transport	null				15.40223441	Phosphate + L-Malate <=> Phosphate + L-Malate
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10180_c0	TRANS-RXN-117.cp	transport	null				4.221e-05	PAN + Na+ --> PAN + Na+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10473_c0	chloride (Cl-1) transport via diffusion (extracellular to pe	transport	null				-0.00220404	Cl- <-- Cl-
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10474_c0	cobalt (Co+2) transport via diffusion (extracellular to peri	transport	null				-0.00220404	Co2+_c0 <-- Co2+ [e0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10481_c0	Copper transport via ABC system	transport	null				0.00220404	H2O + ATP + Cu2+ --> ADP + Phosphate + Cu2+ + H+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10621_c0	sirohydrochlorin dehydrogenase (NAD)	gapfilled	null				0.00220404	NAD + Precorrin 2 [c0] --> NADH + 2 H+ + sirohydrochlorin 2 [c0]
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10623_c0	sirohydrochlorin ferrochetalase	gapfilled	null				0.00220404	Fe2+ + sirohydrochlorin 2 [c0] --> 2 H+ + Siroheme
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn10868_c0	ammonium transport out via K+ antiport	transport	null				-0.00220404	NH3 + K+ <-- NH3 + K+
+Caecom1_v2_bio1_tetrahymanol_hemin	rxn29240_c0	ADP/ATP antiport c0<->m0, not H+-coupled (iNlan20 pattern; n	transport	null				15.40223441	ATP + ADP <=> ATP + ADP

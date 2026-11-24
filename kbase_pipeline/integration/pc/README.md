@@ -1,6 +1,6 @@
 # integration/pc: P. chrysosporium (Phchr4_2) full-gene curation chain (`pc_full.py`)
 
-This chain takes the platform-verified Track A v2 full-gene draft and applies the enumerated fixes P1–P5, V1, X1 and E1 in order, plus the **verifier fixes F1–F5 of integration round 2** (section "Verifier fixes" below) and, since 2026-11-20, the **v2 user decisions D1–D3** (section "Version 2"):
+This chain takes the platform-verified Track A v2 full-gene draft and applies the enumerated fixes P1–P5, V1, X1 and E1 in order, plus the **verifier fixes F1–F5 of integration round 2** (section "Verifier fixes" below) and, since 2026-11-20, the **v2 user decisions D1–D3** (section "Version 2") and, since 2026-11-24, **version 3** (KOfam EC-exact GPRs on gene-less reactions; T1/T2 reports; section "Version 3"):
 - input: `trackA_v2/results/full/Phchr4_2_full.fbamodel.json` (1,195 reactions, 689 genes, every stored direction reversible);
 - after every stage it writes a stage-table row: the ATP matrix plus all-compartment energy, redox, O2/H2O2, DB-direction and oxidant-direction audits;
 - the final model and the stage models are saved on poplar.
@@ -15,6 +15,143 @@ This chain takes the platform-verified Track A v2 full-gene draft and applies th
 Every number below comes from `results/` (pulled from poplar) of that run.
 
 **Determinism.** In the two runs, all 11 stage/final model JSONs are identical apart from the model-level notes, and 139 of the 142 result tables are byte-identical. The other 3 (`s6/s7_gapfill_rounds.tsv`, `pc_full_meta.json`) differ only in timing fields. This covers s0–s9, including s9 E1.
+
+## Version 3 (2026-11-24): T1 gene_10045, T2 thiamine, T3 gene-reaction mapping
+
+v3 = v2 + one rule: **KOfam EC-exact GPRs on every gene-less reaction** (T3). T1 (gene_10045) and T2 (thiamine) were investigated; neither changed the model (T1: the user's rule does not call for removal; T2: report only). Code: `v3_gpr.py` (rule, census, GFF ids), `pc_full.py` (s7 `v3_kofam_gprs`, s8 `v3_census`, vitamin-case wording), `run_pc_full.sh` (syncs `v3_gpr.py` and `kofam_hits_Phchr4_2.tsv.gz`); `../run_full.sh` (Pc chain, post hoc and pull now use `results_v3`; not re-run end to end for v3); `../verify/v3/geneless_ec_scan.py` (any model, either organism); `diagnostics/v3/` (T1 script, thiamine scripts, `post_v3.sh`, CFCMM validation, export logs). Results: `results_v3/` (chain tables of the v3 run, `post/`, `t1/`, `thiamine/`, `scan_v2/`). Collaborator tables: `../../reports/gene_mapping_status.md`. Nothing was saved to KBase; no benchmark value is used as a target.
+
+| | v2 (276551/42/2, `results_v2/`) | v3 (`results_v3/`) |
+|---|---|---|
+| reactions / metabolites / bounds / stoichiometry | – | identical to v2 (s0–s6 stage models byte-identical; s7–final differ only in 9 GPRs) |
+| ATP per glucose CI / noCI / AOX+CIII-KO / noCI+AOX+CIII-KO / anaerobic / no C; acetate | 30 / 22 / 12 / 4 / 2 / 0; 8 / 5 / 2 / 0 | identical (every stage) |
+| growth MaltExtract_aerobic / gapfill medium / KirkDefined (thiamine closed) | 1.595371 / 1.609874 / 1.199399 (1.199177) | identical |
+| genes in GPRs / open gene-less internal reactions (stage table) | 832 / 36 | **843 / 27** |
+| gene-less gapfilled reactions / with an EC-exact assigned KOfam gene | 25 / 9 | 16 / **0** |
+| exported FBAModel (reactions / features / payload md5) | 1,328 / 822 / 432d2c3b8f86d78033ac15540cedfa84 | 1,328 / **833** / **0fb20a1bb6da17b45c4f186a2d26982c** |
+
+### T1: gene_10045 on rxn02228_c0 (decision under the user's rule; no change)
+
+**The reaction.** rxn02228_c0, "3-Mercaptolactate:NAD+ oxidoreductase" (KEGG R03104, map00270), c0 only, bounds (-1000, 1000), GPR gene_10045 alone, from the Track A v2 draft (no chain stage touched it). Model orientation: 3-mercaptopyruvate + NADH + H+ <=> 3-mercaptolactate + NAD+. DB EC **1.1.1.27** (L-lactate dehydrogenase; the reaction is an LDH side activity), DB reversibility '='. gene_10045 is on no other reaction. Its annotation does not fit an NAD-LDH:
+- KOfam K00467 lactate 2-monooxygenase (EC 1.13.12.4) 470.3/452.5 = **1.039** (rank 1, the only assignment); next K00101 L-LDH (cytochrome, Cyb2) 0.661, K16422 0.640, K11517 0.615;
+- Pfam FMN_dh (PF01070, the FMN-dependent α-hydroxy-acid dehydrogenase family of Cyb2 / lactate oxidase) + Glu_synthase; JGI name "L-lactate dehydrogenase";
+- the genome has no K00016 (NAD-L-LDH) gene; K00467 is also assigned to gene_5028 (1.232) and gene_8641 (1.286), K00101 to gene_564 / 6028 / 7290 / 7293.
+
+**Connectivity.** Neither non-cofactor species has any other reaction: 3-mercaptolactate exists only as cpd03455_c0 (1 reaction, this one) and 3-mercaptopyruvate cpd00706_c0 has only this reaction (cpd00706_m0 / _z0 have none; no transport). The reaction is structurally blocked:
+- flux at the pFBA optimum 0 on MaltExtract_aerobic (growth 1.595371) and KirkDefined_aerobic (1.199399; thiamine closed 1.199177);
+- FVA at 100 % and at 0 % of the optimum [0, 0] on both media; loopless FVA [0, 0]; FVA with every exchange closed (internal-cycle test) and with every exchange open [0, 0];
+- no metabolite links it to a flux-carrying reaction (only NAD / NADH / H+).
+
+**Loop tests** (three models: v2 as saved, gene removed (gene-less, network identical), reaction deleted; `diagnostics/v3/t1_gene10045.py`, `results_v3/t1/`):
+
+| test | v2 (gene on) | gene-less | deleted |
+|---|---|---|---|
+| chain audits: ATP from nothing (9 compartments, aer/anaer, H+ open/closed) / e- creation / O2-H2O2 (O2 closed) | 0/36, 0/96, 0/30 | same | same |
+| ATP matrix (pc_steps.matrix, 24 cells) glucose CI/noCI/AOX+CIII-KO/noCI+AOX+CIII-KO, anaerobic, no C, acetate | 30/22/12/4, 2, 0, 8/5/2/0 | identical | identical |
+| indep_verify A (energy/redox creation, every compartment, O2 x H+ open/closed) | 0 of 244 fail | 0 of 244 | 0 of 244 |
+| indep_verify B (O2/H2O2/O2- with O2 closed) | 0 of 60 fail | 0 of 60 | 0 of 60 |
+| indep_verify H: no carbon + Cyb2 reversible (MPC present) / + free pyruvate uniport | 0 / 0 | 0 / 0 | 0 / 0 |
+| indep_verify H: no carbon + each of 20 free c0<->m0 uniports / all at once | 0 / 0 | 0 / 0 | 0 / 0 |
+| indep_verify H: glucose + all free uniports | 31 | 31 | 31 |
+| growth FBA = loopless (CycleFreeFlux), MaltExtract / Kirk / Kirk without thiamine | 1.595371 / 1.199399 / 1.199177 | same | same |
+| s9 scenario grid (4 conditions x acetate on/off x bio1 / non-growth ATP) | 1.595371 ... 810.08 | identical (16/16) | identical (16/16) |
+
+(The "glucose + all free uniports = 31" probe is the pre-existing value of the v2 model; free uniports are not physiological.)
+
+**Verdict under the rule.** (1) Removing the gene (or the reaction) removes no hidden ATP or energy loop: the reaction cannot carry flux in any steady state, so every loop probe is identical with and without it. (2) It is not connected to any active reaction: both of its carbon species are dead ends. Neither branch of the rule fires, so **the rule does not call for removal and the gene was not removed** (v3 keeps rxn02228_c0 with gene_10045). Removing it would change no flux result; under D1's precedent (gene removed -> gene-less reaction removed) the user may still decide to drop it, on the annotation evidence above (FMN-dependent K00467/Cyb2-family protein on an NAD-dependent EC 1.1.1.27 reaction). The v3 EC-exact rule cannot re-attach anything to it: its only DB EC is 1.1.1.27 and no Phchr4_2 gene is assigned K00016.
+
+### T2: thiamine (investigation only; the model's thiamine route is NOT changed)
+
+Tables and scripts: `results_v3/thiamine/` (`t2_step_table.tsv`, `t2_ko_check.tsv`, `t2_pfam_check.tsv`, `t2_kofam_targets_cg_pc.tsv`, `t2_fix_option_a_*.tsv`), `diagnostics/v3/thiamine/`.
+
+**The model's "de novo thiamine" is a mis-mapped draft reaction.** On KirkDefined_aerobic with every thiamine-family uptake closed (growth 1.199177), all TPP comes from `r-14-hm_c0` run in reverse at -0.00587 (= growth x bio1 TPP 0.004897 mmol/gDW). r-14-hm is a Track A custom ribonucleotide-reductase reaction, "TPP + reduced thioredoxin <=> H2O + dTDP + oxidised thioredoxin" (GPR gene_1045, KOfam K10808 RNR small subunit 1.103), written on cpd00056, which is thiamine diphosphate in ModelSEED (the intended species is a ribo-TDP). Reversed, it turns dTDP (C10H14N2O11P2, from dTMP kinase rxn01513_c0) into "TPP" (C12H17N4O7P2S): it creates C, N and S. The strict carbon audits do not see it, because oxidised thioredoxin (s-1517_c0) has no formula, and indep_verify G counts it as gene-supported (gene_1045). The Caecom1 chain already blocks it (`cc_full_lib.MISMAPPED["r__DASH__14__DASH__hm"]`, (0,0) in all 5 Cc v2 models); the Pc chain never did. Every genuine thiamine step in the model carries 0 flux. Even with thiamine offered, v2 still runs r-14-hm (-0.00481 on Kirk, -0.00779 on malt extract), because the medium caps thiamine uptake (Kirk 1 mg/L -> 0.00105892; MaltExtract 2.1e-5).
+
+**Route, step by step** (ratio = KOfam score/threshold, rank in brackets; flux on Kirk without thiamine; yeast = S. cerevisiae control, below):
+
+| step | reaction | GPR / origin | Pc KOfam | KO present? fungal / bacterial | yeast |
+|---|---|---|---|---|---|
+| 1 HMP-P synthase (His + PLP -> HMP-P), THI5/NMT1 | rxn40428 | not in model, not in Fungi template 12998/5/7 | K18278: **no hit at E <= 0.01** | **absent** / ThiC K03147: no hit | THI5, THI11, THI12, THI13 (YFL058W, YJR156C, YNL332W, YDL244W) 1.50 each |
+| 2 thiazole synthase THI4 (NAD + Gly + Cys-S) | rxn47854 | not in model, not in template | K03146 gene_8069 **1.714** (r1); Pfam Thi4 PF01946 gene_8069 | present / ThiG 0.20, ThiH 0.22, ThiF 0.81, ThiS no hit | THI4 YGR144W 1.594 |
+| 3 HMP -> HMP-P | rxn02484_c0 | gene_2660; V1 s4 (KOfam); flux 0 | K00877 gene_2660 1.568 (r1), K00941 1.087 (r2) | THI20/21 present | THI20 1.536, THI21 1.503, THI22 1.402 |
+| 4 HMP-P -> HMP-PP | rxn03108_c0 | gene_2660; Track A draft; flux 0 | as step 3 | present | as step 3 |
+| 5 HET -> HET-P | rxn03075_c0 | gene_4771; V1 s4; flux 0 | K00878 gene_4771 2.595 (r1) | THI6 kinase domain present | THI6 YPL214C 2.13 |
+| 6 HMP-PP + HET-P -> TMP | rxn02305_c0 | gene_4771; V1 s4; flux 0 | K14154 gene_4771 1.485 (r2), K00788 1.321 (r3); K14153 best gene_2660 0.717 | THI6 present | THI6 K14154 1.409 |
+| 7 TMP -> thiamine | rxn01539_c0 | gene_5655 / gene_9580 / gene_10103; V1 s4; flux 0 | K01078 1.096 / 1.786 (r1), K14394 1.134 (r2) | present | – |
+| 7b TMP -> TPP (bacterial ThiL) | rxn00438 | not in model | K00946 best gene_5813 0.316 | absent | – |
+| 8 thiamine -> TPP, THI80 | rxn00440_c0 | gene_9532; Track A draft; flux 0 | K00949 gene_9532 **6.636** (r1) | present | THI80 YOR143C 4.699 |
+| 9 thiamine uptake | rxn09657_c0 | gene_2886 / 6256 / 8921 / 11259 (NCS1 Pfam/COG + JGI name); media_connect | THI7 K22283 no hit | – | – |
+| salvage: thiaminase II | rxn01537_c0 | gene_2660; V1 s4 | K20896 gene_9150 1.148 (r1) | present | – |
+| **stand-in** | **r-14-hm_c0 reversed** | gene_1045; Track A draft; **-0.00587** | K10808 (RNR) | – | – |
+
+Pfam: NMT1 PF09084 only in gene_9661 (Phosphonate-bd + NMT1 architecture; best KOs K07080 0.42, K02051 0.39: an ABC substrate-binding-like protein, not THI5); ThiC_Rad_SAM PF01964 none; TMP-TENI + HK gene_4771; Phos_pyr_kin + TENA_THI-4 gene_2660; TPK domains gene_9532.
+
+**S. cerevisiae control** (pyhmmer 0.12.1, the 20 target KOfam profiles of 2025-11-03 with their adaptive thresholds, against CG 169876/257/2 and the Phchr4_2 proteome on poplar, `/scratch/afreiburger/biot_poplar/integration/v3_thiamine/`): every yeast THI gene is assigned (above); the same K18278 profile that assigns all four yeast THI5 paralogs at 1.50 finds nothing in Phchr4_2, and the Phchr4_2 scores of the other targets reproduce the genome-wide KOfam table.
+
+**Genomic basis of the requirement.** Phchr4_2 lacks the pyrimidine branch: no THI5/NMT1 (K18278) and no ThiC (K03147), so HMP-P cannot be made. The thiazole branch (THI4 gene_8069), the kinases (THI20/21 gene_2660, THI6 gene_4771), TMP synthase (THI6), the TMP phosphatase and THI80 (gene_9532) are all present. The genome therefore predicts a requirement for thiamine (or its pyrimidine moiety HMP), which agrees with "thiamine was the only vitamin required" (Kirk et al. 1978). The genuine THI4 and THI5 reactions are absent from the model because the Fungi template has neither; the only stand-in is the r-14-hm mis-mapping.
+
+**Fix options (user decision; growth from `t2_fix_option_a_growth.tsv` / `t2_fix_option_a_thiamine_cap.tsv`):**
+
+| option | Kirk without thiamine | Kirk, thiamine as in medium (cap 0.00105892) | Kirk, thiamine cap 1 | MaltExtract as medium (thiamine cap 2.1e-5) | MaltExtract, thiamine cap 1 |
+|---|---|---|---|---|---|
+| (a) block r-14-hm_c0 (as Cc; both directions, or only the TPP-forming reverse: same numbers) | **0** (max TPP 0) | 0.216245 | 1.200411 | 0.00428 | 1.597009 |
+| (b) leave as is | 1.199177 | 1.199399 | 1.201056 | 1.595371 | 1.597868 |
+
+- (a) makes thiamine uptake-only through the gene-supported salvage route (rxn09657_c0 transport -> THI80 rxn00440_c0). It also removes an element-creating reaction. But growth then becomes thiamine-limited on both media, because the medium caps (concentration-derived) supply less than bio1 needs (TPP 0.004897 mmol/gDW): (a) needs a second decision on the thiamine uptake caps and/or the bio1 TPP coefficient.
+- (b) keeps a de novo TPP route that the genome does not support and that creates C/N/S.
+- Not possible without new template content: a genuine HMP-dependent route (THI4 + HMP uptake), because the Fungi template has no THI4/THI5 reactions.
+
+### T3: gene-reaction mapping (implemented; GPRs only)
+
+**Rule** (`v3_gpr.attach_kofam_gprs`, called at the end of s7, after the s7 gapfill and audits, so no step that reads GPRs runs after it except s9 expression): a reaction WITHOUT a GPR gets GPR = OR(genes) when a gene is KOfam-ASSIGNED (score/threshold >= 1, any rank) to a KO whose EC equals one of the reaction's full ModelSEED-DB ECs. This is the Caecom1 v2 C-4b rule applied to every gene-less reaction, not only to gapfilled ones. Not eligible: exchanges/sinks/demands, bio1 and the pseudo tokens rxn13782-4, spontaneous steps (Fungi-template type 'spontaneous', DB name or notes, plus rxn02989), closed (0,0) reactions; transports are eligible but only a transporter KO can match. `gpr_status = kofam_gene(EC-exact)`; notes `kofam_ec_exact` (gene:KO@ratio, rank, EC), `kofam_ec_match` = primary | secondary_ec, `secondary_ec` (text), `gpr_attached`.
+- **Primary vs secondary EC.** All 2,867 multi-EC records of the pinned DB list their ECs in sorted order, so the DB marks no EC as the reaction's own. *primary* = single-EC record, or the genes cover every listed EC; *secondary_ec* = multi-EC record and only a subset matched (the Cc v2 `kofam_ec_exact_multi_ec` condition).
+
+**Scan of the v2 models (before; every reaction without a GPR, not only flux-carrying; `results_v3/scan_v2/`, `../cc/results_v3/scan_v2/`).**
+- Phchr4_2 v2: 739 reactions without a GPR = 699 exchanges, 4 biomass/pseudo (bio1, rxn13782-4), 4 spontaneous (rxn02374, rxn02989, rxn05467, rxn05468), 7 transports, 25 gapfilled, 0 other, 0 closed. 9 have EC-exact assigned genes (all gapfilled in s6; 8 primary, 1 secondary), none closed.
+- Caecom1 v2, all 5 variants: **no match** (open: 31-32 gapfilled, 37-38 transports, 2 spontaneous, 8 biomass/pseudo; closed 2). The v2 C-4b attachment is complete; the Cc v2 payloads are unchanged.
+
+**Attached in v3** (`results_v3/s7_v3_kofam_gpr_attachments.tsv`; identical in both runs):
+
+| reaction | DB EC | match | GPR (KO, score/threshold, rank 1 for all) | route |
+|---|---|---|---|---|
+| rxn00290_c0 succinyl-CoA:acetoacetate CoA-transferase | 2.8.3.5 | primary | gene_1961 or gene_1962 (K01027 1.698 / 1.810) | ketone body / acetoacetate |
+| rxn00991_c0 HMG-CoA lyase | 4.1.3.4 | primary | gene_10121 (K01640 3.881) | HMG-CoA |
+| rxn01454_c0 HMG-CoA synthase | 2.3.3.10;4.1.3.5 | **secondary_ec** | gene_3385 (K01641 2.408, EC 2.3.3.10) | mevalonate (4.1.3.5 is the transferred old number of 2.3.3.10, so the flag is formal) |
+| rxn01607_c0 mevalonate kinase | 2.7.1.36 | primary | gene_9477 (K00869 2.576) | mevalonate |
+| rxn02304_c0 protoporphyrinogen oxidase | 1.3.3.4 | primary | gene_8881 (K00231 2.540) | heme |
+| rxn03894_c0 4-hydroxybenzoate polyprenyltransferase (COQ2) | 2.5.1.39 | primary | gene_1004 or gene_1258 or gene_1261 or gene_9094 (K03179 1.491 / 1.058 / 1.219 / 1.340) | ubiquinone |
+| rxn03913_c0 sterol C-24(28) reductase (ERG4) | 1.3.1.71 | primary | gene_3563 (K00223 1.797) | ergosterol |
+| rxn04147_c0 squalene synthase (ERG9) | 2.5.1.21 | primary | gene_3828 (K00801 3.170) | ergosterol |
+| rxn07325_c0 3-keto-steroid reductase (ERG27) | 1.1.1.170 | primary | gene_1290 or gene_8317 (K07748 1.009 / 1.153) | ergosterol |
+
+11 genes are new to the model (gene_9477 and gene_8881 were already on other reactions): 832 -> 843 genes; 833 of them are exported (10 sit only on removed (0,0) reactions, as in v2). This closes the round-3 / v2 open item "gapfilled gene-less reactions with rank-1 KOfam genes on sterol / heme / Q routes": the rank-1 scan of the round-3 verifier (`../verify/round3/geneless_with_gene_scan.py`) now finds **0** on the final model (`results_v3/post/scan_rank1_v3Pc.txt`; v2: 9).
+
+**Still gene-less after v3: 16 gapfilled reactions** (list with ECs and best sub-threshold KOfam hits in `../../reports/gene_mapping_status.md` section 5). No KOfam gene is assigned to their DB ECs, but for 4 of them KOfam does assign a strong gene to a KO that KEGG links to the reaction (`rest.kegg.jp/link/ko/reaction`, fetched 2026-11-24, `../verify/v3/kegg_raw/`): the EC was renumbered after the ModelSEED record was made. These are **not attached** (the rule is EC-exact); they are a user decision:
+- rxn00224_c0 ferrochelatase, DB 4.99.1.1 -> gene_4930 K01772 [EC:4.98.1.1] 8.632;
+- rxn02063_c0 squalene epoxidase (ERG1), DB 1.14.13.132 / 1.14.99.7 -> gene_2935 K00511 [EC:1.14.14.17] 3.609;
+- rxn04680_c0 (R06866, polyprenyl-hydroxybenzoate decarboxylase step), DB 4.1.1.- -> gene_6669 K18586 8.119;
+- rxn11683_c0 C-4 methylsterol oxidase (ERG25), DB 1.14.13.72 -> gene_2827 K07750 [EC:1.14.18.9] 1.333.
+The others have only sub-threshold hits (e.g. rxn02175 PPAT gene_1638 K02201 0.962, rxn12510 pantothenate kinase gene_6220 K09680 0.967, rxn03224 COQ3 gene_3575 K00591 0.958, rxn00333 glycolate oxidase gene_7293 K11517 0.931, rxn03911 ERG24 gene_8262 K00222 0.881, rxn00979 gene_4755 K07248 0.850, rxn05039 gene_4535 K20862 0.673, rxn00966 chorismate lyase gene_9084 K18240 0.093), or no DB EC (rxf00176, rxn13204, rxn13234 ERG5) or no hit (rxn05104). The independent checker's G test still lists rxn05039_c0 (riboflavin) with genes, but only through the partial EC 3.1.3.- (generic phosphatases), which is not EC-exact.
+
+**Flux results are unchanged** (`results_v3/post/compare_v2c_vs_v3a.txt`, poplar `pc_v2c` vs `pc_v3a`):
+- stage models s0–s6 byte-identical to v2; s7, s8, s9 and the final model differ only in the 9 GPR strings (same reactions, metabolites, bounds and stoichiometry; genes 832 -> 843);
+- 150 of 162 result tables byte-identical, including every ATP matrix, every audit table, `s8_*`, `s9_pfba_scenarios.tsv`, the gapfill lists and the A1/vitamin tables. The 12 others: `stage_table.tsv` (only `n_genes` 832 -> 843 and `n_open_geneless` 36 -> 27 at s7–s9), `s7_V1_vitamin_cases(_annotated).tsv` (case wording + one new column; every number identical; none of the 9 reactions is essential for a vitamin), `s8_0_audit_summary.json` (all 31 v2 keys identical; 3 new v3 census keys), `pc_full_meta.json` and `s6/s7_gapfill_rounds.tsv` (timing, v3 keys), and the expression tables `s9_E1_coverage.json`, `s9_shared_normaliser.json`, `s9_gimme.tsv`, `s9_eflux_shared_pfba/fva_agreement.tsv`, which read GPRs by design: 1,332 instead of 1,323 scored reactions; E-Flux objective values identical in every condition and vmax, only alternative-optimum fluxes and agreement statistics move; GIMME objective flux identical, inconsistency blank 53.30 -> 53.71, SACA 124.82 -> 125.68, GFCA 47.64 -> 47.84, cellulose 43.56 -> 43.78 (9 more scored reactions, shared threshold 5.5685 -> 5.5699). `A1_why_not_captured*` were not regenerated (`aa_why.py` is a v1 analysis).
+- Independent checker (`results_v3/post/indep/`): identical to v2 on A (0/244), B (0/60), C, D, E (5 flags), F (+0.0625 / +0.0491), H and I (66), except `n_genes` and the G route sizes (PLP 51 -> 52, NAD 125 -> 126; Kirk CoA 101 -> 102, PLP 46 -> 50, Met 79 -> 80) with identical de novo maxima: G solves its gene-supported-only LP (where the 9 newly annotated reactions are no longer blocked) on the same solver object just before the route pFBA, so Gurobi starts from a different basis and returns another, equally minimal route. On fresh models the PLP route is identical in v2 and v3 (max 7.478095, pFBA total flux 21.048413, 49 reactions).
+
+### Determinism and acceptance (runs `pc_v3a` / `pc_v3b`, poplar 2026-11-24 11:50–12:27 CST)
+- Two complete s0–s9 runs of the final code, PYTHONHASHSEED 0 (`pc_v3a`, = `results_v3/`) and 4242 (`pc_v3b`): all 11 stage/final model JSONs byte-identical (final model md5 **75c10763e8d966988b3d932e6b8c166b**), 158 of 161 tables byte-identical, the other 3 (`pc_full_meta.json`, `s6/s7_gapfill_rounds.tsv`) timing only (`results_v3/post/determinism_seed0_vs_seed4242.txt`, `models_md5_seed*.txt`). The export rebuilt twice gives the same md5s (`diagnostics/v3/export_logs/md5_first.txt`, `md5_second.txt`).
+- Chain audits, every stage s1–s9 (`stage_table.tsv`): ATP from nothing (9 compartments, aerobic/anaerobic, H+ open and closed) 0/36; electron creation 0/96; O2/H2O2 creation with O2 closed 0/30; open oxidant-forming directions 0; non-whitelisted DB-direction violations (H2O-tolerant) 1 (rxn09417_m0, as v1/v2).
+- s8 (`s8_0_audit_summary.json`, identical to v2): no net O2 production with O2 open, catalase O2 = half the oxidase H2O2; ATP per carbon 976 rows, 0 violations; strict carbon balance +0.0625 of 78.50 (simulation) and +0.0491 of 60.01 (defined medium), strict carbon-creation LP 0 on both; no-carbon growth 0; KirkDefined growth 1.199399 (thiamine closed 1.199177).
+- CFCMM validation (`diagnostics/v3/atp_harness_validate/`, `run_atp_tests.py --only validate --skip-caecom`): 30 / 22 / 12 / 4 / 2 / 0 / 8.25 reproduced, `A_validation_cfcmm.tsv` identical to v2; `selftest.py` 15/15 PASS, `atp_harness/results/selftest.tsv` unchanged.
+- `aox_route_probe`: CIII-KO glucose ATP 12, no lactate flux. `aa_stage_probe` (Kirk): s3 makes none of Pro/Lys/Ile/Phe/Tyr/Arg/His/Trp/Met/Val/Leu; s4 and final make all, values as v2.
+
+### Export (`../export/`, nothing saved)
+`Phchr4_2_pc_full_final` -> **276551/42/3** (v2 = 42/2). Curated input `export/inputs/Phchr4_2_pc_full_final.json` md5 75c10763e8d966988b3d932e6b8c166b (v2 input kept as `inputs/superseded/Phchr4_2_pc_full_final_v2_276551_42_2.json`); export 1,328 reactions (35 (0,0) removed), 9,221 compounds, **833 features**, md5 05057622c22f1c47ade271a908612766; payload `payloads/Phchr4_2_pc_full_final.save_objects.json` md5 **0fb20a1bb6da17b45c4f186a2d26982c**, 5,367,781 bytes. Validation PASS: round trip (stoichiometry / bounds / formula / charge / GPR-logic mismatches 0; 58 GPR strings differ only in term order), typespec (KBaseFBA.FBAModel-15.0, jsonschema errors 0, 833 feature refs all in 276551/7/1), ATP matrix 24/24 identical (CI glucose 30), s9 scenario grid 48/48 identical and equal to `results_v3`, KBase-Media checks 8/8. `build_exports.py` / `validate_exports.py` now default to `results_v3` and log `s7_v3_kofam_gpr_attachments`; `build_payloads.py` provenance says v3.
+
+### Open issues (v3)
+1. **T2 (thiamine): the de novo TPP route is the mis-mapped r-14-hm_c0**, an element-creating reaction (see T2). Blocking it (as Cc does) makes thiamine uptake-only but growth thiamine-limited at the current medium caps; needs a decision on r-14-hm, the thiamine uptake caps and/or the bio1 TPP coefficient.
+2. **T1: gene_10045 / rxn02228_c0** left as is (rule undecided; dead-end reaction, no flux effect either way).
+3. **EC renumbering**: 4 gene-less gapfilled reactions (ferrochelatase, ERG1, COQ-decarboxylase step, ERG25) have strong KOfam genes reachable only through the KEGG reaction link, not the DB EC. Attaching them needs a rule extension (user decision).
+4. **Paralog GPRs**: rxn03894_c0 (COQ2) gets 4 K03179 (UbiA family) genes; some may be other UbiA-family prenyltransferases. The rule takes every assigned gene.
+5. The v2 open issues 1, 3, 5–8 are unchanged (growth rates; Pc-only DB-direction whitelist; localisation duplicates; aconitase gene evidence; polymers outside bio1; rxn09566_c0, rxn01360_c0, rxn00966 still gene-less (no K18240 gene above 0.093), orphan metabolites). v2 issue 8's "gapfilled gene-less reactions with rank-1 KOfam genes" is resolved.
 
 ## Version 2 (2026-11-20): user decisions D1–D3
 

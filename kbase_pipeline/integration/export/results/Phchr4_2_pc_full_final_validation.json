@@ -43,7 +43,7 @@
  },
  "typespec": {
   "PASS": true,
-  "curated_genes": 832,
+  "curated_genes": 843,
   "dangling_internal_refs": {
    "biomass_compound": 0,
    "compound_compartment": 0,
@@ -54,7 +54,7 @@
   "duplicate_compound_ids": 0,
   "duplicate_reaction_ids": 0,
   "export_features_not_in_curated_open_genes": [],
-  "feature_refs": 822,
+  "feature_refs": 833,
   "feature_refs_all_gene_N": true,
   "feature_refs_not_in_genome": [],
   "feature_refs_not_in_genome_features_list": [],
@@ -74,7 +74,7 @@
   "genome_ref": "276551/7/1",
   "genome_ref_name": "Phchr4_2",
   "genome_ref_type": "KBaseGenomes.Genome-11.1",
-  "json_bytes": 5777721,
+  "json_bytes": 5784334,
   "jsonschema_errors": 0,
   "jsonschema_first_errors": [],
   "missing_required_top": [],

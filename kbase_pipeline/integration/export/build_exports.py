@@ -28,7 +28,7 @@ import export_fbamodel as ex  # noqa: E402
 
 OUT = os.path.join(HERE, "out")
 TEMPLATE_REF = "12998/5/7"
-PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v2")   # v2 (2026-11-20); v1 = results_round3
+PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v3")   # v3 (2026-11-24); v2 = results_v2, v1 = results_round3
 CC_RES = os.path.join(PIPE, "integration", "cc", "results")
 VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin"]
 
@@ -41,7 +41,9 @@ PC_LOGS = ["s1_direction_layers", "s1_audit_log", "s1_sulfur_route_fixes", "s1_s
            "s7_direction_layers_gapfilled", "s7_audit_log", "d0_prep_changes", "d0_transporters_added_and_candidates",
            # v2 decisions D1-D3
            "s1_D1_ldh_gene_fix", "s1_D2_glycogen_unit", "s1_A1_aa_namespace_fixes", "s4_A1_aa_reactions_added",
-           "s4_A1_direction_layers"]
+           "s4_A1_direction_layers",
+           # v3 (T3): KOfam EC-exact GPRs on gene-less reactions
+           "s7_v3_kofam_gpr_attachments"]
 CC_LOGS = ["CCF_s1_restore_directions", "CCF_s1_direction_corrections", "CCF_s1_db_direction_enforcement",
            "CCF_s1_oxidant_rule", "CCF_s1_namespace_polymer_fixes", "CCF_s1_audit_log", "CCF_s2_blocked_respiration",
            "CCF_s3_hydrogenosome_edit_log", "CCF_s3_direction_decisions", "CCF_s3_db_oxidant_enforcement",

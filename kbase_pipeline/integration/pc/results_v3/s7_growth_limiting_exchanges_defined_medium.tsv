@@ -1,0 +1,3 @@
+model	exchange	uptake	reduced_cost	name
+s7_KirkDefined_aerobic	EX_cpd00305_e0	0.00105892	-0.4197	Thiamin
+s7_KirkDefined_aerobic	EX_cpd00027_e0	10.0	-0.2398	D-Glucose

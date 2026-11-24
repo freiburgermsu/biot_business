@@ -1,0 +1,25 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	kos
+t1_v2_gene_on	CI	glucose_aerobic	cpd00027	True	30.0	optimal	ok	0.0	
+t1_v2_gene_on	CI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	
+t1_v2_gene_on	CI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	
+t1_v2_gene_on	CI	acetate_aerobic	cpd00029	True	8.0	optimal	ok	0.0	
+t1_v2_gene_on	CI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	
+t1_v2_gene_on	CI	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	
+t1_v2_gene_on	noCI	glucose_aerobic	cpd00027	True	22.0	optimal	ok	0.0	frxn13726_m0
+t1_v2_gene_on	noCI	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0
+t1_v2_gene_on	noCI	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0
+t1_v2_gene_on	noCI	acetate_aerobic	cpd00029	True	5.0	optimal	ok	0.0	frxn13726_m0
+t1_v2_gene_on	noCI	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0
+t1_v2_gene_on	noCI	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn13726_m0
+t1_v2_gene_on	AOX_CIIIko	glucose_aerobic	cpd00027	True	12.0	optimal	ok	0.0	frxn35348_m0
+t1_v2_gene_on	AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn35348_m0
+t1_v2_gene_on	AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn35348_m0
+t1_v2_gene_on	AOX_CIIIko	acetate_aerobic	cpd00029	True	2.0	optimal	ok	0.0	frxn35348_m0
+t1_v2_gene_on	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn35348_m0
+t1_v2_gene_on	AOX_CIIIko	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	4.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	2.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	substrate_not_catabolized	ok	0.0	frxn13726_m0;frxn35348_m0
+t1_v2_gene_on	noCI_AOX_CIIIko	no_carbon_anaerobic	none	False	0.0	optimal	ok	0.0	frxn13726_m0;frxn35348_m0

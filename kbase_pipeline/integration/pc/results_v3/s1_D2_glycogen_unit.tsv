@@ -1,0 +1,14 @@
+item	id	before	after	note	balance_after	added	bounds	gpr
+species	cpd00155_c0	C24H42O21	C6H10O5	glycogen = one glucosyl residue (charge field unchanged)				
+species	cpd00155_e0	C24H42O21	C6H10O5	glycogen = one glucosyl residue (charge field unchanged)				
+species	cpd00155_v0	C24H42O21	C6H10O5	glycogen = one glucosyl residue (charge field unchanged)				
+species	cpd00155_z0	C24H42O21	C6H10O5	glycogen = one glucosyl residue (charge field unchanged)				
+bio1	bio1:cpd00155_c0	0.347863248	1.43010373	0.347863 mmol/gDW x 666.5777 g/mol (C24H42O21) = 231.8779 mg/gDW; / 162.1406 g/mol (C6H10O5) = 1.430104 mmol glucosyl/gDW				
+species	GLC_c0	None	C6H12O6	custom draft species 'alpha-D-glucose' (no formula): glucose (charge field unchanged)				
+species	GLCe_e0	None	C6H12O6	custom draft species 'alpha-D-glucose' (no formula): glucose (charge field unchanged)				
+species	dglc-e_e0	None	C6H12O6	custom draft species 'D-glucose' (no formula): glucose (charge field unchanged)				
+reaction	r0206_e0	cpd00001_e0 + cpd00155_e0 <=> GLCe_e0	cpd00001_e0 + cpd00155_e0 <=> GLCe_e0	balanced	balanced		(-1000.0, 1000.0)	gene_11698
+reaction	r0217_c0	cpd00001_c0 + cpd00155_c0 <=> GLC_c0	cpd00001_c0 + cpd00155_c0 <=> GLC_c0	balanced	balanced		(-1000.0, 1000.0)	gene_11698 or gene_9640
+reaction	r0441_e0	cpd00155_e0 <=> dglc-e_e0	cpd00001_e0 + cpd00155_e0 <=> dglc-e_e0	rebalanced to the glucosyl unit	balanced	-1 H2O	(-1000.0, 1000.0)	gene_7884
+reaction	rxn13297_c0	cpd00001_c0 + cpd00155_c0 <=> cpd00027_c0	cpd00001_c0 + cpd00155_c0 <=> cpd00027_c0	balanced	balanced		(-1000.0, 1000.0)	gene_3773
+reaction	rxn13300_c0	cpd00026_c0 <=> cpd00014_c0 + cpd00155_c0	cpd00026_c0 <=> cpd00014_c0 + cpd00155_c0	balanced	balanced		(-1000.0, 1000.0)	gene_2798

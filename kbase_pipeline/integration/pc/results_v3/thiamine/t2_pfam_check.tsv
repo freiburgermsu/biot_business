@@ -1,0 +1,16 @@
+pfam	name	n_genes	genes
+PF01946	Thi4	1	gene_8069
+PF09084	NMT1 (THI5)	1	gene_9661
+PF01964	ThiC_Rad_SAM	0	
+PF02581	TMP-TENI (ThiE/THI6)	1	gene_4771
+PF08543	Phos_pyr_kin (ThiD/THI20)	2	gene_2660 gene_3296
+PF02110	HK (ThiM/THI6)	1	gene_4771
+PF04263	TPK_catalytic (THI80)	1	gene_9532
+PF04265	TPK_B1_binding (THI80)	1	gene_9532
+PF03070	TENA_THI-4 (TenA/THI20)	2	gene_2660 gene_9150
+PF05690	ThiG	1	gene_1830
+PF00899	ThiF	8	gene_12381 gene_1818 gene_310 gene_7472 gene_7533 gene_9352 gene_9742 gene_9989
+PF02597	ThiS	2	gene_10037 gene_9533
+PF13667	ThiC-associated	0	
+PF10120	ThiP?	0	
+PF09992	NAD-binding_9	0	

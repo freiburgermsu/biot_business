@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PIPE = os.path.dirname(os.path.dirname(HERE))
 CACHE = os.path.join(PIPE, "kbase_export", "cache")
 WS_ID = 276551
-GIT_HEAD = "8d47abc (+ uncommitted v2 working tree of branch media-profile-id-fixes)"
+GIT_HEAD = "3e19433 (+ uncommitted v3 working tree of branch media-profile-id-fixes)"
 NAME_RE = re.compile(r"^[A-Za-z0-9_.|\-]+$")
 
 
@@ -59,7 +59,7 @@ def main():
                     "removed_zero_bound_reactions": str(j["removed_reactions"]),
                     "local_validation": "PASS" if val["PASS"] else "FAIL",
                     "biomass_objective": "bio1" + (f" (= C2 variant {variant})" if variant else "")}
-            desc = (f"{j['name']}: integration-round final model ({'pc_full v2 (decisions D1-D3, 2026-11-20)' if j['org'] == 'Phchr4_2' else 'cc_full final, C2 variant ' + variant}) "
+            desc = (f"{j['name']}: integration-round final model ({'pc_full v3 (v2 decisions D1-D3 + v3 KOfam EC-exact GPRs on gene-less reactions, 2026-11-24)' if j['org'] == 'Phchr4_2' else 'cc_full final, C2 variant ' + variant}) "
                     "exported by kbase_pipeline/kbase_export/export_fbamodel.py from the cobra model onto the Track A v2 "
                     "full-gene draft record; curated directions, (0,0) reactions removed (sidecar), template pinned to "
                     "12998/5/7. Validated locally by round trip (cobrakbase) with identical ATP matrix and growth.")

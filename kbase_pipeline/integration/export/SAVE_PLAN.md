@@ -10,6 +10,20 @@ The only KBase calls were read-only: `get_type_info`, `get_object_info3`, `list_
   - `staging/expression_manifest.json` now reports the 818 exported genes. The earlier file reported 814, because it was built before the final export.
 - **What did not change:** every other payload, and every validation number.
 
+## v3 save (2026-11-24): Phchr4_2 version 3 (KOfam EC-exact GPRs)
+
+Phchr4_2 v3 (`../pc/README.md`, section "Version 3") = v2 + GPRs on 9 previously gene-less gapfilled reactions (KOfam EC-exact rule, task T3); reactions, bounds and stoichiometry are those of v2, and every ATP / growth / scenario value is unchanged. Exported, validated and packed locally on 2026-11-24 with `build_exports.py --org Phchr4_2`, `validate_exports.py --org Phchr4_2`, `build_payloads.py --only Phchr4_2_pc_full_final`; every other payload is unchanged. Nothing was saved and no job was run.
+
+| object | type | action | payload md5 | payload bytes | local checks |
+|---|---|---|---|---|---|
+| Phchr4_2_pc_full_final | KBaseFBA.FBAModel-15.0 | save under the same name: **becomes 276551/42/3** (v2 = 276551/42/2) | 0fb20a1bb6da17b45c4f186a2d26982c | 5,367,781 | round trip PASS (stoichiometry / bounds / formula / charge / GPR-logic mismatches 0), typespec PASS (jsonschema errors 0, 833 feature refs all in 276551/7/1), ATP matrix 24/24 identical (CI glucose 30), s9 scenario grid 48/48 identical and equal to `pc/results_v3`, KBase-Media checks 8/8 equal |
+
+- Curated input `inputs/Phchr4_2_pc_full_final.json`: md5 **75c10763e8d966988b3d932e6b8c166b** (poplar `pc_v3a`, PYTHONHASHSEED 0; `pc_v3b`, 4242, identical). v2 input kept as `inputs/superseded/Phchr4_2_pc_full_final_v2_276551_42_2.json` (e692364f5eb9c248eadd481315cecb7b).
+- Export `out/Phchr4_2_pc_full_final.fbamodel.json`: md5 05057622c22f1c47ade271a908612766, 1,328 reactions (35 (0,0) removed), 9,221 compounds, **833 features** (v2: 822; +11 genes from the new GPRs). Rebuilding gives the same export and payload md5 (`../pc/diagnostics/v3/export_logs/md5_first.txt`, `md5_second.txt`).
+- `payloads/payload_manifest.json` still reports `name_exists_in_ws_276551 = false` (cached 2026-11-19 listing); the object exists as 276551/42/2, so the save creates version 3.
+- No Media and no Caecom1 object changes: the v3 scan of every gene-less reaction in the 5 Caecom1 v2 models found no further EC-exact gene (`../cc/README.md`, v3 completeness check), so the Caecom1 v2 payloads in `v2/payloads/` stand as they are.
+- After saving (a KBase job, user decision): `run_flux_balance_analysis` on Phchr4_2_pc_full_final with media ATP_glc_aerobic and target rxn00062_c0 should give 30, as for v2.
+
 ## v2 save (2026-11-20): Phchr4_2 version 2 + one new Media
 
 Phchr4_2 v2 (`../pc/README.md`, section "Version 2"; decisions D1–D3) was exported, validated and packed by the scripts of this folder, run locally on 2026-11-20 with `--org Phchr4_2` / `--only`, so **every other payload and every Caecom1 file is unchanged**. Nothing was saved and no job was run.

@@ -1,14 +1,14 @@
 [
  {
-  "data_bytes": 5360351,
+  "data_bytes": 5366661,
   "jsonschema_errors": 0,
   "kind": "FBAModel",
   "meta_bytes": 303,
   "name": "Phchr4_2_pc_full_final",
   "name_exists_in_ws_276551": false,
   "payload": "integration/export/payloads/Phchr4_2_pc_full_final.save_objects.json",
-  "payload_bytes": 5361420,
-  "payload_md5": "432d2c3b8f86d78033ac15540cedfa84",
+  "payload_bytes": 5367781,
+  "payload_md5": "0fb20a1bb6da17b45c4f186a2d26982c",
   "type": "KBaseFBA.FBAModel-15.0",
   "validation": "integration/export/results/Phchr4_2_pc_full_final_validation.json"
  },
