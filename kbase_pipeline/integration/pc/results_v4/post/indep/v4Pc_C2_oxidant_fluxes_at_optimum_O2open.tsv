@@ -1,0 +1,18 @@
+reaction	flux	net_O2	net_H2O2	kind	name	eq
+rxf00176_c0	0.09244144	-0.27732431	0.0	O2-consuming	rxf00176_c	3 NADPH + 3 O2 + 3 H+ + 4-methylzymosterol --> 4 H2O + 3 NADP + CO2 + Zymosterol
+rxn00006_c0	0.06920828	0.06920828	-0.13841657	catalase/SOD	hydrogen-peroxide:hydrogen-peroxide oxidoreductase_c0	2.0 H2O2 --> 2.0 H2O + O2
+rxn00333_c0	0.02343749	-0.02343749	0.02343749	O2-consuming	Glycolate:oxygen 2-oxidoreductase	O2 + Glycolate --> H2O2 + Glyoxalate
+rxn00478_c0	0.01487337	-0.01487337	0.0	O2-consuming	L-tryptophan:oxygen 2,3-oxidoreductase (decyclizing)	O2 + L-Tryptophan --> N-Formylkynurenine
+rxn01360_c0	0.11497907	-0.11497907	0.11497907	O2-consuming	(S)-dihydroorotate:fumarate oxidoreductase	O2 + S-Dihydroorotate --> H2O2 + Orotate
+rxn01927_c0	0.01487337	-0.01487337	0.0	O2-consuming	3-Hydroxyanthranilate:oxygen 3,4-oxidoreductase (decyclizing	O2 + 3-Hydroxyanthranilate --> H+ + 2-Amino-3-carboxymuconate semialdehyde
+rxn02063_c0	0.1155518	-0.1155518	0.0	O2-consuming	squalene,NADPH:oxygen oxidoreductase (2,3-epoxidizing)	NADPH + O2 + H+ + Supraene --> H2O + NADP + Squalene 2,3-oxide
+rxn02303_c0	0.0078125	-0.0078125	0.0	O2-consuming	Coproporphyrinogen:oxygen oxidoreductase(decarboxylating)_c0	O2 + 2.0 H+ + CoproporphyrinogenIII --> 2.0 H2O + 2.0 CO2 + ProtoporphyrinogenIX
+rxn02304_c0	0.00390625	-0.01171875	0.0	O2-consuming	protoporphyrinogen-IX:oxygen oxidoreductase	3 O2 + 2 ProtoporphyrinogenIX --> 6 H2O + 2 Protoporphyrin
+rxn03390_m0	0.0078125	-0.0078125	0.0	O2-consuming	CustomReaction_m0	O2 + 2-Hexaprenyl-6-methoxyphenol --> H2O + 2-Hexaprenyl-6-methoxy-1,4-benzoquinone
+rxn03392_m0	0.0078125	-0.0078125	0.0	O2-consuming	CustomReaction_m0	NADPH + O2 + H+ + 2-Hexaprenyl-3-methyl-6-methoxy-1,4-benzoquinone --> H2O + NADP + 2-Hexaprenyl-3-methyl-5-hydroxy-6-methoxy-1,4-benzoquinone
+rxn03912_c0	0.09244144	-0.27732431	0.0	O2-consuming	Lanosterol,NADPH:oxygen oxidoreductase (14-methyl cleaving)_	3.0 NADPH + 3.0 O2 + 2.0 H+ + Lanosterol --> 4.0 H2O + 3.0 NADP + Formate + 4,4-Dimethyl-5alpha-cholesta-8,14,24-trien-3beta-ol
+rxn11683_c0	0.09244144	-0.27732431	0.0	O2-consuming	R07509	3 NADPH + 3 O2 + 2 H+ + 14-Demethyllanosterol --> 4 H2O + 3 NADP + 4alpha-Methylzymosterol-4-carboxylate
+rxn13171_c0	0.01487337	-0.01487337	0.0	O2-consuming	Kynurenine 3-monooxygenase_c0	NADPH + O2 + H+ + L-Kynurenine --> H2O + NADP + 3-Hydroxykynurenine
+rxn13204_c0	0.0078125	-0.00390625	0.0	O2-consuming	3-Hexaprenyl-4,5-dihydroxybenzoate hydroxylase, mitochondria	0.5 O2 + 3-Hexaprenyl-4-hydroxybenzoate --> 3-Hexaprenyl-4,5-dihydroxybenzoate
+rxn13234_c0	0.02311036	-0.02311036	0.0	O2-consuming	C-22 sterol desaturase (NAD)	NADH + O2 + 5,7,24(28)-Ergostatrienol --> 2 H2O + NAD + 5,7,22,24(28)-Ergostatetraenol
+rxn35347_m0	21.31971501	-21.31971501	0.0	O2-consuming	cytochrome c oxidase Complex IV	O2 + 8 H+ + 4 Cytochrome c2+ --> 2 H2O + 4 H+ + 4 Cytochrome c3+

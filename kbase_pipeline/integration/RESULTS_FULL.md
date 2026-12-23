@@ -6,6 +6,14 @@ Phanerochaete chrysosporium (Phchr4_2) and Caecomyces churrovis (Caecom1) were s
 - **The ATP matrices are un-fitted.** No step targets a benchmark value. `greedy_overyield_fix` is never called.
 - **CFCMM values appear only as labels** in the column headers of the stage table, e.g. `glc_aer_CI(30)`. No step uses them as targets.
 
+> **2026-12-23: both organisms are now at a newer version and are SAVED in KBase.** Phchr4_2 **v4 = 276551/42/3**
+> (thiamine is now required: the mis-mapped r-14-hm is blocked, and the thiamine cap in the two aerobic media is 0.02;
+> plus 4 KEGG-reaction gene links) - see `pc/README.md` "Version 4". Caecom1 **v3 = 276551/43/2, 44/2, 45/2, 46/2 and the
+> new 50/1** (`bio1_tetrahymanol_hemin`, recommended) - see `cc/README.md` "Version 3". Media `MaltExtract_aerobic`
+> **32/2** and `KirkDefined_aerobic` **49/2**. Save record: `export/SAVE_PLAN.md` ("v4 save"), `export/save_results.json`,
+> `export/results/verify_saved.json`. What-if runs for the unanswered collaborator questions: `hypotheticals/README.md`.
+> **Every Phchr4_2 and Caecom1 number in this file is v1 and is superseded.**
+>
 > **Phchr4_2 version 2 (2026-11-20).** The Phchr4_2 numbers in this file are v1 (saved in KBase as 276551/42/1). The user's decisions on the round-3 items are implemented in v2: D1 (gene_10045 dropped, rxn00499_c0 removed: AOX rows 12 / 4), D2 (glycogen = one glucosyl unit C6H10O5 everywhere, bio1 1.430104 mmol/gDW at constant mass: strict carbon creation 0) and D3 (A1 amino-acid pass: prototrophic for all 20 amino acids on the defined medium `KirkDefined_aerobic`). See `pc/README.md`, section "Version 2"; results in `pc/results_v2/`; the new FBAModel payload (object `Phchr4_2_pc_full_final`, to become version 2) and the `KirkDefined_aerobic` Media payload in `export/payloads/`. Section 5 decisions D3 and D9 and section 6 open issues O1–O3 are resolved there for Phchr4_2; Caecom1 is unchanged.
 
 > **Phchr4_2 version 3 (2026-11-24).** v3 = v2 + KOfam EC-exact GPRs on 9 previously gene-less gapfilled reactions (sterol, mevalonate, heme, ubiquinone and acetoacetate steps; task T3); no reaction, bound or flux value changes (s0–s6 models byte-identical to v2). Payload `Phchr4_2_pc_full_final` -> 276551/42/3 (md5 0fb20a1bb6da17b45c4f186a2d26982c). Also reported there: T1 (gene_10045 / rxn02228_c0 is a dead-end reaction; the user's rule does not call for removal; kept) and T2 (the model's de novo thiamine comes from the mis-mapped RNR reaction r-14-hm_c0; the genome lacks THI5/NMT1 and ThiC; report only). See `pc/README.md`, section "Version 3", and `../reports/gene_mapping_status.md` (gene-reaction mapping status of both organisms). Caecom1 v2 is complete under the same rule.

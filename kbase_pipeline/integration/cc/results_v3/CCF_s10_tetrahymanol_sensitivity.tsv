@@ -1,0 +1,7 @@
+case	coef	mg_per_gDW	growth_simulation_medium	growth_gapfill_medium	ATP_per_glucose_anaerobic	ATP_cost_mol_per_mol_tetrahymanol	tetrahymanol_ATP_cost_mmol_per_gDW	percent_of_bio1_ATP_(GAM)	tetrahymanol_flux_at_max_growth	strict_C_residual
+tetrahymanol 0 mmol/gDW	0.0	0.0	0.45194451	0.456466559	4.0	54.0	0.0	0.0	0.0	-0.0
+tetrahymanol 0.002 mmol/gDW	0.002	0.857	0.451382825	0.455893571	4.0	54.0	0.108	0.18	0.000902766	-0.0
+tetrahymanol 0.005 mmol/gDW (default)	0.005	2.144	0.450542911	0.455036781	4.0	54.0	0.27	0.45	0.002252715	-0.0
+tetrahymanol 0.012 mmol/gDW	0.012	5.145	0.448595214	0.453050075	4.0	54.0	0.648	1.079	0.005383143	-0.0
+HMGR cofactor alternative: rxn01500 (NADH) instead of rxn01501_c0, tetrahymanol 0.005	0.005		0.450542911	0.455036781	4.0	54.0				
+HMGR blocked (rxn01501_c0 off): tetrahymanol route closed	0.005		0.0	0.0						

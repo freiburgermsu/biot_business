@@ -4,6 +4,45 @@
 (`trackA_v2/results/full/Caecom1_full.fbamodel.json`, 830 reactions / 387 genes, genome 276551/10/1, all stored
 reversible) through stages s0-s10 and apply fixes C1, C2, C3, V1 and X1. They import and wrap the round-2 code.
 
+## Version 3 (2026-12-23): the user-approved KEGG-reaction gene link; saved to KBase
+
+**Saved (2026-12-23).** The five variants are now in narrative 276551: `bio1_nosterol_noheme` **43/2**,
+`bio1_nosterol_hemin` **44/2**, `bio1_ergosterol_noheme` **45/2**, `bio1_ergosterol_hemin` **46/2** (version 2 of each;
+v2 itself was never saved, so these carry v2 + v3 together) and the recommended `bio1_tetrahymanol_hemin` as the **new
+object 276551/50/1**. Each was read back byte-identical and re-checked on the saved Media: growth 0.450543-0.453057 h-1,
+ATP 4.0 per glucose anaerobically (`../export/results/verify_saved.json`).
+
+**The only model change against v2** is one GPR, from the user's decision to attach gene links that KEGG supports even
+where the ModelSEED EC has since been renumbered (shared rule and table: `../pc/v4_links.py`; log
+`results_v3/CCF_s7_s8_kegg_rn_gpr_links.tsv`):
+
+| variant | reaction | gene (KO, score/threshold, rank) | KEGG | why the EC-exact rule missed it |
+|---|---|---|---|---|
+| nosterol_noheme, nosterol_hemin, ergosterol_hemin, tetrahymanol_hemin | rxn00910_c0 MTHFR (NADPH) | gene_1119 (K25004, 1.061, rank 2) | R01224 | DB EC 1.5.1.20, now 1.5.1.53 |
+| ergosterol_noheme | rxn04954_c0 MTHFR (NADH) | gene_1119 (K00297, 2.080, rank 1) | R07168 | DB EC 1.5.1.20, now 1.5.1.54 |
+
+Each variant gains exactly one link, on whichever MTHFR reaction its own gapfill chose; gene_1119 was already on
+rxn31870_m0 in every variant. Genes stay at 578 (572 exported). **NADPH is the better supported cofactor** (K25004 holds
+the fungal enzymes, including yeast MET13/MET12, and gene_1119 is 51.5 % identical to MET13; the higher K00297 ratio is a
+domain-threshold artefact), so `ergosterol_noheme` is inconsistent with the other four. Swapping its reaction changes
+nothing: growth 0.453057, ATP 4.0, identical product FVA ranges (independent check, 2026-12-23).
+
+**Determinism.** Runs `cc/results_v3` (PYTHONHASHSEED 0) and `cc/results_v3_rerun` (4242) on poplar: all 17 stage and
+final models byte-identical, 46 of 49 tables identical, the other 3 timing only. The independent checker gives the same
+result as v2 on every test (A-I) for all five variants.
+
+**Open issues: all of v2's remain** (below), and two more from the literature check of 2026-12-23:
+1. **The bifurcating-hydrogenase inference now has a direct experimental answer, and it points the other way.** Zhang et
+   al. 2026 (mBio 17:e0164326, PMID 42560076) measured H2:NAD+ oxidoreductase activity but **no** pyruvate:ferredoxin
+   oxidoreductase activity in the organelle fraction of *C. churrovis* itself, and reconstituted [FeFe] Hyd + NuoE/NuoF
+   making H2 from NADH without ferredoxin. The model uses the bifurcating hydrogenase rxn16350_m0 plus PFOR rxn05938_m0.
+   What-if runs are in `../hypotheticals/` (block H): with the measured route the ATP yield stays 4.0 per glucose and
+   growth is unchanged, but the products move from H2 30.9 / formate 0.06 to H2 15.4 / acetate 15.4 / formate 15.5, much
+   closer to the measured formate-rich profiles. Changing the mechanism needs a decision.
+2. **p-aminobenzoate is experimentally essential in the closest modelled relative** (Wilken et al. 2021, *Neocallimastix
+   lanati*), but in this model pABA has exactly one producing reaction, the gene-less rxn03841_c0, and removing folate
+   changes growth only in the 6th decimal. Folate/pABA is a likely real auxotrophy the model does not reproduce.
+
 ## Version 2 (2026-11-20): glycogen/ACP carbon (C-D2), gene links (C-4), tetrahymanol (C-5)
 
 **Status of the biomass variants (v2).**

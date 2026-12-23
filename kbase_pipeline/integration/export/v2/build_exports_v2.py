@@ -15,6 +15,7 @@ Rules on top of kbase_export/export_fbamodel.py (see SAVE_PLAN.md):
   * Caecom1: one object per C2 variant; only that variant's biomass is kept and renamed bio1 (fba_tools'
     default target_reaction); the other biomasses are listed in *.biomass_selection.tsv
   * data.id = data.name = the workspace object name
+v3 (2026-12-23): chain tables cc/results_v3, models cc/models_v3 (v2 + the MTHFR gene link).
 """
 import glob
 import hashlib
@@ -30,7 +31,7 @@ import export_fbamodel as ex  # noqa: E402
 OUT = os.path.join(HERE, "out")
 TEMPLATE_REF = "12998/5/7"
 PC_RES = os.path.join(PIPE, "integration", "pc", "results_round3")
-CC_RES = os.path.join(PIPE, "integration", "cc", "results_v2")
+CC_RES = os.path.join(PIPE, "integration", "cc", "results_v3")
 VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin",
             "bio1_tetrahymanol_hemin"]
 
@@ -48,12 +49,12 @@ CC_LOGS = ["CCF_s1_restore_directions", "CCF_s1_direction_corrections", "CCF_s1_
            "CCF_s5_cazyme_layer", "CCF_s7_s8_gapfilled_reactions",
            # v2
            "CCF_s1_glycogen_unit_rescale", "CCF_s4_kegg_module_pass", "CCF_s4_tetrahymanol_route",
-           "CCF_s7_s8_kofam_gpr_attachments"]
+           "CCF_s7_s8_kofam_gpr_attachments", "CCF_s7_s8_kegg_rn_gpr_links"]
 
 JOBS = []   # v2: Caecom1 only (the Phchr4_2 model is exported by its own chain)
 for v in VARIANTS:
     JOBS.append({"name": f"Caecom1_cc_full_final_{v}", "org": "Caecom1",
-                 "cobra": os.path.join(PIPE, "integration", "cc", "models_v2", f"Caecom1_cc_full_final_{v}.json"),
+                 "cobra": os.path.join(PIPE, "integration", "cc", "models_v3", f"Caecom1_cc_full_final_{v}.json"),
                  "source": os.path.join(PIPE, "trackA_v2", "results", "full", "Caecom1_full.fbamodel.json"),
                  "source_label": "trackA_v2_full/Caecom1_full/1",
                  "logs": [os.path.join(CC_RES, f + ".tsv") for f in CC_LOGS], "keep": v})

@@ -1,0 +1,42 @@
+reaction	bounds	db_ec	gene_ec	db_rev	name	gpr	eq
+RXN2T__DASH__45__DASH__41__DASH__45__DASH__L2R_c0	(0.0, 1000.0)		2.4.1.16		CustomReaction_c0	gene_6903 or gene_6523 or gene_4068 or gene_206	H2O + 2.0 UDP-N-acetylglucosamine --> 2.0 UDP + 2.0 H+ + Chitobiose
+r0740_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	H2O + Butyryl-ACP --> H+ + Butyrate + ACP
+r0741_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	H2O + Hexanoyl-ACP --> H+ + Hexanoate + ACP
+r0742_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	H2O + Octanoyl-ACP --> H+ + 1-Octanal + ACP
+r0746_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	H2O + alpha-Linolenoyl-ACP --> H+ + Linoleate + ACP
+r0747_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	octadecatrienoyl-[acp] + H2O --> H+ + ACP + Octadecatrienoic Acid
+r0753_c0	(0.0, 1000.0)		2.3.1.86,2.7.8.7		CustomReaction_c0	gene_7066	hexadecadienoyl-[acp] + H2O --> hexadecadienoate + H+ + ACP
+r0822_c0	(0.0, 1000.0)		2.1.3.15,6.3.4.14,6.4.1.2		CustomReaction_c0	gene_7044	H2O + ATP + CO2 + Holo-[carboxylase] --> ADP + Phosphate + Carboxybiotin-carboxyl-carrier protein
+r1057_c0	(-1000.0, 0.0)		6.3.3.1,6.3.4.13		CustomReaction_c0	gene_6229	monacoline J + 2-Methylbutanoic acid <-- H2O + Lovastatin
+r__DASH__0079_c0	(0.0, 1000.0)		2.7.4.24		CustomReaction_c0	gene_6720	H2O + 4-diphospho-1D-myo-inositol pentakisphosphate --> Phosphate + 2.0 H+ + Phytate
+r__DASH__0103_c0	(-1000.0, 0.0)		2.7.4.24		CustomReaction_c0	gene_6720	Phosphate + 2.0 H+ + 5-PP-InsP5 <-- H2O + 4,5-bis(diphospho)-1D-myo-inositol tetrakisphosphate
+r__DASH__0104_c0	(-1000.0, 0.0)		2.7.4.24		CustomReaction_c0	gene_6720	Phosphate + 2.0 H+ + 5-PP-InsP5 <-- H2O + 5,6-bis(diphospho)-1D-myo-inositol tetrakisphosphate
+r__DASH__0107_c0	(0.0, 1000.0)		2.7.4.24		CustomReaction_c0	gene_6720	H2O + 6-diphospho-1D-myo-inositol pentakisphosphate --> Phosphate + 2.0 H+ + Phytate
+r__DASH__0337_c0	(0.0, 1000.0)		4.4.1.1,4.4.1.13		CustomReaction_c0	gene_1417	H2O + L-cystathionine --> NH3 + Pyruvate + Homocysteine
+r__DASH__0339_c0	(0.0, 1000.0)		4.4.1.1,4.4.1.13		CustomReaction_c0	gene_1417	H2O + L-cystathionine --> NH3 + L-Cysteine + 2-Oxobutyrate
+rxn00060_c0	(0.0, 1000.0)	2.5.1.61,4.3.1.8		>	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		H2O + 4 Porphobilinogen [c0] --> 4 NH3 + Hydroxymethylbilane [c0]
+rxn00126_c0	(0.0, 1000.0)	2.5.1.6	2.5.1.6	?	ATP:L-methionine S-adenosyltransferase_c0	gene_8428	H2O + ATP + L-Methionine --> Phosphate + PPi + S-Adenosyl-L-methionine + H+
+rxn00147_c0	(0.0, 1000.0)	2.7.9.2		>	ATP:pyruvate,water phosphotransferase_c0	gene_8444 or gene_8804 or gene_12803 or gene_14758 or gene_1	H2O + ATP + Pyruvate --> Phosphate + AMP + Phosphoenolpyruvate + 3.0 H+
+rxn00147_m0	(0.0, 1000.0)	2.7.9.2		>	CustomReaction_m0	gene_8444 or gene_8804 or gene_12803 or gene_14758 or gene_1	H2O + ATP + Pyruvate --> Phosphate + AMP + Phosphoenolpyruvate + 3.0 H+
+rxn00196_c0	(0.0, 1000.0)	1.2.1.26,1.2.1.3		>	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		H2O + NADP + 2,5-Dioxopentanoate [c0] --> NADPH + 2-Oxoglutarate + 2 H+
+rxn00202_c0	(-1000.0, 0.0)	2.3.3.14,4.1.3.21	2.3.3.14	=	acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hyd	gene_6865 or gene_12108	CoA + H+ + Homocitrate_c0 <-- H2O + Acetyl-CoA + 2-Oxoglutarate
+rxn00256_c0	(-1000.0, 0.0)	2.3.3.1,2.3.3.16,2.3.3.3,4.1.3.7	2.3.3.1	<	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydro	gene_680	CoA + H+ + Citrate_c0 <-- H2O + Acetyl-CoA + Oxaloacetate
+rxn00412_c0	(0.0, 1000.0)	6.3.4.2	6.3.4.2	=	UTP:L-glutamine amido-ligase (ADP-forming)_c0	gene_6250	H2O + ATP + L-Glutamine + UTP --> ADP + Phosphate + L-Glutamate + CTP + 2.0 H+
+rxn00414_c0	(0.0, 1000.0)	6.3.5.5	2.1.3.2	=	hydrogen-carbonate:L-glutamine amido-ligase (ADP-forming, ca	gene_4722	H2O + 2.0 ATP + L-Glutamine + H2CO3 --> 2.0 ADP + Phosphate + L-Glutamate + 2.0 H+ + Carbamoylphosphate
+rxn00414_m0	(0.0, 1000.0)	6.3.5.5	2.1.3.2	=	CustomReaction_m0	gene_4722	H2O + 2.0 ATP + L-Glutamine + H2CO3 --> 2.0 ADP + Phosphate + L-Glutamate + 2.0 H+ + Carbamoylphosphate
+rxn00508_c0	(0.0, 1000.0)	1.2.1.16,1.2.1.24		>	Succinate-semialdehyde:NAD+ oxidoreductase		H2O + NAD + 4-Oxobutanoate [c0] --> NADH + Succinate + 2 H+
+rxn00790_c0	(0.0, 1000.0)	2.4.2.14	2.4.2.14	<	5-phosphoribosylamine:diphosphate phospho-alpha-D-ribosyltra	gene_3680	H2O + L-Glutamine + PRPP --> PPi + L-Glutamate + H+ + 5-Phosphoribosylamine
+rxn00917_c0	(0.0, 1000.0)	6.3.5.2	6.3.5.2	>	Xanthosine-5'-phosphate:L-glutamine amido-ligase (AMP-formin	gene_1401 or gene_1401 or gene_1401	H2O + ATP + L-Glutamine + XMP --> PPi + AMP + L-Glutamate + 3.0 H+ + GMP
+rxn01069_c0	(0.0, 1000.0)	4.2.3.1,4.2.99.2	4.2.3.1	>	O-phospho-L-homoserine phosphate-lyase (adding water;L-threo	gene_12414 or gene_12414	H2O + O-Phospho-L-homoserine --> Phosphate + L-Threonine
+rxn01332_c0	(0.0, 1000.0)	2.5.1.54,4.1.2.15	2.5.1.54	>	Phosphoenolpyruvate:D-erythrose-4-phosphate C-(1-carboxyviny	gene_6410	H2O + Phosphoenolpyruvate + D-Erythrose4-phosphate --> Phosphate + DAHP
+rxn01401_c0	(0.0, 1000.0)	1.5.3.14,1.5.99.6	2.5.1.46	>	spermidine:(acceptor) oxidoreductase_c0	gene_4399	H2O + O2 + Spermidine --> H2O2 + 4-Aminobutanal + 1,3-Propanediamine
+rxn01454_c0	(-1000.0, 0.0)	2.3.3.10,4.1.3.5	2.3.3.10	<	acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hy	gene_1463 or gene_11410	CoA + H+ + HMG-CoA <-- H2O + Acetyl-CoA + Acetoacetyl-CoA
+rxn02064_c0	(0.0, 1000.0)	4.2.1.123		?	squalene-tetrahymanol cyclase (squalene + H2O -> tetrahymano	gene_7790	H2O + Supraene --> Tetrahymanol_c0
+rxn02226_c0	(0.0, 1000.0)	1.2.1.31	1.2.1.95	>	L-2-Aminoadipate-6-semialdehyde:NAD+ 6-oxidoreductase	gene_14270	H2O + NAD + 2-Aminoadipate 6-semialdehyde --> NADH + 2 H+ + L-2-Aminoadipate
+rxn03034_c0	(-1000.0, 0.0)	4.2.1.114,4.2.1.36	4.2.1.-,4.2.1.36	=	Homoisocitrate hydro-lyase	gene_895 or gene_2642	Homoisocitrate <-- H2O + cis-Homoaconitate_c0
+rxn03084_c0	(0.0, 1000.0)	6.3.5.3	6.3.5.3	?	5'-Phosphoribosylformylglycinamide:L-glutamine amido-ligase 	gene_5966	H2O + ATP + L-Glutamine + N-Formyl-GAR --> ADP + Phosphate + L-Glutamate + H+ + 5'-Phosphoribosylformylglycinamidine
+rxn03264_c0	(0.0, 1000.0)	2.5.1.6	2.5.1.6	>	ATP:L-selenomethione S-adenosyltransferase	gene_8428	H2O + ATP + H+ + Selenomethionine_c0 --> Phosphate + PPi + Se-Adenosylselenomethionine_c0
+rxn03446_c0	(0.0, 1000.0)	4.2.3.1	4.2.3.1	>	O-Phospho-4-hydroxy-L-threonine phospho-lyase (adding water)	gene_12414	H2O + 4-(Phosphonooxy)-threonine --> Phosphate + 4-Hydroxy-L-threonine
+rxn08131_c0	(0.0, 1000.0)			>	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		H2O + NAD + AIR --> NADH + 2 Formate + 4 H+ + 4-Amino-5-phosphomethyl-2-methylpyrimidine
+rxn08599_c0	(0.0, 1000.0)		2.4.1.-	>	GDP-mannose mannosyl hydrolase_c0	gene_13506	H2O + GDP-mannose --> GDP + D-Mannose
+rxn30701_c0	(0.0, 1000.0)		2.3.3.10	>	CustomReaction_c0	gene_1463	H2O + Acetyl-CoA + Acetoacetyl-CoA --> CoA + H+ + HMG-CoA

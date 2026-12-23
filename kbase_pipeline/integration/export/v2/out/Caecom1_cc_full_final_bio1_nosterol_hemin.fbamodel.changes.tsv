@@ -8022,7 +8022,7 @@ direction_changed	rxn00891_c0	rxn00891_c0	= (1000000.0,1000000.0)	> (1000000,100
 reaction_added	rxn00898_c0	rxn00898_c0		> 1 cpd02498_c0 <=> 1 cpd00001_c0 + 1 cpd00123_c0	reaction_ref rxn00898_c; GPR 'gene_1766'; 
 reaction_added	rxn00903_c0	rxn00903_c0		= 1 cpd00024_c0 + 1 cpd00156_c0 <=> 1 cpd00023_c0 + 1 cpd00123_c0	reaction_ref rxn00903_c; GPR 'gene_1622'; hydrogenosome.py
 reaction_added	rxn00905_c0	rxn00905_c0		= 1 cpd00712_c0 <=> 1 cpd00055_c0 + 1 cpd00123_c0	reaction_ref rxn00905_c; GPR 'gene_9680'; hydrogenosome.py
-reaction_added	rxn00910_c0	rxn00910_c0		< 1 cpd00006_c0 + 1 cpd00345_c0 <=> 1 cpd00005_c0 + 1 cpd00067_c0 + 1 cpd00125_c0	reaction_ref rxn00910_c; GPR ''; 
+reaction_added	rxn00910_c0	rxn00910_c0		< 1 cpd00006_c0 + 1 cpd00345_c0 <=> 1 cpd00005_c0 + 1 cpd00067_c0 + 1 cpd00125_c0	reaction_ref rxn00910_c; GPR 'gene_1119'; 
 direction_changed	rxn00913_c0	rxn00913_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	CCF_s1_restore_directions:hydrolysis_rule
 reaction_added	rxn00916_c0	rxn00916_c0		> 1 cpd00002_c0 + 1 cpd00013_c0 + 1 cpd00497_c0 <=> 1 cpd00012_c0 + 1 cpd00018_c0 + 1 cpd00067_c0 + 1 cpd00126_c0	reaction_ref rxn00916_c; GPR 'gene_1401'; hydrogenosome.py
 direction_changed	rxn00917_c0	rxn00917_c0	= (1000000.0,1000000.0)	> (1000000,1000000)	CCF_s1_restore_directions:pump_rule:adenylation(ATP->AMP+PPi)

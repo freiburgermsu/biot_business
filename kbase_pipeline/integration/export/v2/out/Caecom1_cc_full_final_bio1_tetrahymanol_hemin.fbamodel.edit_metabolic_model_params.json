@@ -2159,7 +2159,7 @@
   },
   {
    "add_reaction_direction": "<",
-   "add_reaction_gpr": "",
+   "add_reaction_gpr": "gene_1119",
    "add_reaction_id": "rxn00910",
    "add_reaction_name": "5-methyltetrahydrofolate:NADP+ oxidoreductase",
    "reaction_compartment_id": "c0"

@@ -2,6 +2,18 @@
 
 Compiled 2026-11-24 from the repository `biot_business` (branch `media-profile-id-fixes`, HEAD `3e19433`), read-only. Every number below is read or recomputed from a file in this repository; the file path is given under each table or after each number. Paths are relative to the repository root unless they start with `kbase_pipeline/`, which is also relative to the repository root.
 
+> **Update 2026-12-23.** The models have moved on and are saved in KBase: *P. chrysosporium* **276551/42/3** (v4) and
+> *C. churrovis* **276551/43/2, 44/2, 45/2, 46/2, 50/1** (v3). Two things in this document are now out of date:
+> (1) **thiamine** - the model no longer makes thiamine (the mis-mapped reaction behind that is blocked), so it now
+> *requires* thiamine, as Kirk et al. 1978 report; the thiamine uptake cap in the two aerobic media was raised to
+> 0.02 mmol/gDW/h, which is an assumption (`kbase_pipeline/media/README.md`, "Thiamine cap"). (2) **gene links** - the
+> six links that were "awaiting a decision" are attached. Since none of the open questions has been answered yet, each
+> possible answer was instead assumed true in turn: the results, with their caveats, are in
+> `kbase_pipeline/integration/hypotheticals/README.md`. Three literature findings from 2026-12-23 matter for question
+> 1.6 and 2.6: *C. churrovis* is published as **not growing on maltose or sucrose** (the modelled medium supplies about
+> 90 % of its sugar carbon that way), its H2 is made by a **non-bifurcating NADH-dependent** route (Zhang et al. 2026,
+> this species), and **p-aminobenzoate is experimentally essential** in the closest modelled relative.
+
 **Readers.** Experimental microbiologists with no metabolic-modelling background. Each section starts with a plain-language explanation, then the numbers, then the open questions.
 
 **Model versions used.**

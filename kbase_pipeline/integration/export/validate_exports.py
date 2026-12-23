@@ -47,7 +47,7 @@ from export_fbamodel import bt, cobra  # noqa: E402
 OUT = os.path.join(HERE, "out")
 MEDIA = os.path.join(HERE, "media")
 RES = os.path.join(HERE, "results")
-PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v3")   # v3 (2026-11-24); v2 = results_v2, v1 = results_round3
+PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v4")   # v4 (2026-12-23); v3 = results_v3, v2 = results_v2, v1 = results_round3
 CC_RES = os.path.join(PIPE, "integration", "cc", "results")
 TOL = 1e-6
 

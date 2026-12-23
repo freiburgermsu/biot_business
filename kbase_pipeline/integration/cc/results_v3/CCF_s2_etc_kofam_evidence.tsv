@@ -1,0 +1,24 @@
+reaction	tags	quinone	cytochrome_c	blocked_in_s2	bounds_after_s2	n_gpr_genes	gpr_genes_with_ETC_KO	gpr	name	equation
+ATPSYN__DASH__45__DASH__RXN__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__MIT__DASH__93_m0	H+-ATPase/ATP_synthase;H+_translocating	False	False	True	(0, 0)	2	none	gene_2208 or gene_414	CustomReaction_m0	cpd00008_m0 + cpd00009_m0 + 4.0 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 3.0 cpd00067_m0
+DYS1_m0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_4399	CustomReaction_m0	cpd00264_c0 + cpd01351_m0 --> cpd11665_m0 + m308_c0
+D__DASH__DASH__DASH__LACDcm_c0		False	True	True	(0, 0)	1	none	gene_5678	CustomReaction_m0	2.0 cpd00109_m0 + cpd00221_c0 --> cpd00020_c0 + 2.0 cpd00067_c0 + 2.0 cpd00110_m0
+NCP1_m0		False	True	True	(0, 0)	1	none	gene_7383	CustomReaction_m0	cpd00005_c0 + 2.0 cpd00109_m0 --> cpd00006_c0 + 2.0 cpd00110_m0
+RATPSYN45RXN45L2R91CCO45VAC45_h98e4f621_c0	H+-ATPase/ATP_synthase;H+_translocating	False	False	False	(-1000.0, 0.0)	4	none	gene_16097 or gene_12762 or gene_3296 or gene_11756	CustomReaction_v0	cpd00008_c0 + cpd00009_c0 + 4.0 cpd00067_v0 <-- cpd00001_c0 + cpd00002_c0 + 3.0 cpd00067_c0
+RATPSYN45RXN45R2L91CCO45EXTRACE_h9648350e_c0	H+-ATPase/ATP_synthase;H+_translocating	False	False	False	(0.0, 1000.0)	4	none	gene_16097 or gene_12762 or gene_3296 or gene_11756	CustomReaction_e0	cpd00001_c0 + cpd00002_c0 + 3.0 cpd00067_c0 --> cpd00008_c0 + cpd00009_c0 + 4.0 cpd00067_e0
+RNADH45DEHYDROG45A45RXN45NADH4_h3d9f43a0_m0	H+_translocating;NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	CI_nuclear[gene_7306:K03943]	gene_7306	CustomReaction_m0	cpd00004_m0 + 5.0 cpd00067_m0 + cpd01351_c0 --> cpd00003_m0 + 4.0 cpd00067_c0 + cpd25914_c0
+bio1	NTP_kinase/ligase;other_Q_reductase;phospho-hydrolase	True	False	False	(0.0, 1000.0)	0	none		fungal biomass auto biomass	60.029641491222 cpd00002_c0 + 0.00489685351114816 cpd00003_c0 + 0.00489685351114816 cpd00006_c0 + 0.00489685351114816 cpd00010_c0 + 0.00489685351114816 cpd00015_c0 + 0.00489685351114816 cpd00016_c0 + 
+nadh__DASH__q__DASH__cyto_m0	H+_translocating;NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_1346	CustomReaction_m0	cpd00004_c0 + 5.0 cpd00067_m0 + cpd11669_m0 --> cpd00003_c0 + 4.0 cpd00067_c0 + cpd11665_m0
+nadh__DASH__q__DASH__mito_m0	H+_translocating;NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_1346	CustomReaction_m0	cpd00004_m0 + 5.0 cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + 4.0 cpd00067_c0 + cpd11665_m0
+r0117_m0	H+_translocating;NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_15205	CustomReaction_m0	4.0 H-POm_m0 + cpd00004_c0 + cpd11669_m0 --> 4.0 H-PO_c0 + cpd00003_c0 + cpd11665_m0
+r0119_m0	H+_translocating;NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_15205	CustomReaction_m0	4.0 H-POm_m0 + cpd00004_m0 + cpd11669_m0 --> 4.0 H-PO_c0 + cpd00003_m0 + cpd11665_m0
+r0120_m0	NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_15205	CustomReaction_m0	cpd00004_c0 + cpd11669_m0 --> cpd00003_c0 + cpd11665_m0
+r0122_m0	H+-ATPase/ATP_synthase;H+_translocating	False	False	True	(0, 0)	1	none	gene_2984	CustomReaction_m0	3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0 --> 3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0
+r0128_m0	H+-ATPase/ATP_synthase;H+_translocating	False	False	True	(0, 0)	1	none	gene_2208	CustomReaction_m0	3.88 H-PO_c0 + cpd00008_m0 + cpd00009_m0 --> 3.88 H-POm_m0 + cpd00001_m0 + cpd00002_m0
+r1010_c0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_4399	CustomReaction_m0	cpd00001_c0 + cpd00264_c0 + cpd11669_m0 --> cpd00434_c0 + cpd00726_c0 + cpd11665_m0
+r__DASH__0246_m0	H+-ATPase/ATP_synthase;H+_translocating	False	False	True	(0, 0)	1	none	gene_414	CustomReaction_m0	cpd00008_m0 + cpd00009_m0 + 3.0 cpd00067_c0 --> cpd00001_m0 + cpd00002_m0 + 2.0 cpd00067_m0
+r__DASH__1002_m0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_6751	CustomReaction_m0	cpd00982_m0 + cpd15290_m0 --> cpd00015_m0 + cpd11665_m0
+rxn00146_m0		False	True	True	(0, 0)	1	none	gene_5678	CustomReaction_m0	2.0 cpd00109_m0 + cpd00221_m0 --> cpd00020_m0 + 2.0 cpd00110_m0
+rxn06109_m0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_3204	CustomReaction_m0	cpd00036_m0 + cpd11669_m0 --> cpd00106_m0 + cpd11665_m0
+rxn13083_m0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_2680	CustomReaction_m0	cpd00982_m0 + cpd01351_m0 --> cpd00015_m0 + cpd11665_m0
+rxn33889_m0	NAD(P)H:Q_oxidoreductase	True	False	True	(0, 0)	1	none	gene_15205	CustomReaction_m0	cpd00004_m0 + cpd00067_m0 + cpd11669_m0 --> cpd00003_m0 + cpd11665_m0
+rxn38995_m0	other_Q_reductase	True	False	True	(0, 0)	1	none	gene_6751	CustomReaction_m0	cpd00036_m0 + cpd15290_m0 --> cpd00106_m0 + cpd11665_m0

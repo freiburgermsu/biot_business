@@ -16,6 +16,75 @@ Every number below comes from `results/` (pulled from poplar) of that run.
 
 **Determinism.** In the two runs, all 11 stage/final model JSONs are identical apart from the model-level notes, and 139 of the 142 result tables are byte-identical. The other 3 (`s6/s7_gapfill_rounds.tsv`, `pc_full_meta.json`) differ only in timing fields. This covers s0–s9, including s9 E1.
 
+
+## Version 4 (2026-12-23): user decisions on thiamine and the KEGG-reaction gene links
+
+Saved in KBase as **276551/42/3** (version 3 of the object; repo v3 was never saved, so this one carries v3 and v4
+together). Code: `v4_links.py`, called from `pc_full.py` s1 and s7. Results: `results_v4/`. Runs on poplar 2026-12-23,
+`pc_v4a` (PYTHONHASHSEED 0, = `results_v4/`) and `pc_v4b` (4242): **all 11 stage and final models byte-identical**
+(final md5 `1b9258fbf70214243f2bca1c5efdc51d`), 164 of 167 tables identical, the other 3 timing only.
+
+| | v3 (unsaved) | v4 (276551/42/3) |
+|---|---|---|
+| r-14-hm_c0 (mis-mapped RNR reaction making TPP from dTDP) | open (-1000, 1000) | **(0, 0), removed at export** |
+| thiamine | made de novo through that reaction | **required from the medium** |
+| growth, MaltExtract_aerobic / KirkDefined_aerobic | 1.595371 / 1.199399 | **1.597009 / 1.200411** |
+| growth without thiamine (either medium) | 1.595367 / 1.199177 | **0 / 0** |
+| genes in GPRs | 843 | **845** (833 -> 835 exported) |
+| ATP matrix, audits, scenario ranking | 30/22/12/4/2/0, all audits 0 | identical |
+
+### Decision 1 (thiamine): block r-14-hm, raise the thiamine cap
+
+`v4.block_r14hm` sets `r-14-hm_c0` to (0, 0) at s1, after every direction layer (the Caecom1 chain has always blocked it,
+`cc_full_lib.MISMAPPED`). The reaction is a Track A custom RNR reaction written on cpd00056, which is **thiamin**
+diphosphate in ModelSEED; run backwards it made TPP out of dTDP and created C, N and S. The genome has no THI5/NMT1 and
+no ThiC, so the pyrimidine half cannot be made, which is what Kirk et al. 1978 report ("thiamine was the only vitamin
+required"). Every genuine thiamine step in the model already carried zero flux (v3 task T2).
+
+Blocking it alone made growth thiamine-limited, because the concentration-derived uptake caps (2.09568e-05 malt extract,
+0.00105892 Kirk) are far below the biomass TPP demand, so the **thiamine cap in the two aerobic simulation media is now
+0.02 mmol/gDW/h** (`media/README.md`, "Thiamine cap"; Media saved as 276551/32/2 and 49/2). That cap is an **assumption**:
+it compensates for a template TPP coefficient (0.004897 mmol/gDW) that is 30-200x published yeast thiamine content. The
+cap never binds (uptake = 0.004897 x growth in every scenario, by pFBA and FVA), but the margin in the fastest scenario is
+only about 12 %, so re-check it if the substrate supply or the DS placeholders rise.
+
+**Anyone running FBA on 276551/42/3 must select Media version 32/2 or 49/2**; with version 1 of either medium the model
+grows at 0.00428 / 0.216245 h-1.
+
+### Decision 3 (gene links): 4 genes attached through the KEGG reaction link
+
+`v4.attach_links` gives a GPR to a gene-less reaction when KOfam ASSIGNS a gene (score/threshold >= 1) to a KO that KEGG
+links to that reaction's own KEGG RN, while the pinned ModelSEED record still carries an older or partial EC, so the v3
+EC-exact rule cannot match. This is an explicit, user-approved list, not a general rule; each entry is re-checked against
+the KOfam table at run time (`results_v4/s7_v4_kegg_rn_gpr_links.tsv`). GPRs only: no bound or stoichiometry change, so no
+flux result moved.
+
+| reaction | gene (KO, score/threshold) | KEGG | why the EC-exact rule missed it |
+|---|---|---|---|
+| rxn00224_c0 ferrochelatase | gene_4930 (K01772, 8.632) | R00310 | DB EC 4.99.1.1, now 4.98.1.1 |
+| rxn02063_c0 squalene epoxidase ERG1 | gene_2935 (K00511, 3.609) | R02874 | DB EC 1.14.13.132 / 1.14.99.7, now 1.14.14.17 |
+| rxn04680_c0 COQ4 decarboxylase step | gene_6669 (K18586, 8.119) | R06866 | DB EC 4.1.1.- (partial) |
+| rxn11683_c0 C-4 methylsterol oxidase ERG25 | gene_2827 (K07750, 1.333) | R07509 | DB EC 1.14.13.72, now 1.14.18.9 |
+
+Each gene is the only protein in the genome with the family's diagnostic Pfam domain, and its JGI name agrees
+(independent check, 2026-12-23). Open gene-less gapfilled reactions fall 16 -> 12.
+
+### Open issues (v4)
+1. **The template TPP coefficient**, not the cap, is the real problem (above). Lowering it to a measured value is the
+   better fix and needs a decision.
+2. **rxn03108_c0 (HMP-P + ATP -> HMP-PP + ADP) is open only in the reverse direction**, because the pinned ModelSEED
+   record stores reversibility '<' with the equation written right-to-left. For a kinase that is backwards (KEGG R04509,
+   EC 2.7.4.7; iJO1366 has it forward-only). Checked on a copy: forward-only or reversible changes no growth, ATP or audit
+   result (1.597009 / 1.200411, 0 without thiamine, ATP 30/2/0/8, no TPP or ATP creation in a closed system); it only lets
+   the model use a supplied HMP **plus** HET. Not changed in v4; it needs a decision, and a rebuild.
+3. **Four reactions keep a cytosolic copy of a mitochondrial enzyme** (ferrochelatase rxn00224_c0 among the v4 links); they
+   should be flagged as localisation duplicates, as the s4 additions are.
+4. **rxf00176_c0** (the second C4-demethylation round, same flux as rxn11683_c0) is still gene-less, and **rxn12918_c0**
+   (the ERG3 step) carries ERG25 gene_2827 instead of the ERG3 gene gene_9169, which is absent from the model. Both
+   predate v4 (independent check, 2026-12-23).
+5. v3 open issues 2 (gene_10045 / rxn02228_c0) and 4 (paralog GPRs on rxn03894_c0) are unchanged; v3 issue 1 (thiamine)
+   and issue 3 (EC renumbering) are resolved by the decisions above.
+
 ## Version 3 (2026-11-24): T1 gene_10045, T2 thiamine, T3 gene-reaction mapping
 
 v3 = v2 + one rule: **KOfam EC-exact GPRs on every gene-less reaction** (T3). T1 (gene_10045) and T2 (thiamine) were investigated; neither changed the model (T1: the user's rule does not call for removal; T2: report only). Code: `v3_gpr.py` (rule, census, GFF ids), `pc_full.py` (s7 `v3_kofam_gprs`, s8 `v3_census`, vitamin-case wording), `run_pc_full.sh` (syncs `v3_gpr.py` and `kofam_hits_Phchr4_2.tsv.gz`); `../run_full.sh` (Pc chain, post hoc and pull now use `results_v3`; not re-run end to end for v3); `../verify/v3/geneless_ec_scan.py` (any model, either organism); `diagnostics/v3/` (T1 script, thiamine scripts, `post_v3.sh`, CFCMM validation, export logs). Results: `results_v3/` (chain tables of the v3 run, `post/`, `t1/`, `thiamine/`, `scan_v2/`). Collaborator tables: `../../reports/gene_mapping_status.md`. Nothing was saved to KBase; no benchmark value is used as a target.

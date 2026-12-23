@@ -28,7 +28,7 @@ import export_fbamodel as ex  # noqa: E402
 
 OUT = os.path.join(HERE, "out")
 TEMPLATE_REF = "12998/5/7"
-PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v3")   # v3 (2026-11-24); v2 = results_v2, v1 = results_round3
+PC_RES = os.environ.get("PC_EXPORT_RESULTS") or os.path.join(PIPE, "integration", "pc", "results_v4")   # v4 (2026-12-23); v3 = results_v3, v2 = results_v2, v1 = results_round3
 CC_RES = os.path.join(PIPE, "integration", "cc", "results")
 VARIANTS = ["bio1_nosterol_noheme", "bio1_nosterol_hemin", "bio1_ergosterol_noheme", "bio1_ergosterol_hemin"]
 
@@ -43,7 +43,9 @@ PC_LOGS = ["s1_direction_layers", "s1_audit_log", "s1_sulfur_route_fixes", "s1_s
            "s1_D1_ldh_gene_fix", "s1_D2_glycogen_unit", "s1_A1_aa_namespace_fixes", "s4_A1_aa_reactions_added",
            "s4_A1_direction_layers",
            # v3 (T3): KOfam EC-exact GPRs on gene-less reactions
-           "s7_v3_kofam_gpr_attachments"]
+           "s7_v3_kofam_gpr_attachments",
+           # v4: thiamine mis-mapping block, approved KEGG-reaction gene links
+           "s1_v4_thiamine_block", "s7_v4_kegg_rn_gpr_links"]
 CC_LOGS = ["CCF_s1_restore_directions", "CCF_s1_direction_corrections", "CCF_s1_db_direction_enforcement",
            "CCF_s1_oxidant_rule", "CCF_s1_namespace_polymer_fixes", "CCF_s1_audit_log", "CCF_s2_blocked_respiration",
            "CCF_s3_hydrogenosome_edit_log", "CCF_s3_direction_decisions", "CCF_s3_db_oxidant_enforcement",
@@ -55,7 +57,10 @@ JOBS = [{"name": "Phchr4_2_pc_full_final", "org": "Phchr4_2",
          "source": os.path.join(PIPE, "trackA_v2", "results", "full", "Phchr4_2_full.fbamodel.json"),
          "source_label": "trackA_v2_full/Phchr4_2_full/1",
          "logs": [os.path.join(PC_RES, f + ".tsv") for f in PC_LOGS], "keep": None}]
-for v in VARIANTS:
+# Caecom1 is built by export/v2/build_exports_v2.py since v2 (2026-11-20); the v1 jobs here are superseded and are
+# skipped, so that a plain run cannot rebuild v1 payloads over the current Caecom1 objects. Set BIOT_EXPORT_CC_V1=1 to
+# rebuild the v1 Caecom1 exports for comparison.
+for v in (VARIANTS if os.environ.get("BIOT_EXPORT_CC_V1") == "1" else []):
     JOBS.append({"name": f"Caecom1_cc_full_final_{v}", "org": "Caecom1",
                  "cobra": os.path.join(PIPE, "integration", "cc", "models", f"Caecom1_cc_full_final_{v}.json"),
                  "source": os.path.join(PIPE, "trackA_v2", "results", "full", "Caecom1_full.fbamodel.json"),

@@ -69,7 +69,7 @@
  },
  "ws_276551_info": {
   "global_read": "n",
-  "n_objects": 48,
+  "n_objects": 49,
   "name": "freiburgermsu:narrative_1794513658420",
   "owner": "freiburgermsu",
   "user_permission": "a"
@@ -178,6 +178,12 @@
    "type": "KBaseBiochem.Media-4.2"
   },
   {
+   "name": "KirkDefined_aerobic",
+   "ref": "276551/49/1",
+   "size": 3145,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
    "name": "MaltExtract_aerobic",
    "ref": "276551/32/1",
    "size": 8315,
@@ -281,8 +287,8 @@
   },
   {
    "name": "Phchr4_2_pc_full_final",
-   "ref": "276551/42/1",
-   "size": 5333713,
+   "ref": "276551/42/2",
+   "size": 5360351,
    "type": "KBaseFBA.FBAModel-15.0"
   },
   {

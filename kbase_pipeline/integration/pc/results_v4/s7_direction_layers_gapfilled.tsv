@@ -1,0 +1,2 @@
+stage	reaction	bounds_before	bounds_after	action	equation	layer
+s7	rxn05039_c0	(0.0, 1000.0)	(0.0, 1000.0)	already_hydrolysis_direction	H2O + 5-Amino-6--5-phosphoribitylaminouracil --> Phosphate + 4--1-D-Ribitylamino-5-aminouracil	hydrolysis_rule(guarded)

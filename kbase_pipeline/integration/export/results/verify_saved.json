@@ -1,0 +1,73 @@
+modelseedpy 0.4.3
+cobrakbase 0.4.0
+Set parameter Username
+Set parameter LicenseID to value 2806771
+Academic license - for non-commercial use only - expires 2027-04-14
+{
+ "Caecom1_bio1_ergosterol_hemin@276551/46/2": {
+  "ATP_per_glucose_anaerobic": 4.0,
+  "gene_1119_reactions": [
+   "rxn00910_c0",
+   "rxn31870_m0"
+  ],
+  "genes": 572,
+  "growth_MaltExtract_anaerobic(+supplements)": 0.451941,
+  "reactions": 1681
+ },
+ "Caecom1_bio1_ergosterol_noheme@276551/45/2": {
+  "ATP_per_glucose_anaerobic": 4.0,
+  "gene_1119_reactions": [
+   "rxn04954_c0",
+   "rxn31870_m0"
+  ],
+  "genes": 572,
+  "growth_MaltExtract_anaerobic(+supplements)": 0.453057,
+  "reactions": 1682
+ },
+ "Caecom1_bio1_nosterol_hemin@276551/44/2": {
+  "ATP_per_glucose_anaerobic": 4.0,
+  "gene_1119_reactions": [
+   "rxn00910_c0",
+   "rxn31870_m0"
+  ],
+  "genes": 572,
+  "growth_MaltExtract_anaerobic(+supplements)": 0.451941,
+  "reactions": 1681
+ },
+ "Caecom1_bio1_nosterol_noheme@276551/43/2": {
+  "ATP_per_glucose_anaerobic": 4.0,
+  "gene_1119_reactions": [
+   "rxn00910_c0",
+   "rxn31870_m0"
+  ],
+  "genes": 572,
+  "growth_MaltExtract_anaerobic(+supplements)": 0.453057,
+  "reactions": 1682
+ },
+ "Caecom1_bio1_tetrahymanol_hemin@276551/50/1": {
+  "ATP_per_glucose_anaerobic": 4.0,
+  "gene_1119_reactions": [
+   "rxn00910_c0",
+   "rxn31870_m0"
+  ],
+  "genes": 572,
+  "growth_MaltExtract_anaerobic(+supplements)": 0.450543,
+  "reactions": 1682
+ },
+ "Phchr4_2_pc_full_final@276551/42/3": {
+  "ATP_per_glucose@ATP_glc_aerobic 29/1": 30.0,
+  "genes": 835,
+  "growth_KirkDefined_aerobic@49/2": 1.200411,
+  "growth_KirkDefined_aerobic_no_thiamine": 0.0,
+  "growth_MaltExtract_aerobic@32/2": 1.597009,
+  "growth_MaltExtract_aerobic_no_thiamine": 0.0,
+  "r-14-hm_present": false,
+  "reactions": 2027,
+  "v4_gene_links": {
+   "rxn00224_c0": "gene_4930",
+   "rxn02063_c0": "gene_2935",
+   "rxn04680_c0": "gene_6669",
+   "rxn11683_c0": "gene_2827"
+  }
+ }
+}

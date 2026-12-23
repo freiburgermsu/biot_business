@@ -1,0 +1,25 @@
+model	variant	condition	carbon	aerobic	ATP_per_carbon	status	flag	C_in_minus_out	kos
+pc_full_s0	CI	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	CI	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	CI	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	CI	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	CI	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	CI	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	
+pc_full_s0	noCI	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	noCI	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	noCI	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	noCI	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	noCI	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	noCI	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0
+pc_full_s0	AOX_CIIIko	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	AOX_CIIIko	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	AOX_CIIIko	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	AOX_CIIIko	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	glucose_aerobic	cpd00027	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	glucose_anaerobic	cpd00027	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	no_carbon_aerobic	none	True	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	acetate_aerobic	cpd00029	True	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	acetate_anaerobic	cpd00029	False	0.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0
+pc_full_s0	noCI_AOX_CIIIko	no_carbon_anaerobic	none	False	1000.0	unbounded(capped)	ARTIFACT:unbounded	0.0	frxn13726_m0;frxn35348_m0

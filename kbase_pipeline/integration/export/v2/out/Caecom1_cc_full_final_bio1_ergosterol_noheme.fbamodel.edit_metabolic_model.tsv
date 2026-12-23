@@ -227,7 +227,7 @@ reactions_to_add		rxn03437	c0	(R)-2,3-Dihydroxy-3-methylpentanoate hydro-lyase	>
 reactions_to_add		rxn03445	c0	O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase	=	gene_11274																			
 reactions_to_add		rxn03841	c0	4-amino-4-deoxychorismate pyruvate-lyase	>																				
 reactions_to_add		rxn04786	c0	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase	>																				
-reactions_to_add		rxn04954	c0	5-methyltetrahydrofolate:NAD+ oxidoreductase	<																				
+reactions_to_add		rxn04954	c0	5-methyltetrahydrofolate:NAD+ oxidoreductase	<	gene_1119																			
 reactions_to_add		rxn05039	c0	R07280	>	gene_1576 or gene_2410 or gene_2411 or gene_2412 or gene_2413 or gene_2457 or gene_5705																			
 reactions_to_add		rxn05040	c0	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2-one 4-phosphate-forming)	>																				
 reactions_to_add		rxn05106	c0	2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase	>	gene_4829																			

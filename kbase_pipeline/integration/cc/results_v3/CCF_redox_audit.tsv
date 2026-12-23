@@ -1,0 +1,793 @@
+test	aerobic	CO2_uptake_open	max_flux_no_carbon	pass	route	stage
+drain cpd00004_c0 -> cpd00003_c0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn01301_c0:-0.188 rxn01302_c0:0.188 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_c0 -> cpd00003_c0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn01301_c0:-0.188 rxn01302_c0:0.188 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_c0 -> cpd00003_c0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn01301_c0:-0.188 rxn01302_c0:0.188 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_c0 -> cpd00003_c0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn01301_c0:-0.188 rxn01302_c0:0.188 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00004_m0 -> cpd00003_m0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn02062_c0:0.188 rxn05144_c0:0.25 rxn28880_c0:-0.188 rxn33889_m0:-0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_m0 -> cpd00003_m0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn02062_c0:0.188 rxn05144_c0:0.25 rxn28880_c0:-0.188 rxn33889_m0:-0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_m0 -> cpd00003_m0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn02062_c0:0.188 rxn05144_c0:0.25 rxn28880_c0:-0.188 rxn33889_m0:-0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00004_m0 -> cpd00003_m0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.25 r0117_m0:0.75 r0119_m0:-0.75 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.562 rxn00511_c0:0.562 rxn02062_c0:0.188 rxn05144_c0:0.25 rxn28880_c0:-0.188 rxn33889_m0:-0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_c0 -> cpd00006_c0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00189_c0:-0.25 rxn00498_c0:0.375 rxn00510_c0:-0.375 rxn00511_c0:0.375 rxn01353_c0:0.5 rxn04147_c0:-0.375 rxn05144_c0:0.25 rxn28880_c0:0.375 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_c0 -> cpd00006_c0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00189_c0:-0.25 rxn00498_c0:0.375 rxn00510_c0:-0.375 rxn00511_c0:0.375 rxn01353_c0:0.5 rxn04147_c0:-0.375 rxn05144_c0:0.25 rxn28880_c0:0.375 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_c0 -> cpd00006_c0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00189_c0:-0.25 rxn00498_c0:0.375 rxn00510_c0:-0.375 rxn00511_c0:0.375 rxn01353_c0:0.5 rxn04147_c0:-0.375 rxn05144_c0:0.25 rxn28880_c0:0.375 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_c0 -> cpd00006_c0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00189_c0:-0.25 rxn00498_c0:0.375 rxn00510_c0:-0.375 rxn00511_c0:0.375 rxn01353_c0:0.5 rxn04147_c0:-0.375 rxn05144_c0:0.25 rxn28880_c0:0.375 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00005_m0 -> cpd00006_m0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.4 r0120_m0:0.6 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00077_m0:-1.0 rxn00078_m0:1.0 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.713 rxn00511_c0:0.713 rxn01149_c0:0.037 rxn01150_c0:-0.037 rxn05144_c0:0.25 rxn33889_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_m0 -> cpd00006_m0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.4 r0120_m0:0.6 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00077_m0:-1.0 rxn00078_m0:1.0 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.713 rxn00511_c0:0.713 rxn01149_c0:0.037 rxn01150_c0:-0.037 rxn05144_c0:0.25 rxn33889_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_m0 -> cpd00006_m0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.4 r0120_m0:0.6 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00077_m0:-1.0 rxn00078_m0:1.0 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.713 rxn00511_c0:0.713 rxn01149_c0:0.037 rxn01150_c0:-0.037 rxn05144_c0:0.25 rxn33889_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00005_m0 -> cpd00006_m0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 nadh__DASH__q__DASH__cyto_m0:0.4 r0120_m0:0.6 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-0.5 r__DASH__1024_c0:-1.0 r__DASH__12__DASH__hm_c0:-0.5 rxn00069_c0:-0.25 rxn00077_m0:-1.0 rxn00078_m0:1.0 rxn00184_c0:-0.25 rxn00237_c0:0.5 rxn00510_c0:-0.713 rxn00511_c0:0.713 rxn01149_c0:0.037 rxn01150_c0:-0.037 rxn05144_c0:0.25 rxn33889_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00982_m0 -> cpd00015_m0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00288_m0:1.0 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn06109_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00982_m0 -> cpd00015_m0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00288_m0:1.0 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn06109_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00982_m0 -> cpd00015_m0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00288_m0:1.0 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn06109_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd00982_m0 -> cpd00015_m0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00288_m0:1.0 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn06109_m0:-1.0 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd11665_m0 -> cpd11669_m0	True	True	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd11665_m0 -> cpd11669_m0	True	False	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd11665_m0 -> cpd11669_m0	False	True	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+drain cpd11665_m0 -> cpd11669_m0	False	False	1000.0	False	EX_cpd00013_e0:-0.25 r0120_m0:1.0 r0576_c0:-0.25 r646_c0:-1.0 r647_c0:1.0 r__DASH__0961_c0:-1.0 r__DASH__1024_c0:-1.0 rxn00069_c0:-0.25 rxn00184_c0:-0.25 rxn00510_c0:-0.312 rxn00511_c0:0.312 rxn01149_c0:0.438 rxn01150_c0:-0.438 rxn01353_c0:0.5 rxn05144_c0:0.25 rxn38902_c0:-0.5 rxn38903_c0:0.5 tr__DASH__nh3_e0:0.25	s0_trackA_full_draft(all reversible)
+export formate (cpd00047)	True	True	0.0	True		s0_trackA_full_draft(all reversible)
+export formate (cpd00047)	True	False	0.0	True		s0_trackA_full_draft(all reversible)
+export formate (cpd00047)	False	True	0.0	True		s0_trackA_full_draft(all reversible)
+export formate (cpd00047)	False	False	0.0	True		s0_trackA_full_draft(all reversible)
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s1_directions+DB+oxidant+audits
+export formate (cpd00047)	True	True	0.0	True		s1_directions+DB+oxidant+audits
+export formate (cpd00047)	True	False	0.0	True		s1_directions+DB+oxidant+audits
+export formate (cpd00047)	False	True	0.0	True		s1_directions+DB+oxidant+audits
+export formate (cpd00047)	False	False	0.0	True		s1_directions+DB+oxidant+audits
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s2_respiration_blocked
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s2_respiration_blocked
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s2_respiration_blocked
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s2_respiration_blocked
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s2_respiration_blocked
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s2_respiration_blocked
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s2_respiration_blocked
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s2_respiration_blocked
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s2_respiration_blocked
+export formate (cpd00047)	True	True	0.0	True		s2_respiration_blocked
+export formate (cpd00047)	True	False	0.0	True		s2_respiration_blocked
+export formate (cpd00047)	False	True	0.0	True		s2_respiration_blocked
+export formate (cpd00047)	False	False	0.0	True		s2_respiration_blocked
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s3_hydrogenosome_module
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s3_hydrogenosome_module
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s3_hydrogenosome_module
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s3_hydrogenosome_module
+export formate (cpd00047)	True	True	0.0	True		s3_hydrogenosome_module
+export formate (cpd00047)	True	False	0.0	True		s3_hydrogenosome_module
+export formate (cpd00047)	False	True	0.0	True		s3_hydrogenosome_module
+export formate (cpd00047)	False	False	0.0	True		s3_hydrogenosome_module
+export H2 (cpd11640)	True	True	0.0	True		s3_hydrogenosome_module
+export H2 (cpd11640)	True	False	0.0	True		s3_hydrogenosome_module
+export H2 (cpd11640)	False	True	0.0	True		s3_hydrogenosome_module
+export H2 (cpd11640)	False	False	0.0	True		s3_hydrogenosome_module
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export formate (cpd00047)	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export formate (cpd00047)	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export formate (cpd00047)	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export formate (cpd00047)	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export H2 (cpd11640)	True	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export H2 (cpd11640)	True	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export H2 (cpd11640)	False	True	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+export H2 (cpd11640)	False	False	0.0	True		s4_vitamin_gene_additions+kegg_modules+tetrahymanol
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s5_cazyme_layer
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s5_cazyme_layer
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s5_cazyme_layer
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s5_cazyme_layer
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s5_cazyme_layer
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s5_cazyme_layer
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s5_cazyme_layer
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s5_cazyme_layer
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s5_cazyme_layer
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s5_cazyme_layer
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s5_cazyme_layer
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s5_cazyme_layer
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s5_cazyme_layer
+export formate (cpd00047)	True	True	0.0	True		s5_cazyme_layer
+export formate (cpd00047)	True	False	0.0	True		s5_cazyme_layer
+export formate (cpd00047)	False	True	0.0	True		s5_cazyme_layer
+export formate (cpd00047)	False	False	0.0	True		s5_cazyme_layer
+export H2 (cpd11640)	True	True	0.0	True		s5_cazyme_layer
+export H2 (cpd11640)	True	False	0.0	True		s5_cazyme_layer
+export H2 (cpd11640)	False	True	0.0	True		s5_cazyme_layer
+export H2 (cpd11640)	False	False	0.0	True		s5_cazyme_layer
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+export formate (cpd00047)	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+export formate (cpd00047)	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+export formate (cpd00047)	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+export formate (cpd00047)	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+export H2 (cpd11640)	True	True	0.0	True		s6_biomass_variants(pre-gapfill)
+export H2 (cpd11640)	True	False	0.0	True		s6_biomass_variants(pre-gapfill)
+export H2 (cpd11640)	False	True	0.0	True		s6_biomass_variants(pre-gapfill)
+export H2 (cpd11640)	False	False	0.0	True		s6_biomass_variants(pre-gapfill)
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export formate (cpd00047)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export formate (cpd00047)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export formate (cpd00047)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export formate (cpd00047)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export H2 (cpd11640)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export H2 (cpd11640)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export H2 (cpd11640)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+export H2 (cpd11640)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export formate (cpd00047)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export formate (cpd00047)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export formate (cpd00047)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export formate (cpd00047)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export formate (cpd00047)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export formate (cpd00047)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export formate (cpd00047)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export formate (cpd00047)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export H2 (cpd11640)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export H2 (cpd11640)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export H2 (cpd11640)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+export H2 (cpd11640)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export formate (cpd00047)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export formate (cpd00047)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export formate (cpd00047)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export formate (cpd00047)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export formate (cpd00047)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export formate (cpd00047)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export formate (cpd00047)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export formate (cpd00047)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s7_gapfill_vitamin_open_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export formate (cpd00047)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export formate (cpd00047)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export formate (cpd00047)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export formate (cpd00047)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export H2 (cpd11640)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export H2 (cpd11640)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export H2 (cpd11640)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+export H2 (cpd11640)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export formate (cpd00047)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export formate (cpd00047)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export formate (cpd00047)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export formate (cpd00047)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_nosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export formate (cpd00047)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export formate (cpd00047)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export formate (cpd00047)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export formate (cpd00047)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export H2 (cpd11640)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export H2 (cpd11640)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export H2 (cpd11640)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+export H2 (cpd11640)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_noheme
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export formate (cpd00047)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export formate (cpd00047)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export formate (cpd00047)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export formate (cpd00047)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_ergosterol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_c0 -> cpd00003_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_e0 -> cpd00003_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00004_m0 -> cpd00003_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_c0 -> cpd00006_c0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_e0 -> cpd00006_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00005_m0 -> cpd00006_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_e0 -> cpd00015_e0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd00982_m0 -> cpd00015_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11620_m0 -> cpd11621_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+drain cpd11665_m0 -> cpd11669_m0	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export formate (cpd00047)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export formate (cpd00047)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export formate (cpd00047)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export formate (cpd00047)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	True	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	True	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	False	True	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin
+export H2 (cpd11640)	False	False	0.0	True		s8_gapfill_simulation_medium_bio1_tetrahymanol_hemin

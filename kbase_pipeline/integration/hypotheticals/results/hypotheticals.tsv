@@ -1,0 +1,80 @@
+block	organism	case	growth_h-1	products_mmol_gDW_h	limited_by	note
+A	Phchr4_2	KirkDefined_aerobic: with thiamine	1.200411		cpd00027 D-Glucose	
+A	Phchr4_2	KirkDefined_aerobic: without thiamine	0.0		no growth	
+A	Phchr4_2	KirkDefined_aerobic: with thiamine, old concentration-derived cap	0.216245		cpd00305 Thiamin	
+A	Phchr4_2	MaltExtract_aerobic: with thiamine	1.597009		cpd00179 Maltose; cpd01262 Amylotriose; cpd01329 Maltohexaose; cpd00027 D-Glucose; cpd00129 L-Proline; cpd01399 Maltotetraose	
+A	Phchr4_2	MaltExtract_aerobic: without thiamine	0.0		no growth	
+A	Phchr4_2	MaltExtract_aerobic: with thiamine, old concentration-derived cap	0.00428		cpd00305 Thiamin	
+A	Phchr4_2	KirkDefined_aerobic: no thiamine, HMP supplied, model as built	0.0		no growth	rxn03108_c0 (HMP-P -> HMP-PP) is open only in the degradation direction
+A	Phchr4_2	KirkDefined_aerobic: no thiamine, HMP supplied, rxn03108_c0 opened	1.200364		cpd00027 D-Glucose	thiazole half assumed from THI4 gene_8069
+B	Caecom1	malt extract, no O2 (+hemin), recommended model	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+B	Caecom1	single nutrients whose removal more than halves growth				cpd00009 Phosphate=0; cpd00013 NH3=0; cpd00028 Heme_e0=0; cpd00030 Mn2+ [e0]=0; cpd00034 Zn2+ [e0]=0; cpd00039 L-Lysine=0; cpd00048 Sulfate=0; cpd00058 Cu2+=0; cpd00060 L-Methionine=0; cpd00063 Ca2+=0; cpd00084 L-Cysteine=0; cpd00099 Cl-=0; cpd00107 L-Leucine=0; cpd00129 L-Proline=0; cpd00149 Co2+ [e0]=0; cpd00179 Maltose=0.212756; cpd00205 K+=0; cpd00254 Mg=0; cpd10515 Fe2+=0; cpd10516 fe3=0
+B	Caecom1	malt extract without any amino acid (no peptone)	0.0		no growth	
+B	Caecom1	malt extract with only the 5 essential amino acids	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	cpd00039,cpd00060,cpd00084,cpd00107,cpd00129
+B	Caecom1	malt extract, no O2 (+hemin) + cellulose	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+B	Caecom1	  + cysteine as reducing agent (uptake cap 1)	0.881662	H2 53; acetate 29; CO2 23.4; formate 2.58; succinate 2.47	cpd00039 L-Lysine	
+C	Caecom1	heme needed, no hemin in the medium	0.0		no growth	
+C	Caecom1	heme needed, hemin supplied	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	hemin uptake 0.002206 mmol/gDW/h
+C	Caecom1	heme not needed (removed from biomass), no hemin	0.450568	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+C	Caecom1	heme and siroheme not needed, no hemin	0.382715	H2 10.6; acetate 10.4; formate 5.05; succinate 5.33	cpd00084 L-Cysteine; cpd00305 Thiamin	
+D	Caecom1	malt extract: panD link kept, pantothenate capped by concentration	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+D	Caecom1	malt extract: panD link kept, pantothenate freely available	0.450945	H2 30.9; acetate 15.5; CO2 15.1; formate 0.0545	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+D	Caecom1	malt extract: panD link kept, no pantothenate in the medium	0.450539	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+D	Caecom1	malt extract: panD link rejected, pantothenate capped by concentration	0.00431	H2 0.101; acetate 0.0985; formate 0.00216; succinate 0.0963	cpd00644 PAN	
+D	Caecom1	malt extract: panD link rejected, pantothenate freely available	0.450945	H2 30.9; acetate 15.5; CO2 15.1; formate 0.0545	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+D	Caecom1	malt extract: panD link rejected, no pantothenate in the medium	0.0		no growth	
+D	Caecom1	malt extract: panD link rejected, beta-alanine supplied instead	0.45059	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+D	Caecom1	malt extract + cellulose: panD link kept, pantothenate capped by concentration	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+D	Caecom1	malt extract + cellulose: panD link kept, pantothenate freely available	0.454549	H2 10.6; acetate 10.4; formate 0.231; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+D	Caecom1	malt extract + cellulose: panD link kept, no pantothenate in the medium	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+D	Caecom1	malt extract + cellulose: panD link rejected, pantothenate capped by concentration	0.00431	H2 0.101; acetate 0.0985; formate 0.00216; succinate 0.0963	cpd00644 PAN	
+D	Caecom1	malt extract + cellulose: panD link rejected, pantothenate freely available	0.454549	H2 10.6; acetate 10.4; formate 0.231; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+D	Caecom1	malt extract + cellulose: panD link rejected, no pantothenate in the medium	0.0		no growth	
+D	Caecom1	malt extract + cellulose: panD link rejected, beta-alanine supplied instead	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+E	Caecom1	malt extract: gene-less homospermidine route (model as built)	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+E	Caecom1	malt extract: that route blocked, nothing else changed	0.0		no growth	
+E	Caecom1	malt extract: route blocked, MTA excreted	0.450113	H2 30.9; acetate 15.4; CO2 15.1; formate 0.05; MTA 0.0022	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	genes used: rxn00470_c0 0.004408 (gene_9163); rxn00127_c0 0.002204 (gene_11551); rxn01406_c0 0.002204 (gene_14690)
+E	Caecom1	malt extract: route blocked, spermidine removed from biomass	0.450695	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0545	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+E	Caecom1	malt extract + cellulose: gene-less homospermidine route (model as built)	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+E	Caecom1	malt extract + cellulose: that route blocked, nothing else changed	0.0		no growth	
+E	Caecom1	malt extract + cellulose: route blocked, MTA excreted	0.454549	H2 10.6; acetate 10.4; formate 0.229; succinate 10.2; MTA 0.00223	cpd00084 L-Cysteine; cpd00305 Thiamin	genes used: rxn00470_c0 0.004452 (gene_9163); rxn00127_c0 0.002226 (gene_11551); rxn01406_c0 0.002226 (gene_14690)
+E	Caecom1	malt extract + cellulose: route blocked, spermidine removed from biomass	0.454549	H2 10.6; acetate 10.4; formate 0.231; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	
+F	Caecom1	no thiamine, gene-less steps believed	0.450538		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	no thiamine, its gene-less steps not believed	0.0		no growth	rxf00076_c0;rxf00235_c0;rxn00438_c0;rxn00508_c0;rxn01204_c0;rxn08131_c0
+F	Caecom1	thiamine supplied freely, its gene-less steps not believed	0.45102		cpd00179 Maltose; cpd01262 Amylotriose; cpd01329 Maltohexaose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	thiamine at its medium cap, its gene-less steps not believed	0.00428		cpd00305 Thiamin	
+F	Caecom1	no riboflavin, gene-less steps believed	0.450541		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	no riboflavin, its gene-less steps not believed	0.0		no growth	rxn00048_c0;rxn02475_c0;rxn05040_c0
+F	Caecom1	riboflavin supplied freely, its gene-less steps not believed	0.451914		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	riboflavin at its medium cap, its gene-less steps not believed	0.000503		cpd00220 Riboflavin	
+F	Caecom1	no niacin, gene-less steps believed	0.450543		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	no gene-less step is specific to this vitamin
+F	Caecom1	no pantothenate, gene-less steps believed	0.450539		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	no gene-less step is specific to this vitamin
+F	Caecom1	no pyridoxol, gene-less steps believed	0.450543		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	no gene-less step is specific to this vitamin
+F	Caecom1	no folate, gene-less steps believed	0.450542		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	no folate, its gene-less steps not believed	0.0		no growth	rxn00196_c0;rxn01257_c0;rxn01307_c0;rxn01633_c0;rxn03841_c0
+F	Caecom1	folate supplied freely, its gene-less steps not believed	0.452758		cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+F	Caecom1	folate at its medium cap, its gene-less steps not believed	0.000143		cpd00393 Folate	
+G	Caecom1	malt extract: anaerobic + hemin supplied + MTA excreted + panD kept	0.450113	H2 30.9; acetate 15.4; CO2 15.1; formate 0.05; MTA 0.0022	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+G	Caecom1	malt extract: same, panD rejected but pantothenate supplied	0.450514	H2 30.9; acetate 15.5; CO2 15.1; formate 0.0457; MTA 0.00221	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+G	Caecom1	malt extract + cellulose: anaerobic + hemin supplied + MTA excreted + panD kept	0.454549	H2 10.6; acetate 10.4; formate 0.229; succinate 10.2; MTA 0.00223	cpd00084 L-Cysteine; cpd00305 Thiamin	
+G	Caecom1	malt extract + cellulose: same, panD rejected but pantothenate supplied	0.454549	H2 10.6; acetate 10.4; formate 0.224; succinate 10.2; MTA 0.00223	cpd00084 L-Cysteine; cpd00305 Thiamin	
+C	Caecom1	no-heme variant (nosterol_noheme), no hemin	0.453057	H2 30.9; acetate 15.5; CO2 15.1; formate 0.0241	cpd15495 Maltopentaose; cpd01399 Maltotetraose; cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose	
+H	Caecom1	malt extract: model as built (bifurcating Hyd + PFOR)	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	ATP per glucose 4.0
+H	Caecom1	malt extract + cellulose: model as built (bifurcating Hyd + PFOR)	0.454549	H2 10.6; acetate 10.4; formate 0.235; succinate 10.2	cpd00084 L-Cysteine; cpd00305 Thiamin	ATP per glucose 4.0
+H	Caecom1	malt extract: non-bifurcating NADH Hyd added, bifurcating one blocked	0.450543	H2 15.7; acetate 15.4; formate 15.2	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	ATP per glucose 4.0
+H	Caecom1	malt extract + cellulose: non-bifurcating NADH Hyd added, bifurcating one blocked	0.454549	H2 10.3; acetate 10.3; formate 0.235; succinate 10.3	cpd00084 L-Cysteine; cpd00305 Thiamin	ATP per glucose 4.0
+H	Caecom1	malt extract: non-bifurcating NADH Hyd, bifurcating blocked, PFOR blocked (as measured)	0.450543	H2 15.4; acetate 15.4; formate 15.5	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	ATP per glucose 4.0
+H	Caecom1	malt extract + cellulose: non-bifurcating NADH Hyd, bifurcating blocked, PFOR blocked (as measured)	0.454549	acetate 10.3; formate 10.6; succinate 10.3	cpd00084 L-Cysteine; cpd00305 Thiamin	ATP per glucose 4.0
+H	Caecom1	malt extract: bifurcating blocked, PFOR blocked, no NADH Hyd	0.356955	acetate 8.16; formate 8.19; succinate 8.15	cpd00179 Maltose; cpd01262 Amylotriose; cpd01329 Maltohexaose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	ATP per glucose 3.0
+H	Caecom1	malt extract + cellulose: bifurcating blocked, PFOR blocked, no NADH Hyd	0.454549	acetate 10.3; formate 10.6; succinate 10.3	cpd00084 L-Cysteine; cpd00305 Thiamin	ATP per glucose 3.0
+H	Caecom1	malt extract: PFOR blocked only	0.356955	acetate 8.16; formate 8.19; succinate 8.15	cpd00179 Maltose; cpd01262 Amylotriose; cpd01329 Maltohexaose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	ATP per glucose 3.0
+H	Caecom1	malt extract + cellulose: PFOR blocked only	0.454549	acetate 10.3; formate 10.6; succinate 10.3	cpd00084 L-Cysteine; cpd00305 Thiamin	ATP per glucose 3.0
+I	Caecom1	malt extract as modelled (about 90 % of sugar carbon as maltose/maltodextrins)	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+I	Caecom1	same, but no growth on maltose, maltodextrins or sucrose (Henske 2017)	0.043441	H2 2.97; acetate 1.49; CO2 1.46; formate 0.00564	cpd00027 D-Glucose	only glucose and fructose left of the medium sugars
+I	Caecom1	  + cellobiose offered (5 mmol/gDW/h), the published growth substrate	0.454549	H2 18.5; acetate 13.5; CO2 4.72; formate 4.27; succinate 4.21	cpd00084 L-Cysteine; cpd00305 Thiamin	
+I	Caecom1	cellulose only, no usable medium sugars	0.454549	H2 18.5; acetate 13.5; CO2 4.72; formate 4.27; succinate 4.21	cpd00084 L-Cysteine; cpd00305 Thiamin	
+J	Caecom1	malt extract as modelled (cysteine and methionine from peptone)	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd01329 Maltohexaose; cpd01262 Amylotriose; cpd00179 Maltose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+J	Caecom1	no sulfate offered (biomass still contains sulfate)	0.0		no growth	
+J	Caecom1	sulfide supplied, no cysteine or methionine in the medium	0.0		no growth	tests whether the model can use sulfide: it has cysteine synthase genes but no O-acetylserine reaction
+J	Caecom1	cysteine at 1 mmol/gDW/h (1 g/L cysteine-HCl is the standard reductant)	0.450543	H2 30.9; acetate 15.4; CO2 15.1; formate 0.0589	cpd00179 Maltose; cpd01262 Amylotriose; cpd01329 Maltohexaose; cpd00027 D-Glucose; cpd01399 Maltotetraose; cpd15495 Maltopentaose	
+J	Caecom1	cellulose + cysteine at 1 mmol/gDW/h	0.881662	H2 53; acetate 29; CO2 23.4; formate 2.58; succinate 2.47	cpd00039 L-Lysine	the 0.88 h-1 of block B is the lysine cap, not a cysteine property

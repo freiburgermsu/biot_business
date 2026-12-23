@@ -1,5 +1,18 @@
 # Save plan: narrative 276551 (workspace id 276551)
 
+> **2026-12-23: the v4 save is DONE.** Eight objects were saved with `save_payloads.py` and read back byte-identical:
+> Media `MaltExtract_aerobic` **276551/32/2** and `KirkDefined_aerobic` **49/2** (thiamine cap 0.02), FBAModel
+> `Phchr4_2_pc_full_final` **42/3** (v4: r-14-hm blocked + 4 KEGG-reaction gene links), the four Caecom1 variants
+> **43/2, 44/2, 45/2, 46/2** and the new recommended variant `Caecom1_cc_full_final_bio1_tetrahymanol_hemin` **50/1**.
+> Record: `save_results.json`; functional re-check of the saved objects: `results/verify_saved.json`. The sections below
+> describe the earlier, already-completed saves.
+>
+> **Caecom1 is built by `v2/` only.** On 2026-12-23 the superseded v1 Caecom1 **payload files** were deleted from
+> `payloads/` and their rows removed from `payloads/payload_manifest.json` and `out/build_manifest.json`, and
+> `build_exports.py` now skips the v1 Caecom1 jobs unless `BIOT_EXPORT_CC_V1=1`, so a plain run cannot rebuild v1 content
+> over the current objects. The v1 `out/Caecom1_*` sidecar tables are kept for reference; they are no longer in either
+> manifest.
+
 Everything in this folder was prepared and validated locally. **Nothing has been saved to KBase and no job was run.**
 The only KBase calls were read-only: `get_type_info`, `get_object_info3`, `list_objects`, `get_workspace_info`, and the cached `get_objects2` reads of the template and genome feature ids. The orchestrator does the saves.
 
@@ -10,13 +23,43 @@ The only KBase calls were read-only: `get_type_info`, `get_object_info3`, `list_
   - `staging/expression_manifest.json` now reports the 818 exported genes. The earlier file reported 814, because it was built before the final export.
 - **What did not change:** every other payload, and every validation number.
 
+## v4 save (2026-12-23): DONE - thiamine decision, gene links, and the five Caecom1 variants
+
+The user's decisions of 2026-12-23 (`../pc/README.md` "Version 4"; `../cc/README.md` "Version 3"). Built with
+`build_exports.py --org Phchr4_2`, `build_media.py`, `validate_exports.py --org Phchr4_2`,
+`build_payloads.py --only Phchr4_2_pc_full_final,MaltExtract_aerobic,KirkDefined_aerobic` and, for Caecom1, the `v2/`
+scripts (now reading `cc/results_v3` and `cc/models_v3`). Saved with
+`save_payloads.py <name>=<expected live ref> ... --execute`, which refuses to write unless every payload md5 matches its
+manifest and every name still resolves to the version it is replacing.
+
+| object | type | saved as | payload md5 | bytes | saved (UTC) |
+|---|---|---|---|---|---|
+| MaltExtract_aerobic | KBaseBiochem.Media-4.2 | **276551/32/2** | eff9a0a287e558a6735a5af3dcdda3d7 | 8,920 | 2026-12-23T17:18:31+0000 |
+| KirkDefined_aerobic | KBaseBiochem.Media-4.2 | **276551/49/2** | 9932988fc03e2c7df245eebd7edeb9bf | 3,738 | 2026-12-23T17:18:33+0000 |
+| Phchr4_2_pc_full_final | KBaseFBA.FBAModel-15.0 | **276551/42/3** | 84d7d51dcce938f3ee7933edaf341b04 | 5,369,045 | 2026-12-23T17:18:35+0000 |
+| Caecom1_cc_full_final_bio1_nosterol_noheme | KBaseFBA.FBAModel-15.0 | **276551/43/2** | e97fdefee74ddf72cee6400cab14e89f | 2,415,797 | 2026-12-23T17:18:37+0000 |
+| Caecom1_cc_full_final_bio1_nosterol_hemin | KBaseFBA.FBAModel-15.0 | **276551/44/2** | 3eb8713a5fc79002ee82d0e15ead3c12 | 2,414,709 | 2026-12-23T17:18:39+0000 |
+| Caecom1_cc_full_final_bio1_ergosterol_noheme | KBaseFBA.FBAModel-15.0 | **276551/45/2** | ddf766d2b5ec005cf354fda99c82ae46 | 2,415,981 | 2026-12-23T17:18:40+0000 |
+| Caecom1_cc_full_final_bio1_ergosterol_hemin | KBaseFBA.FBAModel-15.0 | **276551/46/2** | 450c656771eab435c86694aa68143001 | 2,414,820 | 2026-12-23T17:18:42+0000 |
+| Caecom1_cc_full_final_bio1_tetrahymanol_hemin | KBaseFBA.FBAModel-15.0 | **276551/50/1** | 338af37248ea7c798804d1ddf7a441d7 | 2,415,630 | 2026-12-23T17:18:44+0000 |
+
+- **Every object was read back from the workspace and is byte-identical to the payload** (`save_payloads.py` prints this
+  per object; record in `save_results.json` with a `version_note` each).
+- **Functional re-check of what the workspace now holds** (`results/verify_saved.json`, written by `verify_saved.py`,
+  read-only): Phchr4_2 42/3 on Media 32/2 and 49/2 gives 1.597009 and 1.200411 h-1, **0 on both media without thiamine**,
+  30 ATP per glucose on ATP_glc_aerobic, the 4 new gene links present and r-14-hm absent; the five Caecom1 objects give
+  0.450543-0.453057 h-1 and 4.0 ATP per glucose anaerobically, each with its gene_1119 link.
+- **Users must select Media 32/2 / 49/2**, not version 1: with the old caps the v4 model grows at 0.00428 / 0.216245 h-1.
+- Curated inputs: Phchr4_2 md5 **1b9258fbf70214243f2bca1c5efdc51d** (v3 input kept as
+  `inputs/superseded/Phchr4_2_pc_full_final_v3_unsaved.json`); Caecom1 from `cc/models_v3/`.
+
 ## v3 save (2026-11-24): Phchr4_2 version 3 (KOfam EC-exact GPRs)
 
 Phchr4_2 v3 (`../pc/README.md`, section "Version 3") = v2 + GPRs on 9 previously gene-less gapfilled reactions (KOfam EC-exact rule, task T3); reactions, bounds and stoichiometry are those of v2, and every ATP / growth / scenario value is unchanged. Exported, validated and packed locally on 2026-11-24 with `build_exports.py --org Phchr4_2`, `validate_exports.py --org Phchr4_2`, `build_payloads.py --only Phchr4_2_pc_full_final`; every other payload is unchanged. Nothing was saved and no job was run.
 
 | object | type | action | payload md5 | payload bytes | local checks |
 |---|---|---|---|---|---|
-| Phchr4_2_pc_full_final | KBaseFBA.FBAModel-15.0 | save under the same name: **becomes 276551/42/3** (v2 = 276551/42/2) | 0fb20a1bb6da17b45c4f186a2d26982c | 5,367,781 | round trip PASS (stoichiometry / bounds / formula / charge / GPR-logic mismatches 0), typespec PASS (jsonschema errors 0, 833 feature refs all in 276551/7/1), ATP matrix 24/24 identical (CI glucose 30), s9 scenario grid 48/48 identical and equal to `pc/results_v3`, KBase-Media checks 8/8 equal |
+| Phchr4_2_pc_full_final | KBaseFBA.FBAModel-15.0 | NEVER SAVED: superseded by v4, which became 276551/42/3 on 2026-12-23 | 0fb20a1bb6da17b45c4f186a2d26982c | 5,367,781 | round trip PASS (stoichiometry / bounds / formula / charge / GPR-logic mismatches 0), typespec PASS (jsonschema errors 0, 833 feature refs all in 276551/7/1), ATP matrix 24/24 identical (CI glucose 30), s9 scenario grid 48/48 identical and equal to `pc/results_v3`, KBase-Media checks 8/8 equal |
 
 - Curated input `inputs/Phchr4_2_pc_full_final.json`: md5 **75c10763e8d966988b3d932e6b8c166b** (poplar `pc_v3a`, PYTHONHASHSEED 0; `pc_v3b`, 4242, identical). v2 input kept as `inputs/superseded/Phchr4_2_pc_full_final_v2_276551_42_2.json` (e692364f5eb9c248eadd481315cecb7b).
 - Export `out/Phchr4_2_pc_full_final.fbamodel.json`: md5 05057622c22f1c47ade271a908612766, 1,328 reactions (35 (0,0) removed), 9,221 compounds, **833 features** (v2: 822; +11 genes from the new GPRs). Rebuilding gives the same export and payload md5 (`../pc/diagnostics/v3/export_logs/md5_first.txt`, `md5_second.txt`).

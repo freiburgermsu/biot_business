@@ -1,0 +1,21 @@
+organism	stage	reaction	gene	ko	kegg_reaction	basis	action	gpr_after	evidence	score_over_threshold	rank	bounds	biomass
+Caecom1	s7	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	GPR_attached	gene_1119	gene_1119:K25004@1.061(rank2,KEGG R01224)	1.061	2.0	(-1000.0, 0.0)	bio1_nosterol_noheme
+Caecom1	s7	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_nosterol_noheme
+Caecom1	s7	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	GPR_attached	gene_1119	gene_1119:K25004@1.061(rank2,KEGG R01224)	1.061	2.0	(-1000.0, 0.0)	bio1_nosterol_hemin
+Caecom1	s7	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_nosterol_hemin
+Caecom1	s7	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	reaction_not_in_model						bio1_ergosterol_noheme
+Caecom1	s7	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	GPR_attached	gene_1119	gene_1119:K00297@2.080(rank1,KEGG R07168)	2.08	1.0	(-1000.0, 0.0)	bio1_ergosterol_noheme
+Caecom1	s7	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	GPR_attached	gene_1119	gene_1119:K25004@1.061(rank2,KEGG R01224)	1.061	2.0	(-1000.0, 0.0)	bio1_ergosterol_hemin
+Caecom1	s7	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_ergosterol_hemin
+Caecom1	s7	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	GPR_attached	gene_1119	gene_1119:K25004@1.061(rank2,KEGG R01224)	1.061	2.0	(-1000.0, 0.0)	bio1_tetrahymanol_hemin
+Caecom1	s7	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_tetrahymanol_hemin
+Caecom1	s8	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	has_gpr(kept)	gene_1119					bio1_nosterol_noheme
+Caecom1	s8	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_nosterol_noheme
+Caecom1	s8	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	has_gpr(kept)	gene_1119					bio1_nosterol_hemin
+Caecom1	s8	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_nosterol_hemin
+Caecom1	s8	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	reaction_not_in_model						bio1_ergosterol_noheme
+Caecom1	s8	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	has_gpr(kept)	gene_1119					bio1_ergosterol_noheme
+Caecom1	s8	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	has_gpr(kept)	gene_1119					bio1_ergosterol_hemin
+Caecom1	s8	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_ergosterol_hemin
+Caecom1	s8	rxn00910_c0	gene_1119	K25004	R01224	methylenetetrahydrofolate reductase (NADPH); DB EC 1.5.1.20, now 1.5.1.53	has_gpr(kept)	gene_1119					bio1_tetrahymanol_hemin
+Caecom1	s8	rxn04954_c0	gene_1119	K00297	R07168	methylenetetrahydrofolate reductase (NADH); DB EC 1.5.1.20, now 1.5.1.54	reaction_not_in_model						bio1_tetrahymanol_hemin

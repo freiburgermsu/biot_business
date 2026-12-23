@@ -1,0 +1,22 @@
+DIFF_JSON CCF_meta.json
+DIFF_COLS CCF_s7_s8_gapfill_rounds.tsv ['seconds']
+DIFF_COLS CCF_s7_s8_gapfill_summary.tsv ['build_s', 'seconds']
+DIFF_COLS CCF_stage_table.tsv ['seconds']
+tables: 44 identical, 4 differ
+MODEL_SAME Caecom1_cc_full_final_bio1_ergosterol_hemin.json
+MODEL_SAME Caecom1_cc_full_final_bio1_ergosterol_noheme.json
+MODEL_SAME Caecom1_cc_full_final_bio1_nosterol_hemin.json
+MODEL_SAME Caecom1_cc_full_final_bio1_nosterol_noheme.json
+MODEL_SAME Caecom1_cc_full_final_bio1_tetrahymanol_hemin.json
+MODEL_SAME Caecom1_s0.json
+MODEL_SAME Caecom1_s1.json
+MODEL_SAME Caecom1_s2.json
+MODEL_SAME Caecom1_s3.json
+MODEL_SAME Caecom1_s4.json
+MODEL_SAME Caecom1_s5.json
+MODEL_SAME Caecom1_s6_pregapfill.json
+MODEL_SAME Caecom1_s7_bio1_ergosterol_hemin.json
+MODEL_SAME Caecom1_s7_bio1_ergosterol_noheme.json
+MODEL_SAME Caecom1_s7_bio1_nosterol_hemin.json
+MODEL_SAME Caecom1_s7_bio1_nosterol_noheme.json
+MODEL_SAME Caecom1_s7_bio1_tetrahymanol_hemin.json

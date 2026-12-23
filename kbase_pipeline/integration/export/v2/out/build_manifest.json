@@ -63,8 +63,8 @@
    "stoichiometry_changed": 1,
    "template_ref_pinned": 1
   },
-  "curated_input": "integration/cc/models_v2/Caecom1_cc_full_final_bio1_nosterol_noheme.json",
-  "curated_input_md5": "6c2afdff1143977d815e5a66a482c72f",
+  "curated_input": "integration/cc/models_v3/Caecom1_cc_full_final_bio1_nosterol_noheme.json",
+  "curated_input_md5": "9adcbaa55f42553e83016bd0487edf23",
   "drain_list": {
    "cpd02701_c0": [
     0.0,
@@ -80,8 +80,8 @@
    ]
   },
   "export": "integration/export/v2/out/Caecom1_cc_full_final_bio1_nosterol_noheme.fbamodel.json",
-  "export_bytes": 2414143,
-  "export_md5": "745fb5b024360ace13b78a87065f4187",
+  "export_bytes": 2414524,
+  "export_md5": "9028765db8edbe959dfe33d046f662b5",
   "exported_compounds": 1659,
   "exported_reactions": 981,
   "genes_not_in_genome": 0,
@@ -90,7 +90,7 @@
   "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
   "org": "Caecom1",
   "provenance_logs_missing": [],
-  "provenance_logs_used": 19,
+  "provenance_logs_used": 20,
   "removed_reactions": 30,
   "source": "trackA_v2/results/full/Caecom1_full.fbamodel.json",
   "source_md5": "acd2f3b78923463b0885cd8739c67d8d",
@@ -161,8 +161,8 @@
    "stoichiometry_changed": 1,
    "template_ref_pinned": 1
   },
-  "curated_input": "integration/cc/models_v2/Caecom1_cc_full_final_bio1_nosterol_hemin.json",
-  "curated_input_md5": "3cbf8e6113902748f49e7f2026a268a8",
+  "curated_input": "integration/cc/models_v3/Caecom1_cc_full_final_bio1_nosterol_hemin.json",
+  "curated_input_md5": "b0795025a34cdbbe1ba6806d9f373008",
   "drain_list": {
    "cpd02701_c0": [
     0.0,
@@ -178,8 +178,8 @@
    ]
   },
   "export": "integration/export/v2/out/Caecom1_cc_full_final_bio1_nosterol_hemin.fbamodel.json",
-  "export_bytes": 2413059,
-  "export_md5": "b42e9c74a7e1dbabb89bb95bdeb45ac1",
+  "export_bytes": 2413440,
+  "export_md5": "712a1f2d22c5e3a59a4dd8343ad3d694",
   "exported_compounds": 1658,
   "exported_reactions": 980,
   "genes_not_in_genome": 0,
@@ -188,7 +188,7 @@
   "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
   "org": "Caecom1",
   "provenance_logs_missing": [],
-  "provenance_logs_used": 19,
+  "provenance_logs_used": 20,
   "removed_reactions": 30,
   "source": "trackA_v2/results/full/Caecom1_full.fbamodel.json",
   "source_md5": "acd2f3b78923463b0885cd8739c67d8d",
@@ -259,8 +259,8 @@
    "stoichiometry_changed": 1,
    "template_ref_pinned": 1
   },
-  "curated_input": "integration/cc/models_v2/Caecom1_cc_full_final_bio1_ergosterol_noheme.json",
-  "curated_input_md5": "a79115df0000d3d70194948f6f242360",
+  "curated_input": "integration/cc/models_v3/Caecom1_cc_full_final_bio1_ergosterol_noheme.json",
+  "curated_input_md5": "f629c688692487c619db55c86c8c6270",
   "drain_list": {
    "cpd02701_c0": [
     0.0,
@@ -276,8 +276,8 @@
    ]
   },
   "export": "integration/export/v2/out/Caecom1_cc_full_final_bio1_ergosterol_noheme.fbamodel.json",
-  "export_bytes": 2414320,
-  "export_md5": "c9c87b129bad5d68f964263e62ea0ccb",
+  "export_bytes": 2414700,
+  "export_md5": "858c967d96136e4aa1e05e731873ec74",
   "exported_compounds": 1659,
   "exported_reactions": 981,
   "genes_not_in_genome": 0,
@@ -286,7 +286,7 @@
   "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
   "org": "Caecom1",
   "provenance_logs_missing": [],
-  "provenance_logs_used": 19,
+  "provenance_logs_used": 20,
   "removed_reactions": 30,
   "source": "trackA_v2/results/full/Caecom1_full.fbamodel.json",
   "source_md5": "acd2f3b78923463b0885cd8739c67d8d",
@@ -357,8 +357,8 @@
    "stoichiometry_changed": 1,
    "template_ref_pinned": 1
   },
-  "curated_input": "integration/cc/models_v2/Caecom1_cc_full_final_bio1_ergosterol_hemin.json",
-  "curated_input_md5": "62dc19c07aa0282412f031b9359a1a9e",
+  "curated_input": "integration/cc/models_v3/Caecom1_cc_full_final_bio1_ergosterol_hemin.json",
+  "curated_input_md5": "54241299e9b45e86156b67935eba7a2c",
   "drain_list": {
    "cpd02701_c0": [
     0.0,
@@ -374,8 +374,8 @@
    ]
   },
   "export": "integration/export/v2/out/Caecom1_cc_full_final_bio1_ergosterol_hemin.fbamodel.json",
-  "export_bytes": 2413162,
-  "export_md5": "87334bb92051c0b249f75ba2913c2640",
+  "export_bytes": 2413543,
+  "export_md5": "ef94db93767cf9059595cc0b88aa04d0",
   "exported_compounds": 1658,
   "exported_reactions": 980,
   "genes_not_in_genome": 0,
@@ -384,7 +384,7 @@
   "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
   "org": "Caecom1",
   "provenance_logs_missing": [],
-  "provenance_logs_used": 19,
+  "provenance_logs_used": 20,
   "removed_reactions": 30,
   "source": "trackA_v2/results/full/Caecom1_full.fbamodel.json",
   "source_md5": "acd2f3b78923463b0885cd8739c67d8d",
@@ -455,8 +455,8 @@
    "stoichiometry_changed": 1,
    "template_ref_pinned": 1
   },
-  "curated_input": "integration/cc/models_v2/Caecom1_cc_full_final_bio1_tetrahymanol_hemin.json",
-  "curated_input_md5": "dc49498212a97e4134ef83e36f0fa5d1",
+  "curated_input": "integration/cc/models_v3/Caecom1_cc_full_final_bio1_tetrahymanol_hemin.json",
+  "curated_input_md5": "8714602caccfca86d9acdd71d50824a2",
   "drain_list": {
    "cpd02701_c0": [
     0.0,
@@ -472,8 +472,8 @@
    ]
   },
   "export": "integration/export/v2/out/Caecom1_cc_full_final_bio1_tetrahymanol_hemin.fbamodel.json",
-  "export_bytes": 2413964,
-  "export_md5": "4d83a7b606a994485753dc4b9b2b568f",
+  "export_bytes": 2414345,
+  "export_md5": "b1ba81ff8a2676cff87670525467d4ce",
   "exported_compounds": 1658,
   "exported_reactions": 981,
   "genes_not_in_genome": 0,
@@ -482,7 +482,7 @@
   "name": "Caecom1_cc_full_final_bio1_tetrahymanol_hemin",
   "org": "Caecom1",
   "provenance_logs_missing": [],
-  "provenance_logs_used": 19,
+  "provenance_logs_used": 20,
   "removed_reactions": 30,
   "source": "trackA_v2/results/full/Caecom1_full.fbamodel.json",
   "source_md5": "acd2f3b78923463b0885cd8739c67d8d",

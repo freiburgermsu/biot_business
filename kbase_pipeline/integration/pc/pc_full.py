@@ -40,6 +40,11 @@ Version 3 (2026-11-24, task T3; v3_gpr.py):
       rule; gpr_status 'kofam_gene(EC-exact)', 'secondary_ec' flag for a subset match on a multi-EC DB record.
       GPRs only: no bound, stoichiometry or reaction changes (s7_v3_kofam_gpr_attachments.tsv)
   s8  census of every reaction without a GPR (category, EC-exact genes, best sub-threshold KOfam hit, flux)
+
+Version 4 (2026-12-23, user decisions; v4_links.py):
+  s1  r-14-hm_c0 (thiamin diphosphate from dTDP, a namespace mis-mapping) blocked: thiamine is uptake-only
+  s7  4 approved gene links through the KEGG reaction (ferrochelatase, ERG1, COQ4, ERG25); GPRs only
+  media: thiamine uptake cap 0.02 mmol/gDW/h in MaltExtract_aerobic and KirkDefined_aerobic (media/README.md)
 """
 import argparse
 import collections
@@ -73,6 +78,7 @@ import evidence as ev  # noqa: E402
 import aa_pass as aa  # noqa: E402
 import v2_fixes as v2  # noqa: E402
 import v3_gpr as v3g  # noqa: E402
+import v4_links as v4  # noqa: E402
 
 for _n in ("cobra", "modelseedpy", "cobrakbase", "optlang", "gurobipy", "biot_model_tools", "atp_safe_gapfill",
            "extracellular_gapfill_pc"):
@@ -668,6 +674,9 @@ def stage_s1(m):
     wtsv(rlog, "s1_direction_log.tsv")
     dl, dl_changed = direction_layers(m, "s1")
     wtsv(dl, "s1_direction_layers.tsv")
+    thi = v4.block_r14hm(m, "s1")                    # v4: thiamine namespace mis-mapping (after every direction layer)
+    assert thi, "r-14-hm not found or already closed"
+    wtsv(thi, "s1_v4_thiamine_block.tsv")
     dd = dedupe_or_gprs(m)
     wtsv(dd, "s1_gpr_dedupe.tsv")
     # class-pool ('isa') bridges made one-way (member -> class) HERE rather than at gapfill time (round 2 d0): in the
@@ -698,7 +707,8 @@ def stage_s1(m):
             "v2_D1_ldh": [f'{x["reaction"]}:{x["action"]}' for x in d1], "v2_D2_glycogen": d2_summ,
             "v2_D2_glycogen_reactions": [f'{x["id"]}:{x.get("note", "")}' for x in d2 if x["item"] == "reaction"],
             "v2_A1_namespace": [f'{x["reaction"]}:{x["action"]}' for x in a1ns],
-            "audit_fixes": fixes, "class_pool_bridges_one_way": len(cp), "n_changes": sum(
+            "v4_thiamine_block": [x["reaction"] for x in thi],
+            "audit_fixes": fixes, "class_pool_bridges_one_way": len(cp), "n_changes": len(thi) + sum(
         1 for x in rlog if x["bounds_before"] != x["bounds_after"]) + len(dl_changed) + len(fixes) + len(cp)
         + sum(1 for x in d1 if x["action"].startswith("gene_removed")) + len(d2)
         + sum(1 for x in a1ns if x["action"] == "species_replaced")}
@@ -1406,7 +1416,11 @@ def v3_kofam_gprs(m, stage="s7_v3"):
     wtsv(rows, "s7_v3_kofam_gpr_attachments.tsv")
     att = [r for r in rows if r["action"] == "GPR_attached"]
     notes(m)["v3_kofam_gpr"] = sorted(r["reaction"] for r in att)
+    lk = v4.attach_links(m, gene_ko_tsv=ev.KO_TSV, stage="s7_v4", org=ev.ORG, note_fn=note_fn)
+    wtsv(lk, "s7_v4_kegg_rn_gpr_links.tsv")
+    notes(m)["v4_kegg_rn_gpr"] = sorted(r["reaction"] for r in lk if r["action"] == "GPR_attached")
     return {"v3_kofam_gpr_attached": [f'{r["reaction"]}[{r["ec_match"]}]={r["gpr_after"]}' for r in att],
+            "v4_kegg_rn_gpr": [f'{r["reaction"]}={r.get("gpr_after", "")}:{r["action"]}' for r in lk],
             "v3_kofam_gpr_actions": dict(collections.Counter(r["action"] for r in rows))}
 
 

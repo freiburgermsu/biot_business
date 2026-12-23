@@ -48,6 +48,8 @@ import cc_full_lib as L  # noqa: E402
 cobra.Configuration().processes = int(os.environ.get("BIOT_PROCESSES", "4"))
 from cc_full_lib import bt, hy, ca, cg  # noqa: E402
 import cc_curation as cc  # noqa: E402
+sys.path.append(os.path.join(os.path.dirname(HERE), "pc"))
+import v4_links as v4  # noqa: E402  (approved KEGG-reaction gene links, shared with the Phchr4_2 chain)
 
 # v2 C-D2: the residue-basis polymer / ACP-family repair replaces cc_curation.apply_polymer_repairs everywhere it is
 # called (s1 here, the gapfill candidate pool in cc_gapfill.make_gapfiller, and after every gapfill integration)
@@ -200,6 +202,9 @@ def run_gapfill(model_b, tpl, tpl_types, blacklist, target, min_obj, medium, med
         cc.apply_polymer_repairs(final, stage=f"{tag}_integrate")
         # v2 C-4b: GPRs from EC-exact KOfam-assigned genes on the gapfilled reactions
         att = L.attach_kofam_gprs_to_gapfilled(final, rows, tag, target)
+        # v3 (2026-12-23): the user-approved KEGG-reaction gene links (integration/pc/v4_links.py; MTHFR gene_1119)
+        res["kegg_rn_links"] = [dict(x, biomass=target) for x in v4.attach_links(
+            final, gene_ko_tsv=L.GENE_KO, stage=tag, org="Caecom1")]
         by = {x["reaction"]: x for x in att}
         for r in rows:
             x = by.get(r["reaction"], {})
@@ -584,7 +589,7 @@ def main():
     bl_rows += [{"reference_id": k, "template_id": "", "reason": v, "name": ""} for k, v in sorted(extra.items())]
     w(bl_rows, "CCF_s7_gapfill_blacklist.tsv")
     log(f"blacklist {len(blacklist)} ids")
-    s7, s8, gsum, grows_all, rounds, rej, bis, katt = {}, {}, [], [], [], [], [], []
+    s7, s8, gsum, grows_all, rounds, rej, bis, katt, klink = {}, {}, [], [], [], [], [], [], []
     for v in VARIANTS:
         log(f"s7 gapfill {v} on MaltExtract_anaerobic_gapfill")
         med = L.variant_media("MaltExtract_anaerobic_gapfill", v)
@@ -597,6 +602,7 @@ def main():
         rej += res["rejected"]
         bis += res["bisection_log"]
         katt += res["kofam_attachments"]
+        klink += res.get("kegg_rn_links", [])
         info.update(stage="s7", growth_after_gapfill_medium=L.growth(g7, med, v),
                     growth_after_simulation_medium=L.growth(g7, L.variant_media("MaltExtract_anaerobic", v), v))
         gsum.append(info)
@@ -618,6 +624,7 @@ def main():
             rej += res["rejected"]
             bis += res["bisection_log"]
             katt += res["kofam_attachments"]
+            klink += res.get("kegg_rn_links", [])
             info.update(stage="s8", growth_after_simulation_medium=L.growth(g8, med, v),
                         growth_after_gapfill_medium=L.growth(g8, L.variant_media("MaltExtract_anaerobic_gapfill", v), v))
             gsum.append(info)
@@ -628,6 +635,7 @@ def main():
             w(grows_all, "CCF_s7_s8_gapfilled_reactions.tsv")
     w(rounds, "CCF_s7_s8_gapfill_rounds.tsv")
     w(katt, "CCF_s7_s8_kofam_gpr_attachments.tsv")
+    w(klink, "CCF_s7_s8_kegg_rn_gpr_links.tsv")
     w(rej, "CCF_s7_s8_gapfill_rejected.tsv")
     w(bis, "CCF_s7_s8_gapfill_bisection.tsv")
     if done("s8"):

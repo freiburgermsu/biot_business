@@ -25,6 +25,7 @@ Per exported object (out/<name>.fbamodel.json, built by build_exports.py):
     growth on the simulation / gapfill (Caecom1: +supplement) Media and max ATP hydrolysis on the ATP-test Media,
     on the round-tripped model.
 Writes results/<name>_validation.json, results/<name>_*.tsv and results/validation_summary_<org>.json.
+v3 (2026-12-23): chain tables cc/results_v3, models cc/models_v3 (v2 + the MTHFR gene link).
 """
 import argparse
 import csv
@@ -51,7 +52,7 @@ OUT = os.path.join(HERE, "out")
 MEDIA = os.path.join(os.path.dirname(HERE), "media")
 RES = os.path.join(HERE, "results")
 PC_RES = os.path.join(PIPE, "integration", "pc", "results_round3")
-CC_RES = os.path.join(PIPE, "integration", "cc", "results_v2")
+CC_RES = os.path.join(PIPE, "integration", "cc", "results_v3")
 TOL = 1e-6
 
 

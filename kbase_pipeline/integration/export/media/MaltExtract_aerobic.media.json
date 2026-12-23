@@ -368,7 +368,7 @@
    "compound_ref": "489/6/15/compounds/id/cpd00305",
    "concentration": 5.66e-05,
    "id": "cpd00305",
-   "maxFlux": 2.09568e-05,
+   "maxFlux": 0.02,
    "minFlux": -100.0,
    "name": "Thiamin"
   },

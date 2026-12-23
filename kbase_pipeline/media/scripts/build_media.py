@@ -70,6 +70,11 @@ ORGANIC_CATS = {"carbohydrate", "amino_acid", "vitamin"}
 # GAPFILL media: the CSV subcategory whose k x conc caps lie far below bio1 cofactor demand (README "Gapfill media").
 # 'vitamin' in the CSV = the 7 B vitamins + myo-inositol + choline, i.e. all trace (< 5 uM) organics of the profile.
 GAPFILL_OPEN_SUBCATEGORY = "vitamin"
+# v4 (2026-12-23): thiamine uptake cap of the P. chrysosporium SIMULATION media (MaltExtract_aerobic, KirkDefined_aerobic).
+# P. chrysosporium requires thiamine and grows on both media (Kirk et al. 1978), but k x conc (2.1e-5 / 1.06e-3) would cap
+# growth at 0.0043 / 0.216 h-1 through the template TPP coefficient (0.004897 mmol/gDW). 0.02 = 4 x that coefficient
+# (ceiling 4.1 h-1, above every simulated scenario); an ASSUMPTION, not a measured uptake rate. README "Thiamine cap".
+THIAMINE, THIAMINE_CAP = "cpd00305", 0.02
 GAPFILL_OPEN_MAX = 1.0   # mmol/gDW/h; justification in README ("Gapfill media: why maxFlux = 1")
 FBA_TOOLS_GAPFILL_MIN_TARGET = 0.1  # fba_tools functions.pm line 925 (b083384): minimum_target_flux default
 
@@ -214,6 +219,9 @@ def build_malt(rows, ms, aerobic, k, strict_profile, gapfill_open_max=None):
             mn, mx = (-OPEN, OPEN) if aerobic else (0.0, 0.0)
         else:  # organic nutrient: uptake cap proportional to concentration, excretion allowed
             mn, mx = -OPEN, rnd(k * row["conc_mM"])
+            if aerobic and gapfill_open_max is None and row["cpd"] == THIAMINE:
+                note = (note + "; " if note else "") + f"thiamine cap {THIAMINE_CAP:g} (k x conc = {mx:g})"
+                mx = THIAMINE_CAP
             if gapfill_open_max is not None and row["subcategory"] == GAPFILL_OPEN_SUBCATEGORY:
                 role = "organic_gapfill_open"
                 sim_cap = mx

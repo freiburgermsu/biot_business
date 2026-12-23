@@ -1,0 +1,2 @@
+reaction	bounds_before	bounds_after	carbon_created_per_unit_flux	gpr	equation	reason
+RXN__DASH__45__DASH__2043__DASH__45__DASH__L2R__DASH__91__DASH__CCO__DASH__45__DASH__EXTRACELLULAR__DASH__93_e0	(0.0, 1000.0)	(0, 0)	18.0	gene_2924 or gene_11470 or gene_9334 or gene_8886 or gene_4945	H2O + Cellulose --> Cellodextrins	draft polymer reaction is carbon-unbalanced (model formulas); closed by review

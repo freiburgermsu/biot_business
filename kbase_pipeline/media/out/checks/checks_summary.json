@@ -202,7 +202,7 @@
   [
    "Phch4_2_255060_31_1",
    "Thiamin",
-   0.00428
+   4.084255
   ],
   [
    "Phch4_2_255060_31_1",
@@ -247,7 +247,7 @@
   [
    "Caesom1_255060_34_1",
    "Thiamin",
-   0.00428
+   4.084255
   ],
   [
    "Caesom1_255060_34_1",
@@ -544,11 +544,11 @@
     1.0
    ],
    "max_carbon_from_opened_Cmmol_per_gDW_h": {
-    "simulation": 0.01761439727,
+    "simulation": 0.25736291566999997,
     "gapfill": 92.0
    },
    "max_carbon_from_opened_glc_eq_per_gDW_h": {
-    "simulation": 0.002935732878333333,
+    "simulation": 0.04289381927833333,
     "gapfill": 15.333333333333334
    }
   },

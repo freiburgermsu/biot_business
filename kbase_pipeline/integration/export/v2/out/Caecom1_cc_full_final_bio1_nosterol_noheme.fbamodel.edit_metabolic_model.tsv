@@ -165,7 +165,7 @@ reactions_to_add		rxn00800	c0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-for
 reactions_to_add		rxn00898	c0	2,3-Dihydroxy-3-methylbutanoate hydro-lyase	>	gene_1766																			
 reactions_to_add		rxn00903	c0	L-Valine:2-oxoglutarate aminotransferase	=	gene_1622																			
 reactions_to_add		rxn00905	c0	2-dehydropantoate formaldehyde-lyase (3-methyl-2-oxobutanoate-forming)	=	gene_9680																			
-reactions_to_add		rxn00910	c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	<																				
+reactions_to_add		rxn00910	c0	5-methyltetrahydrofolate:NADP+ oxidoreductase	<	gene_1119																			
 reactions_to_add		rxn00916	c0	Xanthosine-5'-phosphate:ammonia ligase (AMP-forming)	>	gene_1401																			
 reactions_to_add		rxn00931	c0	L-Proline:NADP+ 5-oxidoreductase	<	gene_2695																			
 reactions_to_add		rxn00974	c0	citrate hydro-lyase (cis-aconitate-forming)	>																				

@@ -32,7 +32,7 @@ if [ "$cmd" = "sync" ]; then
     trackB_v2/results/verify/platform_v5_vs_v3_complexI_Phchr4_2.tsv \
     integration/pc/pc_full.py integration/pc/evidence.py integration/pc/crc1_rbh.py integration/pc/run_pc_full.sh \
     integration/pc/v2_fixes.py integration/pc/aa_pass.py integration/pc/make_kegg_aa_table.py integration/pc/aa_why.py \
-    integration/pc/posthoc.py integration/pc/make_kegg_module_table.py integration/pc/v3_gpr.py \
+    integration/pc/posthoc.py integration/pc/make_kegg_module_table.py integration/pc/v3_gpr.py integration/pc/v4_links.py \
     integration/pc/inputs/ \
     poplar:"$R/"
   rsync -a -e "$SSH" ../P_chrysosporium/Pchry_transcriptomics_data/TPM_filtered_DESeq_cazyme_anno_08272025.csv \

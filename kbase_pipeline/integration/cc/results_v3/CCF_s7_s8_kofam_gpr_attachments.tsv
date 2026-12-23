@@ -1,0 +1,339 @@
+biomass	stage	reaction	db_ec	name	gpr_before	action	gpr_after	evidence	multi_ec_flag	n_genes	n_rank1_genes	rank1_only_gpr
+bio1_nosterol_noheme	s7	EX_cpd00030_e0		Exchange for Mn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	EX_cpd00034_e0		Exchange for Zn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	EX_cpd00149_e0		Exchange for Co2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn00015_c0	2.5.1.44	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00029_c0	4.2.1.24	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00060_c0	2.5.1.61;4.3.1.8	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00137_c0	3.1.3.7	Adenosine 3',5'-bisphosphate 3'-phosphohydrolase		GPR_attached	gene_7693	gene_7693:K01082@1.447(rank1,EC 3.1.3.7)		1.0	1.0	gene_7693
+bio1_nosterol_noheme	s7	rxn00339_c0	6.3.1.4	L-Aspartate:ammonia ligase (ADP-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00346_c0	4.1.1.11;4.1.1.15	L-aspartate 1-carboxy-lyase (beta-alanine-forming)		GPR_attached	gene_1073	gene_1073:K01580@1.132(rank1,EC 4.1.1.15)	multi-EC DB record: matched 4.1.1.15 of 4.1.1.11;4.1.1.15 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	1.0	1.0	gene_1073
+bio1_nosterol_noheme	s7	rxn00520_c0	6.2.1.4	Succinate:CoA ligase (IDP-forming)		GPR_attached	gene_3139 or gene_5864 or gene_6874	gene_3139:K01899@1.066(rank2,EC 6.2.1.4);gene_5864:K01900@1.213(rank1,EC 6.2.1.4);gene_6874:K01899@1.059(rank2,EC 6.2.1.4)		3.0	1.0	gene_5864
+bio1_nosterol_noheme	s7	rxn00527_c0	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	L-tyrosine:2-oxoglutarate aminotransferase		GPR_attached	gene_2673 or gene_13394	gene_2673:K14454@1.046(rank1,EC 2.6.1.1);gene_13394:K00817@1.034(rank1,EC 2.6.1.9)	multi-EC DB record: matched 2.6.1.1,2.6.1.9 of 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	2.0	2.0	gene_2673 or gene_13394
+bio1_nosterol_noheme	s7	rxn00599_c0	2.3.1.37	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00605_c0	2.4.1.15	UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransfer		GPR_attached	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576	gene_782:K00697@1.320(rank1,EC 2.4.1.15);gene_1606:K16055@1.066(rank1,EC 2.4.1.15);gene_3355:K16055@1.030(rank1,EC 2.4.1.15);gene_11969:K00697@1.391(rank1,EC 2.4.1.15);gene_13576:K16055@1.259(rank1,EC 2.4.1.15)		5.0	5.0	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576
+bio1_nosterol_noheme	s7	rxn00800_c0	4.3.2.2	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00898_c0	4.2.1.9	2,3-Dihydroxy-3-methylbutanoate hydro-lyase		GPR_attached	gene_1766	gene_1766:K01687@1.600(rank1,EC 4.2.1.9)		1.0	1.0	gene_1766
+bio1_nosterol_noheme	s7	rxn00910_c0	1.5.1.20	5-methyltetrahydrofolate:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn00974_c0	4.2.1.3;4.2.1.4	citrate hydro-lyase (cis-aconitate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn01361_c0	1.3.1.14;1.3.3.2	(S)-dihydroorotate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn01388_c0	4.2.1.3	isocitrate hydro-lyase (cis-aconitate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn01405_c0	2.5.1.44;2.5.1.45	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn02185_c0	2.2.1.6	2-Acetolactate pyruvate-lyase (carboxylating)		GPR_attached	gene_9762 or gene_13095 or gene_13851	gene_9762:K01652@1.282(rank1,EC 2.2.1.6);gene_13095:K01652@1.471(rank1,EC 2.2.1.6);gene_13851:K01653@4.971(rank1,EC 2.2.1.6)		3.0	3.0	gene_9762 or gene_13095 or gene_13851
+bio1_nosterol_noheme	s7	rxn02186_c0	1.1.1.86	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomer		GPR_attached	gene_2920	gene_2920:K00053@6.823(rank1,EC 1.1.1.86)		1.0	1.0	gene_2920
+bio1_nosterol_noheme	s7	rxn02264_c0	4.2.1.75	Hydroxymethylbilane hydro-lyase(cyclizing)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn02287_c0	2.1.1.107	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn03136_c0	4.3.2.2	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn04786_c0	2.6.1.76	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn05150_c0		zinc transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05219_c0	3.6.3.22	nonpolar-amino-acid-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05221_c0		Na+/Proline-L symporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05237_c0	3.6.3.21	ATP phosphohydrolase (polar-amino-acid-importing)		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05243_c0		TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05255_c0		folate transport via proton simport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05292_c0		TRANS-RXNBWI-115528.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05313_c0		phosphate transport in/out via three Na+ symporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05514_c0		calcium transport in/out via proton antiporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05555_c0		iron (II) transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05596_c0		TRANS-RXNBWI-115525.ce.maizeexp.K+_K+		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05616_c0		TRANS-RXN-141.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05618_c0		manganese transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn05645_c0		riboflavin transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn06023_c0	2.7.8.7	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase		GPR_attached	gene_6456 or gene_7066	gene_6456:K00997@1.129(rank3,EC 2.7.8.7);gene_7066:K00997@1.137(rank3,EC 2.7.8.7)		2.0	0.0	
+bio1_nosterol_noheme	s7	rxn07465_c0	4.1.1.86	L-2,4-diaminobutanoate carboxy-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn09399_c0	2.4.1.18	1,4-alpha-glucan branching enzyme		GPR_attached	gene_917 or gene_6787 or gene_6789	gene_917:K00700@2.516(rank1,EC 2.4.1.18);gene_6787:K00700@2.530(rank1,EC 2.4.1.18);gene_6789:K00700@2.304(rank1,EC 2.4.1.18)		3.0	3.0	gene_917 or gene_6787 or gene_6789
+bio1_nosterol_noheme	s7	rxn09657_c0		Thiamine transporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn09674_c0		TRANS-RXN-58.cp		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn10473_c0		chloride (Cl-1) transport via diffusion (extracellular to pe		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn10474_c0		cobalt (Co+2) transport via diffusion (extracellular to peri		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn10481_c0		Copper transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn10621_c0		sirohydrochlorin dehydrogenase (NAD)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn10623_c0		sirohydrochlorin ferrochetalase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s7	rxn13782_c0		Protein biosynthesis		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn13783_c0		DNA replication		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s7	rxn13784_c0		RNA transcription		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	EX_cpd00030_e0		Exchange for Mn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	EX_cpd00034_e0		Exchange for Zn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	EX_cpd00149_e0		Exchange for Co2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn00015_c0	2.5.1.44	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00029_c0	4.2.1.24	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00060_c0	2.5.1.61;4.3.1.8	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00137_c0	3.1.3.7	Adenosine 3',5'-bisphosphate 3'-phosphohydrolase		GPR_attached	gene_7693	gene_7693:K01082@1.447(rank1,EC 3.1.3.7)		1.0	1.0	gene_7693
+bio1_nosterol_hemin	s7	rxn00306_c0	6.2.1.4	Succinate:CoA ligase (GDP-forming)		GPR_attached	gene_3139 or gene_5864 or gene_6874	gene_3139:K01899@1.066(rank2,EC 6.2.1.4);gene_5864:K01900@1.213(rank1,EC 6.2.1.4);gene_6874:K01899@1.059(rank2,EC 6.2.1.4)		3.0	1.0	gene_5864
+bio1_nosterol_hemin	s7	rxn00339_c0	6.3.1.4	L-Aspartate:ammonia ligase (ADP-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00346_c0	4.1.1.11;4.1.1.15	L-aspartate 1-carboxy-lyase (beta-alanine-forming)		GPR_attached	gene_1073	gene_1073:K01580@1.132(rank1,EC 4.1.1.15)	multi-EC DB record: matched 4.1.1.15 of 4.1.1.11;4.1.1.15 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	1.0	1.0	gene_1073
+bio1_nosterol_hemin	s7	rxn00527_c0	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	L-tyrosine:2-oxoglutarate aminotransferase		GPR_attached	gene_2673 or gene_13394	gene_2673:K14454@1.046(rank1,EC 2.6.1.1);gene_13394:K00817@1.034(rank1,EC 2.6.1.9)	multi-EC DB record: matched 2.6.1.1,2.6.1.9 of 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	2.0	2.0	gene_2673 or gene_13394
+bio1_nosterol_hemin	s7	rxn00599_c0	2.3.1.37	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00605_c0	2.4.1.15	UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransfer		GPR_attached	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576	gene_782:K00697@1.320(rank1,EC 2.4.1.15);gene_1606:K16055@1.066(rank1,EC 2.4.1.15);gene_3355:K16055@1.030(rank1,EC 2.4.1.15);gene_11969:K00697@1.391(rank1,EC 2.4.1.15);gene_13576:K16055@1.259(rank1,EC 2.4.1.15)		5.0	5.0	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576
+bio1_nosterol_hemin	s7	rxn00800_c0	4.3.2.2	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00898_c0	4.2.1.9	2,3-Dihydroxy-3-methylbutanoate hydro-lyase		GPR_attached	gene_1766	gene_1766:K01687@1.600(rank1,EC 4.2.1.9)		1.0	1.0	gene_1766
+bio1_nosterol_hemin	s7	rxn00910_c0	1.5.1.20	5-methyltetrahydrofolate:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn00973_c0	4.2.1.3	citrate hydroxymutase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn01361_c0	1.3.1.14;1.3.3.2	(S)-dihydroorotate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn01405_c0	2.5.1.44;2.5.1.45	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn02185_c0	2.2.1.6	2-Acetolactate pyruvate-lyase (carboxylating)		GPR_attached	gene_9762 or gene_13095 or gene_13851	gene_9762:K01652@1.282(rank1,EC 2.2.1.6);gene_13095:K01652@1.471(rank1,EC 2.2.1.6);gene_13851:K01653@4.971(rank1,EC 2.2.1.6)		3.0	3.0	gene_9762 or gene_13095 or gene_13851
+bio1_nosterol_hemin	s7	rxn02186_c0	1.1.1.86	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomer		GPR_attached	gene_2920	gene_2920:K00053@6.823(rank1,EC 1.1.1.86)		1.0	1.0	gene_2920
+bio1_nosterol_hemin	s7	rxn02264_c0	4.2.1.75	Hydroxymethylbilane hydro-lyase(cyclizing)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn02287_c0	2.1.1.107	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn03136_c0	4.3.2.2	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn04786_c0	2.6.1.76	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn05145_c0	3.6.3.27;7.3.2.1	phosphate-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05150_c0		zinc transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05219_c0	3.6.3.22	nonpolar-amino-acid-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05221_c0		Na+/Proline-L symporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05237_c0	3.6.3.21	ATP phosphohydrolase (polar-amino-acid-importing)		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05243_c0		TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05255_c0		folate transport via proton simport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05292_c0		TRANS-RXNBWI-115528.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05305_c0		L-lysine transport out via proton antiport reversible		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05514_c0		calcium transport in/out via proton antiporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05555_c0		iron (II) transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05596_c0		TRANS-RXNBWI-115525.ce.maizeexp.K+_K+		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05616_c0		TRANS-RXN-141.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05618_c0		manganese transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn05645_c0		riboflavin transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn06023_c0	2.7.8.7	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase		GPR_attached	gene_6456 or gene_7066	gene_6456:K00997@1.129(rank3,EC 2.7.8.7);gene_7066:K00997@1.137(rank3,EC 2.7.8.7)		2.0	0.0	
+bio1_nosterol_hemin	s7	rxn07465_c0	4.1.1.86	L-2,4-diaminobutanoate carboxy-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn09399_c0	2.4.1.18	1,4-alpha-glucan branching enzyme		GPR_attached	gene_917 or gene_6787 or gene_6789	gene_917:K00700@2.516(rank1,EC 2.4.1.18);gene_6787:K00700@2.530(rank1,EC 2.4.1.18);gene_6789:K00700@2.304(rank1,EC 2.4.1.18)		3.0	3.0	gene_917 or gene_6787 or gene_6789
+bio1_nosterol_hemin	s7	rxn09657_c0		Thiamine transporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn10473_c0		chloride (Cl-1) transport via diffusion (extracellular to pe		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn10474_c0		cobalt (Co+2) transport via diffusion (extracellular to peri		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn10481_c0		Copper transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn10621_c0		sirohydrochlorin dehydrogenase (NAD)		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn10623_c0		sirohydrochlorin ferrochetalase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s7	rxn13782_c0		Protein biosynthesis		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn13783_c0		DNA replication		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s7	rxn13784_c0		RNA transcription		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	EX_cpd00030_e0		Exchange for Mn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	EX_cpd00034_e0		Exchange for Zn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	EX_cpd00149_e0		Exchange for Co2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn00015_c0	2.5.1.44	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00029_c0	4.2.1.24	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00060_c0	2.5.1.61;4.3.1.8	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00137_c0	3.1.3.7	Adenosine 3',5'-bisphosphate 3'-phosphohydrolase		GPR_attached	gene_7693	gene_7693:K01082@1.447(rank1,EC 3.1.3.7)		1.0	1.0	gene_7693
+bio1_ergosterol_noheme	s7	rxn00339_c0	6.3.1.4	L-Aspartate:ammonia ligase (ADP-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00346_c0	4.1.1.11;4.1.1.15	L-aspartate 1-carboxy-lyase (beta-alanine-forming)		GPR_attached	gene_1073	gene_1073:K01580@1.132(rank1,EC 4.1.1.15)	multi-EC DB record: matched 4.1.1.15 of 4.1.1.11;4.1.1.15 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	1.0	1.0	gene_1073
+bio1_ergosterol_noheme	s7	rxn00520_c0	6.2.1.4	Succinate:CoA ligase (IDP-forming)		GPR_attached	gene_3139 or gene_5864 or gene_6874	gene_3139:K01899@1.066(rank2,EC 6.2.1.4);gene_5864:K01900@1.213(rank1,EC 6.2.1.4);gene_6874:K01899@1.059(rank2,EC 6.2.1.4)		3.0	1.0	gene_5864
+bio1_ergosterol_noheme	s7	rxn00527_c0	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	L-tyrosine:2-oxoglutarate aminotransferase		GPR_attached	gene_2673 or gene_13394	gene_2673:K14454@1.046(rank1,EC 2.6.1.1);gene_13394:K00817@1.034(rank1,EC 2.6.1.9)	multi-EC DB record: matched 2.6.1.1,2.6.1.9 of 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	2.0	2.0	gene_2673 or gene_13394
+bio1_ergosterol_noheme	s7	rxn00599_c0	2.3.1.37	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00605_c0	2.4.1.15	UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransfer		GPR_attached	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576	gene_782:K00697@1.320(rank1,EC 2.4.1.15);gene_1606:K16055@1.066(rank1,EC 2.4.1.15);gene_3355:K16055@1.030(rank1,EC 2.4.1.15);gene_11969:K00697@1.391(rank1,EC 2.4.1.15);gene_13576:K16055@1.259(rank1,EC 2.4.1.15)		5.0	5.0	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576
+bio1_ergosterol_noheme	s7	rxn00800_c0	4.3.2.2	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn00898_c0	4.2.1.9	2,3-Dihydroxy-3-methylbutanoate hydro-lyase		GPR_attached	gene_1766	gene_1766:K01687@1.600(rank1,EC 4.2.1.9)		1.0	1.0	gene_1766
+bio1_ergosterol_noheme	s7	rxn00974_c0	4.2.1.3;4.2.1.4	citrate hydro-lyase (cis-aconitate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn01361_c0	1.3.1.14;1.3.3.2	(S)-dihydroorotate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn01388_c0	4.2.1.3	isocitrate hydro-lyase (cis-aconitate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn01405_c0	2.5.1.44;2.5.1.45	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn02185_c0	2.2.1.6	2-Acetolactate pyruvate-lyase (carboxylating)		GPR_attached	gene_9762 or gene_13095 or gene_13851	gene_9762:K01652@1.282(rank1,EC 2.2.1.6);gene_13095:K01652@1.471(rank1,EC 2.2.1.6);gene_13851:K01653@4.971(rank1,EC 2.2.1.6)		3.0	3.0	gene_9762 or gene_13095 or gene_13851
+bio1_ergosterol_noheme	s7	rxn02186_c0	1.1.1.86	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomer		GPR_attached	gene_2920	gene_2920:K00053@6.823(rank1,EC 1.1.1.86)		1.0	1.0	gene_2920
+bio1_ergosterol_noheme	s7	rxn02264_c0	4.2.1.75	Hydroxymethylbilane hydro-lyase(cyclizing)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn02287_c0	2.1.1.107	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn03136_c0	4.3.2.2	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn04786_c0	2.6.1.76	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn04954_c0	1.5.1.20	5-methyltetrahydrofolate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn05150_c0		zinc transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05219_c0	3.6.3.22	nonpolar-amino-acid-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05237_c0	3.6.3.21	ATP phosphohydrolase (polar-amino-acid-importing)		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05243_c0		TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05255_c0		folate transport via proton simport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05292_c0		TRANS-RXNBWI-115528.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05305_c0		L-lysine transport out via proton antiport reversible		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05313_c0		phosphate transport in/out via three Na+ symporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05514_c0		calcium transport in/out via proton antiporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05555_c0		iron (II) transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05596_c0		TRANS-RXNBWI-115525.ce.maizeexp.K+_K+		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05616_c0		TRANS-RXN-141.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05618_c0		manganese transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05638_c0		TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn05645_c0		riboflavin transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn06023_c0	2.7.8.7	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase		GPR_attached	gene_6456 or gene_7066	gene_6456:K00997@1.129(rank3,EC 2.7.8.7);gene_7066:K00997@1.137(rank3,EC 2.7.8.7)		2.0	0.0	
+bio1_ergosterol_noheme	s7	rxn07465_c0	4.1.1.86	L-2,4-diaminobutanoate carboxy-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn09399_c0	2.4.1.18	1,4-alpha-glucan branching enzyme		GPR_attached	gene_917 or gene_6787 or gene_6789	gene_917:K00700@2.516(rank1,EC 2.4.1.18);gene_6787:K00700@2.530(rank1,EC 2.4.1.18);gene_6789:K00700@2.304(rank1,EC 2.4.1.18)		3.0	3.0	gene_917 or gene_6787 or gene_6789
+bio1_ergosterol_noheme	s7	rxn09657_c0		Thiamine transporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn10473_c0		chloride (Cl-1) transport via diffusion (extracellular to pe		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn10474_c0		cobalt (Co+2) transport via diffusion (extracellular to peri		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn10481_c0		Copper transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn10621_c0		sirohydrochlorin dehydrogenase (NAD)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn10623_c0		sirohydrochlorin ferrochetalase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s7	rxn13782_c0		Protein biosynthesis		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn13783_c0		DNA replication		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s7	rxn13784_c0		RNA transcription		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	EX_cpd00030_e0		Exchange for Mn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	EX_cpd00034_e0		Exchange for Zn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	EX_cpd00149_e0		Exchange for Co2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn00015_c0	2.5.1.44	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00029_c0	4.2.1.24	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00060_c0	2.5.1.61;4.3.1.8	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00137_c0	3.1.3.7	Adenosine 3',5'-bisphosphate 3'-phosphohydrolase		GPR_attached	gene_7693	gene_7693:K01082@1.447(rank1,EC 3.1.3.7)		1.0	1.0	gene_7693
+bio1_ergosterol_hemin	s7	rxn00306_c0	6.2.1.4	Succinate:CoA ligase (GDP-forming)		GPR_attached	gene_3139 or gene_5864 or gene_6874	gene_3139:K01899@1.066(rank2,EC 6.2.1.4);gene_5864:K01900@1.213(rank1,EC 6.2.1.4);gene_6874:K01899@1.059(rank2,EC 6.2.1.4)		3.0	1.0	gene_5864
+bio1_ergosterol_hemin	s7	rxn00339_c0	6.3.1.4	L-Aspartate:ammonia ligase (ADP-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00346_c0	4.1.1.11;4.1.1.15	L-aspartate 1-carboxy-lyase (beta-alanine-forming)		GPR_attached	gene_1073	gene_1073:K01580@1.132(rank1,EC 4.1.1.15)	multi-EC DB record: matched 4.1.1.15 of 4.1.1.11;4.1.1.15 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	1.0	1.0	gene_1073
+bio1_ergosterol_hemin	s7	rxn00527_c0	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	L-tyrosine:2-oxoglutarate aminotransferase		GPR_attached	gene_2673 or gene_13394	gene_2673:K14454@1.046(rank1,EC 2.6.1.1);gene_13394:K00817@1.034(rank1,EC 2.6.1.9)	multi-EC DB record: matched 2.6.1.1,2.6.1.9 of 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	2.0	2.0	gene_2673 or gene_13394
+bio1_ergosterol_hemin	s7	rxn00599_c0	2.3.1.37	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00605_c0	2.4.1.15	UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransfer		GPR_attached	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576	gene_782:K00697@1.320(rank1,EC 2.4.1.15);gene_1606:K16055@1.066(rank1,EC 2.4.1.15);gene_3355:K16055@1.030(rank1,EC 2.4.1.15);gene_11969:K00697@1.391(rank1,EC 2.4.1.15);gene_13576:K16055@1.259(rank1,EC 2.4.1.15)		5.0	5.0	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576
+bio1_ergosterol_hemin	s7	rxn00800_c0	4.3.2.2	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00898_c0	4.2.1.9	2,3-Dihydroxy-3-methylbutanoate hydro-lyase		GPR_attached	gene_1766	gene_1766:K01687@1.600(rank1,EC 4.2.1.9)		1.0	1.0	gene_1766
+bio1_ergosterol_hemin	s7	rxn00910_c0	1.5.1.20	5-methyltetrahydrofolate:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn00973_c0	4.2.1.3	citrate hydroxymutase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn01361_c0	1.3.1.14;1.3.3.2	(S)-dihydroorotate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn01405_c0	2.5.1.44;2.5.1.45	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn02185_c0	2.2.1.6	2-Acetolactate pyruvate-lyase (carboxylating)		GPR_attached	gene_9762 or gene_13095 or gene_13851	gene_9762:K01652@1.282(rank1,EC 2.2.1.6);gene_13095:K01652@1.471(rank1,EC 2.2.1.6);gene_13851:K01653@4.971(rank1,EC 2.2.1.6)		3.0	3.0	gene_9762 or gene_13095 or gene_13851
+bio1_ergosterol_hemin	s7	rxn02186_c0	1.1.1.86	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomer		GPR_attached	gene_2920	gene_2920:K00053@6.823(rank1,EC 1.1.1.86)		1.0	1.0	gene_2920
+bio1_ergosterol_hemin	s7	rxn02264_c0	4.2.1.75	Hydroxymethylbilane hydro-lyase(cyclizing)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn02287_c0	2.1.1.107	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn03136_c0	4.3.2.2	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn04786_c0	2.6.1.76	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn05145_c0	3.6.3.27;7.3.2.1	phosphate-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05150_c0		zinc transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05219_c0	3.6.3.22	nonpolar-amino-acid-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05237_c0	3.6.3.21	ATP phosphohydrolase (polar-amino-acid-importing)		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05243_c0		TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05255_c0		folate transport via proton simport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05292_c0		TRANS-RXNBWI-115528.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05514_c0		calcium transport in/out via proton antiporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05555_c0		iron (II) transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05616_c0		TRANS-RXN-141.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05618_c0		manganese transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05638_c0		TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn05645_c0		riboflavin transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn06023_c0	2.7.8.7	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase		GPR_attached	gene_6456 or gene_7066	gene_6456:K00997@1.129(rank3,EC 2.7.8.7);gene_7066:K00997@1.137(rank3,EC 2.7.8.7)		2.0	0.0	
+bio1_ergosterol_hemin	s7	rxn07465_c0	4.1.1.86	L-2,4-diaminobutanoate carboxy-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn09399_c0	2.4.1.18	1,4-alpha-glucan branching enzyme		GPR_attached	gene_917 or gene_6787 or gene_6789	gene_917:K00700@2.516(rank1,EC 2.4.1.18);gene_6787:K00700@2.530(rank1,EC 2.4.1.18);gene_6789:K00700@2.304(rank1,EC 2.4.1.18)		3.0	3.0	gene_917 or gene_6787 or gene_6789
+bio1_ergosterol_hemin	s7	rxn09657_c0		Thiamine transporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn09674_c0		TRANS-RXN-58.cp		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn10473_c0		chloride (Cl-1) transport via diffusion (extracellular to pe		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn10474_c0		cobalt (Co+2) transport via diffusion (extracellular to peri		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn10481_c0		Copper transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn10621_c0		sirohydrochlorin dehydrogenase (NAD)		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn10623_c0		sirohydrochlorin ferrochetalase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s7	rxn10868_c0		ammonium transport out via K+ antiport		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn13782_c0		Protein biosynthesis		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn13783_c0		DNA replication		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s7	rxn13784_c0		RNA transcription		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	EX_cpd00030_e0		Exchange for Mn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	EX_cpd00034_e0		Exchange for Zn2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	EX_cpd00149_e0		Exchange for Co2+ [e0]		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn00015_c0	2.5.1.44	putrescine:putrescine 4-aminobutyltransferase (ammonia-formi		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00029_c0	4.2.1.24	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and 		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00060_c0	2.5.1.61;4.3.1.8	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00137_c0	3.1.3.7	Adenosine 3',5'-bisphosphate 3'-phosphohydrolase		GPR_attached	gene_7693	gene_7693:K01082@1.447(rank1,EC 3.1.3.7)		1.0	1.0	gene_7693
+bio1_tetrahymanol_hemin	s7	rxn00306_c0	6.2.1.4	Succinate:CoA ligase (GDP-forming)		GPR_attached	gene_3139 or gene_5864 or gene_6874	gene_3139:K01899@1.066(rank2,EC 6.2.1.4);gene_5864:K01900@1.213(rank1,EC 6.2.1.4);gene_6874:K01899@1.059(rank2,EC 6.2.1.4)		3.0	1.0	gene_5864
+bio1_tetrahymanol_hemin	s7	rxn00339_c0	6.3.1.4	L-Aspartate:ammonia ligase (ADP-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00527_c0	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	L-tyrosine:2-oxoglutarate aminotransferase		GPR_attached	gene_2673 or gene_13394	gene_2673:K14454@1.046(rank1,EC 2.6.1.1);gene_13394:K00817@1.034(rank1,EC 2.6.1.9)	multi-EC DB record: matched 2.6.1.1,2.6.1.9 of 2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	2.0	2.0	gene_2673 or gene_13394
+bio1_tetrahymanol_hemin	s7	rxn00599_c0	2.3.1.37	succinyl-CoA:glycine C-succinyltransferase (decarboxylating)		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00605_c0	2.4.1.15	UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransfer		GPR_attached	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576	gene_782:K00697@1.320(rank1,EC 2.4.1.15);gene_1606:K16055@1.066(rank1,EC 2.4.1.15);gene_3355:K16055@1.030(rank1,EC 2.4.1.15);gene_11969:K00697@1.391(rank1,EC 2.4.1.15);gene_13576:K16055@1.259(rank1,EC 2.4.1.15)		5.0	5.0	gene_782 or gene_1606 or gene_3355 or gene_11969 or gene_13576
+bio1_tetrahymanol_hemin	s7	rxn00800_c0	4.3.2.2	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00898_c0	4.2.1.9	2,3-Dihydroxy-3-methylbutanoate hydro-lyase		GPR_attached	gene_1766	gene_1766:K01687@1.600(rank1,EC 4.2.1.9)		1.0	1.0	gene_1766
+bio1_tetrahymanol_hemin	s7	rxn00910_c0	1.5.1.20	5-methyltetrahydrofolate:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn00973_c0	4.2.1.3	citrate hydroxymutase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn01361_c0	1.3.1.14;1.3.3.2	(S)-dihydroorotate:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn01405_c0	2.5.1.44;2.5.1.45	Spermidine:putrescine 4-aminobutyltransferase (propane-1,3-d		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn02185_c0	2.2.1.6	2-Acetolactate pyruvate-lyase (carboxylating)		GPR_attached	gene_9762 or gene_13095 or gene_13851	gene_9762:K01652@1.282(rank1,EC 2.2.1.6);gene_13095:K01652@1.471(rank1,EC 2.2.1.6);gene_13851:K01653@4.971(rank1,EC 2.2.1.6)		3.0	3.0	gene_9762 or gene_13095 or gene_13851
+bio1_tetrahymanol_hemin	s7	rxn02186_c0	1.1.1.86	2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomer		GPR_attached	gene_2920	gene_2920:K00053@6.823(rank1,EC 1.1.1.86)		1.0	1.0	gene_2920
+bio1_tetrahymanol_hemin	s7	rxn02264_c0	4.2.1.75	Hydroxymethylbilane hydro-lyase(cyclizing)		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn02287_c0	2.1.1.107	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn03136_c0	4.3.2.2	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imida		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn04786_c0	2.6.1.76	L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn05145_c0	3.6.3.27;7.3.2.1	phosphate-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05150_c0		zinc transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05219_c0	3.6.3.22	nonpolar-amino-acid-transporting ATPase		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05237_c0	3.6.3.21	ATP phosphohydrolase (polar-amino-acid-importing)		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05243_c0		TRANS-RXNBWI-115637.ce.maizeexp.LEU_LEU		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05255_c0		folate transport via proton simport		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05292_c0		TRANS-RXNBWI-115528.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05514_c0		calcium transport in/out via proton antiporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05555_c0		iron (II) transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05616_c0		TRANS-RXN-141.ce		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05618_c0		manganese transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05638_c0		TRANS-RXNBWI-115637.ce.maizeexp.PRO_PRO		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn05645_c0		riboflavin transport in via proton symport		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn06023_c0	2.7.8.7	CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase		GPR_attached	gene_6456 or gene_7066	gene_6456:K00997@1.129(rank3,EC 2.7.8.7);gene_7066:K00997@1.137(rank3,EC 2.7.8.7)		2.0	0.0	
+bio1_tetrahymanol_hemin	s7	rxn07465_c0	4.1.1.86	L-2,4-diaminobutanoate carboxy-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn09399_c0	2.4.1.18	1,4-alpha-glucan branching enzyme		GPR_attached	gene_917 or gene_6787 or gene_6789	gene_917:K00700@2.516(rank1,EC 2.4.1.18);gene_6787:K00700@2.530(rank1,EC 2.4.1.18);gene_6789:K00700@2.304(rank1,EC 2.4.1.18)		3.0	3.0	gene_917 or gene_6787 or gene_6789
+bio1_tetrahymanol_hemin	s7	rxn09657_c0		Thiamine transporter		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn09674_c0		TRANS-RXN-58.cp		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn10180_c0		TRANS-RXN-117.cp		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn10473_c0		chloride (Cl-1) transport via diffusion (extracellular to pe		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn10474_c0		cobalt (Co+2) transport via diffusion (extracellular to peri		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn10481_c0		Copper transport via ABC system		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn10621_c0		sirohydrochlorin dehydrogenase (NAD)		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn10623_c0		sirohydrochlorin ferrochetalase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s7	rxn10868_c0		ammonium transport out via K+ antiport		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn13782_c0		Protein biosynthesis		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn13783_c0		DNA replication		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s7	rxn13784_c0		RNA transcription		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s8	rxf00076_c0		rxf00076_c		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxf00235_c0		rxf00235_c		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxf11419_c0		rxf11419_c		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_noheme	s8	rxn00048_c0	2.5.1.9	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn00196_c0	1.2.1.26;1.2.1.3	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn00438_c0	2.7.4.16	ATP:thiamin-phosphate phosphotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn00509_c0	1.2.1.16;1.2.1.79	Succinate-semialdehyde:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn01204_c0	2.6.1.19	4-aminobutanoate:2-oxoglutarate aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn01257_c0	2.6.1.85	chorismate:L-glutamine aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn01307_c0	4.1.2.18;4.1.2.28	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn01633_c0	4.2.1.141;4.2.1.43	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn02475_c0	3.5.4.26	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn03841_c0	4.1.3.38	4-amino-4-deoxychorismate pyruvate-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn05040_c0	4.1.99.12	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_noheme	s8	rxn08131_c0		4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxf00076_c0		rxf00076_c		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxf00235_c0		rxf00235_c		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxf11419_c0		rxf11419_c		not_eligible(boundary/transport/pseudo-token)						
+bio1_nosterol_hemin	s8	rxn00048_c0	2.5.1.9	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn00196_c0	1.2.1.26;1.2.1.3	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn00438_c0	2.7.4.16	ATP:thiamin-phosphate phosphotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn00509_c0	1.2.1.16;1.2.1.79	Succinate-semialdehyde:NADP+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn01204_c0	2.6.1.19	4-aminobutanoate:2-oxoglutarate aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn01257_c0	2.6.1.85	chorismate:L-glutamine aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn01307_c0	4.1.2.18;4.1.2.28	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn01633_c0	4.2.1.141;4.2.1.43	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn02475_c0	3.5.4.26	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn03841_c0	4.1.3.38	4-amino-4-deoxychorismate pyruvate-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn05040_c0	4.1.99.12	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2		no_EC_exact_assigned_KOfam_gene						
+bio1_nosterol_hemin	s8	rxn08131_c0		4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxf00076_c0		rxf00076_c		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxf00235_c0		rxf00235_c		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxf11419_c0		rxf11419_c		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_noheme	s8	rxn00048_c0	2.5.1.9	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn00196_c0	1.2.1.26;1.2.1.3	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn00438_c0	2.7.4.16	ATP:thiamin-phosphate phosphotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn00508_c0	1.2.1.16;1.2.1.24	Succinate-semialdehyde:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn01204_c0	2.6.1.19	4-aminobutanoate:2-oxoglutarate aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn01257_c0	2.6.1.85	chorismate:L-glutamine aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn01307_c0	4.1.2.18;4.1.2.28	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn01633_c0	4.2.1.141;4.2.1.43	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn02475_c0	3.5.4.26	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn03841_c0	4.1.3.38	4-amino-4-deoxychorismate pyruvate-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn05040_c0	4.1.99.12	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_noheme	s8	rxn08131_c0		4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxf00076_c0		rxf00076_c		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxf00235_c0		rxf00235_c		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxf11419_c0		rxf11419_c		not_eligible(boundary/transport/pseudo-token)						
+bio1_ergosterol_hemin	s8	rxn00048_c0	2.5.1.9	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn00196_c0	1.2.1.26;1.2.1.3	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn00438_c0	2.7.4.16	ATP:thiamin-phosphate phosphotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn00508_c0	1.2.1.16;1.2.1.24	Succinate-semialdehyde:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn01204_c0	2.6.1.19	4-aminobutanoate:2-oxoglutarate aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn01257_c0	2.6.1.85	chorismate:L-glutamine aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn01307_c0	4.1.2.18;4.1.2.28	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn01633_c0	4.2.1.141;4.2.1.43	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn02475_c0	3.5.4.26	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn03841_c0	4.1.3.38	4-amino-4-deoxychorismate pyruvate-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn05040_c0	4.1.99.12	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2		no_EC_exact_assigned_KOfam_gene						
+bio1_ergosterol_hemin	s8	rxn08131_c0		4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxf00076_c0		rxf00076_c		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxf00235_c0		rxf00235_c		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxf11419_c0		rxf11419_c		not_eligible(boundary/transport/pseudo-token)						
+bio1_tetrahymanol_hemin	s8	rxn00048_c0	2.5.1.9	6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-rib		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn00196_c0	1.2.1.26;1.2.1.3	2,5-dioxopentanoate:NADP+ 5-oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn00346_c0	4.1.1.11;4.1.1.15	L-aspartate 1-carboxy-lyase (beta-alanine-forming)		GPR_attached	gene_1073	gene_1073:K01580@1.132(rank1,EC 4.1.1.15)	multi-EC DB record: matched 4.1.1.15 of 4.1.1.11;4.1.1.15 (the gene's KO is defined for the matched EC; activity on this reaction's substrate is an inference)	1.0	1.0	gene_1073
+bio1_tetrahymanol_hemin	s8	rxn00438_c0	2.7.4.16	ATP:thiamin-phosphate phosphotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn00508_c0	1.2.1.16;1.2.1.24	Succinate-semialdehyde:NAD+ oxidoreductase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn01204_c0	2.6.1.19	4-aminobutanoate:2-oxoglutarate aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn01257_c0	2.6.1.85	chorismate:L-glutamine aminotransferase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn01307_c0	4.1.2.18;4.1.2.28	2-dehydro-3-deoxy-L-pentonate glycolaldehyde-lyase (pyruvate		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn01633_c0	4.2.1.141;4.2.1.43	2-Dehydro-3-deoxy-L-arabinonate hydro-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn02475_c0	3.5.4.26	2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn03841_c0	4.1.3.38	4-amino-4-deoxychorismate pyruvate-lyase		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn05040_c0	4.1.99.12	D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2		no_EC_exact_assigned_KOfam_gene						
+bio1_tetrahymanol_hemin	s8	rxn08131_c0		4-amino-2-methyl-5-phosphomethylpyrimidine synthetase		no_EC_exact_assigned_KOfam_gene						

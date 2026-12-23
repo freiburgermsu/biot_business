@@ -32,6 +32,7 @@ rsync -aR --checksum -e "ssh -o BatchMode=yes" \
   trackB_v2/results/hydrogenosome_gpr_evidence_Caecom1.tsv \
   trackA_v2/results/full/Caecom1_full.fbamodel.json \
   integration/cc/cc_full.py integration/cc/cc_full_lib.py integration/cc/run_cc_full.sh \
+  integration/pc/v3_gpr.py integration/pc/v4_links.py \
   integration/cc/inputs/kegg_modules_2026-11-13.tsv integration/cc/inputs/kegg_modules_aa_2026-11-20.tsv \
   integration/cc/inputs/kegg_modules_terpenoid_2026-11-20.tsv integration/cc/inputs/kegg_module_reactions_cc_2026-11-20.tsv \
   integration/verify/round3/indep_verify.py integration/verify/round3/geneless_with_gene_scan.py \

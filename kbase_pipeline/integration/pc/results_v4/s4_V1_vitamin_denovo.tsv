@@ -1,0 +1,27 @@
+stage	vitamin	target	name	uptake_closed	max_denovo
+s4_before	folate	cpd00087_c0	Tetrahydrofolate	cpd00393	0.0
+s4_before	folate	cpd00201_c0	10-Formyltetrahydrofolate	cpd00393	0.0
+s4_before	folate	cpd00345_c0	5-Methyltetrahydrofolate	cpd00393	0.0
+s4_before	thiamine	cpd00056_c0	TPP	cpd00305	0.0
+s4_before	riboflavin	cpd00220_c0	Riboflavin	cpd00220	0.0
+s4_before	riboflavin	cpd00050_c0	FMN	cpd00220	0.0
+s4_before	riboflavin	cpd00015_c0	FAD	cpd00220	0.0
+s4_before	pantothenate_CoA	cpd00644_c0	PAN	cpd00644	0.0
+s4_before	pantothenate_CoA	cpd00010_c0	CoA	cpd00644	0.0
+s4_before	pyridoxal	cpd00016_c0	Pyridoxal phosphate	cpd00263	4.86959
+s4_before	biotin	cpd00104_c0	BIOT	cpd00104	0.0
+s4_before	nicotinate_NAD	cpd00003_c0	NAD	cpd00218	0.0
+s4_before	nicotinate_NAD	cpd00006_c0	NADP	cpd00218	0.0
+s4_after	folate	cpd00087_c0	Tetrahydrofolate	cpd00393	0.0
+s4_after	folate	cpd00201_c0	10-Formyltetrahydrofolate	cpd00393	0.0
+s4_after	folate	cpd00345_c0	5-Methyltetrahydrofolate	cpd00393	0.0
+s4_after	thiamine	cpd00056_c0	TPP	cpd00305	0.0
+s4_after	riboflavin	cpd00220_c0	Riboflavin	cpd00220	0.0
+s4_after	riboflavin	cpd00050_c0	FMN	cpd00220	0.0
+s4_after	riboflavin	cpd00015_c0	FAD	cpd00220	0.0
+s4_after	pantothenate_CoA	cpd00644_c0	PAN	cpd00644	4.243449
+s4_after	pantothenate_CoA	cpd00010_c0	CoA	cpd00644	0.0
+s4_after	pyridoxal	cpd00016_c0	Pyridoxal phosphate	cpd00263	4.904978
+s4_after	biotin	cpd00104_c0	BIOT	cpd00104	0.0
+s4_after	nicotinate_NAD	cpd00003_c0	NAD	cpd00218	0.0
+s4_after	nicotinate_NAD	cpd00006_c0	NADP	cpd00218	0.0

@@ -1,0 +1,8 @@
+{
+ "genes_in_expression_matrix": 844,
+ "model_genes": 845,
+ "scored_reactions": 1336,
+ "unmeasured_genes": [
+  "gene_4502"
+ ]
+}

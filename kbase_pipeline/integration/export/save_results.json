@@ -186,5 +186,77 @@
   "size": 5360351,
   "payload_md5": "432d2c3b8f86d78033ac15540cedfa84",
   "version_note": "v2 (2026-11-20 user decisions D1-D3)"
+ },
+ {
+  "name": "MaltExtract_aerobic",
+  "ref": "276551/32/2",
+  "type": "KBaseBiochem.Media-4.2",
+  "saved": "2026-12-23T17:18:31+0000",
+  "size": 8309,
+  "payload_md5": "eff9a0a287e558a6735a5af3dcdda3d7",
+  "version_note": "v4 (2026-12-23): thiamine maxFlux 2.09568e-05 -> 0.02 (user decision 1; the only change)"
+ },
+ {
+  "name": "KirkDefined_aerobic",
+  "ref": "276551/49/2",
+  "type": "KBaseBiochem.Media-4.2",
+  "saved": "2026-12-23T17:18:33+0000",
+  "size": 3139,
+  "payload_md5": "9932988fc03e2c7df245eebd7edeb9bf",
+  "version_note": "v4 (2026-12-23): thiamine maxFlux 0.00105892 -> 0.02 (user decision 1; the only change)"
+ },
+ {
+  "name": "Phchr4_2_pc_full_final",
+  "ref": "276551/42/3",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:35+0000",
+  "size": 5367885,
+  "payload_md5": "84d7d51dcce938f3ee7933edaf341b04",
+  "version_note": "v4 (2026-12-23): r-14-hm blocked, so thiamine is required (user decision 1) + 4 KEGG-reaction gene links (decision 3). Repo v3 was never saved, so KBase version 3 = repo v4."
+ },
+ {
+  "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
+  "ref": "276551/43/2",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:37+0000",
+  "size": 2414520,
+  "payload_md5": "e97fdefee74ddf72cee6400cab14e89f",
+  "version_note": "repo v3 = KBase version 2 (2026-12-23): v2 content + the MTHFR gene link rxn00910_c0 <- gene_1119 (user decision 3); v2 was never saved"
+ },
+ {
+  "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+  "ref": "276551/44/2",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:39+0000",
+  "size": 2413436,
+  "payload_md5": "3eb8713a5fc79002ee82d0e15ead3c12",
+  "version_note": "repo v3 = KBase version 2 (2026-12-23): v2 content + the MTHFR gene link rxn00910_c0 <- gene_1119 (user decision 3); v2 was never saved"
+ },
+ {
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
+  "ref": "276551/45/2",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:40+0000",
+  "size": 2414696,
+  "payload_md5": "ddf766d2b5ec005cf354fda99c82ae46",
+  "version_note": "repo v3 = KBase version 2 (2026-12-23): v2 content + the MTHFR gene link rxn04954_c0 <- gene_1119 (NADH form in this variant; user decision 3); v2 was never saved"
+ },
+ {
+  "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
+  "ref": "276551/46/2",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:42+0000",
+  "size": 2413539,
+  "payload_md5": "450c656771eab435c86694aa68143001",
+  "version_note": "repo v3 = KBase version 2 (2026-12-23): v2 content + the MTHFR gene link rxn00910_c0 <- gene_1119 (user decision 3); v2 was never saved"
+ },
+ {
+  "name": "Caecom1_cc_full_final_bio1_tetrahymanol_hemin",
+  "ref": "276551/50/1",
+  "type": "KBaseFBA.FBAModel-15.0",
+  "saved": "2026-12-23T17:18:44+0000",
+  "size": 2414341,
+  "payload_md5": "338af37248ea7c798804d1ddf7a441d7",
+  "version_note": "NEW object (2026-12-23): the recommended Caecom1 variant (tetrahymanol + hemin), repo v3"
  }
 ]

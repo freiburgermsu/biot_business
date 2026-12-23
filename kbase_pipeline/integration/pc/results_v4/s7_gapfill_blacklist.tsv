@@ -1,0 +1,598 @@
+reference_id	template_id	type	name	reason
+rxn08977	rxn08977_c	conditional	quinone reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn11291	rxn11291_c	gapfilling	aldose 1-epimerase	mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn14312	rxn14312_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn10156	rxn10156_c	gapfilling	Malate transport via proton symport (3 H) (periplasm)	obsolete_in_ModelSEED_DB
+rxn10115	rxn10115_c	gapfilling	Formate Dehydrogenase (menaquinone-8: 2 protons)	cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10449	rxn10449_c	gapfilling	Cobinamide transport via ABC system (uptake, periplasm)	obsolete_in_ModelSEED_DB
+rxn14425	rxn14425_c	conditional	cytochrome oxidase cbb3 (Ubiquinol-8: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10272	rxf10272_m	gapfilling	rxf10272_m	no_formula_for_a_reagent(template)
+rxn06434	rxn06434_c	conditional	L-Asparagine:tRNA(Asn) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxf11103	rxf11103_m	gapfilling	rxf11103_m	no_formula_for_a_reagent(template)
+rxn13800	rxn13800_c	gapfilling	aerobactin transport via ABC system (periplasm)	obsolete_in_ModelSEED_DB
+rxf11216	rxf11216_m	gapfilling	rxf11216_m	no_formula_for_a_reagent(template)
+rxn10118	rxn10118_c	conditional	hydrogenase (ubiquinone-8: 2 protons) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11162	rxf11162_m	gapfilling	rxf11162_m	no_formula_for_a_reagent(template)
+rxf11551	rxf11551_m	gapfilling	rxf11551_m	no_formula_for_a_reagent(template)
+rxn06449	rxn06449_c	conditional	L-Valine:tRNAVal ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn10824	rxn10824_c	conditional	ornithine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10306	rxf10306_x	gapfilling	rxf10306_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn08333	rxn08333_c	conditional	1,4-dihydroxy-2-naphthoate octaprenyltransferase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06441	rxn06441_c	conditional	L-Leucine:tRNA(Leu) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn10164	rxn10164_c	gapfilling	Glyceraldehyde transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09654	rxn09654_c	gapfilling	Tetradecanoate transport via facilitated irreversible diffusion (extracellular t	obsolete_in_ModelSEED_DB
+rxn06836	rxn06836_c	gapfilling	L-Alanyl-tRNA:UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-L-lysyl-D-	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-55/N:25/O:-65/P:-10/R:-10)
+rxf11130	rxf11130_m	gapfilling	rxf11130_m	no_formula_for_a_reagent(template)
+rxf11138	rxf11138_m	gapfilling	rxf11138_m	no_formula_for_a_reagent(template)
+rxn12498	rxn12498_c	gapfilling	NarA	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11171	rxf11171_m	gapfilling	rxf11171_m	no_formula_for_a_reagent(template)
+rxf11099	rxf11099_m	gapfilling	rxf11099_m	no_formula_for_a_reagent(template)
+rxn10965	rxn10965_c	gapfilling	D-serine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11133	rxf11133_m	gapfilling	rxf11133_m	no_formula_for_a_reagent(template)
+rxn13732	rxn13732_c	gapfilling	nitrate reductase	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42)
+rxn10829	rxn10829_c	gapfilling	glutathione transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10045	rxn10045_c	gapfilling	menaquinol oxidase (7:1 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42);cytosolic_proton_pumping_respiration
+rxn14420	rxn14420_c	conditional	cytochrome-bd reductase (menaquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10126	rxn10126_c	conditional	succinate dehyrdogenase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn01992	rxn01992_c	conditional	ATP:acylglycerol 3-phosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:17/H:31/R:-1)
+rxf10747	rxf10747_m	gapfilling	rxf10747_m	no_formula_for_a_reagent(template)
+rxn09313	rxn09313_c	conditional	Trimethylamine N-oxide reductase (menaquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11018	rxf11018_m	gapfilling	rxf11018_m	no_formula_for_a_reagent(template)
+rxf11587	rxf11587_m	gapfilling	rxf11587_m	no_formula_for_a_reagent(template)
+rxn08556	rxn08556_c	conditional	sn-glycerol 3-phosphate:ubiquinone-8 oxidoreductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10856	rxf10856_m	gapfilling	rxf10856_m	no_formula_for_a_reagent(template)
+rxf10856	rxf10856_c	gapfilling	rxf10856_c	no_formula_for_a_reagent(template)
+rxf11643	rxf11643_m	gapfilling	rxf11643_m	no_formula_for_a_reagent(template)
+rxn11548	rxn11548_c	conditional	S-Adenosyl-L-methionine:tRNA guanine N1-methyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-10/H:-15/O:-9/P:-1)
+rxf11165	rxf11165_m	gapfilling	rxf11165_m	no_formula_for_a_reagent(template)
+rxn10176	rxn10176_c	gapfilling	TRANS-RXN-142.cp	obsolete_in_ModelSEED_DB
+rxn10987	rxn10987_c	gapfilling	uridine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09685	rxn09685_c	conditional	TRANS-RXN-108F.cp	obsolete_in_ModelSEED_DB
+rxn12596	rxn12596_c	gapfilling	hexanoate transport via proton symport, reversible (periplasm)	obsolete_in_ModelSEED_DB
+rxn06300	rxn06300_c	conditional	L-Alanine:tRNA(Ala) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxf10711	rxf10711_x	gapfilling	rxf10711_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn08077	rxn08077_c	gapfilling	N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide L,D-carboxypeptida	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:-5/O:2/R:-1)
+rxn10921	rxn10921_c	gapfilling	L-alanine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09676	rxn09676_c	gapfilling	Hexadecanoate transport via facilitated irreversible diffusion (extracellular to	obsolete_in_ModelSEED_DB
+rxn13760	rxn13760_c	gapfilling	L-aspartate oxidase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42)
+rxn11923	rxn11923_c	gapfilling	Gram positive cell wall biosynthesis	pc_chain:carbon_unbalanced_template_formulas(dC=19.9764)
+rxf10088	rxf10088_m	gapfilling	rxf10088_m	mass_imbalanced_template_formulas({'C': -35.0, 'H': -56.0});pc_chain:carbon_unbalanced_template_formulas(dC=-35)
+rxf10718	rxf10718_m	gapfilling	rxf10718_m	no_formula_for_a_reagent(template)
+rxn13715	rxn13715_c	gapfilling	Hydrogenase (menaquinone-7)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42)
+rxn11921	rxn11921_c	gapfilling	Generic lipid content reaction	mass_imbalanced_in_ModelSEED_DB(MI:C:19.947/H:27.896/N:-0.001/O:0.987/P:);pc_chain:carbon_unbalanced_template_formulas(dC=19.9467)
+rxn10840	rxn10840_c	gapfilling	L-arginine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11334	rxf11334_m	gapfilling	rxf11334_m	no_formula_for_a_reagent(template)
+rxf11334	rxf11334_c	gapfilling	rxf11334_c	no_formula_for_a_reagent(template)
+rxn05912	rxn05912_c	conditional	dolichyl-phosphate phosphohydrolase	mass_imbalanced_in_ModelSEED_DB(MI:C:55/H:88)
+rxn10997	rxn10997_c	gapfilling	cytidine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn07577	rxn07577_c	conditional	R07763	mass_imbalanced_in_ModelSEED_DB(MI:C:-11/H:-20/N:-2/O:-7/P:-1);pc_chain:carbon_unbalanced_template_formulas(dC=-11)
+rxn10147	rxn10147_c	conditional	ABC-5-RXN.cp	obsolete_in_ModelSEED_DB
+rxn10148	rxn10148_c	conditional	Lysine/Cadaverine antiporter (periplasm)	obsolete_in_ModelSEED_DB
+rxn11382	rxn11382_c	gapfilling	Butyrate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn12500	rxn12500_c	conditional	Tricarballylate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10898	rxn10898_c	gapfilling	L-threonine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11292	rxf11292_m	gapfilling	rxf11292_m	no_formula_for_a_reagent(template)
+rxn05972	rxn05972_c	gapfilling	Dolichyl-beta-D-mannosyl-phosphate dolichylphosphohydrolase	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:15)
+rxf10766	rxf10766_m	gapfilling	rxf10766_m	no_formula_for_a_reagent(template)
+rxf11088	rxf11088_m	gapfilling	rxf11088_m	mass_imbalanced_template_formulas({'H': -32.0, 'C': -20.0});pc_chain:carbon_unbalanced_template_formulas(dC=-20)
+rxn08971	rxn08971_c	conditional	NADH dehydrogenase (menaquinone-8 & 0 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11480	rxf11480_m	gapfilling	rxf11480_m	mass_imbalanced_template_formulas({'C': -39.0, 'H': -64.0, 'N': -1.0});pc_chain:carbon_unbalanced_template_formulas(dC=-39)
+rxn06345	rxn06345_c	conditional	Procollagen-L-proline,2-oxoglutarate:oxygen oxidoreductase (3-hydroxylating)	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:1/N:1/O:1)
+rxf10660	rxf10660_m	gapfilling	rxf10660_m	no_formula_for_a_reagent(template)
+rxn10838	rxn10838_c	gapfilling	phosphate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06439	rxn06439_c	conditional	L-Histidine:tRNA(His) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxn10823	rxn10823_c	conditional	nitrite transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn13701	rxn13701_c	gapfilling	F or mate Dehydrogenase (menaquinone-7: 1 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42);cytosolic_proton_pumping_respiration
+rxn10917	rxn10917_c	gapfilling	L-glutamate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn12424	rxn12424_c	gapfilling	D-gluconate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08976	rxn08976_c	conditional	quinone reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10732	rxf10732_m	gapfilling	rxf10732_m	no_formula_for_a_reagent(template)
+rxn10929	rxn10929_c	gapfilling	pyruvate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11597	rxf11597_m	gapfilling	rxf11597_m	mass_imbalanced_template_formulas({'O': -2.0, 'H': -6.0})
+rxn11564	rxn11564_c	conditional	S-Adenosyl-L-methionine:tRNA (guanosine-2'-O-)-methyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-10/H:-15/O:-9/P:-1)
+rxn08336	rxn08336_c	conditional	dihydroorotic acid (menaquinone-8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10116	rxn10116_c	conditional	Glucose dehydrogenase (ubiquinone-8 as acceptor) (periplasm)	obsolete_in_ModelSEED_DB;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06447	rxn06447_c	conditional	L-Threonine:tRNA(Thr) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:13/N:-5/O:13/P:2/R:2)
+rxn14266	rxn14266_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn06448	rxn06448_c	conditional	L-Tryptophan -tRNA(Trp) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn04656	rxn04656_c	conditional	rxn04656	mass_imbalanced_in_ModelSEED_DB(MI:C:2/O:1);pc_chain:carbon_unbalanced_template_formulas(dC=2)
+rxn08809	rxn08809_c	conditional	Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C18:1) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:17/H:33/R:-1)
+rxn08407	rxn08407_c	gapfilling	enterobacterial common antigen (x4) O-antigen ligase (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-38/H:-52/N:-3/O:-26/R:1)
+rxn10046	rxn10046_c	conditional	menauinol oxidase (7:2 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42);cytosolic_proton_pumping_respiration
+rxn10533	rxn10533_c	gapfilling	glucan 1,4-alpha-glucosidase	mass_imbalanced_in_ModelSEED_DB(MI:C:6/H:10/O:5)
+rxn13690	rxn13690_c	gapfilling	dihydro or otate dehydrogenase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-41)
+rxn06440	rxn06440_c	conditional	L-Isoleucine:tRNA(Ile) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn13943	rxn13943_c	gapfilling	D-Mannitol-1-phosphate:NAD+ 5-oxidoreductase	obsolete_in_ModelSEED_DB
+rxf10940	rxf10940_m	gapfilling	rxf10940_m	no_formula_for_a_reagent(template)
+rxn11013	rxn11013_c	gapfilling	Fumarate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10125	rxn10125_c	conditional	NAD(P) transhydrogenase (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration
+rxn10167	rxn10167_c	conditional	TRANS-RXN-181A.cp	obsolete_in_ModelSEED_DB
+rxn13947	rxn13947_c	gapfilling	D-glycero-beta-D-manno-heptose-7-phosphate aldose-ketose-isomerase	obsolete_in_ModelSEED_DB
+rxn13730	rxn13730_c	gapfilling	nickle (Ni+2) transport out via proton antiport (periplasm)	obsolete_in_ModelSEED_DB
+rxn12663	rxn12663_c	gapfilling	GTP transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf00102	rxf00102_m	gapfilling	rxf00102_m	mass_imbalanced_template_formulas({'C': 31.0, 'H': 49.0, 'N': 7.0, 'O': 18.0, 'P': 3.0, 'S': 1.0});pc_chain:carbon_unbalanced_template_formulas(dC=31)
+rxf11463	rxf11463_x	gapfilling	rxf11463_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxf11170	rxf11170_m	gapfilling	rxf11170_m	no_formula_for_a_reagent(template)
+rxn14038	rxn14038_c	gapfilling	ADP-ribose ribophosphohydrolase	obsolete_in_ModelSEED_DB
+rxn06858	rxn06858_c	conditional	R05118	mass_imbalanced_in_ModelSEED_DB(MI:C:12/H:18/O:7/R:-1)
+rxn11922	rxn11922_c	gapfilling	Gram negative cell wall biosynthesis	mass_imbalanced_in_ModelSEED_DB(MI:C:19.958/H:29.929/N:-0.005/O:0.978/P:);pc_chain:carbon_unbalanced_template_formulas(dC=19.9577)
+rxf10746	rxf10746_m	gapfilling	rxf10746_m	no_formula_for_a_reagent(template)
+rxf10746	rxf10746_c	gapfilling	rxf10746_c	no_formula_for_a_reagent(template)
+rxn10173	rxn10173_c	gapfilling	TRANS-RXN0-504.cp	obsolete_in_ModelSEED_DB
+rxf10316	rxf10316_m	gapfilling	rxf10316_m	no_formula_for_a_reagent(template);pc_chain:carbon_unbalanced_template_formulas(dC=-10)
+rxn08078	rxn08078_c	gapfilling	N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide beta -1,4-N-acetyl	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:-6/O:2/R:-1)
+rxn08792	rxn08792_c	conditional	lactate oxidation	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11433	rxf11433_m	gapfilling	rxf11433_m	no_formula_for_a_reagent(template)
+rxn10131	rxn10131_c	conditional	arginine/ornithine antiporter (periplasm)	obsolete_in_ModelSEED_DB
+rxf11342	rxf11342_m	gapfilling	rxf11342_m	mass_imbalanced_template_formulas({'C': -4.0, 'H': -8.0, 'N': -1.0});pc_chain:carbon_unbalanced_template_formulas(dC=-4)
+rxn13661	rxn13661_c	gapfilling	S-adenosylmethione:2-demthylmenaquinone methyltransferase (menaquinone 7)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:40)
+rxn11262	rxn11262_c	conditional	spermidine transport via ABC system	obsolete_in_ModelSEED_DB
+rxn08772	rxn08772_c	gapfilling	4-amino-4-deoxy-L-arabinotransferase (LPS lipid A modification, periplasmic face	mass_imbalanced_in_ModelSEED_DB(MI:C:-14/H:-19/O:-11)
+rxn13919	rxn13919_c	gapfilling	TRANS-RXN0-200.cp	obsolete_in_ModelSEED_DB
+rxn10542	rxn10542_c	gapfilling	hydrogen transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10750	rxf10750_c	gapfilling	rxf10750_c	no_formula_for_a_reagent(template)
+rxf10796	rxf10796_m	gapfilling	rxf10796_m	no_formula_for_a_reagent(template)
+rxn10910	rxn10910_c	gapfilling	NDH_1	cytosolic_proton_pumping_respiration
+rxf10796	rxf10796_c	gapfilling	rxf10796_c	no_formula_for_a_reagent(template)
+rxf11162	rxf11162_c	gapfilling	rxf11162_c	no_formula_for_a_reagent(template)
+rxf10801	rxf10801_m	gapfilling	rxf10801_m	mass_imbalanced_template_formulas({'C': -20.0, 'H': -31.0});pc_chain:carbon_unbalanced_template_formulas(dC=-20)
+rxn10911	rxn10911_c	gapfilling	D-galactose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10142	rxn10142_c	gapfilling	Guanine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10181	rxn10181_c	conditional	NMN permease (periplasm)	obsolete_in_ModelSEED_DB
+rxn13160	rxn13160_c	gapfilling	Fatty acid (dodecanoate) transport via facilitated irreversible diffusion (extra	obsolete_in_ModelSEED_DB
+rxf11562	rxf11562_x	gapfilling	rxf11562_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn11946	rxn11946_c	conditional	R05614	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06837	rxn06837_c	gapfilling	L-Alanyl-tRNA:UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-L-lysyl-D-	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-60/N:25/O:-65/P:-10/R:-10)
+rxn09507	rxn09507_c	gapfilling	Glycolipid 1,3-alpha-D-mannosyltransferase, Golgi apparatus	mass_imbalanced_in_ModelSEED_DB(MI:C:-10/H:-17)
+rxn13753	rxn13753_c	gapfilling	NADH-Ubiquinone Oxid or eductase (Na+ translocating)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10722	rxf10722_m	gapfilling	rxf10722_m	no_formula_for_a_reagent(template)
+rxf11086	rxf11086_m	gapfilling	rxf11086_m	mass_imbalanced_template_formulas({'C': -20.0, 'H': -32.0});pc_chain:carbon_unbalanced_template_formulas(dC=-20)
+rxn00499	rxn00499_c	conditional	(S)-Lactate:NAD+ oxidoreductase	pc_chain:NAD-L-lactate dehydrogenase (EC 1.1.1.27): no K00016 gene in Phchr4_2; its draft gene gene_10045 is K00467 lactate 2-monooxygenase (v2 decision D1)
+rxn10990	rxn10990_c	gapfilling	BC10_new	cytosolic_proton_pumping_respiration
+rxn06937	rxn06937_c	conditional	L-glutamate:tRNA(Glu) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn11408	rxn11408_c	gapfilling	phenylacetaldehyde reversible transport via proton symport (periplasm)	obsolete_in_ModelSEED_DB
+rxn12430	rxn12430_c	gapfilling	Glycine betaine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11495	rxf11495_x	gapfilling	rxf11495_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10999	rxn10999_c	gapfilling	L-serine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn13942	rxn13942_c	gapfilling	protoheme IX farnesyltransferase	obsolete_in_ModelSEED_DB
+rxn13933	rxn13933_c	gapfilling	D-Mannitol-1-phosphate:NAD+ 5-oxidoreductase	obsolete_in_ModelSEED_DB
+rxn13688	rxn13688_c	gapfilling	cytochrome-c oxidase (2 protons translocated)	cytosolic_proton_pumping_respiration
+rxf11616	rxf11616_x	gapfilling	rxf11616_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn07433	rxn07433_c	conditional	R07602	mass_imbalanced_in_ModelSEED_DB(MI:H:1/R:1)
+rxn08979	rxn08979_c	conditional	quinone reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10113	rxn10113_c	conditional	cytochrome oxidase bo3 (ubiquinol-8: 2.5 protons)	bacterial_ETC_listed(synthesis step 3);cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn13159	rxn13159_c	gapfilling	Decanoate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09652	rxn09652_c	gapfilling	xanthine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11592	rxf11592_m	gapfilling	rxf11592_m	no_formula_for_a_reagent(template)
+rxn10154	rxn10154_c	conditional	TRANS-RXN-121.cp	obsolete_in_ModelSEED_DB
+rxf10750	rxf10750_m	gapfilling	rxf10750_m	no_formula_for_a_reagent(template)
+rxf10754	rxf10754_m	gapfilling	rxf10754_m	no_formula_for_a_reagent(template)
+rxn06432	rxn06432_c	conditional	L-Arginine:tRNA(Arg) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn14003	rxn14003_c	conditional	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxf11214	rxf11214_m	gapfilling	rxf11214_m	no_formula_for_a_reagent(template)
+rxn13702	rxn13702_c	gapfilling	Fe (III) Reductase (menaquinone 7: 2H per 2 e-)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42)
+rxf10803	rxf10803_c	gapfilling	rxf10803_c	no_formula_for_a_reagent(template)
+rxf10803	rxf10803_m	gapfilling	rxf10803_m	no_formula_for_a_reagent(template)
+rxn10908	rxn10908_c	gapfilling	Orotate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06404	rxn06404_c	conditional	RS-CH2-CH(NH3+)COO- thiol-lyase (deaminating)	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:-1/N:1)
+rxn13692	rxn13692_c	gapfilling	Dimethyl sulfoxide reductase (Menaquinol 7)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42)
+rxn13198	rxn13198_c	gapfilling	Transport of 2-isopropylmalate, mitochondrial	obsolete_in_ModelSEED_DB
+rxn06446	rxn06446_c	conditional	L-Serine:tRNA(Ser) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:13/N:-5/O:13/P:2/R:2)
+rxn10123	rxn10123_c	conditional	NADH dehydrogenase (menaquinone-8 & 2 protons)	cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf00126	rxf00126_c	gapfilling	rxf00126_c	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10935	rxn10935_c	gapfilling	nitrate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08353	rxn08353_c	gapfilling	5-demethylubiquinone-8 methyltransferase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn02723	rxn02723_c	conditional	Sinapoyl-CoA:glucarolactone O-(hydroxycinnamoyl)transferase	mass_imbalanced_in_ModelSEED_DB(MI:H:-2/O:1)
+rxn08480	rxn08480_c	gapfilling	release of Fe(III) from ferric 2,3-dihydroxybenzoylserine	mass_imbalanced_in_ModelSEED_DB(MI:C:-20/H:-12/N:-2/O:-10)
+rxn14426	rxn14426_c	conditional	cytochrome oxidase cbb3 (Ubiquinol-8: 2 protons)	cytosolic_proton_pumping_respiration
+rxf11222	rxf11222_m	gapfilling	rxf11222_m	no_formula_for_a_reagent(template)
+rxn10124	rxn10124_c	conditional	NADH dehydrogenase (demethylmenaquinone-8 & 2.8 protons)	cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06326	rxn06326_c	conditional	[Myosin-light-chain]-phosphate phosphohydrolase	mass_imbalanced_in_ModelSEED_DB(MI:C:-3/H:-5/N:-1/O:-1/R:-1)
+rxn14078	rxn14078_c	gapfilling	Nomega-(ADP-D-ribosyl)-L-arginine ADP-ribosylhydrolase	obsolete_in_ModelSEED_DB
+rxf11438	rxf11438_x	gapfilling	rxf11438_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10974	rxn10974_c	gapfilling	L-tyrosine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09700	rxn09700_c	gapfilling	acetaldehyde transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn14418	rxn14418_c	conditional	cytochrome-bd reductase (ubiquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10178	rxn10178_c	gapfilling	Sodium/proton antiport	obsolete_in_ModelSEED_DB
+rxn11018	rxn11018_c	gapfilling	L-phenylalanine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10004	rxf10004_m	gapfilling	rxf10004_m	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn01659	rxn01659_c	gapfilling	rxn01659	mass_imbalanced_in_ModelSEED_DB(MI:H:-5/O:4)
+rxn08615	rxn08615_c	conditional	glycogen synthase (ADPGlc)	mass_imbalanced_in_ModelSEED_DB(MI:C:-6/H:-11/O:-5)
+rxn06514	rxn06514_c	conditional	Peptidylamidoglycolate peptidylamide-lyase	mass_imbalanced_in_ModelSEED_DB(MI:C:4/H:5/N:2/O:2/R:1)
+rxn10170	rxn10170_c	gapfilling	L-alanine transport via ABC system (periplasm)	obsolete_in_ModelSEED_DB
+rxn06621	rxn06621_c	conditional	(S)-3-Methyl-2-oxopentanoate:[dihydrolipoyllysine-residue (2-methylpropanoyl)tra	mass_imbalanced_in_ModelSEED_DB(MI:H:1/R:1)
+rxn10136	rxn10136_c	conditional	TRANS-RXN-261.cp	obsolete_in_ModelSEED_DB
+rxn09988	rxn09988_c	conditional	alpha-N-arabinofuranosidase	mass_imbalanced_in_ModelSEED_DB(MI:R:-2)
+rxn06669	rxn06669_c	conditional	D-Alanine:alanyl-poly(glycerolphosphate) ligase (ADP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:77/H:126/N:1/O:25/P:3/R:-1)
+rxn02333	rxn02333_c	conditional	ATP:nucleoside-5'-phosphate pyrophosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:O:-1/R:1)
+rxn13723	rxn13723_c	gapfilling	Manganese oxide reductase	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42)
+rxf11345	rxf11345_m	gapfilling	rxf11345_m	no_formula_for_a_reagent(template)
+rxn13918	rxn13918_c	gapfilling	Zn2+-exporting ATPase	obsolete_in_ModelSEED_DB
+rxn13937	rxn13937_c	gapfilling	D-glycero-beta-D-manno-heptose-7-phosphate aldose-ketose-isomerase	obsolete_in_ModelSEED_DB
+rxf10747	rxf10747_c	gapfilling	rxf10747_c	no_formula_for_a_reagent(template)
+rxn14111	rxn14111_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn03091	rxn03091_c	conditional	S-Adenosyl-L-methionine:2-(3-carboxy-3-aminopropyl)-L-histidine methyltransferas	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:1/N:1/O:1)
+rxn08900	rxn08900_c	conditional	FAD-dependent malate dehydrogenase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10141	rxn10141_c	gapfilling	NMN transport via NMN glycohydrolase (periplasm)	obsolete_in_ModelSEED_DB
+rxn10180	rxn10180_c	conditional	TRANS-RXN-117.cp	obsolete_in_ModelSEED_DB
+rxn12296	rxn12296_c	conditional	Nitrite:(acceptor) oxidoreductase	obsolete_in_ModelSEED_DB
+rxn07578	rxn07578_c	conditional	R07764	mass_imbalanced_in_ModelSEED_DB(MI:C:11/H:21/N:2/O:7/P:1);pc_chain:carbon_unbalanced_template_formulas(dC=11)
+rxn12605	rxn12605_c	gapfilling	L-carnitine outward transport (H+ antiport)	obsolete_in_ModelSEED_DB
+rxn08938	rxn08938_c	gapfilling	murein lytic transglycosylase (murein4p3p) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:3/O:-3/R:1)
+rxn13402	rxn13402_c	gapfilling	taurine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn11979	rxn11979_c	conditional	NTP:hexose-1-phosphate nucleotidyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:H:-1/O:-1/R:1)
+rxn08166	rxn08166_c	gapfilling	L-aspartate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11344	rxf11344_m	gapfilling	rxf11344_m	no_formula_for_a_reagent(template)
+rxn06437	rxn06437_c	conditional	L-Glutamine:tRNA(Gln) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:17/O:13/P:2/R:1)
+rxn08940	rxn08940_c	gapfilling	murein lytic transglycosylase (murein4px4p4p) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:16/O:-2/R:1)
+rxn08707	rxn08707_c	conditional	protoheme IX farnesyltransferase	obsolete_in_ModelSEED_DB
+rxn13647	rxn13647_c	gapfilling	nitrite Reductase (Ubiquinole-8, periplasm)	pc_chain:bacterial nitrite reductase (ubiquinol-8, periplasm); Q8 is not the respiratory quinone (Q6/m0 strategy);pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11368	rxf11368_m	gapfilling	rxf11368_m	no_formula_for_a_reagent(template)
+rxn12426	rxn12426_c	gapfilling	glycolate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08978	rxn08978_c	conditional	NADPH Quinone Reductase (Menaquinone-8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10521	rxn10521_c	gapfilling	formylmethanofuran dehydrogenase (b)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:9/N:1/O:3)
+rxn06936	rxn06936_c	conditional	L-Aspartate:tRNA(Asp) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxn05296	rxn05296_c	gapfilling	Protein synthesis (B. subtilis)	mass_imbalanced_in_ModelSEED_DB(MI:C:-34.484/H:-70.093/N:-8.627/O:-15.75);pc_chain:carbon_unbalanced_template_formulas(dC=-34.484)
+rxn11569	rxn11569_c	conditional	geranoyl-CoA:carbon-dioxide ligase (ADP-forming)	obsolete_in_ModelSEED_DB
+rxn10114	rxn10114_c	conditional	formate dehydrogenase (quinone-8: 2 protons)	cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09677	rxn09677_c	gapfilling	glutathione (ox) transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10448	rxn10448_c	gapfilling	calcium / sodium antiporter (1:1)	obsolete_in_ModelSEED_DB
+rxn11006	rxn11006_c	gapfilling	Thiamine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06445	rxn06445_c	conditional	L-proline:tRNA(Pro) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:13/N:-5/O:13/P:2/R:2)
+rxn14000	rxn14000_c	gapfilling	L-Lysine:NAD+ 6-oxidoreductase (deaminating)	obsolete_in_ModelSEED_DB
+rxf11215	rxf11215_c	gapfilling	rxf11215_c	no_formula_for_a_reagent(template)
+rxn11009	rxn11009_c	gapfilling	proton transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn14046	rxn14046_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxf10765	rxf10765_m	gapfilling	rxf10765_m	no_formula_for_a_reagent(template)
+rxn08527	rxn08527_c	conditional	fumarate reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09886	rxn09886_c	gapfilling	cysteine synthase (Selenide)	mass_imbalanced_in_ModelSEED_DB(MI:O:3/S:2/Se:-1)
+rxn08528	rxn08528_c	conditional	fumarate reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06484	rxn06484_c	conditional	S-Adenosyl-L-methionine:mRNA (2'-O-methyladenosine-N6-)-methyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:14/O:12/P:2/R:2)
+rxn09688	rxn09688_c	conditional	deoxyguanosine transport in via proton symport (periplasm)	obsolete_in_ModelSEED_DB
+rxf10797	rxf10797_m	gapfilling	rxf10797_m	no_formula_for_a_reagent(template)
+rxn10165	rxn10165_c	gapfilling	TRANS-RXN-22.cp	obsolete_in_ModelSEED_DB
+rxf11139	rxf11139_m	gapfilling	rxf11139_m	no_formula_for_a_reagent(template)
+rxn10122	rxn10122_c	conditional	NADH dehydrogenase (ubiquinone-8 & 3.5 protons)	bacterial_ETC_listed(synthesis step 3);cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11308	rxf11308_m	gapfilling	rxf11308_m	no_formula_for_a_reagent(template)
+rxn06565	rxn06565_c	conditional	UDPglucose:poly(glycerol-phosphate) alpha-D-glucosyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:12/H:19/O:10)
+rxn10500	rxn10500_c	gapfilling	Dimethyl sulfide transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06280	rxn06280_c	conditional	L-Tyrosine:tRNA(Tyr) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn10919	rxn10919_c	gapfilling	protoheme transport irreversible out via diffusion (periplasm to extracellular)	obsolete_in_ModelSEED_DB
+rxn10175	rxn10175_c	gapfilling	Fructose transport via PEP:Pyr PTS (f6p generating) (periplasm)	obsolete_in_ModelSEED_DB
+rxn11014	rxn11014_c	gapfilling	deoxycytidine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10744	rxf10744_m	gapfilling	rxf10744_m	no_formula_for_a_reagent(template)
+rxn10967	rxn10967_c	gapfilling	Malate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10804	rxf10804_m	gapfilling	rxf10804_m	no_formula_for_a_reagent(template)
+rxn10133	rxn10133_c	conditional	3-phenylpropionate transport via proton symport, reversible (periplasm)	obsolete_in_ModelSEED_DB
+rxf10800	rxf10800_x	gapfilling	rxf10800_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn08557	rxn08557_c	conditional	glycerol-3-phosphate dehydrogenase (menaquinone-8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn12991	rxn12991_c	gapfilling	acetyl-CoA carboxylase carboxyl transferase subunit alpha	obsolete_in_ModelSEED_DB
+rxf11439	rxf11439_m	gapfilling	rxf11439_m	no_formula_for_a_reagent(template)
+rxn09687	rxn09687_c	conditional	TRANS-RXN-108E.cp	obsolete_in_ModelSEED_DB
+rxf11529	rxf11529_x	gapfilling	rxf11529_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxf11164	rxf11164_m	gapfilling	rxf11164_m	no_formula_for_a_reagent(template)
+rxn10609	rxn10609_c	gapfilling	ATP:L-threonine O-phosphotransferase	obsolete_in_ModelSEED_DB
+rxn14412	rxn14412_c	conditional	cytochrome-c reductase (ubiquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10184	rxn10184_c	conditional	D-sorbitol transport via PEP:Pyr PTS (periplasm)	obsolete_in_ModelSEED_DB
+rxn06838	rxn06838_c	gapfilling	L-Alanyl-tRNA:UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-L-lysyl-D-	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-55/N:25/O:-65/P:-10/R:-10)
+rxf11331	rxf11331_c	gapfilling	rxf11331_c	no_formula_for_a_reagent(template)
+rxn10144	rxn10144_c	gapfilling	L-asparagine transport via ABC system (periplasm)	obsolete_in_ModelSEED_DB
+rxn06620	rxn06620_c	conditional	Dolichyl-diphosphooligosaccharide:protein-L-asparagine oligopolysaccharidotransf	mass_imbalanced_in_ModelSEED_DB(MI:C:55/H:87)
+rxn10183	rxn10183_c	gapfilling	N-acetyl-D-mannosamine transport via PTS  (periplasm)	obsolete_in_ModelSEED_DB
+rxf11295	rxf11295_m	gapfilling	rxf11295_m	no_formula_for_a_reagent(template)
+rxf11564	rxf11564_m	gapfilling	rxf11564_m	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06740	rxn06740_c	conditional	CMP-N-acetylneuraminate:beta-D-galactoside alpha-2,3-N-acetylneuraminyltransfera	mass_imbalanced_in_ModelSEED_DB(MI:C:3/H:5/N:1/O:1/R:2)
+rxn02918	rxn02918_c	conditional	UDPglucose:glycoprotein-D-mannose glucosephosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-28/H:-41/N:-5/O:-17/R:1)
+rxn13648	rxn13648_c	gapfilling	nitrite Reductase (Menaquinole-8, periplasm)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn13681	rxn13681_c	gapfilling	cobalt (Co+2) transport out via proton antiport (periplasm)	obsolete_in_ModelSEED_DB
+rxn06316	rxn06316_c	conditional	Cyclomaltodextrin dextrin-hydrolase (decyclizing)	mass_imbalanced_in_ModelSEED_DB(MI:C:-12/H:-22/O:-11/R:2)
+rxf10716	rxf10716_x	gapfilling	rxf10716_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn11920	rxn11920_c	gapfilling	rxn11920	mass_imbalanced_in_ModelSEED_DB(MI:C:-12/H:-18/O:-7/R:1)
+rxf10724	rxf10724_x	gapfilling	rxf10724_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxf11219	rxf11219_c	gapfilling	rxf11219_c	no_formula_for_a_reagent(template)
+rxn08901	rxn08901_c	conditional	Malate dehydrogenase (menaquinone 8 as acceptor)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09219	rxn09219_c	gapfilling	quinol monooxygenase (Ubiquinol-8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10899	rxn10899_c	gapfilling	sodium transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn07435	rxn07435_c	conditional	R07604	mass_imbalanced_in_ModelSEED_DB(MI:H:1/R:1)
+rxn10159	rxn10159_c	gapfilling	TRANS-RXN-106.cp	obsolete_in_ModelSEED_DB
+rxn09650	rxn09650_c	gapfilling	D-xylose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10152	rxn10152_c	conditional	TRANS-RXN-121B.cp	obsolete_in_ModelSEED_DB
+rxn09156	rxn09156_c	conditional	Phospholipase A2 (phosphatidylethanolamine, n-C18:0) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-17/H:-33/R:1)
+rxn08167	rxn08167_c	gapfilling	L-aspartate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn14423	rxn14423_c	conditional	cytochrome-aa reductase (menaquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn13292	rxn13292_c	gapfilling	glycero-3-phospho-1-inositol transport via diffusion (extracellular to periplasm	obsolete_in_ModelSEED_DB
+rxn03900	rxn03900_c	conditional	ATP:undecaprenol phosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:-2/O:1)
+rxf10060	rxf10060_m	gapfilling	rxf10060_m	mass_imbalanced_template_formulas({'C': -35.0, 'H': -55.0});pc_chain:carbon_unbalanced_template_formulas(dC=-35)
+rxf10663	rxf10663_m	gapfilling	rxf10663_m	mass_imbalanced_template_formulas({'O': -1.0, 'H': -4.0})
+rxn06438	rxn06438_c	conditional	glycine:tRNA(Gly) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxn10094	rxn10094_c	conditional	S-adenosylmethione:2-demethylmenaquinone methyltransferase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09989	rxn09989_c	conditional	Maltodextrin glucosidase (dextrin)	mass_imbalanced_in_ModelSEED_DB(MI:C:24/H:42/O:21/R:-2)
+rxn13748	rxn13748_c	gapfilling	Trimethylamine N-oxide reductase (ubiquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10732	rxf10732_c	gapfilling	rxf10732_c	no_formula_for_a_reagent(template)
+rxn03121	rxn03121_c	conditional	peptide-D-galactosyl-N-acetyl-alpha-D-galactosaminyl-L-serine D-galactosyl-N-ace	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/N:-1/R:-2)
+rxf11582	rxf11582_x	gapfilling	rxf11582_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10537	rxn10537_c	conditional	glycine transport in via sodium symport (periplasm)	obsolete_in_ModelSEED_DB
+rxn10160	rxn10160_c	conditional	TRANS-RXN-16.cp	obsolete_in_ModelSEED_DB
+rxn10571	rxn10571_c	universal	Mg2+-importing ATPase	obsolete_in_ModelSEED_DB
+rxn09656	rxn09656_c	gapfilling	thymine transport out via proton antiport (periplasm)	obsolete_in_ModelSEED_DB
+rxn12453	rxn12453_c	gapfilling	sulfite transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10129	rxn10129_c	gapfilling	Dimethyl sulfoxide reductase (Menaquinol 8) (periplasm)	obsolete_in_ModelSEED_DB;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn12948	rxn12948_c	gapfilling	1,3-beta-D-glucan-UDP glucosyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-12/H:-23/O:-11/R:2)
+rxn06444	rxn06444_c	conditional	L-Phenylalanine:tRNA(Ala) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:12/N:-5/O:13/P:2/R:2)
+rxn10168	rxn10168_c	conditional	K(+)-importing ATPase	obsolete_in_ModelSEED_DB
+rxn10042	rxn10042_c	conditional	F(1)-ATPase	bacterial_ETC_listed(synthesis step 3);obsolete_in_ModelSEED_DB;H+-translocating_ATPase/ATP_synthase_in_c
+rxn10904	rxn10904_c	gapfilling	Acetate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10348	rxn10348_c	gapfilling	alpha-amylase	mass_imbalanced_in_ModelSEED_DB(MI:C:24/H:42/O:21/R:-2)
+rxf10936	rxf10936_m	gapfilling	rxf10936_m	no_formula_for_a_reagent(template)
+rxn08926	rxn08926_c	gapfilling	murein L,D-carboxypeptidase (murein5px4p) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:H:13/O:2/R:4)
+rxn14424	rxn14424_c	conditional	cytochrome-aa oxidase (2 protons translocated)	cytosolic_proton_pumping_respiration
+rxn10963	rxn10963_c	gapfilling	iron (II) transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10476	rxn10476_c	conditional	hydrogenobyrinic-acid-a,c-diamide:cobalt cobalt-ligase (ADP-forming)	obsolete_in_ModelSEED_DB
+rxf11220	rxf11220_m	gapfilling	rxf11220_m	no_formula_for_a_reagent(template)
+rxn09315	rxn09315_c	conditional	Trimethylamine N-oxide reductase (demethylmenaquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11309	rxf11309_m	gapfilling	rxf11309_m	no_formula_for_a_reagent(template)
+rxn14416	rxn14416_c	conditional	cytochrome-c oxidase (2 protons translocated)	cytosolic_proton_pumping_respiration
+rxn10933	rxn10933_c	gapfilling	L-isoleucine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10135	rxn10135_c	gapfilling	Transport of 3-hydroxy-trans-cinnamate	obsolete_in_ModelSEED_DB
+rxn10923	rxn10923_c	gapfilling	alpha-ketoglutarate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11531	rxf11531_x	gapfilling	rxf11531_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10172	rxn10172_c	gapfilling	maltopentaose transport via ABC system (periplasm)	obsolete_in_ModelSEED_DB
+rxn03990	rxn03990_c	conditional	nitric oxide, NAD(P)H2:oxygen oxidoreductase	pc_chain:NO dioxygenase: no flavohemoglobin architecture in Phchr4_2 (only a lone PF00042 globin, gene_10653, 42 bits; no PF00970/PF00175 reductase domains in the same protein); only disposed of NO from rxn00399
+rxn13373	rxn13373_c	gapfilling	phenethylacetaldehyde transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08793	rxn08793_c	conditional	L-Lactate dehydrogenase (menaquinone)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn07099	rxn07099_c	conditional	Penicillin hydrolase	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:1/O:-1)
+rxn09508	rxn09508_c	gapfilling	Glycolipid 1,2-alpha-D-mannosyltransferase, Golgi apparatus	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:15)
+rxn11263	rxn11263_c	conditional	putrescine transport via ABC system	obsolete_in_ModelSEED_DB
+rxf10631	rxf10631_m	gapfilling	rxf10631_m	mass_imbalanced_template_formulas({'O': -2.0, 'C': -1.0, 'H': -7.0});pc_chain:carbon_unbalanced_template_formulas(dC=-1)
+rxf10798	rxf10798_c	gapfilling	rxf10798_c	no_formula_for_a_reagent(template)
+rxf10798	rxf10798_m	gapfilling	rxf10798_m	no_formula_for_a_reagent(template)
+rxf10753	rxf10753_c	gapfilling	rxf10753_c	no_formula_for_a_reagent(template)
+rxf10753	rxf10753_m	gapfilling	rxf10753_m	no_formula_for_a_reagent(template)
+rxn06586	rxn06586_c	conditional	3-methylbutanoyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-(3-methylbutanoyl)transfe	mass_imbalanced_in_ModelSEED_DB(MI:R:1)
+rxf11404	rxf11404_x	gapfilling	rxf11404_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn13950	rxn13950_c	gapfilling	protein-omega-N-(ADP-D-ribosyl)-L-arginine ADP-ribosylhydrolase	obsolete_in_ModelSEED_DB
+rxf10969	rxf10969_m	gapfilling	rxf10969_m	no_formula_for_a_reagent(template)
+rxf11371	rxf11371_m	gapfilling	rxf11371_m	mass_imbalanced_template_formulas({'O': 1.0})
+rxf11330	rxf11330_m	gapfilling	rxf11330_m	no_formula_for_a_reagent(template)
+rxn13711	rxn13711_c	gapfilling	D-glycerate transport via proton symport, reversible (periplasm)	obsolete_in_ModelSEED_DB
+rxn10143	rxn10143_c	gapfilling	Hypoxanthine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn05267	rxn05267_c	gapfilling	1,4-dihydroxy-2-naphthoate octaprenyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-40)
+rxn10993	rxn10993_c	gapfilling	uracil transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10182	rxn10182_c	conditional	putrescine/ornithine antiporter (periplasm)	obsolete_in_ModelSEED_DB
+rxf11296	rxf11296_m	gapfilling	rxf11296_m	no_formula_for_a_reagent(template)
+rxf10565	rxf10565_m	gapfilling	rxf10565_m	no_formula_for_a_reagent(template)
+rxf10881	rxf10881_m	gapfilling	rxf10881_m	no_formula_for_a_reagent(template)
+rxn10443	rxn10443_c	gapfilling	H+-exporting ATPase	H+-translocating_ATPase/ATP_synthase_in_c
+rxn13397	rxn13397_c	gapfilling	spermidine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08783	rxn08783_c	conditional	DLACTDEHYDROGFAD-RXN.c.metaexp.CPD-9956_UBIQUINONE-8	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09674	rxn09674_c	conditional	TRANS-RXN-58.cp	obsolete_in_ModelSEED_DB
+rxf00103	rxf00103_m	gapfilling	rxf00103_m	mass_imbalanced_template_formulas({'C': -31.0, 'H': -49.0, 'N': -7.0, 'O': -18.0, 'P': -3.0, 'S': -1.0});pc_chain:carbon_unbalanced_template_formulas(dC=-31)
+rxn08975	rxn08975_c	conditional	dihydronicotinamide adenine dinucleotide-coenzyme Q reductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06435	rxn06435_c	conditional	L-Cysteine:tRNA(Cys) ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn10834	rxn10834_c	gapfilling	L-lysine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11332	rxf11332_x	gapfilling	rxf11332_x	no_formula_for_a_reagent(template)
+rxn10119	rxn10119_c	conditional	Hydrogenase (menaquinone8: 2 protons) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11494	rxf11494_x	gapfilling	rxf11494_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn13914	rxn13914_c	gapfilling	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminoheptanedioate:D-alanyl-	obsolete_in_ModelSEED_DB
+rxn06346	rxn06346_c	conditional	Procollagen-L-proline,2-oxoglutarate:oxygen oxidoreductase (4-hydroxylating)	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:1/N:1/O:1)
+rxn13689	rxn13689_c	gapfilling	cytochrome-c reductase (ubiquinol8: 4 protons translocated)	cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09698	rxn09698_c	gapfilling	allantoin transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11456	rxf11456_x	gapfilling	rxf11456_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10112	rxn10112_c	gapfilling	cytochrome oxidase bd (ubiquinol-8: 2 protons) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10153	rxn10153_c	conditional	TRANS-RXN-121A.cp	obsolete_in_ModelSEED_DB
+rxn05294	rxn05294_c	gapfilling	DNA synthesis	mass_imbalanced_in_ModelSEED_DB(MI:C:-15.355/H:-11.341/N:-11.533/O:-5.61);pc_chain:carbon_unbalanced_template_formulas(dC=-15.3546)
+rxn09157	rxn09157_c	conditional	Phospholipase A2 (phosphatidylethanolamine, n-C18:1) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-17/H:-33/R:1)
+rxn10831	rxn10831_c	gapfilling	indole-3-acetaldehyde mitochondrial transport via diffusion	obsolete_in_ModelSEED_DB
+rxf11215	rxf11215_m	gapfilling	rxf11215_m	no_formula_for_a_reagent(template)
+rxn02422	rxn02422_c	conditional	GTP:5-hydroxy-L-lysine O-phosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/H:-1/N:-1/R:-2)
+rxn06443	rxn06443_c	conditional	L-Methionine:tRNAMet ligase (AMP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:10/H:16/O:13/P:2/R:1)
+rxn10945	rxn10945_c	conditional	L-proline transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10802	rxf10802_x	gapfilling	rxf10802_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxf11221	rxf11221_c	gapfilling	rxf11221_c	no_formula_for_a_reagent(template)
+rxf10733	rxf10733_c	gapfilling	rxf10733_c	no_formula_for_a_reagent(template)
+rxf10733	rxf10733_m	gapfilling	rxf10733_m	no_formula_for_a_reagent(template)
+rxn13735	rxn13735_c	gapfilling	Nitrite Reductase	mass_imbalanced_in_ModelSEED_DB(MI:C:75/H:126)
+rxn06338	rxn06338_c	conditional	UDPglucose:phosphopolyprenol D-glucosyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-10/H:-17)
+rxn14421	rxn14421_c	conditional	cytochrome-bo reductase (ubiquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10121	rxn10121_c	conditional	Nitrate reductase (Menaquinol-8) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn11689	rxn11689_c	gapfilling	R07835	obsolete_in_ModelSEED_DB
+rxn10998	rxn10998_c	gapfilling	L-cysteine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10474	rxn10474_c	conditional	cobalt (Co+2) transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10128	rxn10128_c	conditional	Trimethylamine N-oxide reductase (demethylmenaquinol 8) (periplasm)	obsolete_in_ModelSEED_DB;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11583	rxf11583_m	gapfilling	rxf11583_m	no_formula_for_a_reagent(template)
+rxn10939	rxn10939_c	gapfilling	deoxyadenosine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10120	rxn10120_c	conditional	Nitrate reductase (Ubiquinol-8) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10473	rxn10473_c	conditional	chloride (Cl-1) transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08354	rxn08354_c	conditional	Dimethyl sulfoxide reductase (Menaquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn11016	rxn11016_c	gapfilling	L-lactate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10177	rxn10177_c	gapfilling	TRANS-RXN0-239.cp	obsolete_in_ModelSEED_DB
+rxf10531	rxf10531_m	gapfilling	rxf10531_m	mass_imbalanced_template_formulas({'O': 1.0})
+rxf10355	rxf10355_m	gapfilling	rxf10355_m	no_formula_for_a_reagent(template)
+rxn09682	rxn09682_c	gapfilling	formate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10343	rxn10343_c	conditional	Mercury (Hg+2) ABC transporter (periplasm)	obsolete_in_ModelSEED_DB
+rxn06325	rxn06325_c	conditional	ATP:myosin-light-chain O-phosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:3/H:5/N:1/O:1/R:1)
+rxn10952	rxn10952_c	gapfilling	succinate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06031	rxn06031_c	conditional	4-methyl-2-oxopentanoate:[dihydrolipoyllysine-residue (2-methylpropanoyl)transfe	mass_imbalanced_in_ModelSEED_DB(MI:H:1/R:1)
+rxn08896	rxn08896_c	gapfilling	murein D,D-endopeptidase (murein3px4p) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:H:-8/O:-1/R:-4)
+rxn13729	rxn13729_c	gapfilling	NADH dehydrogenase (methylmenaquinone-7 & 4 protons)	cytosolic_proton_pumping_respiration
+rxf11647	rxf11647_m	gapfilling	rxf11647_m	mass_imbalanced_template_formulas({'C': -20.0, 'H': -32.0});pc_chain:carbon_unbalanced_template_formulas(dC=-20)
+rxn13726	rxn13726_c	gapfilling	NADH-DEHYDROG-A-RXN.ce.cornexp.CPD-9956_UBIQUINONE-8	bacterial_ETC_listed(synthesis step 3);cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10897	rxn10897_c	gapfilling	guanosine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11219	rxf11219_m	gapfilling	rxf11219_m	no_formula_for_a_reagent(template)
+rxn13809	rxn13809_c	gapfilling	RXN0-2162.cp	obsolete_in_ModelSEED_DB
+rxf10754	rxf10754_c	gapfilling	rxf10754_c	no_formula_for_a_reagent(template)
+rxf11346	rxf11346_m	gapfilling	rxf11346_m	mass_imbalanced_template_formulas({'C': 20.0, 'H': 30.0});pc_chain:carbon_unbalanced_template_formulas(dC=20)
+rxf10637	rxf10637_m	gapfilling	rxf10637_m	no_formula_for_a_reagent(template)
+rxn08655	rxn08655_c	conditional	Glycolate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn08194	rxn08194_c	conditional	ATP:cob(I)alamin Co-beta-adenosyltransferase	obsolete_in_ModelSEED_DB
+rxn09668	rxn09668_c	gapfilling	Octadecenoate (n-C18:1) transport via facilitated irreversible diffusion (extrac	obsolete_in_ModelSEED_DB
+rxn10186	rxn10186_c	gapfilling	L-threonine  via sodium symport (periplasm)	obsolete_in_ModelSEED_DB
+rxf11333	rxf11333_m	gapfilling	rxf11333_m	no_formula_for_a_reagent(template)
+rxn10146	rxn10146_c	gapfilling	ethanol reversible transport via proton symport (periplasm)	obsolete_in_ModelSEED_DB
+rxn09272	rxn09272_c	conditional	fumarate reductase complex (i.e. FRD, involved in anaerobic respiration, repress	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf00072	rxf00072_c	gapfilling	rxf00072_c	mass_imbalanced_template_formulas({'O': 1.0})
+rxf11343	rxf11343_m	gapfilling	rxf11343_m	no_formula_for_a_reagent(template)
+rxn09398	rxn09398_c	gapfilling	glycogen synthase (UDPGlc)	mass_imbalanced_in_ModelSEED_DB(MI:C:-6/H:-11/O:-5)
+rxf11293	rxf11293_c	gapfilling	rxf11293_c	no_formula_for_a_reagent(template)
+rxf11293	rxf11293_m	gapfilling	rxf11293_m	no_formula_for_a_reagent(template)
+rxn06805	rxn06805_c	conditional	S-adenosyl-L-methionine:cytochrome-c-L-lysine N6-methyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:1/N:1/O:1)
+rxn13791	rxn13791_c	gapfilling	ketogluconate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn14393	rxn14393_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn11003	rxn11003_c	gapfilling	L-leucine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn11405	rxn11405_c	gapfilling	phenethylamine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn13717	rxn13717_c	gapfilling	D-lactate dehydrogenase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42)
+rxn10932	rxn10932_c	gapfilling	L-histidine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11522	rxf11522_x	gapfilling	rxf11522_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxf11588	rxf11588_m	gapfilling	rxf11588_m	no_formula_for_a_reagent(template)
+rxn11339	rxn11339_c	gapfilling	rxn11339	obsolete_in_ModelSEED_DB
+rxn05920	rxn05920_c	conditional	CTP:dolichol O-phosphotransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-55/H:-88)
+rxn06547	rxn06547_c	conditional	pyrimidodiazepine:glutathione-disulfide oxidoreductase (ring-opening, cyclizing)	obsolete_in_ModelSEED_DB
+rxn06804	rxn06804_c	conditional	S-adenosyl-L-methionine:cytochrome-c-L-lysine N6-methyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/N:-1/O:-1)
+rxn10522	rxn10522_c	gapfilling	formylmethanofuran:H4SPT N-formyltransferase (b)	mass_imbalanced_in_ModelSEED_DB(MI:C:-5/H:-9/N:-1/O:-3)
+rxn05749	rxn05749_c	gapfilling	succinate dehydrogenase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-43);cytosolic_proton_pumping_respiration
+rxf10752	rxf10752_m	gapfilling	rxf10752_m	mass_imbalanced_template_formulas({'C': -20.0, 'H': -32.0});pc_chain:carbon_unbalanced_template_formulas(dC=-20)
+rxn10928	rxn10928_c	gapfilling	L-glutamine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10150	rxn10150_c	conditional	TRANS-RXN0-201.cp	obsolete_in_ModelSEED_DB
+rxn08130	rxn08130_c	gapfilling	ADOMET-DMK-METHYLTRANSFER-RXN.c	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09399	rxn09399_c	gapfilling	1,4-alpha-glucan branching enzyme	mass_imbalanced_in_ModelSEED_DB(MI:C:18/H:32/O:16/R:-2)
+rxn10117	rxn10117_c	conditional	Hydrogenase (Demethylmenaquinone-8: 2 protons) (periplasm)	obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn13393	rxn13393_c	gapfilling	putrescine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10806	rxn10806_c	conditional	cytochrome oxidase bd (menaquinol-8: 2 protons) (periplasm)	bacterial_ETC_listed(synthesis step 3);obsolete_in_ModelSEED_DB;cytosolic_proton_pumping_respiration;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn13706	rxn13706_c	gapfilling	succinate dehydrogenase (menaquinol 7:0 proton)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42)
+rxn00551	rxn00551_c	conditional	diphosphate:D-fructose-6-phosphate 1-phosphotransferase	pc_chain:PPi-dependent PFK: the only PF00365 gene (gene_9707, '6-phosphofructokinase') is the ATP-PFK; with FBPase it formed the round-1 pyrophosphatase surrogate cycle
+rxn02256	rxn02256_c	gapfilling	NTP:hexose-1-phosphate nucleotidyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:H:-1/O:-1/R:1)
+rxn08808	rxn08808_c	conditional	Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C18:0) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:17/H:33/R:-1)
+rxn09167	rxn09167_c	conditional	pyruvic (cytochrome b1) dehydrogenase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn12996	rxn12996_c	gapfilling	D-fructose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn06233	rxn06233_c	conditional	R02756	mass_imbalanced_in_ModelSEED_DB(MI:C:-17/H:-33/R:1)
+rxf10787	rxf10787_m	gapfilling	rxf10787_m	no_formula_for_a_reagent(template)
+rxn10906	rxn10906_c	gapfilling	L-aspartate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08605	rxn08605_c	gapfilling	1,4-alpha-glucan branching enzyme (glycogen -> bglycogen)	mass_imbalanced_in_ModelSEED_DB(MI:C:6/H:10/O:5)
+rxn10043	rxn10043_c	conditional	cytochrome-c oxidase (H+/e- = 2)	cytosolic_proton_pumping_respiration
+rxn10916	rxn10916_c	gapfilling	thymidine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn13842	rxn13842_c	gapfilling	H+/K+-exchanging ATPase	H+-translocating_ATPase/ATP_synthase_in_c
+rxf10749	rxf10749_c	gapfilling	rxf10749_c	no_formula_for_a_reagent(template)
+rxf10749	rxf10749_m	gapfilling	rxf10749_m	no_formula_for_a_reagent(template)
+rxn06108	rxn06108_c	conditional	NADH:ubiquinone oxidoreductase	bacterial_ETC_listed(synthesis step 3)
+rxn09662	rxn09662_c	gapfilling	D-sorbitol transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11331	rxf11331_m	gapfilling	rxf11331_m	no_formula_for_a_reagent(template)
+rxn03036	rxn03036_c	conditional	glycoprotein-N-acetyl-D-glucosaminyl-phospho-D-mannose N-acetyl-D-glucosaminylph	mass_imbalanced_in_ModelSEED_DB(MI:C:-28/H:-42/N:-5/O:-17/R:1)
+rxn08937	rxn08937_c	gapfilling	murein lytic transglycosylase (murein4p4p) (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-2/H:9/O:-5/R:2)
+rxn10130	rxn10130_c	gapfilling	Dimethyl sulfoxide reductase (Demethylmenaquinol 8) (periplasm)	obsolete_in_ModelSEED_DB;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf11343	rxf11343_x	gapfilling	rxf11343_x	no_formula_for_a_reagent(template)
+rxf11343	rxf11343_c	gapfilling	rxf11343_c	no_formula_for_a_reagent(template)
+rxn12441	rxn12441_c	gapfilling	D-galactarte transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08558	rxn08558_c	conditional	anaerobic glycerol-3-phosphate dehydrogenase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn14414	rxn14414_c	conditional	cytochrome-c reductase (menaquinol: 2 protons)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10541	rxn10541_c	gapfilling	h2s transport (periplasm)	obsolete_in_ModelSEED_DB
+rxn10137	rxn10137_c	gapfilling	TRANS-RXN-127.cp	obsolete_in_ModelSEED_DB
+rxn10174	rxn10174_c	conditional	maltohexaose transport via ABC system (periplasm)	obsolete_in_ModelSEED_DB
+rxf11163	rxf11163_m	gapfilling	rxf11163_m	no_formula_for_a_reagent(template)
+rxf10797	rxf10797_c	gapfilling	rxf10797_c	no_formula_for_a_reagent(template)
+rxn10918	rxn10918_c	gapfilling	adenine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08656	rxn08656_c	conditional	Glycolate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09683	rxn09683_c	gapfilling	ethanol transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11168	rxf11168_m	gapfilling	rxf11168_m	no_formula_for_a_reagent(template)
+rxn07589	rxn07589_c	conditional	S-adenosyl-L-methionine:precorrin-7 C15-methyltransferase (C-12-decarboxylating)	mass_imbalanced_in_ModelSEED_DB(MI:C:1/O:2)
+rxn09220	rxn09220_c	gapfilling	quinol monooxygenase (menaquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn10976	rxn10976_c	gapfilling	L-methionine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn09691	rxn09691_c	gapfilling	L-carnitine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn14419	rxn14419_c	conditional	cytochrome-bd oxidase (2 protons translocated)	cytosolic_proton_pumping_respiration
+rxf10855	rxf10855_m	gapfilling	rxf10855_m	no_formula_for_a_reagent(template)
+rxn14422	rxn14422_c	conditional	cytochrome-bd oxidase (2 protons translocated)	cytosolic_proton_pumping_respiration
+rxf10715	rxf10715_x	gapfilling	rxf10715_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn10132	rxn10132_c	conditional	Cyanate transport via proton symport (periplasm)	obsolete_in_ModelSEED_DB
+rxn13727	rxn13727_c	gapfilling	NADH dehydrogenase (menaquinone-7 & 4 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-41);cytosolic_proton_pumping_respiration
+rxn13766	rxn13766_c	gapfilling	ATP synthase, vacuole	obsolete_in_ModelSEED_DB;H+-translocating_ATPase/ATP_synthase_in_c
+rxn13305	rxn13305_c	gapfilling	glyoxylate transport, peroxisomal	obsolete_in_ModelSEED_DB
+rxn05901	rxn05901_c	conditional	acyl-CoA:sn-glycerol-3-phosphate 1-O-acyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:17/H:31/R:-1)
+rxf11405	rxf11405_x	gapfilling	rxf11405_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn09669	rxn09669_c	gapfilling	Octadecanoate transport via facilitated irreversible diffusion (extracellular to	obsolete_in_ModelSEED_DB
+rxn10185	rxn10185_c	gapfilling	RXN0-4083.cp	obsolete_in_ModelSEED_DB
+rxn10730	rxn10730_c	gapfilling	mycobactin synthesis	mass_imbalanced_in_ModelSEED_DB(MI:C:4/H:5)
+rxf11332	rxf11332_m	gapfilling	rxf11332_m	no_formula_for_a_reagent(template)
+rxf11332	rxf11332_c	gapfilling	rxf11332_c	no_formula_for_a_reagent(template)
+rxn14154	rxn14154_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn10991	rxn10991_c	gapfilling	D-Alanine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10145	rxn10145_c	gapfilling	M-diaminopimelic acid ABC transport (periplasm)	obsolete_in_ModelSEED_DB
+rxn13802	rxn13802_c	gapfilling	D-alanine:D-alanine ligase (ADP-forming)	obsolete_in_ModelSEED_DB
+rxf11617	rxf11617_x	gapfilling	rxf11617_x	mass_imbalanced_template_formulas({'H': 1.0, 'O': 1.0})
+rxn02919	rxn02919_c	conditional	6-(D-Glucose-1-phospho)-D-mannosylglycoprotein glucose-1-phosphohydrolase	mass_imbalanced_in_ModelSEED_DB(MI:C:28/H:41/N:5/O:17/R:-1)
+rxn09021	rxn09021_c	gapfilling	O16 anitgen (x4) ligase (periplasm)	mass_imbalanced_in_ModelSEED_DB(MI:C:-14/H:-20/O:-11)
+rxn13758	rxn13758_c	gapfilling	RXN0-2461.cp	obsolete_in_ModelSEED_DB
+rxn02824	rxn02824_c	conditional	Fatty-acyl-CoA:mucus-glycoprotein fatty-acyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-36/N:-4/O:-16/R:2)
+rxn13206	rxn13206_c	gapfilling	4-Aminobenzoate mitochondrial transport via diffusion	obsolete_in_ModelSEED_DB
+rxn10960	rxn10960_c	gapfilling	acetoacetate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11038	rxf11038_m	gapfilling	rxf11038_m	no_formula_for_a_reagent(template)
+rxn09692	rxn09692_c	conditional	TRANS-RXN-99.cp	obsolete_in_ModelSEED_DB
+rxn10836	rxn10836_c	gapfilling	propionate transport via diffusion	obsolete_in_ModelSEED_DB
+rxf00179	rxf00179_m	gapfilling	rxf00179_m	mass_imbalanced_template_formulas({'H': -50.0, 'O': -18.0, 'C': -31.0, 'N': -7.0, 'P': -3.0, 'S': -1.0});pc_chain:carbon_unbalanced_template_formulas(dC=-31)
+rxf00036	rxf00036_e	gapfilling	rxf00036_e	mass_imbalanced_template_formulas({'C': 12.0, 'H': 22.0, 'O': 11.0});pc_chain:carbon_unbalanced_template_formulas(dC=12)
+rxn13291	rxn13291_c	gapfilling	glycero-3-phosphocholine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn05740	rxn05740_c	conditional	1,4-alpha-glucan-branching enzyme	mass_imbalanced_in_ModelSEED_DB(MI:C:6/H:10/O:5)
+rxn09695	rxn09695_c	gapfilling	L-arabinose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn05747	rxn05747_c	gapfilling	quinone reductase	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-41)
+rxf11218	rxf11218_m	gapfilling	rxf11218_m	no_formula_for_a_reagent(template)
+rxn05748	rxn05748_c	gapfilling	nitrate reductase	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42);cytosolic_proton_pumping_respiration
+rxn10158	rxn10158_c	gapfilling	Fumarate transport via proton symport (3 H) (periplasm)	obsolete_in_ModelSEED_DB
+rxn10151	rxn10151_c	conditional	TRANS-RXN-122A.cp	obsolete_in_ModelSEED_DB
+rxn05295	rxn05295_c	gapfilling	mRNA synthesis	pc_chain:carbon_unbalanced_template_formulas(dC=-28.1676)
+rxn13932	rxn13932_c	gapfilling	protoheme IX farnesyltransferase	obsolete_in_ModelSEED_DB
+rxn09675	rxn09675_c	gapfilling	Hexadecenoate transport via facilitated irreversible diffusion (extracellular to	obsolete_in_ModelSEED_DB
+rxf10072	rxf10072_m	gapfilling	rxf10072_m	no_formula_for_a_reagent(template)
+rxn09671	rxn09671_c	gapfilling	S-methylmethionine permease (periplasm)	obsolete_in_ModelSEED_DB
+rxn13747	rxn13747_c	gapfilling	TRANS-RXN-244.cp	obsolete_in_ModelSEED_DB
+rxf10804	rxf10804_c	gapfilling	rxf10804_c	no_formula_for_a_reagent(template)
+rxn08335	rxn08335_c	conditional	(S)-dihydroorotate:quinone oxidoreductase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxf10616	rxf10616_m	gapfilling	rxf10616_m	mass_imbalanced_template_formulas({'H': 32.0, 'C': 20.0});pc_chain:carbon_unbalanced_template_formulas(dC=20)
+rxn12865	rxn12865_c	gapfilling	Ergosta-5,6,22,24,(28)-tetraen-3beta-ol endoplamic reticular transport	obsolete_in_ModelSEED_DB
+rxf11567	rxf11567_m	gapfilling	rxf11567_m	no_formula_for_a_reagent(template)
+rxn10044	rxn10044_c	conditional	cytochrome-c reductase (menaquinol 7: 3 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:25/H:42);cytosolic_proton_pumping_respiration
+rxn10828	rxn10828_c	gapfilling	nitric oxide transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10127	rxn10127_c	conditional	Trimethylamine N-oxide reductase (menaquinol 8) (periplasm)	obsolete_in_ModelSEED_DB;pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn09679	rxn09679_c	gapfilling	glucose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10169	rxn10169_c	conditional	TRANS-RXN-24.cp	obsolete_in_ModelSEED_DB
+rxn10841	rxn10841_c	gapfilling	ethanolamine transport via diffusion (extracellular)	obsolete_in_ModelSEED_DB
+rxn11000	rxn11000_c	gapfilling	adenosine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10002	rxn10002_c	gapfilling	Heme D synthase	mass_imbalanced_in_ModelSEED_DB(MI:H:4/O:-4)
+rxn08356	rxn08356_c	conditional	Dimethyl sulfoxide reductase (Demethylmenaquinol 8)	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn12665	rxn12665_c	gapfilling	NADH dehydrogenase (Menaquinone 7 & 2 protons)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-41);cytosolic_proton_pumping_respiration
+rxf10786	rxf10786_m	gapfilling	rxf10786_m	no_formula_for_a_reagent(template)
+rxn10179	rxn10179_c	gapfilling	TRANS-RXN-130.cp	obsolete_in_ModelSEED_DB
+rxn09684	rxn09684_c	gapfilling	ergosterol endoplasmic reticular transport	obsolete_in_ModelSEED_DB
+rxn06323	rxn06323_c	conditional	NDP:alpha-D-aldose-1-phosphate nucleotidyltransferase	mass_imbalanced_in_ModelSEED_DB(MI:C:-6/H:-12/O:-6/R:2)
+rxf11221	rxf11221_m	gapfilling	rxf11221_m	no_formula_for_a_reagent(template)
+rxn08076	rxn08076_c	gapfilling	N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide amidase (periplasm	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:-3/O:2/R:-1)
+rxf00181	rxf00181_m	gapfilling	rxf00181_m	mass_imbalanced_template_formulas({'O': 1.0})
+rxn10171	rxn10171_c	gapfilling	D-lactate transport via proton symport (periplasm)	obsolete_in_ModelSEED_DB
+rxn06591	rxn06591_c	conditional	L-glutamate-semialdehyde: NADP+ oxidoreductase(L-glutamyl-tRNA(Glu)-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:-10/H:-14/O:-13/P:-2/R:-1)
+rxn08790	rxn08790_c	gapfilling	Lipid A:hexadecanoate transferase (n-C16:0) (extracellular membrane)	mass_imbalanced_in_ModelSEED_DB(MI:C:-16/H:-24/O:-14)
+rxn07588	rxn07588_c	conditional	R07774	mass_imbalanced_in_ModelSEED_DB(MI:C:-1/O:-2)
+rxn10200	rxn10200_c	gapfilling	Lipoteichoic acid biosynthesis	pc_chain:carbon_unbalanced_template_formulas(dC=-29.9396)
+rxn12442	rxn12442_c	gapfilling	D-glucarate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08257	rxn08257_c	conditional	crotonobetainyl-CoA: carnitine CoA transferase	mass_imbalanced_in_ModelSEED_DB(MI:C:1/H:3/O:-1);pc_chain:carbon_unbalanced_template_formulas(dC=1)
+rxf10120	rxf10120_m	gapfilling	rxf10120_m	no_formula_for_a_reagent(template)
+rxn10581	rxn10581_c	gapfilling	nickel transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10134	rxn10134_c	gapfilling	TRANS-RXN-61.cp	obsolete_in_ModelSEED_DB
+rxn12997	rxn12997_c	gapfilling	D-mannose transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf11160	rxf11160_m	gapfilling	rxf11160_m	no_formula_for_a_reagent(template)
+rxn10984	rxn10984_c	gapfilling	deoxyuridine transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn08657	rxn08657_c	conditional	Glycolate oxidase	pc_chain:bacterial_respiratory_quinone(Q8/MK8)
+rxn06335	rxn06335_c	conditional	(S)-2-methylbutanoyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-(2-methylbutanoyl)tra	mass_imbalanced_in_ModelSEED_DB(MI:R:1)
+rxn10187	rxn10187_c	conditional	Mannose-6-phosphate transport via phosphate antiport (periplasm)	obsolete_in_ModelSEED_DB
+rxn10149	rxn10149_c	conditional	TRANS-RXN-100.cp	obsolete_in_ModelSEED_DB
+rxn10946	rxn10946_c	gapfilling	citrate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxn10140	rxn10140_c	gapfilling	(S)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf00179	rxf00179_x	gapfilling	rxf00179_x	mass_imbalanced_template_formulas({'H': -50.0, 'O': -18.0, 'C': -31.0, 'N': -7.0, 'P': -3.0, 'S': -1.0});pc_chain:carbon_unbalanced_template_formulas(dC=-31)
+rxn00689	rxn00689_c	conditional	Tetrahydrofolate:L-glutamate gamma-ligase (ADP-forming)	mass_imbalanced_in_ModelSEED_DB(MI:C:5/H:5/N:1/O:3)
+rxn14325	rxn14325_c	gapfilling	ATP:ADP phosphatransferase	obsolete_in_ModelSEED_DB;mass_imbalanced_in_ModelSEED_DB(EMPTY)
+rxn13814	rxn13814_c	gapfilling	TRANS-RXN0-244.cp	obsolete_in_ModelSEED_DB
+rxn05739	rxn05739_c	gapfilling	glycerol-3-phosphate dehydrogenase (menaquinone 7)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42)
+rxn13719	rxn13719_c	gapfilling	L-Lactate dehydrogenase (menaquinone-7)	mass_imbalanced_in_ModelSEED_DB(MI:C:-25/H:-42)
+rxn11234	rxn11234_c	gapfilling	Glycerol-3-phosphate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf10893	rxf10893_m	gapfilling	rxf10893_m	no_formula_for_a_reagent(template)
+rxn10827	rxn10827_c	gapfilling	TRANS-RXN-27.cp	obsolete_in_ModelSEED_DB
+rxn11326	rxn11326_c	gapfilling	4-aminobutyrate transport via diffusion (extracellular to periplasm)	obsolete_in_ModelSEED_DB
+rxf00102	rxf00102_x	gapfilling	rxf00102_x	mass_imbalanced_template_formulas({'C': 31.0, 'H': 49.0, 'N': 7.0, 'O': 18.0, 'P': 3.0, 'S': 1.0});pc_chain:carbon_unbalanced_template_formulas(dC=31)
+rxn00399	rxn00399_c	gapfilling	L-Arginine,NADPH:oxygen oxidoreductase (nitric-oxide-forming)	pc_chain:NO synthase (animal type): no PF02898 NO_synthase domain in Phchr4_2; was forced only by bio1's Q8 demand
+rxf00078	rxf00078_m	gapfilling	rxf00078_m	mass_imbalanced_template_formulas({'H': -2.0, 'O': 1.0})

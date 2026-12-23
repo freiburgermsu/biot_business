@@ -1,0 +1,22 @@
+test	value	detail	pass	growth
+structural_open_oxidant_forming_directions	0		True	
+max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_open]	0.0	dismutases: rxn00006_c0	True	
+max_net_O2_secretion[MaltExtract_aerobic,O2 uptake open,catalase_SOD_blocked]	0.0	dismutases: rxn00006_c0	True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_b0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_c0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_e0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_m0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_p0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_r0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_x0	0.0		True	
+max_O2_demand[MaltExtract_aerobic,O2 closed]:cpd00007_z0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_c0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_e0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_m0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_n0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_p0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_x0	0.0		True	
+max_H2O2_demand[MaltExtract_aerobic,O2 closed]:cpd00025_z0	0.0		True	
+pfba_growth[MaltExtract_aerobic]: reactions in an oxidant-forming direction	0		True	1.5970087116372995
+pfba_growth: catalase/SOD fluxes	1	rxn00006_c0:0.06928	True	1.5970087116372995
+pfba_growth: H2O2-forming fluxes (non-dismutase, mmol H2O2/gDW/h)	2	rxn00333_c0:0.02346;rxn01360_c0:0.1151	True	1.5970087116372995

@@ -1,0 +1,9 @@
+condition	gpr_mode	n_genes	n_measured	min_gene	min_tpmlike	log2_score(min over AND)	median_tpmlike	max_gene	max_tpmlike
+blank	all_KO_AND(primary)	26	26	gene_5556	24.5882	4.6774	77.7912	gene_806	363.89
+blank	core7_AND(sensitivity)	7	7	gene_2403	49.4848	5.6578	95.7145	gene_4747	157.883
+SACA	all_KO_AND(primary)	26	26	gene_5556	28.6582	4.8904	76.6931	gene_806	428.769
+SACA	core7_AND(sensitivity)	7	7	gene_2403	48.8104	5.6384	97.1901	gene_4747	174.854
+GFCA	all_KO_AND(primary)	26	26	gene_922	53.3353	5.7638	120.087	gene_806	592.244
+GFCA	core7_AND(sensitivity)	7	7	gene_2403	77.8601	6.3012	152.136	gene_8762	206.91
+cellulose	all_KO_AND(primary)	26	26	gene_7599	49.7274	5.6647	95.9517	gene_806	816.482
+cellulose	core7_AND(sensitivity)	7	7	gene_2403	64.465	6.0327	91.4705	gene_4747	202.071

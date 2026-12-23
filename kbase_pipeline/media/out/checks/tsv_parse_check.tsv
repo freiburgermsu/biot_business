@@ -30,7 +30,7 @@ MaltExtract_aerobic	cpd00119	0.206	-100.0	0.0762737	0.206	-100.0	0.0762737	True	
 MaltExtract_aerobic	cpd00060	0.206	-100.0	0.0762737	0.206	-100.0	0.0762737	True	True
 MaltExtract_aerobic	cpd00065	0.0845	-100.0	0.031287	0.0845	-100.0	0.031287	True	True
 MaltExtract_aerobic	cpd00084	0.064	-100.0	0.0236967	0.064	-100.0	0.0236967	True	True
-MaltExtract_aerobic	cpd00305	5.66e-05	-100.0	2.09568e-05	5.66e-05	-100.0	2.09568e-05	True	True
+MaltExtract_aerobic	cpd00305	5.66e-05	-100.0	0.02	5.66e-05	-100.0	0.02	True	True
 MaltExtract_aerobic	cpd00220	1.33e-05	-100.0	4.92447e-06	1.33e-05	-100.0	4.92447e-06	True	True
 MaltExtract_aerobic	cpd00218	0.00203	-100.0	0.000751629	0.00203	-100.0	0.000751629	True	True
 MaltExtract_aerobic	cpd00644	0.000114	-100.0	4.22097e-05	0.000114	-100.0	4.22097e-05	True	True

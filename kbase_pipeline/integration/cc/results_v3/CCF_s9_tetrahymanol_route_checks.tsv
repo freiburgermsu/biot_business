@@ -1,0 +1,6 @@
+test	value	expected	pass	detail	biomass
+1 max tetrahymanol demand, simulation medium, O2/H2O2/O2- exchanges closed	0.726369	> 0	True	O2/H2O2/O2- reactions in the pFBA route: none; route key steps: rxn00178_c0 rxn00498_c0 rxn00829_c0 rxn00830_c0 rxn01213_c0 rxn01466_c0 rxn01501_c0 rxn02064_c0 rxn02322_c0 rxn28880_c0 rxn30701_c0	bio1_tetrahymanol_hemin
+1b O2-dependent reactions carrying flux in that route	0	0	True		bio1_tetrahymanol_hemin
+2 tetrahymanol demand with no carbon source (inorganic ions, H2O, H+ only)	0.0	0	True		bio1_tetrahymanol_hemin
+3 ATP per glucose (anaerobic, CFCMM test) with tetrahymanol demand 0 / 0.01 per glucose	4.0 / 3.46	second <= first (route costs ATP)	True	ATP cost per tetrahymanol = 54.0 mol ATP/mol (from the yield difference)	bio1_tetrahymanol_hemin
+4 NADH / NADPH / reduced-Fd drain (c0, m0) with no carbon, tetrahymanol route open	0.0	0	True		bio1_tetrahymanol_hemin

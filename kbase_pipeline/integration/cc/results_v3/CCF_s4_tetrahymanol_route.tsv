@@ -1,0 +1,15 @@
+stage	reaction	action	gpr	bounds	evidence	equation	bounds_after_s4_rules
+s4_tetrahymanol	rxn01501_c0	added	gene_1025	(-1000.0, 0.0)	gene_1025 (JGI 445132, KOfam K00054 class II HMGR, score/threshold 2.094; no class I K00021 gene): at the P. mevalonii NAD-specificity position Asp146 (Friesen et al. 1996 Biochemistry 35:11945) gene_1025 has Cys, where every NAD(H)-specific (P. mevalonii, B. cenocepacia, D. acidovorans) and the dual (A. fulgidus) class II enzyme has Asp, and it has Arg at the Leu152 position before the GGG loop, as the NADPH-preferring S. pneumoniae (Miller & Kung 2018 Biochemistry 57:654) and E. faecalis MvaE (K-R-GGG); inference from sequence, no measured activity	2.0 NADP + CoA + Mevalonic acid <-- 2.0 NADPH + 2.0 H+ + HMG-CoA	(-1000.0, 0.0)
+s4_tetrahymanol	rxn02064_c0	added	gene_7790	(0.0, 1000.0)	SQHop_cyclase_N/C domains; tetrahymanol-type His at the AacSHC Phe601 position; Butkovich 2025 names JGI 456585 as the C. churrovis STC	H2O + Supraene --> Tetrahymanol_c0	(0.0, 1000.0)
+s4_tetrahymanol	rxn00498_c0	present_with_gene	gene_12122	(0.0, 1000.0)		2.0 Farnesyldiphosphate --> PPi + Presqualene diphosphate	(0.0, 1000.0)
+s4_tetrahymanol	rxn01213_c0	present_with_gene	gene_1643	(0.0, 1000.0)		Isopentenyldiphosphate + DMAPP --> PPi + H+ + Geranyldiphosphate	(0.0, 1000.0)
+s4_tetrahymanol	rxn01466_c0	present_with_gene	gene_1643	(0.0, 1000.0)		Isopentenyldiphosphate + Geranyldiphosphate --> PPi + H+ + Farnesyldiphosphate	(0.0, 1000.0)
+s4_tetrahymanol	rxn02062_c0	present_with_gene	gene_12122	(0.0, 1000.0)		NADPH + H+ + Presqualene diphosphate --> NADP + PPi + Supraene	(0.0, 1000.0)
+s4_tetrahymanol	rxn04147_c0	present_with_gene	gene_12122	(0.0, 1000.0)		NADPH + 2.0 Farnesyldiphosphate --> NADP + 2.0 PPi + H+ + Supraene	(0.0, 1000.0)
+s4_tetrahymanol	rxn28880_c0	present_with_gene	gene_12122	(0.0, 1000.0)		NADH + H+ + Presqualene diphosphate --> NAD + PPi + Supraene	(0.0, 1000.0)
+s4_tetrahymanol	rxn00178_c0;rxn00178_m0	mevalonate step present	gene_5850 | gene_5850	(-1000.0, 0.0) (-1000.0, 1000.0)	ACAT gene_5850		
+s4_tetrahymanol	rxn00829_c0	mevalonate step present	gene_4933	(0.0, 1000.0)	MVD gene_4933		(0.0, 1000.0)
+s4_tetrahymanol	rxn00830_c0	mevalonate step present	gene_106	(-1000.0, 1000.0)	IDI gene_106		(-1000.0, 1000.0)
+s4_tetrahymanol	rxn01607_c0	mevalonate step present	gene_2484	(-1000.0, 1000.0)	MVK gene_2484		(-1000.0, 1000.0)
+s4_tetrahymanol	rxn02322_c0	mevalonate step present	gene_8190	(-1000.0, 1000.0)	PMVK gene_8190		(-1000.0, 1000.0)
+s4_tetrahymanol	rxn30701_c0	mevalonate step present	gene_1463	(0.0, 1000.0)	HMGS gene_1463		(0.0, 1000.0)

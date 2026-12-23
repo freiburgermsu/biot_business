@@ -69,12 +69,42 @@
  },
  "ws_276551_info": {
   "global_read": "n",
-  "n_objects": 26,
+  "n_objects": 49,
   "name": "freiburgermsu:narrative_1794513658420",
   "owner": "freiburgermsu",
   "user_permission": "a"
  },
  "ws_276551_objects": [
+  {
+   "name": "ATP_acetate_aerobic",
+   "ref": "276551/27/1",
+   "size": 1717,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_acetate_anaerobic",
+   "ref": "276551/28/1",
+   "size": 1722,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_glc_aerobic",
+   "ref": "276551/29/1",
+   "size": 1707,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_glc_anaerobic",
+   "ref": "276551/30/1",
+   "size": 1712,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "ATP_nocarbon",
+   "ref": "276551/31/1",
+   "size": 1562,
+   "type": "KBaseBiochem.Media-4.2"
+  },
   {
    "name": "Caecom1",
    "ref": "276551/10/1",
@@ -86,6 +116,30 @@
    "ref": "276551/9/1",
    "size": 1255097,
    "type": "KBaseGenomeAnnotations.Assembly-5.1"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_ergosterol_hemin",
+   "ref": "276551/46/1",
+   "size": 2340482,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_ergosterol_noheme",
+   "ref": "276551/45/1",
+   "size": 2339174,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_nosterol_hemin",
+   "ref": "276551/44/1",
+   "size": 2341143,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Caecom1_cc_full_final_bio1_nosterol_noheme",
+   "ref": "276551/43/1",
+   "size": 2341027,
+   "type": "KBaseFBA.FBAModel-15.0"
   },
   {
    "name": "Caecom1_draftModel",
@@ -124,6 +178,72 @@
    "type": "KBaseBiochem.Media-4.2"
   },
   {
+   "name": "KirkDefined_aerobic",
+   "ref": "276551/49/1",
+   "size": 3145,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_aerobic",
+   "ref": "276551/32/1",
+   "size": 8315,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_aerobic_gapfill",
+   "ref": "276551/33/1",
+   "size": 8276,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic",
+   "ref": "276551/34/1",
+   "size": 8317,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_ergosterol",
+   "ref": "276551/36/1",
+   "size": 8489,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_ergosterol_hemin",
+   "ref": "276551/37/1",
+   "size": 8640,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill",
+   "ref": "276551/35/1",
+   "size": 8278,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_ergosterol",
+   "ref": "276551/38/1",
+   "size": 8450,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_ergosterol_hemin",
+   "ref": "276551/39/1",
+   "size": 8601,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_gapfill_hemin",
+   "ref": "276551/40/1",
+   "size": 8429,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
+   "name": "MaltExtract_anaerobic_hemin",
+   "ref": "276551/41/1",
+   "size": 8468,
+   "type": "KBaseBiochem.Media-4.2"
+  },
+  {
    "name": "Narrative.1794513658420",
    "ref": "276551/1/1",
    "size": 352,
@@ -157,6 +277,18 @@
    "name": "Phchr4_2_draft_defaulttemp",
    "ref": "276551/15/1",
    "size": 5112588,
+   "type": "KBaseFBA.FBAModel-15.0"
+  },
+  {
+   "name": "Phchr4_2_expression_log2tpmlike",
+   "ref": "276551/47/1",
+   "size": 871069,
+   "type": "KBaseFeatureValues.ExpressionMatrix-1.0"
+  },
+  {
+   "name": "Phchr4_2_pc_full_final",
+   "ref": "276551/42/2",
+   "size": 5360351,
    "type": "KBaseFBA.FBAModel-15.0"
   },
   {

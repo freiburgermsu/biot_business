@@ -1,0 +1,35 @@
+reaction	gpr_before	gpr_after
+r1408_e0	gene_2262 or gene_2265 or gene_2262	gene_2262 or gene_2265
+rxn00126_c0	gene_4868 or gene_1559 or gene_1559	gene_1559 or gene_4868
+rxn00141_c0	gene_11343 or gene_11343 or gene_11343	gene_11343
+rxn00145_m0	gene_7290 or gene_7290	gene_7290
+rxn00213_c0	gene_5082 or gene_5082	gene_5082
+rxn00361_c0	gene_4828 or gene_4828	gene_4828
+rxn00459_c0	gene_6486 or gene_6486	gene_6486
+rxn00541_c0	gene_5943 or gene_5943	gene_5943
+rxn00558_c0	gene_10208 or gene_10208 or gene_10208	gene_10208
+rxn00575_e0	gene_7649 or gene_7649	gene_7649
+rxn00777_c0	gene_7611 or gene_7611	gene_7611
+rxn00800_c0	gene_10658 or gene_10658 or gene_10658	gene_10658
+rxn00836_c0	gene_3752 or gene_3752	gene_3752
+rxn00973_m0	gene_6059 or gene_6059	gene_6059
+rxn01069_c0	gene_10024 or gene_10024	gene_10024
+rxn01265_c0	gene_11629 or gene_11629 or gene_11629	gene_11629
+rxn01637_m0	gene_948 or gene_948	gene_948
+rxn01783_c0	gene_5211 or gene_5211	gene_5211
+rxn01977_c0	gene_10208 or gene_10208 or gene_10208 or gene_10208	gene_10208
+rxn02004_c0	gene_9571 or gene_9007 or gene_9007	gene_9007 or gene_9571
+rxn02322_c0	gene_4931 or gene_4931	gene_4931
+rxn02380_c0	gene_10208 or gene_10208	gene_10208
+rxn03136_c0	gene_10658 or gene_10658	gene_10658
+rxn03458_c0	gene_5211 or gene_5211	gene_5211
+rxn05231_c0	gene_8416 or gene_8416	gene_8416
+rxn05233_c0	gene_8416 or gene_8416	gene_8416
+rxn13171_c0	gene_1856 or gene_1856	gene_1856
+rxn19316_m0	gene_9355 or gene_9355	gene_9355
+rxn26129_c0	gene_10529 or gene_10529	gene_10529
+rxn30339_m0	gene_7558 or gene_7558	gene_7558
+rxn30430_c0	gene_8416 or gene_8416	gene_8416
+rxn30431_c0	gene_8416 or gene_8416	gene_8416
+rxn32380_c0	gene_3752 or gene_3752	gene_3752
+rxn33365_c0	gene_3752 or gene_3752	gene_3752

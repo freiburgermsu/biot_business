@@ -1,0 +1,29 @@
+case	growth_h-1	product	pFBA	FVA_min	FVA_max	determined
+model as built / malt extract	0.450543	H2	30.8525	30.8525	30.8794	False
+model as built / malt extract	0.450543	acetate	15.4395	15.4395	15.4493	False
+model as built / malt extract	0.450543	CO2	15.1048	15.1048	15.1477	False
+model as built / malt extract	0.450543	formate	0.0589	0.0	0.0589	False
+model as built / malt extract	0.450543	ethanol	0.0	0.0	0.0	True
+model as built / malt extract	0.450543	succinate	0.0	0.0	0.0	True
+model as built / malt extract	0.450543	D-lactate	0.0	0.0	0.0	True
+model as built / malt extract + cellulose	0.454549	H2	10.617	0.0	70.8127	False
+model as built / malt extract + cellulose	0.454549	acetate	10.3997	9.3715	42.0208	False
+model as built / malt extract + cellulose	0.454549	CO2	0.0	-18.0188	35.1118	False
+model as built / malt extract + cellulose	0.454549	formate	0.2354	0.0	25.4638	False
+model as built / malt extract + cellulose	0.454549	ethanol	0.0	0.0	19.8256	False
+model as built / malt extract + cellulose	0.454549	succinate	10.1668	0.0	20.3609	False
+model as built / malt extract + cellulose	0.454549	D-lactate	0.0	0.0	19.8256	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	H2	15.4262	15.4262	15.5052	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	acetate	15.4395	15.4395	15.5184	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	CO2	-0.3214	-0.3214	-0.0846	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	formate	15.4851	15.0904	15.4851	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	ethanol	0.0	0.0	0.0	True
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	succinate	0.0	0.0	0.0	True
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract	0.450543	D-lactate	0.0	0.0	0.0	True
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	H2	0.0	0.0	35.4798	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	acetate	10.3265	9.3715	43.4122	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	CO2	-10.5439	-18.0188	19.7402	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	formate	10.5598	6.1422	35.683	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	ethanol	0.0	0.0	19.8256	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	succinate	10.3132	0.0	20.3609	False
+measured route (non-bifurcating NADH Hyd, no PFOR) / malt extract + cellulose	0.454549	D-lactate	0.0	0.0	19.8256	False

@@ -1,0 +1,5 @@
+organism	stage	reaction	gene	ko	kegg_reaction	basis	action	gpr_after	evidence	score_over_threshold	rank	bounds
+Phchr4_2	s7_v4	rxn00224_c0	gene_4930	K01772	R00310	ferrochelatase; DB EC 4.99.1.1, now 4.98.1.1	GPR_attached	gene_4930	gene_4930:K01772@8.632(rank1,KEGG R00310)	8.632	1	(0.0, 1000.0)
+Phchr4_2	s7_v4	rxn02063_c0	gene_2935	K00511	R02874	squalene epoxidase ERG1; DB EC 1.14.13.132 / 1.14.99.7, now 1.14.14.17	GPR_attached	gene_2935	gene_2935:K00511@3.609(rank1,KEGG R02874)	3.609	1	(0.0, 1000.0)
+Phchr4_2	s7_v4	rxn04680_c0	gene_6669	K18586	R06866	COQ4, polyprenylbenzoate decarboxylase; DB EC 4.1.1.-, now 4.1.1.130	GPR_attached	gene_6669	gene_6669:K18586@8.119(rank1,KEGG R06866)	8.119	1	(0.0, 1000.0)
+Phchr4_2	s7_v4	rxn11683_c0	gene_2827	K07750	R07509	C-4 methylsterol oxidase ERG25; DB EC 1.14.13.72, now 1.14.18.9	GPR_attached	gene_2827	gene_2827:K07750@1.333(rank1,KEGG R07509)	1.333	1	(0.0, 1000.0)

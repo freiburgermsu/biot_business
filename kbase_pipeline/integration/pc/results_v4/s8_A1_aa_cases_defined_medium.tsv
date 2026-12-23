@@ -1,0 +1,13 @@
+target_group	target	name	max_denovo_all_aa_closed	case	essential_A1_additions	essential_gapfilled	essential_geneless_posthoc_kofam_ec
+aa_Pro	cpd00129_c0	L-proline	10.549451	de novo via A1 additions (s4) + draft reactions	rxn00931_c0;rxn00973_c0;rxn02374_c0		rxn02374_c0[EC null]:no KOfam gene
+aa_Lys	cpd00039_c0	L-lysine	7.826087	de novo via A1 additions (s4) + draft reactions	rxn00202_c0;rxn00510_c0;rxn00973_c0;rxn01419_c0;rxn01423_c0;rxn01663_c0;rxn02466_c0;rxn03034_c0		
+aa_Ile	cpd00322_c0	L-isoleucine	8.0	de novo via A1 additions (s4) + draft reactions	rxn03437_c0;rxn08043_c0		
+aa_chorismate	cpd00216_c0	chorismate	5.940594	de novo via A1 additions (s4) + draft reactions	rxn01255_c0		
+aa_Phe	cpd00066_c0	L-phenylalanine	5.769231	de novo via A1 additions (s4) + draft reactions	rxn01255_c0		
+aa_Tyr	cpd00069_c0	L-tyrosine	5.940594	de novo via A1 additions (s4) + draft reactions	rxn00527_c0;rxn01255_c0;rxn01269_c0		
+aa_Trp	cpd00065_c0	L-tryptophan	4.740741	de novo via A1 additions (s4) + draft reactions	rxn01255_c0		
+aa_Arg	cpd00051_c0	L-arginine	9.246231	de novo via A1 additions (s4) + draft reactions	rxn00973_c0;rxn01019_c0;rxn01434_c0		
+aa_His	cpd00119_c0	L-histidine	8.869565	de novo via A1 additions (s4) + draft reactions	rxn02835_c0		
+aa_Glu	cpd00023_c0	L-glutamate	12.20339	de novo via A1 additions (s4) + draft reactions	rxn00973_c0		
+aa_Met	cpd00060_c0	L-methionine	6.967742	de novo via A1 additions (s4) + draft reactions	rxn04954_c0		
+NAD_from_Trp	cpd00003_c0	NAD (niacin uptake closed)	2.362205	de novo needs 1 gapfilled reaction(s) (gene-less in the model GPR)	rxn01255_c0	rxn02989_c0(s7)	rxn02989_c0[EC null]:no KOfam gene

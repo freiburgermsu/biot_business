@@ -69,10 +69,40 @@ Built by `scripts/build_defined_media.py` (it does not touch the files above or 
 ```bash
 cd scripts; BIOT_MSDB_DIR=../../atp_harness/cache/ModelSEEDDatabase_5389554a/Biochemistry ~/Documents/py_venv/bin/python -I build_defined_media.py
 ```
+- **Thiamine cap (v4, 2026-12-23): 0.02 mmol/gDW/h, an ASSUMPTION.** See "Thiamine cap" below.
 - **Source.** Kirk TK, Schultz E, Connors WJ, Lorenz LF, Zeikus JG (1978) Influence of culture parameters on lignin metabolism by *Phanerochaete chrysosporium*. Arch Microbiol 117:277–285, doi:10.1007/BF00738547: a chemically defined glucose / ammonium tartrate / mineral-salts medium supports growth; "thiamine was the only vitamin required"; the nitrogen source is not critical. Salts and trace elements as transcribed (citing Kirk et al. 1978) in the HCLN recipe of PMC11921375 (2025); thiamine·HCl 1 mg/L as in PMC9077766.
 - **Composition (21 compounds).** D-glucose 28 mM; NH4+ 2.4 mM (1.2 mM ammonium tartrate; tartrate not offered); KH2PO4 1.470 mM; Mg2+ 0.215 mM; sulfate 0.220 mM; Ca2+ 0.0908 mM; Cl- 0.199 mM; Na+ 0.0172 mM; Fe2+ and Fe3+ 0.36 µM each; Mn2+ 2.96 µM; Zn2+ 0.62 µM; Cu2+ 0.040 µM; Co2+ 0.65 µM; molybdate 0.049 µM; thiamine 2.96 µM; O2, CO2, H2O, H+ (pH 4.5). Not offered: tartrate, the 2,2-dimethylsuccinate buffer, nitrilotriacetate, B, Al, every amino acid and every other vitamin.
 - **Bounds.** As `build_media.py`: inorganics, O2, CO2, H2O and H+ at -100 / +100; glucose and thiamine capped at k x conc with k = 10 glc-eq/gDW/h / 28 mM = 0.357 L/gDW/h (glucose 10, thiamine 0.00106 mmol/gDW/h). Fe3+ is offered with Fe2+ because FeSO4 autoxidises in aerated medium and the Fungi-template bio1 needs both.
 - **Checks.** The TSV is re-parsed as the KBase importer would and compared with the JSON (21/21 rows). Exported as a KBase Media object by `integration/export/build_media.py`.
+
+## Thiamine cap (v4, 2026-12-23)
+
+**What changed.** In the two *P. chrysosporium* SIMULATION media, `MaltExtract_aerobic` and `KirkDefined_aerobic`, the
+thiamine (cpd00305) maxFlux is **0.02 mmol/gDW/h** instead of the concentration-derived k x conc (2.09568e-05 and
+0.00105892). `build_media.py` (`THIAMINE_CAP`) and `build_defined_media.py` apply it. Nothing else changed: every other
+compound, both gapfill media (thiamine already 1) and both **anaerobic** media (*C. churrovis*, still 2.09568e-05) are
+untouched.
+
+**Why.** v4 blocks the mis-mapped `r-14-hm_c0`, which was the model's only de novo thiamine route (`integration/pc/README.md`,
+"Version 4"), so *P. chrysosporium* now has to take thiamine up, as its genome and Kirk et al. 1978 say. At the
+concentration-derived caps the model then grows at only 0.00428 h-1 on malt extract and 0.216245 on the defined medium,
+although the fungus grows on both media. The cap is the smallest round number that lifts that artificial limit.
+
+**It is an assumption, not a measured uptake rate**, and it does not fix the real problem: the Fungi-template biomass
+asks for **0.004897 mmol TPP/gDW** (about 2.1 mg/gDW), which enters bio1 as a generic cofactor-class share, not as a
+measurement. Published yeast thiamine content is 24-161 nmol/gDW (e.g. Rocchi et al. 2022: 55.7-71.8), i.e. **30-200x
+less**, and *E. coli* iJO1366 uses 0.000223 mmol/gDW. The cap compensates for that inflated coefficient; lowering the
+coefficient to a measured value would be the better fix and would make the old caps non-limiting on the defined medium.
+
+**Checks** (`integration/pc/results_v4`, and the independent checks of 2026-12-23): thiamine uptake equals
+0.004897 x growth in every scenario (pFBA and FVA at the optimum), so the cap never binds and thiamine is never used as a
+nutrient or a carbon source; growth is identical at caps of 0.01, 0.02, 0.1 and 1.0. The margin is about 12 % in the
+fastest scenario (malt extract + SACA, 3.582684 h-1, uptake 0.017544), so **re-check the cap if the substrate supply or
+the DS placeholders rise**.
+
+**Consequence for KBase:** the saved Media objects are `MaltExtract_aerobic` **276551/32/2** and `KirkDefined_aerobic`
+**276551/49/2**. Version 1 of each still carries the old cap, so an FBA run against 32/1 or 49/1 with the v4 model
+(276551/42/3) gives the 0.00428 / 0.216245 artefact. Select the **new versions**.
 
 ## Which medium each pipeline step uses
 The rule is simple:
@@ -104,7 +134,7 @@ Both should switch their gapfill stage to the `*_gapfill` medium and keep the si
 
 | cpd | Compound | Simulation maxFlux (k × conc) | Gapfill maxFlux | bio1 demand (mmol/gDW) | μ ceiling if only imported: simulation → gapfill (h⁻¹) |
 |---|---|---|---|---|---|
-| cpd00305 | thiamin | 2.09568e-05 | 1 | 0.0049 (TPP) | 0.0043 → 204 |
+| cpd00305 | thiamin | 2.09568e-05 (simulation media: **0.02 since v4**, see "Thiamine cap") | 1 | 0.0049 (TPP) | 0.0043 → 204 |
 | cpd00220 | riboflavin | 4.92447e-06 | 1 | 0.0098 (riboflavin + FAD) | 0.0005 → 102 |
 | cpd00218 | niacin | 0.000751629 | 1 | 0.0098 (NAD + NADP) | 0.077 → 102 |
 | cpd00644 | pantothenate | 4.22097e-05 | 1 | 0.0098 (CoA + ACP) | 0.0043 → 102 |
@@ -155,6 +185,7 @@ The demands and ceilings come from `out/checks/vitamin_ceiling.tsv`. Both fixtur
 
 - **No model can grow on the opened compounds alone.** The rightmost column is 0 in all four.
 - **Model A is limited by vitamin import in the simulation medium.** Opening folate alone raises μ from 0.5605 to 0.7029, and niacin alone to 0.6605 (rows `simulation+open:<cpd>`). This is the round-1 report's "folate/niacin import bind".
+- **Thiamine is not used beyond the cofactor demand in the simulation media** (v4 check, 2026-12-23): uptake equals 0.004897 x growth in every scenario.
 - **In the gapfill medium, vitamins are used beyond the cofactor demand** (`gapfill_media_probe_fva.tsv`, FVA at 99.9 % of the optimum). In model B, thiamin uptake is **0.128-0.302** against a TPP demand of 0.0093 at μ = 1.905, and niacin uptake is up to 0.217 against 0.0187. They are being used as nutrients.
 - **That is why the gapfill medium must never be used for reported growth.** It also means a gapfill on it could, in principle, pick a catabolic route for an opened compound. The gapfill components should audit added reactions that consume an opened compound for anything other than cofactor synthesis.
 
@@ -236,7 +267,7 @@ These points come from reading the source of fba_tools release 2.2.1 (`b083384`)
 | pyridoxine | 0.011 |
 | niacin | 0.077 |
 
-   P. chrysosporium is generally described as thiamine-requiring (background knowledge, *unverified* here). A near-zero growth result on malt extract may therefore be a vitamin-cap artifact. For sensitivity runs, consider opening the vitamins or lowering the template cofactor coefficients.
+   P. chrysosporium is thiamine-requiring (Kirk et al. 1978; its genome has no THI5/NMT1 and no ThiC). A near-zero growth result on malt extract is a vitamin-cap artifact of the inflated template TPP coefficient: **v4 therefore caps thiamine at 0.02 mmol/gDW/h in the two aerobic simulation media** (see "Thiamine cap"). The other vitamin caps are unchanged, so the ceilings in this table still apply to them.
 
    **For gapfilling, these caps are not used.** The `*_gapfill` media open these compounds to maxFlux 1 (see [Gapfill media](#gapfill-media-maltextract__gapfill)), so gapfilling is not forced to add de novo vitamin biosynthesis. The simulation media keep k × conc.
 8. **ATP media:** the open bound is 100 (KBase convention), not FSP237's 1000; nothing binds when carbon uptake is 1. The carbon source has min 0 (no excretion), as in FSP237. Aerobic O2 is uptake-only (0..100), and anaerobic O2 is 0/0.

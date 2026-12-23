@@ -100,6 +100,9 @@ def main():
     for cpd, role, conc, src, note in rows:
         if role in ("carbon", "vitamin"):
             mn, mx = -bm.OPEN, bm.rnd(k * conc)
+            if cpd == bm.THIAMINE:
+                note += f"; thiamine cap {bm.THIAMINE_CAP:g} (k x conc = {mx:g})"
+                mx = bm.THIAMINE_CAP
         else:
             mn, mx = -bm.OPEN, bm.OPEN
         entries.append(dict(cpd=cpd, name=ms[cpd]["name"], formula=ms[cpd]["formula"], conc_mM=bm.rnd(conc), minFlux=mn,
@@ -130,7 +133,7 @@ def main():
     with open(os.path.join(a.outdir, "defined_media_build_meta.json"), "w") as fh:
         json.dump(meta, fh, indent=1)
     print(f"{NAME}: {len(entries)} compounds, k = {k:.6f} L/gDW/h; glucose maxFlux {k*glc[2]:.6g}; "
-          f"thiamine maxFlux {k*mM('thiamine.HCl'):.6g}; TSV re-parse OK ({len(tr)} rows)")
+          f"thiamine maxFlux {bm.THIAMINE_CAP:g} (k x conc {k*mM('thiamine.HCl'):.6g}); TSV re-parse OK ({len(tr)} rows)")
 
 
 if __name__ == "__main__":

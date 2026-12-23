@@ -30,7 +30,7 @@ MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00119	L-Histidine	amino_acid	
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00060	L-Methionine	amino_acid	-100.0	0.206	0.0762737	0.0762737	False
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00065	L-Tryptophan	amino_acid	-100.0	0.0845	0.031287	0.031287	False
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00084	L-Cysteine	amino_acid	-100.0	0.064	0.0236967	0.0236967	False
-MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00305	Thiamin	vitamin	-100.0	5.66e-05	2.09568e-05	1.0	True
+MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00305	Thiamin	vitamin	-100.0	5.66e-05	0.02	1.0	True
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00220	Riboflavin	vitamin	-100.0	1.33e-05	4.92447e-06	1.0	True
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00218	Niacin	vitamin	-100.0	0.00203	0.000751629	1.0	True
 MaltExtract_aerobic_gapfill	MaltExtract_aerobic	cpd00644	PAN	vitamin	-100.0	0.000114	4.22097e-05	1.0	True
